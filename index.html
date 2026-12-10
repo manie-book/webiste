@@ -1,0 +1,4151 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mani E-Book — Official Free Digital Library to read Hindi & English stories, courtroom thrillers, emotional dramas, and inspirational e-books online.">
+    <meta name="keywords" content="Mani E-Book, Hindi E-Books, English E-Books, Free Online Reading, Courtroom 302, Indian Authors, Digital Library">
+    <meta name="author" content="Mani E-Book">
+    <link rel="canonical" href="https://www.maniebook.online/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Mani E-Book">
+    <meta property="og:title" content="Mani E-Book | Official Digital Library & Free Online Reading Platform">
+    <meta property="og:description" content="Explore original Hindi & English e-books, courtroom thrillers, and emotional stories completely free on Mani E-Book.">
+    <meta property="og:url" content="https://www.maniebook.online/">
+    <meta property="og:image" content="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>Mani E-Book | Official Digital Library & Free Online Reading Platform</title>
+    <link rel="icon" type="image/jpeg" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+    <link rel="apple-touch-icon" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* ================= GLOBAL RESET & VARIABLES ================= */
+        :root {
+            --primary-navy: #1e3a8a;
+            --primary-blue: #2563eb;
+            --accent-orange: #f17329;
+            --accent-gold: #d97706;
+            --cream-bg: #fdf8ee;
+            --cream-border: #f0e3c8;
+            --surface-bg: #f8fafc;
+            --text-dark: #0f172a;
+            --text-muted: #475569;
+            --footer-red: #d32f2f;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Segoe UI', sans-serif;
+            background-color: var(--surface-bg);
+            color: var(--text-dark);
+            line-height: 1.55;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* ================= SCROLL REVEAL ================= */
+        .scroll-reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.55s ease, transform 0.55s ease;
+        }
+
+        .scroll-reveal.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ================= 1. TOP UTILITY BAR ================= */
+        .top-utility-bar {
+            width: 100%;
+            background: linear-gradient(90deg, #0f172a 0%, #1e3a8a 100%);
+            color: #ffffff;
+            padding: 8px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12.5px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .utility-left {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            color: #e2e8f0;
+        }
+
+        .utility-badge {
+            background: rgba(241, 115, 41, 0.2);
+            border: 1px solid rgba(241, 115, 41, 0.5);
+            color: #fdba74;
+            padding: 2px 10px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 11px;
+        }
+
+        .top-utility-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 600;
+        }
+
+        /* ================= 2. MAIN STICKY HEADER ================= */
+        .main-header {
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+            position: sticky;
+            top: 0;
+            z-index: 9990;
+        }
+
+        .header-inner {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 10px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .site-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+
+        .site-logo img {
+            height: 46px;
+            width: auto;
+            border-radius: 6px;
+            object-fit: contain;
+        }
+
+        .brand-tag {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .brand-name {
+            font-size: 18px;
+            font-weight: 800;
+            color: var(--primary-navy);
+            line-height: 1.1;
+        }
+
+        .brand-sub {
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--accent-orange);
+            letter-spacing: 0.4px;
+        }
+
+        .nav-right-group {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            margin-left: auto;
+        }
+
+        .navbar-links {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            list-style: none;
+        }
+
+        .navbar-links a {
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 600;
+            font-size: 14.5px;
+            transition: color 0.25s;
+            position: relative;
+        }
+
+        .navbar-links a:hover {
+            color: var(--accent-orange);
+        }
+
+        .saved-shelf-btn {
+            background: #eff6ff;
+            color: var(--primary-navy);
+            border: 1px solid #bfdbfe;
+            padding: 8px 14px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: all 0.2s;
+        }
+
+        .saved-shelf-btn:hover {
+            background: var(--primary-navy);
+            color: #ffffff;
+        }
+
+        .saved-count-pill {
+            background: var(--accent-orange);
+            color: #fff;
+            font-size: 11px;
+            padding: 1px 7px;
+            border-radius: 999px;
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 24px;
+            color: #1e293b;
+            cursor: pointer;
+        }
+
+        /* ================= 3. FULL-WIDTH BANNER & DIGITAL LIBRARY HERO ================= */
+        .full-width-banner {
+            width: 100%;
+            margin: 0 auto;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .full-width-banner img {
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+        }
+
+        .library-hero-strip {
+            max-width: 1360px;
+            margin: -24px auto 12px auto;
+            padding: 0 20px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .hero-glass-box {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 22px 26px;
+            box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .hero-text-block {
+            flex: 1 1 520px;
+        }
+
+        .hero-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--accent-orange);
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            margin-bottom: 6px;
+        }
+
+        .hero-heading {
+            font-size: 24px;
+            font-weight: 800;
+            color: var(--primary-navy);
+            margin-bottom: 6px;
+        }
+
+        .hero-subtext {
+            font-size: 14.5px;
+            color: var(--text-muted);
+        }
+
+        .hero-actions-block {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .lib-animated-btn {
+            background: linear-gradient(135deg, var(--primary-navy) 0%, var(--primary-blue) 100%);
+            color: white;
+            padding: 12px 22px;
+            font-size: 14px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 6px 16px rgba(30, 58, 138, 0.25);
+            transition: transform 0.2s;
+        }
+
+        .lib-animated-btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .btn-outline-browse {
+            background: #fff7ed;
+            color: #c2410c;
+            border: 1px solid #fed7aa;
+            padding: 11px 20px;
+            font-size: 14px;
+            border-radius: 10px;
+            font-weight: 700;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.2s;
+        }
+
+        .btn-outline-browse:hover {
+            background: var(--accent-orange);
+            color: #ffffff;
+            border-color: var(--accent-orange);
+        }
+
+        /* Trust Metrics Row */
+        .library-metrics {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 14px;
+            margin-top: 16px;
+        }
+
+        .metric-pill {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 12px 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .metric-icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            background: #eff6ff;
+            color: var(--primary-blue);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            flex-shrink: 0;
+        }
+
+        .metric-info strong {
+            display: block;
+            font-size: 15px;
+            font-weight: 800;
+            color: var(--text-dark);
+        }
+
+        .metric-info span {
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+
+        .page-container {
+            width: 100%;
+            max-width: 1360px;
+            margin: 0 auto;
+            padding: 14px 20px 28px 20px;
+        }
+
+        /* ================= 4. 3D BOOK COVER SYSTEM ================= */
+        .book-3d-frame {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 1 / 1.414;
+            perspective: 1400px;
+            background-color: var(--cream-bg);
+            border-bottom: 1px solid var(--cream-border);
+            padding: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .book-3d-book {
+            position: relative;
+            width: 86%;
+            height: 94%;
+            transform-style: preserve-3d;
+            transform-origin: left center;
+            border-radius: 3px 7px 7px 3px;
+        }
+
+        .book-cover-front {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transform-style: preserve-3d;
+            transform-origin: left center;
+            border-radius: 3px 7px 7px 3px;
+            box-shadow: -6px 8px 16px rgba(15, 23, 42, 0.24);
+            z-index: 3;
+            overflow: hidden;
+        }
+
+        .book-cover-front::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            bottom: 0;
+            width: 10px;
+            background: linear-gradient(90deg, rgba(255,255,255,0.35) 0%, rgba(0,0,0,0.2) 55%, rgba(255,255,255,0.15) 100%);
+            pointer-events: none;
+        }
+
+        .book-cover-front img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 3px 7px 7px 3px;
+        }
+
+        .book-inside-page {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, #fffdf7 0%, #f7efe0 100%);
+            border: 1px solid #e6d6b8;
+            border-radius: 3px 7px 7px 3px;
+            padding: 14px 12px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            box-shadow: inset 6px 0 12px rgba(0, 0, 0, 0.08);
+            z-index: 1;
+        }
+
+        .book-inside-title {
+            font-size: 13.5px;
+            font-weight: 800;
+            color: #7c2d12;
+            line-height: 1.35;
+            margin-bottom: 6px;
+        }
+
+        .book-inside-cta {
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--primary-blue);
+            background: #eff6ff;
+            padding: 3px 8px;
+            border-radius: 4px;
+        }
+
+        .book-flip-sheet {
+            position: absolute;
+            inset: 0;
+            background: #fffefa;
+            border: 1px solid #e5d5b5;
+            border-radius: 3px 7px 7px 3px;
+            transform-origin: left center;
+            transform: rotateY(0deg);
+            opacity: 0;
+            z-index: 2;
+            pointer-events: none;
+        }
+
+        @media (min-width: 769px) {
+            .book-cover-front {
+                transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.45s ease;
+            }
+            .book-flip-sheet {
+                transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.12s, opacity 0.25s ease;
+            }
+            .book-card:hover .book-cover-front,
+            .bookslider-card:hover .book-cover-front,
+            .mebook-cover-wrapper:hover .book-cover-front {
+                transform: rotateY(-125deg);
+                opacity: 0.14;
+            }
+            .book-card:hover .book-flip-sheet,
+            .bookslider-card:hover .book-flip-sheet,
+            .mebook-cover-wrapper:hover .book-flip-sheet {
+                opacity: 1;
+                transform: rotateY(-155deg);
+            }
+        }
+
+        .book-title {
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--text-dark);
+            line-height: 1.35;
+        }
+
+        .book-author {
+            font-size: 12.5px;
+            color: #64748b;
+            margin-top: 3px;
+        }
+
+        /* ================= 5. FEATURED BOOK SPOTLIGHT ================= */
+        .mebook-card {
+            width: 100%;
+            background: linear-gradient(135deg, #ffffff 0%, #fffbf2 100%);
+            border: 1px solid #fde68a;
+            border-radius: 18px;
+            padding: 26px;
+            margin: 18px 0 28px 0;
+            box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
+        }
+
+        .mebook-row {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .mebook-cover-wrapper {
+            width: 215px;
+            flex: 0 0 215px;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1px solid var(--cream-border);
+        }
+
+        .mebook-most-read {
+            position: absolute;
+            left: 8px;
+            bottom: 8px;
+            padding: 4px 9px;
+            border-radius: 5px;
+            background: rgba(15, 23, 42, 0.85);
+            color: #fde047;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            z-index: 4;
+        }
+
+        .mebook-content {
+            flex: 1;
+        }
+
+        .mebook-badges-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        .mebook-readers {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 5px 12px;
+            border-radius: 999px;
+            background: #d1fae5;
+            color: #065f46;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .mebook-reader-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #10b981;
+        }
+
+        .mebook-rating {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 5px 12px;
+            border-radius: 999px;
+            background: #fef3c7;
+            color: #92400e;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .mebook-title {
+            font-size: 27px;
+            font-weight: 800;
+            color: var(--primary-navy);
+            margin-bottom: 10px;
+        }
+
+        .mebook-description {
+            color: #334155;
+            font-size: 15px;
+            line-height: 1.7;
+            margin-bottom: 18px;
+        }
+
+        .mebook-cta-group {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .mebook-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 24px;
+            border-radius: 10px;
+            background: var(--primary-navy);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: background 0.2s, transform 0.2s;
+        }
+
+        .mebook-button:hover {
+            background: var(--primary-blue);
+            transform: translateY(-2px);
+        }
+
+        .mebook-preview-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 11px 20px;
+            border-radius: 10px;
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            color: var(--text-dark);
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .mebook-preview-btn:hover {
+            border-color: var(--primary-navy);
+            color: var(--primary-navy);
+        }
+
+        /* ================= 6. SECTION HEADINGS ================= */
+        .section-header-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 28px 0 16px 0;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 10px;
+        }
+
+        .section-heading {
+            font-size: 22px;
+            font-weight: 800;
+            color: var(--primary-navy);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section-heading i {
+            color: var(--accent-orange);
+        }
+
+        .section-sub {
+            font-size: 13.5px;
+            color: var(--text-muted);
+        }
+
+        /* ================= 7. COMPACT VIDEOS SECTION ================= */
+        .v-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(160px, 260px));
+            gap: 18px;
+            justify-content: flex-start;
+            width: 100%;
+        }
+
+        .v-card {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 4 / 5;
+            border-radius: 12px;
+            overflow: hidden;
+            cursor: pointer;
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.14);
+            background: #000;
+            transition: transform 0.25s ease;
+        }
+
+        .v-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .v-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.92;
+        }
+
+        .play-btn {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: rgba(220, 38, 38, 0.94);
+            color: #fff;
+            border-radius: 50%;
+            width: 46px;
+            height: 46px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid #fff;
+            font-size: 15px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+        }
+
+        .video-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 22px 10px 10px 10px;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.85));
+            color: #fff;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        /* ================= 8. BOOKS COLLECTION SLIDER ================= */
+        .bookslider-container {
+            width: 100%;
+            overflow: hidden;
+            position: relative;
+            padding: 6px 0 14px 0;
+        }
+
+        .slider-controls {
+            display: flex;
+            gap: 8px;
+        }
+
+        .slider-nav-btn {
+            width: 34px;
+            height: 34px;
+            border-radius: 8px;
+            border: 1px solid #cbd5e1;
+            background: #ffffff;
+            color: var(--text-dark);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s;
+        }
+
+        .slider-nav-btn:hover {
+            background: var(--primary-navy);
+            color: #ffffff;
+            border-color: var(--primary-navy);
+        }
+
+        .bookslider-track {
+            display: flex;
+            transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+            gap: 16px;
+        }
+
+        .bookslider-card {
+            flex: 0 0 calc(25% - 12px);
+            background: #ffffff;
+            border-radius: 10px;
+            border: 1px solid var(--cream-border);
+            overflow: hidden;
+            text-decoration: none;
+            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+        }
+
+        /* ================= 9. SHINE PROMO BANNER ================= */
+        .slider-container {
+            width: 100%;
+            margin: 26px auto;
+            overflow: hidden;
+            position: relative;
+            border-radius: 14px;
+            box-shadow: 0 8px 22px rgba(15, 23, 42, 0.1);
+        }
+
+        .slide-item {
+            width: 100%;
+            position: relative;
+        }
+
+        .slide-item img {
+            width: 100%;
+            height: auto;
+        }
+
+        .shine {
+            position: absolute;
+            top: 0;
+            left: -150%;
+            width: 50%;
+            height: 100%;
+            background: linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(255,255,255,0.6) 50%, rgba(255,255,255,0) 100%);
+            transform: skewX(-25deg);
+            animation: shine-animation 2.8s infinite;
+            z-index: 4;
+            pointer-events: none;
+        }
+
+        @keyframes shine-animation {
+            0% { left: -150%; }
+            55% { left: 200%; }
+            100% { left: 200%; }
+        }
+
+        /* ================= 10. SEARCH, FILTER & EXPLORE ALL BOOKS GRID ================= */
+        .catalog-toolbar {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 14px;
+            padding: 16px 18px;
+            margin-bottom: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+            box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+        }
+
+        .search-box-wrap {
+            position: relative;
+            flex: 1 1 280px;
+            max-width: 420px;
+        }
+
+        .search-box-wrap i {
+            position: absolute;
+            left: 14px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #94a3b8;
+        }
+
+        .search-box-wrap input {
+            width: 100%;
+            padding: 10px 14px 10px 38px;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 10px;
+            font-size: 14px;
+            font-family: inherit;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        .search-box-wrap input:focus {
+            border-color: var(--primary-blue);
+        }
+
+        .filter-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .filter-pill {
+            padding: 7px 14px;
+            border-radius: 999px;
+            border: 1px solid #cbd5e1;
+            background: #f8fafc;
+            color: #334155;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .filter-pill.active,
+        .filter-pill:hover {
+            background: var(--primary-navy);
+            color: #ffffff;
+            border-color: var(--primary-navy);
+        }
+
+        .book-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            width: 100%;
+        }
+
+        .book-card {
+            display: flex;
+            flex-direction: column;
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+            position: relative;
+        }
+
+        .book-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 24px rgba(15, 23, 42, 0.1);
+        }
+
+        .new-badge {
+            position: absolute;
+            top: 8px;
+            right: 8px;
+            width: 42px;
+            z-index: 5;
+        }
+
+        .bookmark-icon-btn {
+            position: absolute;
+            top: 8px;
+            left: 8px;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.92);
+            border: 1px solid #e2e8f0;
+            color: #64748b;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 6;
+            font-size: 13px;
+            transition: all 0.2s;
+        }
+
+        .bookmark-icon-btn.saved,
+        .bookmark-icon-btn:hover {
+            background: var(--accent-orange);
+            color: #ffffff;
+            border-color: var(--accent-orange);
+        }
+
+        .book-info {
+            padding: 14px 12px;
+            background: #ffffff;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            text-align: center;
+        }
+
+        .book-meta-tags {
+            display: flex;
+            justify-content: center;
+            gap: 6px;
+            margin-bottom: 6px;
+        }
+
+        .meta-tag {
+            font-size: 10.5px;
+            font-weight: 700;
+            padding: 2px 8px;
+            border-radius: 4px;
+            background: #f1f5f9;
+            color: #475569;
+        }
+
+        .book-card-actions {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            margin-top: 12px;
+        }
+
+        .btn-card-preview {
+            padding: 8px 6px;
+            border-radius: 7px;
+            border: 1px solid #cbd5e1;
+            background: #f8fafc;
+            color: var(--text-dark);
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .btn-card-preview:hover {
+            background: #e2e8f0;
+        }
+
+        .btn-card-read {
+            padding: 8px 6px;
+            border-radius: 7px;
+            background: var(--primary-navy);
+            color: #ffffff;
+            font-size: 12px;
+            font-weight: 700;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+            transition: background 0.2s;
+        }
+
+        .btn-card-read:hover {
+            background: var(--accent-orange);
+        }
+
+        /* ================= 11. READER TESTIMONIALS / WHY MANI E-BOOK ================= */
+        .why-read-section {
+            margin: 34px 0 20px 0;
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 26px;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin-top: 16px;
+        }
+
+        .feature-box {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 18px;
+        }
+
+        .feature-box i {
+            font-size: 22px;
+            color: var(--accent-orange);
+            margin-bottom: 10px;
+        }
+
+        .feature-box h4 {
+            font-size: 16px;
+            font-weight: 800;
+            color: var(--primary-navy);
+            margin-bottom: 6px;
+        }
+
+        .feature-box p {
+            font-size: 13.5px;
+            color: var(--text-muted);
+        }
+
+        /* ================= 12. TOTAL VISITORS SECTION ================= */
+        .visitor-section {
+            width: 100%;
+            max-width: 920px;
+            margin: 32px auto 12px auto;
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+            color: #ffffff;
+            border-radius: 16px;
+            padding: 26px 20px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(15, 23, 42, 0.16);
+        }
+
+        .visitor-label {
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 1.4px;
+            color: #fde047;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        .visitor-count {
+            font-size: 38px;
+            font-weight: 900;
+            color: #ffffff;
+            letter-spacing: 1px;
+        }
+
+        .visitor-sub {
+            font-size: 12.5px;
+            color: #cbd5e1;
+            margin-top: 4px;
+        }
+
+        /* ================= 13. INTERACTIVE BOOK PREVIEW & E-READER MODAL ================= */
+        .reader-modal-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(15, 23, 42, 0.84);
+            backdrop-filter: blur(4px);
+            z-index: 99998;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+        }
+
+        .reader-modal-box {
+            background: #ffffff;
+            width: 100%;
+            max-width: 720px;
+            max-height: 90vh;
+            border-radius: 16px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+        }
+
+        .reader-modal-header {
+            background: var(--primary-navy);
+            color: #ffffff;
+            padding: 14px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .reader-theme-controls {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .theme-dot-btn {
+            padding: 4px 10px;
+            border-radius: 6px;
+            border: 1px solid rgba(255,255,255,0.3);
+            font-size: 11.5px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .theme-light { background: #ffffff; color: #0f172a; }
+        .theme-sepia { background: #fdf6e3; color: #5c4b37; }
+        .theme-dark { background: #1e293b; color: #f8fafc; }
+
+        .reader-modal-body {
+            padding: 24px;
+            overflow-y: auto;
+            transition: background 0.25s, color 0.25s;
+        }
+
+        .reader-book-header {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            margin-bottom: 18px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .reader-book-header img {
+            width: 100px;
+            border-radius: 8px;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.18);
+        }
+
+        .reader-sample-text {
+            font-size: 16px;
+            line-height: 1.8;
+            margin-top: 12px;
+        }
+
+        .reader-modal-footer {
+            padding: 14px 20px;
+            background: #f8fafc;
+            border-top: 1px solid #e2e8f0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        /* ================= 14. 6-SECOND CONSENT CARD ================= */
+        .consent-banner {
+            display: none;
+            position: fixed;
+            bottom: 18%;
+            left: 50%;
+            transform: translateX(-50%) translateY(45px);
+            opacity: 0;
+            width: 92%;
+            max-width: 620px;
+            background-color: #18181b;
+            border: 2px solid #facc15;
+            border-radius: 14px;
+            padding: 22px 24px;
+            box-shadow: 0 14px 35px rgba(0, 0, 0, 0.45);
+            z-index: 99999;
+            text-align: center;
+            transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.5s ease;
+        }
+
+        .consent-banner.show {
+            display: block;
+            opacity: 1;
+            transform: translateX(-50%) translateY(0);
+        }
+
+        .consent-text {
+            color: #fde047;
+            font-size: 14.5px;
+            font-weight: 600;
+            line-height: 1.55;
+            margin-bottom: 16px;
+        }
+
+        .consent-actions {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .consent-btn {
+            border: none;
+            border-radius: 8px;
+            padding: 9px 18px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .btn-accept { background-color: #22c55e; color: #ffffff; }
+        .btn-reject { background-color: #ef4444; color: #ffffff; }
+        .btn-skip { background-color: #facc15; color: #18181b; }
+
+        /* ================= 15. POPUPS & FLOATING WIDGETS ================= */
+        .popup-overlay, .lib-overlay, .pop {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.82);
+            z-index: 99995;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+        }
+
+        .popup-content {
+            position: relative;
+            background: #fff;
+            padding: 8px;
+            border-radius: 12px;
+            max-width: 440px;
+            width: 100%;
+        }
+
+        .close-btn {
+            position: absolute;
+            top: -14px;
+            right: -14px;
+            background: #d32f2f;
+            color: #fff;
+            border: none;
+            border-radius: 50%;
+            width: 32px;
+            height: 32px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        #custom-floating-wa {
+            position: fixed;
+            bottom: 22px;
+            left: 22px;
+            width: 52px;
+            height: 52px;
+            background-color: #25D366;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+            z-index: 9990;
+        }
+
+        #custom-floating-wa svg {
+            width: 28px;
+            height: 28px;
+            fill: #fff;
+        }
+
+        .feedback-btn {
+            position: fixed;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%) rotate(90deg);
+            transform-origin: right top;
+            background-color: var(--primary-navy);
+            color: #fff;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 7px 14px;
+            text-decoration: none;
+            z-index: 9989;
+            letter-spacing: 1px;
+        }
+
+        #whats-new-container {
+            position: fixed;
+            right: 0;
+            bottom: 12%;
+            display: flex;
+            align-items: center;
+            transition: right 0.4s ease-in-out;
+            z-index: 9988;
+        }
+
+        #whats-new-container.active {
+            right: -220px;
+        }
+
+        .wn-trigger-btn {
+            background-color: #15803d;
+            color: #fff;
+            padding: 14px 7px;
+            cursor: pointer;
+            font-weight: 700;
+            font-size: 12px;
+            writing-mode: vertical-rl;
+            transform: rotate(180deg);
+            border-radius: 0 8px 8px 0;
+        }
+
+        .wn-image-panel {
+            width: 220px;
+        }
+
+        .lib-popup {
+            background: #fff;
+            width: 95%;
+            max-width: 540px;
+            padding: 22px;
+            border-radius: 14px;
+            position: relative;
+            text-align: center;
+            max-height: 85vh;
+            overflow-y: auto;
+        }
+
+        .lib-close {
+            position: absolute;
+            top: 10px;
+            right: 16px;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        .lib-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin: 10px 0;
+            padding: 8px 12px;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+        }
+
+        .lib-img-box {
+            width: 45px;
+            aspect-ratio: 1 / 1.414;
+        }
+
+        .lib-img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .lib-title {
+            flex: 1;
+            text-align: left;
+            padding: 0 12px;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .lib-read-btn {
+            width: 50px;
+            cursor: pointer;
+        }
+
+        .pop-in {
+            width: 95%;
+            max-width: 800px;
+            aspect-ratio: 16 / 9;
+            position: relative;
+        }
+
+        .pop-in iframe {
+            width: 100%;
+            height: 100%;
+            border: 2px solid #fff;
+        }
+
+        .cls {
+            position: absolute;
+            top: -40px;
+            right: 0;
+            color: #fff;
+            font-size: 36px;
+            cursor: pointer;
+        }
+
+        /* ================= 16. CENTER RED FOOTER WITH WHITE TEXT ================= */
+        .site-footer {
+            width: 100%;
+            background-color: var(--footer-red);
+            color: #ffffff;
+            text-align: center;
+            padding: 28px 16px;
+            margin-top: 26px;
+            font-size: 14.5px;
+            font-weight: 500;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 18px;
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 13.5px;
+        }
+
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+
+        .site-footer p {
+            margin: 4px 0;
+            color: #ffffff;
+        }
+
+        /* ================= MOBILE RESPONSIVE ================= */
+        @media (max-width: 992px) {
+            .library-metrics {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .book-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .utility-left {
+                display: none;
+            }
+            .top-utility-bar {
+                justify-content: center;
+            }
+            .mobile-menu-toggle {
+                display: inline-flex;
+            }
+            .navbar-links {
+                display: none;
+                flex-direction: column;
+                width: 220px;
+                background: #ffffff;
+                position: fixed;
+                top: 94px;
+                right: 12px;
+                padding: 16px;
+                border-radius: 12px;
+                box-shadow: 0 10px 25px rgba(0, 0, 0, 0.16);
+                gap: 12px;
+                align-items: flex-end;
+                z-index: 9992;
+            }
+            .navbar-links.open {
+                display: flex;
+            }
+            .library-hero-strip {
+                margin-top: 10px;
+            }
+            .hero-heading {
+                font-size: 20px;
+            }
+            .mebook-cover-wrapper {
+                display: none !important;
+            }
+            .mebook-row {
+                flex-direction: column;
+                text-align: center;
+                gap: 14px;
+            }
+            .mebook-badges-row, .mebook-cta-group {
+                justify-content: center;
+            }
+            .bookslider-card {
+                flex: 0 0 calc(50% - 8px);
+            }
+            .book-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 12px;
+            }
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+            .v-grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 8px;
+            }
+            .play-btn {
+                width: 34px;
+                height: 34px;
+                font-size: 12px;
+            }
+            .reader-book-header {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+/* ================= CREATIVE RESPONSIVE REFINEMENTS ================= */
+.brand-tag { display:none !important; }
+.header-inner { min-height:66px; }
+.site-logo img { height:48px; }
+.nav-right-group { gap:12px; }
+.saved-shelf-btn {
+    padding:8px 13px; font-size:12.5px; white-space:nowrap;
+    box-shadow:0 4px 12px rgba(37,99,235,.08);
+}
+.saved-count-pill { min-width:20px; text-align:center; }
+
+.lib-animated-btn {
+    border-radius:12px; padding:12px 20px;
+    background:linear-gradient(115deg,#172554 0%,#1d4ed8 58%,#f97316 145%);
+    box-shadow:0 9px 22px rgba(30,58,138,.22);
+    letter-spacing:.25px;
+}
+.lib-animated-btn i { color:#fde68a; }
+.lib-animated-btn:hover { box-shadow:0 13px 26px rgba(30,58,138,.28); }
+
+.v-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+.v-card { aspect-ratio:16/9; background:#101827; border:1px solid rgba(148,163,184,.3); }
+.v-card img { object-fit:contain; opacity:1; }
+.video-caption { padding:30px 14px 12px; font-size:13px; }
+
+.new-badge {
+    width:auto; height:auto; min-width:0; padding:6px 9px;
+    display:inline-flex; align-items:center; gap:5px;
+    border-radius:7px; color:#fff; font-size:10px; font-weight:900;
+    letter-spacing:.55px; background:linear-gradient(135deg,#f97316,#dc2626);
+    box-shadow:0 4px 12px rgba(220,38,38,.25);
+    border:1px solid rgba(255,255,255,.85);
+}
+.new-badge i { font-size:10px; }
+
+.lib-overlay { backdrop-filter:blur(7px); }
+.lib-popup {
+    max-width:570px; padding:26px; border:1px solid #e2e8f0;
+    border-radius:22px; box-shadow:0 24px 70px rgba(2,6,23,.3);
+    background:linear-gradient(145deg,#fff 0%,#f8fbff 65%,#fff7ed 100%);
+}
+.trending-popup-heading {
+    text-align:left; padding:3px 4px 17px; margin-bottom:12px;
+    border-bottom:1px solid #e2e8f0;
+}
+.trending-kicker {
+    display:inline-flex; align-items:center; gap:7px; color:#ea580c;
+    font-size:10px; font-weight:900; letter-spacing:1.25px;
+    background:#fff7ed; border:1px solid #fed7aa;
+    border-radius:999px; padding:6px 10px; margin-bottom:9px;
+}
+.trending-popup-heading h3 {
+    color:#172554; font-size:24px; line-height:1.2; font-weight:900;
+}
+.trending-popup-heading p { color:#64748b; font-size:12.5px; margin-top:5px; }
+.lib-item {
+    background:#fff; padding:11px; gap:10px; border-radius:13px;
+    border-color:#e2e8f0; box-shadow:0 4px 13px rgba(15,23,42,.045);
+    transition:transform .2s, box-shadow .2s;
+}
+.lib-item:hover { transform:translateY(-2px); box-shadow:0 9px 20px rgba(15,23,42,.09); }
+.lib-img-box { width:54px; flex:0 0 54px; overflow:hidden; border-radius:7px; box-shadow:0 3px 8px rgba(15,23,42,.16); }
+.lib-title { color:#172554; font-weight:800; font-size:13px; line-height:1.35; }
+.trend-read-btn {
+    display:inline-flex; flex:0 0 auto; align-items:center; justify-content:center; gap:6px;
+    text-decoration:none; color:#fff; background:linear-gradient(135deg,#1e3a8a,#2563eb);
+    border-radius:9px; padding:9px 12px; font-size:11px; font-weight:800;
+    box-shadow:0 4px 10px rgba(37,99,235,.18);
+}
+.trend-read-btn:hover { background:#ea580c; }
+.loader-book-icon { font-size:42px; color:#2563eb; animation:bookPulse 1s ease-in-out infinite alternate; }
+@keyframes bookPulse { to { transform:translateY(-5px); opacity:.65; } }
+
+@media (max-width:768px) {
+    .header-inner { padding:7px 12px; min-height:58px; gap:8px; }
+    .site-logo img { height:39px; }
+    .nav-right-group { gap:8px; }
+    .saved-shelf-btn {
+        order:1; padding:6px 9px; gap:5px; font-size:11px;
+        border-radius:9px; line-height:1.1;
+    }
+    .saved-shelf-btn i { font-size:11px; }
+    .saved-count-pill { font-size:9px; padding:1px 5px; min-width:16px; }
+    .mobile-menu-toggle { order:2; font-size:21px; padding:4px 2px; }
+    .navbar-links { top:66px; right:10px; }
+    .lib-animated-btn {
+        padding:9px 12px; font-size:11px; border-radius:9px;
+        gap:6px; max-width:100%; white-space:nowrap;
+    }
+    .btn-outline-browse { padding:9px 12px; font-size:11px; }
+    .hero-actions-block { gap:8px; width:100%; }
+    .v-grid { grid-template-columns:1fr; gap:12px; }
+    .v-card { aspect-ratio:16/9; width:100%; }
+    .v-card img { object-fit:contain; }
+    .video-caption { font-size:12px; padding:26px 12px 9px; }
+    .lib-popup { width:96%; padding:19px 14px; border-radius:17px; }
+    .trending-popup-heading h3 { font-size:20px; }
+    .trending-popup-heading p { font-size:11.5px; }
+    .lib-item { padding:9px; gap:8px; }
+    .lib-img-box { width:46px; flex-basis:46px; }
+    .lib-title { font-size:12px; padding:0 3px; }
+    .trend-read-btn { padding:8px 9px; font-size:10px; }
+    .new-badge { padding:5px 7px; font-size:9px; }
+}
+@media (max-width:380px) {
+    .saved-shelf-btn { padding:6px 7px; font-size:10px; }
+    .saved-shelf-btn span:nth-child(2) { max-width:43px; overflow:hidden; }
+    .lib-animated-btn { font-size:10px; padding:8px 9px; }
+    .trend-read-btn span { display:none; }
+}
+
+    
+
+/* ================= 2026 VISUAL UPGRADE ================= */
+html { scroll-behavior:smooth; }
+
+/* Brown author-publishing hero: 8-second repeating entrance/exit sequence. */
+.publish-hero {
+    width:100%; min-height:390px; height:390px; position:relative; overflow:hidden;
+    background:linear-gradient(112deg,#2b160d 0%,#56331f 48%,#24130d 100%);
+    isolation:isolate; margin:0 0 22px;
+}
+.publish-hero::before {
+    content:""; position:absolute; inset:0; pointer-events:none; opacity:.32;
+    background:radial-gradient(circle at 50% 45%,rgba(255,215,140,.22),transparent 48%),
+               linear-gradient(90deg,transparent,rgba(255,255,255,.035),transparent);
+}
+.publish-hero-inner { position:relative; width:100%; height:100%; max-width:1500px; margin:0 auto; }
+.publish-portrait-stage { position:absolute; inset:0; pointer-events:none; }
+.publish-portrait {
+    position:absolute; left:50%; top:50%; width:auto; height:330px; max-width:38vw;
+    object-fit:contain; object-position:center; border:0!important; outline:0!important;
+    box-shadow:none!important; border-radius:0!important; transform:translate(-50%,-50%);
+    opacity:0; animation:portraitJourney 8s ease-in-out infinite;
+}
+.publish-hero-copy {
+    position:absolute; left:43%; top:50%; width:53%; transform:translate(115%,-50%);
+    opacity:0; text-align:center; padding:12px 22px;
+    animation:publishCopyJourney 8s ease-in-out infinite;
+}
+.publish-hero-kicker { color:#f8dba2; font-size:12px; font-weight:900; letter-spacing:2px; margin-bottom:15px; }
+.publish-hero-kicker i { margin-right:7px; }
+.publish-hero-copy h2, .publish-hero-copy p {
+    width:100%; margin:0 auto; font-weight:900; line-height:1.25;
+    color:#f6d58b; background:linear-gradient(90deg,#fff2bd 0%,#d7a84c 35%,#fff0b0 62%,#b9812d 100%);
+    -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent;
+    text-shadow:none;
+}
+.publish-hero-copy h2 { max-width:780px; font-size:clamp(26px,3.1vw,43px); }
+.publish-hero-copy p { max-width:780px; margin-top:9px; font-size:clamp(21px,2.5vw,34px); }
+.publish-upload-btn {
+    display:inline-flex; align-items:center; justify-content:center; gap:12px; margin-top:23px;
+    padding:14px 28px; color:#2b190b; text-decoration:none; font-weight:900; font-size:15px;
+    letter-spacing:.7px; border-radius:999px; background:linear-gradient(135deg,#fff0b5,#d5a044 52%,#ffdf8b);
+    box-shadow:0 0 0 1px rgba(255,229,166,.45),0 9px 24px rgba(0,0,0,.25);
+    animation:uploadPulse 1.5s ease-in-out infinite;
+}
+.publish-upload-btn:hover { transform:translateY(-3px); }
+@keyframes portraitJourney {
+    0%,3% { opacity:0; left:50%; transform:translate(-50%,-50%) scale(.72); }
+    10% { opacity:1; left:50%; transform:translate(-50%,-50%) scale(1.08); }
+    16% { opacity:1; left:50%; transform:translate(-50%,-50%) scale(.96); }
+    23% { opacity:1; left:50%; transform:translate(-50%,-50%) scale(1); }
+    37% { opacity:1; left:9%; transform:translate(-50%,-50%) scale(1); }
+    76% { opacity:1; left:9%; transform:translate(-50%,-50%) scale(1); }
+    88%,100% { opacity:0; left:4%; transform:translate(-50%,-50%) scale(.92); }
+}
+@keyframes publishCopyJourney {
+    0%,24% { opacity:0; transform:translate(115%,-50%); }
+    35%,76% { opacity:1; transform:translate(0,-50%); }
+    88%,100% { opacity:0; transform:translate(115%,-50%); }
+}
+@keyframes uploadPulse { 0%,100% { box-shadow:0 0 0 0 rgba(245,195,93,.25),0 9px 24px rgba(0,0,0,.25); } 50% { box-shadow:0 0 0 8px rgba(245,195,93,.12),0 12px 28px rgba(0,0,0,.3); } }
+
+/* Cover reflection sweep. */
+.book-cover-front { overflow:hidden; }
+.book-cover-front::before {
+    content:""; position:absolute; z-index:5; top:-30%; left:-85%; width:48%; height:160%;
+    pointer-events:none; transform:skewX(-24deg);
+    background:linear-gradient(90deg,transparent,rgba(255,255,255,.48),rgba(255,255,255,.08),transparent);
+    animation:coverReflection 4.2s ease-in-out infinite;
+}
+@keyframes coverReflection { 0%,48% { left:-85%; opacity:0; } 58% { opacity:.95; } 82%,100% { left:145%; opacity:0; } }
+
+/* Featured Collections: exactly four desktop / three mobile covers, image-only. */
+.bookslider-container { width:100%; padding:8px 0 18px; }
+.bookslider-container .section-sub { display:none!important; }
+.bookslider-container .section-header-bar { padding:0 20px 12px; }
+.bookslider-track { gap:16px; will-change:transform; }
+.bookslider-card {
+    flex:0 0 calc((100% - 48px)/4)!important; min-width:0; padding:0!important;
+    background:transparent!important; border:0!important; border-radius:0!important;
+    box-shadow:none!important; overflow:visible!important; text-decoration:none!important;
+}
+.collection-cover-wrap {
+    position:relative; width:100%; aspect-ratio:2/3; overflow:hidden; background:transparent;
+}
+.collection-cover-image { display:block; width:100%; height:100%; object-fit:contain; object-position:center; border:0; box-shadow:none; }
+.collection-cover-reflection {
+    position:absolute; top:-25%; left:-90%; width:45%; height:150%; pointer-events:none;
+    transform:skewX(-23deg); background:linear-gradient(90deg,transparent,rgba(255,255,255,.48),transparent);
+    animation:coverReflection 4.2s ease-in-out infinite;
+}
+
+/* Short, full-width banner below Featured Collections; preserve the complete image. */
+.slider-container { width:100vw; max-width:100vw; margin:14px 0 26px; left:50%; transform:translateX(-50%); border-radius:0; box-shadow:none; }
+.slide-item { width:100%; height:190px; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+.slide-item img { display:block; width:100%; height:100%; object-fit:contain; object-position:center; }
+.slide-item .shine { pointer-events:none; }
+
+/* Bigger catalog covers on desktop. */
+.book-grid { grid-template-columns:repeat(4,minmax(0,1fr)); gap:22px; }
+.book-card .book-3d-frame { height:340px; }
+
+/* Consent notice rises only from the bottom edge. */
+.consent-banner {
+    bottom:0!important; left:50%!important; transform:translate(-50%,105%)!important;
+    border-radius:16px 16px 0 0!important; width:min(100%,680px)!important;
+    max-width:680px!important; margin:0!important;
+}
+.consent-banner.show { transform:translate(-50%,0)!important; }
+
+/* Full-screen mobile navigation only. */
+.mobile-nav-close-row { display:none; }
+.mobile-nav-close { border:0; background:transparent; color:#fff; font-size:34px; cursor:pointer; padding:8px 14px; }
+@media (max-width:768px) {
+    .publish-hero { height:330px; min-height:330px; margin-bottom:16px; }
+    .publish-portrait { height:260px; max-width:42vw; }
+    .publish-hero-copy { left:39%; width:59%; padding:8px 8px; }
+    .publish-hero-kicker { font-size:9px; letter-spacing:1px; margin-bottom:10px; }
+    .publish-hero-copy h2 { font-size:clamp(17px,4.3vw,25px); line-height:1.3; }
+    .publish-hero-copy p { font-size:clamp(15px,3.8vw,21px); line-height:1.35; margin-top:7px; }
+    .publish-upload-btn { margin-top:15px; padding:10px 13px; gap:7px; font-size:11px; white-space:nowrap; }
+    .bookslider-container { padding:6px 0 14px; }
+    .bookslider-container .section-header-bar { padding:0 12px 10px; }
+    .bookslider-card { flex-basis:calc((100% - 32px)/3)!important; }
+    .collection-cover-wrap { aspect-ratio:2/3; }
+    .slider-container { margin:10px 0 20px; }
+    .slide-item { height:125px; }
+    .slide-item img { object-fit:contain; }
+    .book-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+    .book-card .book-3d-frame { height:260px; }
+
+    .navbar-links, .navbar-links.open {
+        display:none; position:fixed!important; inset:0!important; width:100vw!important;
+        height:100vh!important; height:100dvh!important; max-height:none!important;
+        margin:0!important; padding:74px 24px 34px!important; box-sizing:border-box!important;
+        flex-direction:column!important; justify-content:center!important; align-items:center!important;
+        gap:22px!important; border-radius:0!important; background:rgba(5,8,15,.96)!important;
+        backdrop-filter:blur(15px); -webkit-backdrop-filter:blur(15px);
+        box-shadow:none!important; z-index:10050!important; overflow-y:auto!important;
+    }
+    .navbar-links.open { display:flex!important; }
+    .navbar-links li { list-style:none; width:100%; text-align:center; }
+    .navbar-links li a { color:#f8fafc!important; font-size:23px!important; font-weight:800!important; text-decoration:none!important; text-shadow:0 2px 14px rgba(255,255,255,.16); }
+    .navbar-links li a:hover { color:#f6d58b!important; }
+    .mobile-nav-close-row { display:block!important; position:absolute; top:14px; right:18px; width:auto!important; }
+    .mobile-nav-close { color:#fff!important; font-size:36px!important; }
+    .mobile-menu-toggle { position:relative; z-index:10051; }
+    body.mobile-nav-open { overflow:hidden; }
+    .reading-community-section { margin:24px 12px!important; padding:24px 16px!important; }
+    .reading-community-grid { grid-template-columns:1fr!important; }
+    .reading-community-heading h2 { font-size:22px!important; }
+    .consent-banner { padding:16px 14px!important; }
+}
+@media (max-width:380px) {
+    .publish-hero { height:300px; min-height:300px; }
+    .publish-portrait { height:230px; max-width:39vw; }
+    .publish-hero-copy { left:37%; width:62%; }
+    .publish-hero-kicker { font-size:8px; }
+    .publish-hero-copy h2 { font-size:16px; }
+    .publish-hero-copy p { font-size:14px; }
+    .publish-upload-btn { font-size:10px; padding:9px 10px; }
+    .book-card .book-3d-frame { height:225px; }
+}
+
+/* Additional professional reading-community panel. */
+.reading-community-section {
+    margin:34px auto 28px; padding:38px 30px; max-width:1320px;
+    border-radius:22px; background:linear-gradient(135deg,#101f36,#172f50 58%,#1e3a5f);
+    color:#fff; text-align:center; box-shadow:0 16px 36px rgba(15,23,42,.14);
+}
+.reading-community-heading span { color:#fbbf24; font-size:11px; font-weight:900; letter-spacing:2px; }
+.reading-community-heading h2 { margin:10px 0; color:#fff; font-size:30px; font-weight:900; letter-spacing:.4px; }
+.reading-community-heading p { color:#dbeafe; font-size:15px; margin:0 auto 25px; max-width:760px; }
+.reading-community-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+.reading-community-card { padding:22px 18px; border:1px solid rgba(255,255,255,.14); border-radius:15px; background:rgba(255,255,255,.07); }
+.reading-community-card i { color:#fbbf24; font-size:27px; margin-bottom:12px; }
+.reading-community-card h3 { color:#fff; font-size:17px; margin:0 0 8px; }
+.reading-community-card p { color:#dbeafe; font-size:13px; line-height:1.6; margin:0; }
+.community-browse-btn { display:inline-flex; align-items:center; gap:10px; margin-top:24px; padding:12px 20px; border-radius:999px; background:#fbbf24; color:#1e293b; text-decoration:none; font-weight:900; font-size:12px; }
+
+
+/* ================= REQUESTED RESPONSIVE FINISHING LAYER ================= */
+.publish-hero { height:390px; min-height:390px; }
+.publish-portrait { left:50%; height:340px; max-width:42vw; object-fit:contain; object-position:center; animation:portraitJourney 9s ease-in-out infinite; }
+.publish-hero-copy { left:43%; width:53%; transform:translate(115%,-50%); animation:publishCopyJourney 9s ease-in-out infinite; }
+@keyframes portraitJourney { 0%,4%{opacity:0;left:50%;transform:translate(-50%,-50%) scale(.78)} 12%{opacity:1;left:50%;transform:translate(-50%,-50%) scale(1.04)} 19%{opacity:1;left:50%;transform:translate(-50%,-50%) scale(1)} 38%,77%{opacity:1;left:13%;transform:translate(-50%,-50%) scale(1)} 89%,100%{opacity:0;left:8%;transform:translate(-50%,-50%) scale(.94)} }
+@keyframes publishCopyJourney { 0%,25%{opacity:0;transform:translate(115%,-50%)} 38%,77%{opacity:1;transform:translate(0,-50%)} 89%,100%{opacity:0;transform:translate(115%,-50%)} }
+.book-cover-front img { object-fit:contain!important; object-position:center!important; background:#fdf8ee; }
+.book-3d-frame { background:#fdf8ee; }
+.book-card .book-3d-frame { height:360px; }
+.book-3d-book { width:91%; height:96%; }
+.mebook-cover-wrapper { display:block; width:245px; flex:0 0 245px; }
+.mebook-cover-wrapper .book-3d-frame { height:350px; }
+.mebook-cover-wrapper .book-3d-book { width:90%; height:96%; }
+.mebook-cover-wrapper .book-cover-front img { object-fit:contain!important; }
+.new-release-section { width:100%;height:300px;min-height:300px;display:flex;align-items:center;gap:34px;padding:20px 34px;margin:24px 0 30px;overflow:hidden;border:1px solid rgba(216,176,91,.55);border-radius:18px;background:radial-gradient(circle at 82% 10%,rgba(255,226,157,.17),transparent 32%),linear-gradient(115deg,#17130e,#302315 55%,#17130e);box-shadow:0 12px 30px rgba(15,23,42,.16); }
+.new-release-cover { height:258px;flex:0 0 176px;display:flex;align-items:center;justify-content:center;padding:0;border:0!important;outline:0!important;border-radius:0;background:transparent;box-shadow:none!important;overflow:hidden; }
+.new-release-cover img { display:block;width:100%;height:100%;object-fit:contain;object-position:center;border:0!important;outline:0!important;box-shadow:none!important;border-radius:0;background:transparent; }
+.new-release-details { margin-left:auto;padding-right:clamp(8px,2vw,28px);text-align:right;display:flex;flex-direction:column;align-items:flex-end; }
+.new-release-details .new-release-author,.new-release-details .new-release-date,.new-release-details .new-release-description { max-width:760px; }
+.new-release-cover img { width:100%;height:100%;object-fit:contain;object-position:center; }
+.new-release-details { min-width:0;flex:1;color:#f8e7bd; }
+.new-release-kicker { display:inline-flex;gap:8px;margin-bottom:9px;color:#ffe6a3;font-size:11px;font-weight:900;letter-spacing:1.8px; }
+.new-release-details h2 { margin:0 0 8px;font-size:clamp(20px,2.3vw,29px);line-height:1.25;font-weight:900;background:linear-gradient(90deg,#fff4c9,#d7aa54 48%,#fff0b0);-webkit-background-clip:text;background-clip:text;color:transparent; }
+.new-release-details h2 i { color:#e8bd69;-webkit-text-fill-color:#e8bd69; }
+.new-release-author,.new-release-date { margin:5px 0;color:#f4d99c;font-size:13px;font-weight:700; }
+.new-release-author i,.new-release-date i { width:19px;color:#e9bd67; }
+.new-release-description { margin:8px 0 12px;color:#eadfc9;font-size:12px;line-height:1.5; }
+.new-release-button.is-disabled { opacity:.42;pointer-events:none;filter:grayscale(1); }
+.new-release-button { display:inline-flex;align-items:center;gap:8px;padding:9px 17px;border-radius:8px;color:#24190b;background:linear-gradient(135deg,#fff0b5,#d5a044 55%,#ffe6a0);font-size:12px;font-weight:900;text-decoration:none;box-shadow:0 5px 14px rgba(0,0,0,.25); }
+.social-media-section { margin:26px 0 30px; }
+.social-media-heading { text-align:center;margin-bottom:16px; }
+.social-media-heading>span { color:#d97706;font-size:10px;font-weight:900;letter-spacing:2px; }
+.social-media-heading h2 { color:#172554;font-size:24px;font-weight:900;margin:4px 0; }
+.social-media-heading p { color:#64748b;font-size:13px; }
+.social-media-grid { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start; }
+.social-media-card { min-width:0;padding:10px;border:1px solid #dbe3ee;border-radius:14px;background:#fff;box-shadow:0 7px 20px rgba(15,23,42,.06);overflow:hidden; }
+.social-banner { width:100%;height:150px;display:flex;align-items:center;justify-content:center;gap:20px;padding:18px;border-radius:9px;overflow:hidden;color:#fff;box-sizing:border-box; }
+.social-banner>i { flex:0 0 auto;font-size:68px;filter:drop-shadow(0 5px 9px rgba(0,0,0,.2)); }
+.social-banner>div { min-width:0;display:flex;flex-direction:column;gap:5px; }
+.social-banner span { font-size:10px;font-weight:900;letter-spacing:2px;opacity:.88; }
+.social-banner strong { font-size:clamp(16px,2vw,23px);line-height:1.15;font-weight:900; }
+.social-banner small { font-size:11px;opacity:.9; }
+.facebook-banner { background:linear-gradient(120deg,#123d80,#1877f2 62%,#4b9cff); }
+.linkedin-banner { background:linear-gradient(120deg,#06416f,#0a66c2 62%,#3998d7); }
+.social-follow-button { position:relative;isolation:isolate;display:flex;align-items:center;justify-content:center;gap:9px;width:100%;min-height:42px;margin-top:9px;padding:10px 12px;border-radius:8px;color:#fff;text-decoration:none;font-size:12px;font-weight:900;overflow:hidden;box-sizing:border-box;transition:transform .2s ease,box-shadow .2s ease;animation:followPulse 2.8s ease-in-out infinite; }
+.social-follow-button:hover { transform:translateY(-2px);box-shadow:0 8px 18px rgba(15,23,42,.2); }
+.social-follow-button i { font-size:15px; }
+.facebook-follow { background:#1877f2; }
+.linkedin-follow { background:#0a66c2; }
+@keyframes followPulse { 0%,100%{box-shadow:0 0 0 0 rgba(24,119,242,.0)} 50%{box-shadow:0 0 0 5px rgba(24,119,242,.12)} }
+.reading-visual-strip { display:flex;align-items:center;justify-content:space-between;gap:24px;margin:22px 0 4px;padding:24px 26px;border-radius:16px;background:linear-gradient(110deg,#f8fafc,#fff7e8);border:1px solid #e7d8b8;text-align:left; }
+.reading-visual-copy { max-width:650px; }.reading-visual-copy>span { color:#b7791f;font-size:10px;font-weight:900;letter-spacing:1.5px; }
+.reading-visual-copy h3 { color:#172554;font-size:22px;margin:5px 0;font-weight:900; }.reading-visual-copy p { color:#475569;font-size:13px;line-height:1.65; }
+.reading-visual-books { display:flex;align-items:center;gap:9px;flex:0 0 auto; }
+.visual-book { width:76px;height:104px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:9px;border-radius:5px 10px 10px 5px;color:#fff;font-size:10px;font-weight:900;box-shadow:5px 7px 12px rgba(15,23,42,.2);border-left:5px solid rgba(255,255,255,.3); }
+.visual-book i { font-size:25px; }.visual-book-one { background:linear-gradient(145deg,#1e3a8a,#2563eb);transform:rotate(-7deg); }.visual-book-two { background:linear-gradient(145deg,#92400e,#d97706);transform:translateY(-7px); }.visual-book-three { background:linear-gradient(145deg,#14532d,#16a34a);transform:rotate(7deg); }
+@media(max-width:768px) {
+ .publish-hero{height:270px!important;min-height:270px!important}.publish-portrait{height:220px;max-width:45vw}.publish-hero-copy{left:42%;width:56%;padding:5px 7px}.publish-hero-kicker{font-size:8px;letter-spacing:.7px;margin-bottom:7px}.publish-hero-copy h2{font-size:clamp(15px,4vw,21px)}.publish-hero-copy p{font-size:clamp(13px,3.5vw,17px)}.publish-upload-btn{margin-top:10px;padding:8px 10px;font-size:10px}
+ @keyframes portraitJourney{0%,4%{opacity:0;left:53%;transform:translate(-50%,-50%) scale(.76)}12%{opacity:1;left:53%;transform:translate(-50%,-50%) scale(1.02)}19%{opacity:1;left:53%;transform:translate(-50%,-50%) scale(1)}38%,77%{opacity:1;left:24%;transform:translate(-50%,-50%) scale(1)}89%,100%{opacity:0;left:19%;transform:translate(-50%,-50%) scale(.94)}}
+ @keyframes publishCopyJourney{0%,25%{opacity:0;transform:translate(115%,-50%)}38%,77%{opacity:1;transform:translate(0,-50%)}89%,100%{opacity:0;transform:translate(115%,-50%)}}
+ .mebook-cover-wrapper{display:block!important;width:150px;flex:0 0 150px}.mebook-row{flex-direction:row!important;align-items:center;text-align:left!important;gap:14px!important}.mebook-cover-wrapper .book-3d-frame{height:220px;padding:7px}.mebook-cover-wrapper .book-3d-book{width:100%;height:100%}.mebook-title{font-size:19px}.mebook-description{font-size:12px;line-height:1.5}.mebook-badges-row{justify-content:flex-start!important;gap:5px}.mebook-readers,.mebook-rating{padding:4px 7px;font-size:9px}.mebook-cta-group{justify-content:flex-start!important}.mebook-button,.mebook-preview-btn{padding:8px 10px;font-size:10px}
+ .new-release-section{height:auto;min-height:0;gap:13px;padding:14px 12px;margin:18px 0 22px;border-radius:13px;align-items:center}.new-release-cover{flex:0 0 112px;width:112px;height:166px;padding:4px}.new-release-details h2{font-size:15px;line-height:1.3}.new-release-kicker{font-size:8px;letter-spacing:1px;margin-bottom:5px}.new-release-author,.new-release-date{font-size:10px;margin:4px 0}.new-release-description{font-size:10px;line-height:1.4;margin:5px 0 8px}.new-release-button{padding:7px 10px;font-size:10px}
+ .social-media-grid{grid-template-columns:1fr;gap:13px}.social-media-card{padding:11px}.social-media-card iframe{height:260px}.linkedin-embed-fallback{min-height:235px}.reading-visual-strip{flex-direction:column;align-items:flex-start;padding:18px 15px;gap:16px}.reading-visual-copy h3{font-size:18px}.reading-visual-books{align-self:center}.visual-book{width:64px;height:88px}.book-card .book-3d-frame{height:250px}.book-3d-book{width:94%}
+}
+@media(max-width:390px){.publish-hero{height:250px!important;min-height:250px!important}.publish-portrait{height:200px;max-width:43vw}.publish-hero-copy{left:42%;width:56%}.mebook-cover-wrapper{width:112px;flex-basis:112px}.mebook-cover-wrapper .book-3d-frame{height:170px}.mebook-title{font-size:16px}.mebook-description{font-size:11px}.mebook-readers,.mebook-rating{font-size:8px}.new-release-cover{flex-basis:94px;width:94px;height:145px}.new-release-details h2{font-size:13px}.new-release-description{display:none}.book-card .book-3d-frame{height:220px}}
+
+
+/* ================= FINAL SOCIAL, COVER & MOBILE POLISH ================= */
+.new-release-cover,.new-release-cover img { border:0!important;outline:0!important;box-shadow:none!important;border-radius:0!important; }
+.new-release-cover img { object-fit:contain!important;object-position:center!important; }
+.book-cover-front img,.collection-cover-image,.mebook-cover-wrapper img,.slide-item img {
+    object-fit:contain!important;object-position:center!important;max-width:100%;
+}
+.book-cover-front { background:#fffdf8; }
+.book-3d-frame,.collection-cover-wrap { overflow:hidden; }
+.reading-benefits-grid { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:18px 0 4px;text-align:left; }
+.reading-benefit-card { min-width:0;padding:22px 20px;border-radius:15px;background:rgba(255,255,255,.96);border:1px solid #e2e8f0;box-shadow:0 8px 20px rgba(15,23,42,.07); }
+.reading-benefit-icon { width:44px;height:44px;display:grid;place-items:center;margin-bottom:15px;border-radius:12px;background:#fff4d6;color:#b7791f;font-size:20px; }
+.reading-benefit-card>span { color:#b7791f;font-size:9px;font-weight:900;letter-spacing:1.2px; }
+.reading-benefit-card h3 { margin:7px 0;color:#172554;font-size:17px;font-weight:900; }
+.reading-benefit-card p { margin:0;color:#475569;font-size:12px;line-height:1.65; }
+@media(max-width:768px) {
+    .social-media-grid { grid-template-columns:1fr;gap:12px; }
+    .social-media-card { padding:8px; }
+    .social-banner { height:118px;padding:13px;gap:13px; }
+    .social-banner>i { font-size:52px; }
+    .social-banner span { font-size:9px; }
+    .social-banner strong { font-size:18px; }
+    .social-banner small { font-size:10px; }
+    .social-follow-button { min-height:38px;padding:8px 10px;font-size:11px; }
+    .new-release-section { height:auto!important;min-height:0!important;align-items:center;gap:12px;padding:13px 12px!important; }
+    .new-release-cover { flex:0 0 112px;width:112px;height:166px;padding:0!important; }
+    .new-release-details { min-width:0;flex:1;margin-left:0;padding-right:3px;text-align:left;align-items:flex-start; }
+    .new-release-details h2 { font-size:clamp(13px,3.8vw,17px);overflow-wrap:anywhere; }
+    .new-release-author,.new-release-date { font-size:10px; }
+    .new-release-description { display:block;font-size:10px; }
+    .book-card .book-title { font-size:12px!important;line-height:1.3;overflow-wrap:anywhere; }
+    .book-card .btn-card-preview,.book-card .btn-card-read { min-height:29px;padding:6px 5px!important;font-size:10px!important;gap:3px; }
+    .book-card .book-card-actions { gap:6px;margin-top:9px; }
+    .book-inside-cta { font-size:10px!important; }
+    .reading-benefits-grid { grid-template-columns:1fr;gap:11px; }
+    .reading-benefit-card { padding:17px 16px; }
+    .reading-benefit-card h3 { font-size:16px; }
+}
+@media(max-width:390px) {
+    .social-banner { height:105px;gap:10px;padding:10px; }
+    .social-banner>i { font-size:44px; }
+    .social-banner strong { font-size:16px; }
+    .new-release-cover { flex-basis:94px;width:94px;height:145px; }
+    .new-release-details h2 { font-size:13px; }
+    .new-release-description { font-size:9px;line-height:1.35; }
+    .book-card .book-title { font-size:11px!important; }
+    .book-card .btn-card-preview,.book-card .btn-card-read { font-size:9px!important;padding:5px 3px!important; }
+}
+
+
+/* ================= CONTENT, IMAGE & ZOOM SECURITY LOCK ================= */
+html, body {
+    touch-action: pan-x pan-y !important;
+    -ms-touch-action: pan-x pan-y !important;
+    -webkit-text-size-adjust: 100% !important;
+    -webkit-user-select: none !important;
+    -moz-user-select: none !important;
+    -ms-user-select: none !important;
+    user-select: none !important;
+    -webkit-touch-callout: none !important;
+}
+
+input, textarea {
+    -webkit-user-select: text !important;
+    -moz-user-select: text !important;
+    -ms-user-select: text !important;
+    user-select: text !important;
+    -webkit-touch-callout: default !important;
+}
+
+img, svg {
+    -webkit-user-drag: none !important;
+    -khtml-user-drag: none !important;
+    -moz-user-drag: none !important;
+    -o-user-drag: none !important;
+    user-drag: none !important;
+    -webkit-user-select: none !important;
+    user-select: none !important;
+    -webkit-touch-callout: none !important;
+    pointer-events: none !important;
+}
+
+/* ================= FEEDBACK & SUGGESTION SECTION ================= */
+.feedback-section-wrapper {
+    margin: 34px auto 24px;
+    background: linear-gradient(145deg, #ffffff 0%, #f8fafc 60%, #fffbf2 100%);
+    border: 1px solid #cbd5e1;
+    border-radius: 22px;
+    padding: 34px 32px;
+    box-shadow: 0 14px 36px rgba(15, 23, 42, 0.08);
+    position: relative;
+    overflow: hidden;
+}
+
+.feedback-section-wrapper::before {
+    content: "";
+    position: absolute;
+    top: -80px;
+    right: -80px;
+    width: 240px;
+    height: 240px;
+    background: radial-gradient(circle, rgba(241, 115, 41, 0.12) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+.feedback-two-col {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 34px;
+    align-items: center;
+}
+
+.feedback-form-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 26px 24px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+}
+
+.feedback-form-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: #eff6ff;
+    color: var(--primary-navy);
+    border: 1px solid #bfdbfe;
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    margin-bottom: 14px;
+}
+
+.fb-field-group {
+    margin-bottom: 16px;
+    text-align: left;
+}
+
+.fb-field-group label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 6px;
+}
+
+.fb-field-group label span.req-star {
+    color: #dc2626;
+    margin-left: 3px;
+}
+
+.fb-input-wrap {
+    position: relative;
+}
+
+.fb-input-wrap i {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #64748b;
+    font-size: 14px;
+}
+
+.fb-input {
+    width: 100%;
+    padding: 12px 14px 12px 40px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 14px;
+    font-family: inherit;
+    color: var(--text-dark);
+    background: #f8fafc;
+    transition: border-color 0.25s, background 0.25s, box-shadow 0.25s;
+    outline: none;
+}
+
+.fb-input:focus {
+    border-color: var(--primary-blue);
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+}
+
+.fb-textarea {
+    width: 100%;
+    min-height: 170px;
+    max-height: 360px;
+    padding: 13px 15px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 12px;
+    font-size: 14px;
+    font-family: inherit;
+    line-height: 1.6;
+    color: var(--text-dark);
+    background: #f8fafc;
+    resize: vertical;
+    transition: border-color 0.25s, background 0.25s, box-shadow 0.25s;
+    outline: none;
+}
+
+.fb-textarea:focus {
+    border-color: var(--primary-blue);
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+}
+
+.fb-word-counter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 6px;
+    font-size: 12px;
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+.fb-word-counter strong {
+    color: var(--primary-navy);
+}
+
+.fb-word-counter.limit-near strong {
+    color: #d97706;
+}
+
+.fb-word-counter.limit-reached strong {
+    color: #dc2626;
+}
+
+/* Animated Send Button */
+.fb-send-btn {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    padding: 14px 24px;
+    margin-top: 6px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(120deg, #1e3a8a 0%, #2563eb 50%, #f17329 100%);
+    background-size: 200% auto;
+    color: #ffffff;
+    font-size: 15.5px;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    box-shadow: 0 10px 24px rgba(30, 58, 138, 0.25);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background-position 0.5s ease;
+    animation: fbBtnPulse 2.4s infinite ease-in-out;
+}
+
+.fb-send-btn::after {
+    content: "";
+    position: absolute;
+    top: -40%;
+    left: -75%;
+    width: 45%;
+    height: 180%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.42), transparent);
+    transform: skewX(-24deg);
+    animation: fbBtnShine 3s infinite ease-in-out;
+}
+
+.fb-send-btn:hover {
+    background-position: right center;
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(30, 58, 138, 0.34);
+}
+
+.fb-send-btn:hover i {
+    transform: translate(4px, -3px) rotate(-10deg);
+}
+
+.fb-send-btn i {
+    transition: transform 0.3s ease;
+}
+
+@keyframes fbBtnPulse {
+    0%, 100% { box-shadow: 0 8px 20px rgba(30, 58, 138, 0.25); }
+    50% { box-shadow: 0 12px 28px rgba(241, 115, 41, 0.35); }
+}
+
+@keyframes fbBtnShine {
+    0%, 45% { left: -75%; }
+    85%, 100% { left: 135%; }
+}
+
+/* Right Side Info & Visual Column */
+.feedback-info-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 12px;
+}
+
+.feedback-visual-box {
+    width: 100%;
+    max-width: 340px;
+    margin-bottom: 20px;
+    border-radius: 18px;
+    overflow: hidden;
+    background: linear-gradient(135deg, #eff6ff 0%, #fff7ed 100%);
+    border: 1px solid #dbeafe;
+    padding: 14px;
+    box-shadow: 0 12px 28px rgba(30, 58, 138, 0.1);
+}
+
+.feedback-visual-box img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.feedback-info-title {
+    font-size: 26px;
+    font-weight: 800;
+    color: var(--primary-navy);
+    margin-bottom: 10px;
+    line-height: 1.25;
+}
+
+.feedback-info-title i {
+    color: var(--accent-orange);
+    margin-right: 6px;
+}
+
+.feedback-info-desc {
+    font-size: 14.5px;
+    color: var(--text-muted);
+    line-height: 1.7;
+    max-width: 400px;
+    margin-bottom: 16px;
+}
+
+.feedback-trust-chips {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.fb-chip {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    color: #334155;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.fb-chip i {
+    color: #16a34a;
+}
+
+/* ================= FULLSCREEN 3-SEC LOADER & GREEN TICK OVERLAY ================= */
+.fb-fullscreen-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    height: 100dvh;
+    background: rgba(15, 23, 42, 0.94);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    z-index: 999999;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    text-align: center;
+}
+
+.fb-fullscreen-overlay.active {
+    display: flex;
+    animation: fbFadeIn 0.3s ease forwards;
+}
+
+@keyframes fbFadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.fb-loader-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    color: #ffffff;
+}
+
+.fb-spinner-ring {
+    width: 74px;
+    height: 74px;
+    border-radius: 50%;
+    border: 5px solid rgba(255, 255, 255, 0.16);
+    border-top-color: #22c55e;
+    border-right-color: #f17329;
+    animation: fbSpin 0.85s linear infinite;
+}
+
+@keyframes fbSpin {
+    to { transform: rotate(360deg); }
+}
+
+.fb-loader-title {
+    font-size: 20px;
+    font-weight: 800;
+    color: #ffffff;
+}
+
+.fb-loader-sub {
+    font-size: 14px;
+    color: #cbd5e1;
+}
+
+.fb-success-state {
+    display: none;
+    max-width: 580px;
+    width: 100%;
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 40px 30px;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
+    flex-direction: column;
+    align-items: center;
+    animation: fbCardPop 0.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.fb-success-state.active {
+    display: flex;
+}
+
+@keyframes fbCardPop {
+    0% { opacity: 0; transform: scale(0.82) translateY(20px); }
+    100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+.fb-tick-circle {
+    width: 104px;
+    height: 104px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 54px;
+    margin-bottom: 22px;
+    box-shadow: 0 0 0 12px rgba(34, 197, 94, 0.18), 0 14px 30px rgba(22, 163, 74, 0.35);
+    animation: fbTickBounce 0.75s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+@keyframes fbTickBounce {
+    0% { transform: scale(0) rotate(-35deg); opacity: 0; }
+    65% { transform: scale(1.14) rotate(6deg); opacity: 1; }
+    100% { transform: scale(1) rotate(0deg); opacity: 1; }
+}
+
+.fb-thankyou-heading {
+    font-size: 28px;
+    font-weight: 800;
+    color: #15803d;
+    margin-bottom: 12px;
+    line-height: 1.25;
+}
+
+.fb-thankyou-msg {
+    font-size: 15.5px;
+    color: #334155;
+    line-height: 1.7;
+    margin-bottom: 26px;
+}
+
+.fb-home-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--primary-navy) 0%, var(--primary-blue) 100%);
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 800;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(30, 58, 138, 0.28);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.fb-home-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 26px rgba(30, 58, 138, 0.36);
+}
+
+@media (max-width: 860px) {
+    .feedback-two-col {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+    .feedback-info-col {
+        order: -1;
+    }
+    .feedback-section-wrapper {
+        padding: 22px 16px;
+    }
+    .feedback-form-card {
+        padding: 20px 16px;
+    }
+    .fb-thankyou-heading {
+        font-size: 23px;
+    }
+}
+
+
+/* ================= PRO UPGRADE: CONTINUE READING, GENRES, SORT & AUTHOR SPOTLIGHT ================= */
+.continue-reading-bar {
+    display: none;
+    margin: 16px 0 4px 0;
+    background: linear-gradient(120deg, #eff6ff 0%, #fff7ed 100%);
+    border: 1.5px solid #bfdbfe;
+    border-radius: 14px;
+    padding: 14px 20px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    box-shadow: 0 6px 18px rgba(30, 58, 138, 0.08);
+}
+.continue-reading-bar.active {
+    display: flex;
+}
+.cr-left {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+}
+.cr-cover {
+    width: 46px;
+    height: 64px;
+    object-fit: cover;
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.16);
+    flex-shrink: 0;
+}
+.cr-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 10.5px;
+    font-weight: 800;
+    color: #ea580c;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    margin-bottom: 2px;
+}
+.cr-title {
+    font-size: 15px;
+    font-weight: 800;
+    color: var(--primary-navy);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.cr-sub {
+    font-size: 12px;
+    color: var(--text-muted);
+}
+.cr-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+}
+.cr-resume-btn {
+    background: var(--primary-navy);
+    color: #ffffff;
+    padding: 9px 16px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: background 0.2s;
+}
+.cr-resume-btn:hover {
+    background: var(--accent-orange);
+}
+.cr-dismiss-btn {
+    background: transparent;
+    border: 1px solid #cbd5e1;
+    color: #64748b;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.catalog-controls-right {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+.catalog-sort-select {
+    padding: 8px 12px;
+    border-radius: 10px;
+    border: 1.5px solid #cbd5e1;
+    background: #f8fafc;
+    color: var(--text-dark);
+    font-size: 13px;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+    outline: none;
+}
+.catalog-sort-select:focus {
+    border-color: var(--primary-blue);
+}
+
+.book-genre-pill {
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 4px;
+    background: #eff6ff;
+    color: #1d4ed8;
+}
+.book-read-badge {
+    position: absolute;
+    bottom: 8px;
+    left: 8px;
+    background: rgba(21, 128, 61, 0.92);
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 800;
+    padding: 3px 8px;
+    border-radius: 5px;
+    z-index: 5;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+/* Author Spotlight Section */
+.authors-spotlight-section {
+    margin: 32px 0 22px 0;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    padding: 26px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+}
+.authors-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-top: 16px;
+}
+.author-card {
+    background: linear-gradient(145deg, #f8fafc 0%, #fffbf2 100%);
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 18px 14px;
+    text-align: center;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.author-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 22px rgba(15, 23, 42, 0.08);
+}
+.author-avatar {
+    width: 56px;
+    height: 56px;
+    margin: 0 auto 10px auto;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary-navy) 0%, var(--accent-orange) 100%);
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 14px rgba(30, 58, 138, 0.2);
+}
+.author-card h4 {
+    font-size: 15px;
+    font-weight: 800;
+    color: var(--primary-navy);
+    margin-bottom: 3px;
+}
+.author-card span {
+    display: block;
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--accent-orange);
+    margin-bottom: 8px;
+}
+.author-card p {
+    font-size: 12px;
+    color: var(--text-muted);
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+.author-filter-btn {
+    padding: 6px 12px;
+    border-radius: 999px;
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: var(--primary-navy);
+    font-size: 11.5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+.author-filter-btn:hover {
+    background: var(--primary-navy);
+    color: #ffffff;
+    border-color: var(--primary-navy);
+}
+
+/* Preview Modal Share & Meta Bar */
+.preview-stats-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+}
+.preview-stat-chip {
+    background: #f1f5f9;
+    color: #334155;
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 6px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+.preview-footer-left {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.btn-share-book {
+    padding: 8px 12px;
+    border-radius: 7px;
+    border: 1px solid #bbf7d0;
+    background: #f0fdf4;
+    color: #15803d;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: all 0.2s;
+}
+.btn-share-book:hover {
+    background: #16a34a;
+    color: #ffffff;
+}
+
+/* Toast Notification */
+.mani-toast {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%) translateY(90px);
+    background: #0f172a;
+    color: #ffffff;
+    padding: 11px 20px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    z-index: 999999;
+    opacity: 0;
+    transition: transform 0.35s ease, opacity 0.35s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.mani-toast.show {
+    transform: translateX(-50%) translateY(0);
+    opacity: 1;
+}
+
+@media (max-width: 992px) {
+    .authors-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 768px) {
+    .continue-reading-bar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 12px 14px;
+    }
+    .cr-actions {
+        width: 100%;
+        justify-content: space-between;
+    }
+    .authors-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+</style>
+</head>
+<body>
+
+    <!-- 1. TOP UTILITY BAR -->
+    <div class="top-utility-bar">
+        <div class="utility-left">
+            <span class="utility-badge">100% FREE DIGITAL LIBRARY</span>
+            <span>Read Hindi & English E-Books Online Anytime</span>
+        </div>
+        <div class="top-utility-item">
+            <i class="fa-regular fa-clock"></i>
+            <span id="liveDateTime">Loading Date & Time...</span>
+        </div>
+    </div>
+
+    <!-- 2. MAIN STICKY HEADER -->
+    <header class="main-header">
+        <div class="header-inner">
+            <a href="https://www.maniebook.online/" class="site-logo">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3XWahThyphenhyphen5doQ1qqaB-GiF3xIOXNpRwz6HDLt1etumajsKnw8BIlMdo0bfXteQXOYk-IJdQ9PlaAMKjnERU0LFc3i7fUiO5KIJCCEp9qtZTNk6XfnhRg_eY0NBx1ueWHJ1tkbzT3U58KY96CXsSbCCAZANUlURjLDXnXE8tOXzY41rkC_csOZKZwywBD_e/s851/IMG_6083.jpeg" alt="Mani E-Book Logo">
+            </a>
+
+            <div class="nav-right-group">
+                <nav>
+                    <ul class="navbar-links" id="navbarLinks" aria-label="Main navigation">
+                        <li class="mobile-nav-close-row"><button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close navigation"><i class="fa-solid fa-xmark"></i></button></li>
+                        <li><a href="https://www.maniebook.online/">Home</a></li>
+                        <li><a href="#featured-book">Featured</a></li>
+                        <li><a href="#videos-section">Trailers</a></li>
+                        <li><a href="#collections-section">Collections</a></li>
+                        <li><a href="#all-books-section">Library</a></li>
+                        <li><a href="mailto:maniebook.online@gmail.com">Publish With Us</a></li>
+                    </ul>
+                </nav>
+
+                <button class="saved-shelf-btn" onclick="openSavedShelf()" title="Your Saved Books">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span>My Shelf</span>
+                    <span class="saved-count-pill" id="savedCountBadge">0</span>
+                </button>
+
+                <button class="mobile-menu-toggle" onclick="toggleMobileNav()" aria-label="Toggle Menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. ANIMATED AUTHOR PUBLISHING HERO -->
+    <section class="publish-hero" aria-label="Publish your book on Mani E-Book">
+        <div class="publish-hero-inner">
+            <div class="publish-portrait-stage">
+                <img class="publish-portrait" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4eNwAMkfWMDb1zM1z12d4pWzJIqGxUOvtLp2-3U8ki9wK4EdHZhK1H8rh8PD-ErMnxZ1fx83atoJ-8eaGeFWmPBYtK0Gd0bOhrnfbGS_iktd8chD_0G0gb_te_66c3v-x0jkn-KLoBKOKmse9TRCbZnBdamong4Wxm9bZtTEO8HqBSdyGNRsmkab_s61j/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg" alt="Featured e-book cover">
+            </div>
+            <div class="publish-hero-copy">
+                <div class="publish-hero-kicker"><i class="fa-solid fa-feather-pointed"></i> YOUR STORY DESERVES TO BE READ</div>
+                <h2>अपनी BOOK UPLOAD करें और READER तक पहुँचाएँ</h2>
+                <p>अपने Story Ideas &amp; Thoughts को बिल्कुल FREE प्रकाशित करें</p>
+                <a class="publish-upload-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSc67Qao1Pv2_irohuhwXUsRT84HRQCR-9-YCzgP0VQsgE2dvw/viewform" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-solid fa-cloud-arrow-up"></i> UPLOAD BOOK <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. DIGITAL LIBRARY HERO STRIP & TRUST METRICS -->
+    <section class="library-hero-strip scroll-reveal">
+        <div class="hero-glass-box">
+            <div class="hero-text-block">
+                <div class="hero-eyebrow"><i class="fa-solid fa-book-open-reader"></i> Next-Gen Online Reading</div>
+                <h1 class="hero-heading">Welcome to Mani E-Book Digital Library</h1>
+                <p class="hero-subtext">
+                    Explore original Hindi & English stories, courtroom thrillers, emotional family dramas, and inspirational books — completely free, without any subscription.
+                </p>
+            </div>
+            <div class="hero-actions-block">
+                <button class="lib-animated-btn" onclick="openLib()">
+                    <i class="fa-solid fa-fire"></i> <span>TOP 3 TRENDING E-BOOKS</span>
+                </button>
+                <a href="#all-books-section" class="btn-outline-browse">
+                    <i class="fa-solid fa-layer-group"></i> <span id="heroBrowseBooksText">Browse All Books</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="library-metrics">
+            <div class="metric-pill">
+                <div class="metric-icon"><i class="fa-solid fa-book"></i></div>
+                <div class="metric-info">
+                    <strong id="metricTotalBooks">36+ Original Books</strong>
+                    <span>Curated Digital Editions</span>
+                </div>
+            </div>
+            <div class="metric-pill">
+                <div class="metric-icon"><i class="fa-solid fa-users"></i></div>
+                <div class="metric-info">
+                    <strong>600K+ Readers</strong>
+                    <span>Active Reading Community</span>
+                </div>
+            </div>
+            <div class="metric-pill">
+                <div class="metric-icon"><i class="fa-solid fa-language"></i></div>
+                <div class="metric-info">
+                    <strong>Hindi & English</strong>
+                    <span>Bilingual Story Collection</span>
+                </div>
+            </div>
+            <div class="metric-pill">
+                <div class="metric-icon"><i class="fa-solid fa-bolt"></i></div>
+                <div class="metric-info">
+                    <strong>Instant Access</strong>
+                    <span>No Login or Fees Required</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <main class="page-container">
+
+        <!-- CONTINUE READING BAR (AUTO-APPEARS WHEN USER HAS RECENTLY OPENED A BOOK) -->
+        <div class="continue-reading-bar" id="continueReadingBar" role="region" aria-label="Continue reading">
+            <div class="cr-left">
+                <img id="crBookCover" class="cr-cover" src="" alt="Last Read Cover">
+                <div style="min-width:0;">
+                    <div class="cr-badge"><i class="fa-solid fa-clock-rotate-left"></i> CONTINUE READING</div>
+                    <div class="cr-title" id="crBookTitle">Book Title</div>
+                    <div class="cr-sub" id="crBookMeta">Pick up right where you left off</div>
+                </div>
+            </div>
+            <div class="cr-actions">
+                <a id="crResumeLink" href="#" class="cr-resume-btn" onclick="recordLastReadFromContinue()">
+                    <i class="fa-solid fa-book-open"></i> Resume Book
+                </a>
+                <button type="button" class="cr-dismiss-btn" onclick="dismissContinueReading()" title="Dismiss">&times;</button>
+            </div>
+        </div>
+
+
+        <!-- 5. FEATURED SECTION ("माँ जब तू थी, तब सब था") -->
+        <section id="featured-book" class="mebook-card scroll-reveal">
+            <div class="mebook-row">
+                <div class="mebook-cover-wrapper">
+                    <div class="book-3d-frame" style="border:none;">
+                        <div class="book-3d-book">
+                            <div class="book-inside-page">
+                                <div class="book-inside-title">माँ जब तू थी, तब सब था</div>
+                                <span class="book-inside-cta">Bestseller</span>
+                            </div>
+                            <div class="book-flip-sheet"></div>
+                            <div class="book-cover-front">
+                                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4eNwAMkfWMDb1zM1z12d4pWzJIqGxUOvtLp2-3U8ki9wK4EdHZhK1H8rh8PD-ErMnxZ1fx83atoJ-8eaGeFWmPBYtK0Gd0bOhrnfbGS_iktd8chD_0G0gb_te_66c3v-x0jkn-KLoBKOKmse9TRCbZnBdamong4Wxm9bZtTEO8HqBSdyGNRsmkab_s61j/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg" alt="माँ जब तू थी, तब सब था">
+                                <div class="mebook-most-read">MOST READ #1</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mebook-content">
+                    <div class="mebook-badges-row">
+                        <div class="mebook-readers">
+                            <span class="mebook-reader-dot"></span>
+                            <span>600K+ Readers</span>
+                        </div>
+                        <div class="mebook-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <span>4.9 / 5 Reader Choice</span>
+                        </div>
+                    </div>
+                    <h2 class="mebook-title">माँ जब तू थी, तब सब था</h2>
+                    <p class="mebook-description">
+                        माँ सिर्फ़ एक रिश्ता नहीं होती, वो बच्चे की पूरी दुनिया होती है। एक माँ अपनी खुशियाँ, अपने सपने और अपनी पूरी जिंदगी अपने बच्चों के लिए समर्पित कर देती है, लेकिन बदले में सिर्फ़ थोड़ा सा प्यार और सम्मान चाहती है। यह कहानी हमें सिखाती है कि जब तक माँ हमारे साथ है, तब तक हमें उसकी कदर करनी चाहिए, क्योंकि माँ के जाने के बाद उसकी कमी कभी पूरी नहीं होती।
+                    </p>
+                    <div class="mebook-cta-group">
+                        <a class="mebook-button" href="https://www.maniebook.online/2026/05/maa-jab-tu-thi-tab-sab-tha.html?m=1" onclick="trackBookRead(4)">
+                            <span>Read Full Book</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <button class="mebook-preview-btn" onclick="openBookPreview(4)">
+                            <i class="fa-regular fa-eye"></i>
+                            <span>Quick Synopsis</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. COMPACT VIDEOS / BOOK TRAILERS SECTION -->
+        <section id="videos-section" class="scroll-reveal">
+            <div class="section-header-bar">
+                <div>
+                    <h2 class="section-heading"><i class="fa-solid fa-clapperboard"></i> BOOK TRAILERS & VISUAL STORIES</h2>
+                    <p class="section-sub">Watch short visual teasers of our most loved digital books</p>
+                </div>
+            </div>
+            <div class="v-grid">
+                <div class="v-card" onclick="playVid('F3X5Kp1mqU4')">
+                    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLxn6c_Ho34qNWoZjTwn5jWXc2qo-09yCF-EpmykBELY081su7rndskWls98LzYVwavqVuRJ3o-ZAMTeDeVXZpH-E7gaEg6jmjUB1VxjAsmZclsXMm_OU_I5aWWTDVbWjmgspzR8wqcbjIIBDqQNZeUjx-A1nHW7KKwYp5Gc_W9S8BOeRrcbINRddaRImh/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg" alt="Video 1">
+                    <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+                    <div class="video-caption">Story Teaser #1</div>
+                </div>
+                <div class="v-card" onclick="playVid('RmwsE3-DAzo')">
+                    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4kUGF8Mg2sFEy4yIzFtaNwfS4BZstvsqbTvYSSjc7pwBJ35AWuYaC1gggDfgzyV2Bo7dXEPnfaTPldmxtmkL3Z0qokqnz5j_sQj6cdWni-LnBc3wxYDCTssSoqXBm4UjNu5cun6ik-RGt6fhY8sVcvKvlPNPlOoKKwsJYCpuWKdMk2sCwt_1N_VSKduhC/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg" alt="Video 2">
+                    <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+                    <div class="video-caption">Courtroom 302 Trailer</div>
+                </div>
+                <div class="v-card" onclick="playVid('ri6YXy4gGEo')">
+                    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFxYZW-ckBylySi1rlqLUBryJhN_RfTBOTYMeICvcmJ4J-sn-LpczN-scYlYZBfkDMUJibK3EkRcF0wOBA02ciwrsAm-F2wihxjWFBkt6CtoJymD8BN8olHQsFc_QiXxQAM67W8lVbusJu85mt6Bkd1JRCakzyPKcmfeBSow8vSPAERwG5gP0XPTttfNKK/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg" alt="Video 3">
+                    <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+                    <div class="video-caption">Featured Audio-Visual</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. BOOKS COLLECTIONS SLIDER -->
+        <section id="collections-section" class="bookslider-container scroll-reveal">
+            <div class="section-header-bar">
+                <div>
+                    <h2 class="section-heading"><i class="fa-solid fa-sparkles"></i> FEATURED COLLECTIONS</h2>
+                    
+                </div>
+                <div class="slider-controls">
+                    <button class="slider-nav-btn" onclick="moveBookSlider(-1)" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="slider-nav-btn" onclick="moveBookSlider(1)" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+            <div class="bookslider-track" id="bookslider-track"></div>
+        </section>
+
+        <!-- 8. NEW BOOK RELEASE SPOTLIGHT -->
+        <section class="new-release-section scroll-reveal" aria-label="New book release">
+            <div class="new-release-cover"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNr5383ulUBhDpqRe_LAgxXpgpsrvOD2XsC2kS3RwwnTREI0f_fuKrWhyeuuUpcs1DSUCY5M011NMAd_NojYjN0DzSJq7OoXJ86FncYv_Y197UlPd-sku6ltVrQEbZh49DVr6gD4WkkdXnFaEcnF1muxKbi66akjcVwnh1arjkX-jJBGPs8XECLkAkkpH5/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg" alt="खून के आँसू और काँच का महल — Book Cover"></div>
+            <div class="new-release-details">
+                <div class="new-release-kicker"><i class="fa-solid fa-sparkles"></i> NEW BOOK RELEASE</div>
+                <h2><i class="fa-solid fa-book-open"></i> खून के आँसू और काँच का महल</h2>
+                <p class="new-release-author"><i class="fa-solid fa-user-pen"></i> Author: अनन्या श्रीवास्तव</p>
+                <p class="new-release-date"><i class="fa-regular fa-calendar-days"></i> Release: November 2026</p>
+                <p class="new-release-description">रहस्य, धोखे और एक भव्य काँच के महल के भीतर छिपे गहरे राज़ों की एक रोमांचक हिंदी दास्तान।</p>
+                <a id="newReleaseReadButton" class="new-release-button" data-active="true" href="https://www.maniebook.online/2026/11/blog-post.html" target="_blank" rel="noopener"><i class="fa-solid fa-book-open-reader"></i> READ BOOK</a>
+            </div>
+        </section>
+
+        <!-- 9. SOCIAL MEDIA COMMUNITY -->
+        <section class="social-media-section scroll-reveal" aria-label="Follow Mani E-Book">
+            <div class="social-media-heading"><span>CONNECT WITH US</span><h2>Follow Mani E-Book</h2><p>Stay connected for new releases, reading updates and stories from our community.</p></div>
+            <div class="social-media-grid">
+                <article class="social-media-card facebook-card">
+                    <div class="social-banner facebook-banner" role="img" aria-label="Mani E-Book Facebook community banner">
+                        <i class="fa-brands fa-facebook" aria-hidden="true"></i>
+                        <div><span>MANI E-BOOK</span><strong>Follow us on Facebook</strong><small>Stories • Updates • New Releases</small></div>
+                    </div>
+                    <a class="social-follow-button facebook-follow" href="https://www.facebook.com/maniebookonline/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i> Follow on Facebook <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </article>
+                <article class="social-media-card linkedin-card">
+                    <div class="social-banner linkedin-banner" role="img" aria-label="Mani E-Book LinkedIn community banner">
+                        <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                        <div><span>MANI E-BOOK</span><strong>Connect with us on LinkedIn</strong><small>Books • Creativity • Community</small></div>
+                    </div>
+                    <a class="social-follow-button linkedin-follow" href="https://in.linkedin.com/company/mani-e-book" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in"></i> Follow on LinkedIn <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </article>
+            </div>
+        </section>
+
+        <!-- 10. EXPLORE ALL BOOKS GRID WITH LIVE SEARCH & FILTERS -->
+
+        <section id="all-books-section" class="scroll-reveal">
+            <div class="section-header-bar">
+                <div>
+                    <h2 class="section-heading"><i class="fa-solid fa-books"></i> EXPLORE COMPLETE E-BOOK CATALOG</h2>
+                    <p class="section-sub">Search by book title or author, preview chapters, or bookmark to your shelf</p>
+                </div>
+            </div>
+
+            <div class="catalog-toolbar">
+                <div class="search-box-wrap">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="bookSearchInput" placeholder="Search by book title, author, or genre..." oninput="filterBooksCatalog()">
+                </div>
+
+                <div class="catalog-controls-right">
+                    <div class="filter-pills" id="categoryFilterPills">
+                        <button class="filter-pill active" data-filter="all" onclick="setCategoryFilter('all', this)" id="allBooksFilterBtn">All Books</button>
+                        <button class="filter-pill" data-filter="hindi" onclick="setCategoryFilter('hindi', this)">Hindi</button>
+                        <button class="filter-pill" data-filter="english" onclick="setCategoryFilter('english', this)">English</button>
+                        <button class="filter-pill" data-filter="Thriller" onclick="setCategoryFilter('Thriller', this)">Thriller</button>
+                        <button class="filter-pill" data-filter="Emotional" onclick="setCategoryFilter('Emotional', this)">Emotional</button>
+                        <button class="filter-pill" data-filter="Inspirational" onclick="setCategoryFilter('Inspirational', this)">Inspirational</button>
+                    </div>
+
+                    <select id="bookSortSelect" class="catalog-sort-select" onchange="filterBooksCatalog()" aria-label="Sort books">
+                        <option value="newest">Sort: Newest First</option>
+                        <option value="az">Sort: Title (A–Z)</option>
+                        <option value="za">Sort: Title (Z–A)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="book-grid" id="allBooksGrid"></div>
+            <div id="noBooksFoundMsg" style="display:none; text-align:center; padding:40px 20px; background:#fff; border-radius:12px; border:1px solid #e2e8f0; margin-top:14px;">
+                <i class="fa-regular fa-face-frown" style="font-size:32px; color:#94a3b8; margin-bottom:8px;"></i>
+                <p style="font-weight:700; color:#334155;">No matching books found. Try another keyword!</p>
+            </div>
+        </section>
+
+        <!-- READER IDEAS & EDITORIAL SUGGESTIONS -->
+        <!-- 10. WHY READ ON MANI E-BOOK -->
+        <section class="why-read-section scroll-reveal">
+            <h2 class="section-heading"><i class="fa-solid fa-award"></i> WHY READERS LOVE MANI E-BOOK</h2>
+            <div class="features-grid">
+                <div class="feature-box">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                    <h4>Mobile & Desktop Friendly</h4>
+                    <p>Clean typography and distraction-free pages designed for comfortable reading on phones, tablets, and laptops.</p>
+                </div>
+                <div class="feature-box">
+                    <i class="fa-solid fa-pen-nib"></i>
+                    <h4>Original Indian Authors</h4>
+                    <p>Featuring gripping courtroom thrillers, emotional family stories, and thought-provoking essays by talented writers.</p>
+                </div>
+                <div class="feature-box">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <h4>Personal Reading Shelf</h4>
+                    <p>Bookmark your favorite e-books with one click and access your saved reading list anytime from the top header.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 11. TOTAL VISITORS SECTION (ABOVE FOOTER) -->
+        <section id="total-visitors-section" class="visitor-section scroll-reveal">
+            <div class="visitor-label">TOTAL DIGITAL LIBRARY VISITORS</div>
+            <div class="visitor-count" id="visitorCounterDisplay">0</div>
+            <div class="visitor-sub">Thank you for making Mani E-Book a growing community of passionate readers</div>
+        </section>
+
+        <!-- 12. READING COMMUNITY VALUE SECTION -->
+        <section class="reading-community-section scroll-reveal" aria-label="Mani E-Book reading community">
+            <div class="reading-community-heading">
+                <span>THE MANI E-BOOK EXPERIENCE</span>
+                <h2>READ MORE. IMAGINE MORE. DISCOVER MORE.</h2>
+                <p>A growing digital space for stories, fresh ideas and readers who love to explore.</p>
+            </div>
+            <div class="reading-community-grid">
+                <article class="reading-community-card"><i class="fa-solid fa-book-open-reader"></i><h3>Explore Every Genre</h3><p>Discover Hindi and English stories, inspiring reads, emotional fiction and gripping thrillers.</p></article>
+                <article class="reading-community-card"><i class="fa-solid fa-bookmark"></i><h3>Build Your Reading Shelf</h3><p>Save books you love and return to your personal reading list whenever you want.</p></article>
+                <article class="reading-community-card"><i class="fa-solid fa-pen-nib"></i><h3>Support New Voices</h3><p>Find original stories and give emerging writers a chance to reach more readers.</p></article>
+            </div>
+            <div class="reading-visual-strip" aria-label="Online reading benefits"><div class="reading-visual-copy"><span>YOUR NEXT GREAT READ IS JUST A CLICK AWAY</span><h3>A library that travels with you.</h3><p>Open a story on your phone, continue on your desktop, and discover a new perspective with every page.</p></div><div class="reading-visual-books" aria-hidden="true"><div class="visual-book visual-book-one"><i class="fa-solid fa-book-open"></i><span>STORIES</span></div><div class="visual-book visual-book-two"><i class="fa-solid fa-feather-pointed"></i><span>IDEAS</span></div><div class="visual-book visual-book-three"><i class="fa-solid fa-bookmark"></i><span>DISCOVER</span></div></div></div>
+            <div class="reading-benefits-grid" aria-label="More ways to enjoy Mani E-Book">
+                <article class="reading-benefit-card"><div class="reading-benefit-icon"><i class="fa-solid fa-book-open-reader"></i></div><span>01 / READ ANYWHERE</span><h3>Your Reading, Your Pace</h3><p>Enjoy digital books at your own pace. Pick up a story when you have a quiet moment, whether you are at home or on the move.</p></article>
+                <article class="reading-benefit-card"><div class="reading-benefit-icon"><i class="fa-solid fa-compass"></i></div><span>02 / FIND YOUR NEXT STORY</span><h3>Discover Something New</h3><p>Explore Hindi and English titles, browse different genres, and find stories that match your curiosity and mood.</p></article>
+                <article class="reading-benefit-card"><div class="reading-benefit-icon"><i class="fa-solid fa-bookmark"></i></div><span>03 / KEEP YOUR FAVOURITES</span><h3>Build Your Personal Shelf</h3><p>Save interesting books to your reading shelf and return to the titles you want to explore again.</p></article>
+            </div>
+            <a class="community-browse-btn" href="#all-books-section">EXPLORE THE E-BOOK LIBRARY <i class="fa-solid fa-arrow-right"></i></a>
+        </section>
+    
+        <!-- 13. FEEDBACK & SUGGESTION SECTION -->
+        <section id="feedback-suggestion-section" class="feedback-section-wrapper scroll-reveal" aria-label="Feedback and Suggestion">
+            <div class="feedback-two-col">
+                <!-- Reader idea submission form -->
+                <div class="feedback-form-card">
+                    <div class="feedback-form-badge">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i> THE READER'S EDITORIAL DESK
+                    </div>
+                    <h2 class="feedback-form-title">Help us shape the next great read.</h2>
+                    <p class="feedback-form-intro">Have an e-book idea, a genre you want us to explore, or a thoughtful note about the library? Send it to the Mani E-Book team.</p>
+                    <form id="maniFeedbackForm" onsubmit="submitFeedbackForm(event)">
+                        <div class="fb-field-group">
+                            <label for="fbFullName"><span>Your name <span class="req-star">*</span></span></label>
+                            <div class="fb-input-wrap">
+                                <i class="fa-solid fa-user"></i>
+                                <input type="text" id="fbFullName" class="fb-input" placeholder="How should we address you?" required autocomplete="name" maxlength="100">
+                            </div>
+                        </div>
+                        <div class="fb-field-group">
+                            <label for="fbEmailId"><span>Email address <span class="req-star">*</span></span></label>
+                            <div class="fb-input-wrap">
+                                <i class="fa-solid fa-envelope"></i>
+                                <input type="email" id="fbEmailId" class="fb-input" placeholder="you@example.com" required autocomplete="email" maxlength="160">
+                            </div>
+                        </div>
+                        <div class="fb-field-group">
+                            <label for="fbIdeaType"><span>What would you like to share? <span class="req-star">*</span></span></label>
+                            <div class="fb-input-wrap">
+                                <i class="fa-solid fa-layer-group"></i>
+                                <select id="fbIdeaType" class="fb-input" required>
+                                    <option value="">Choose an idea category</option>
+                                    <option value="New e-book or story idea">New e-book or story idea</option>
+                                    <option value="Genre or topic request">Genre or topic request</option>
+                                    <option value="Book recommendation">Recommend a book</option>
+                                    <option value="Reading experience feedback">Reading experience feedback</option>
+                                    <option value="Website feature suggestion">Website feature suggestion</option>
+                                    <option value="Author or collaboration enquiry">Author or collaboration enquiry</option>
+                                    <option value="Other">Something else</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="fb-field-group">
+                            <label for="fbBookTitle"><span>Book title or topic <span class="fb-optional">(optional)</span></span></label>
+                            <div class="fb-input-wrap">
+                                <i class="fa-solid fa-book-open"></i>
+                                <input type="text" id="fbBookTitle" class="fb-input" placeholder="A title, genre, theme, or topic" maxlength="180">
+                            </div>
+                        </div>
+                        <div class="fb-field-group">
+                            <label for="fbSuggestionText">
+                                <span>Your idea <span class="req-star">*</span></span>
+                                <span class="fb-field-hint">Be as detailed as you like · 2,000 words max</span>
+                            </label>
+                            <textarea id="fbSuggestionText" class="fb-textarea" placeholder="Tell us what you would love to read or improve. What makes this idea interesting for readers?" required maxlength="20000" oninput="updateFeedbackWordCount()"></textarea>
+                            <div class="fb-word-counter" id="fbWordCounterBox">
+                                <span><i class="fa-regular fa-lightbulb"></i> Every thoughtful idea helps the library grow.</span>
+                                <span><strong id="fbWordCountNum">0</strong> / 2000 words</span>
+                            </div>
+                        </div>
+                        <button type="submit" class="fb-send-btn" id="fbSubmitBtn">
+                            <span>Send your idea to the team</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                        <p class="fb-privacy-note"><i class="fa-solid fa-lock"></i> Your contact details are used only to respond to this submission.</p>
+                    </form>
+                </div>
+
+                <!-- Right Side: Top Image + Heading + Short Content -->
+                <div class="feedback-info-col">
+                    <div class="feedback-visual-box">
+                        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4eNwAMkfWMDb1zM1z12d4pWzJIqGxUOvtLp2-3U8ki9wK4EdHZhK1H8rh8PD-ErMnxZ1fx83atoJ-8eaGeFWmPBYtK0Gd0bOhrnfbGS_iktd8chD_0G0gb_te_66c3v-x0jkn-KLoBKOKmse9TRCbZnBdamong4Wxm9bZtTEO8HqBSdyGNRsmkab_s61j/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg" alt="Feedback and Suggestion">
+                    </div>
+                    <h2 class="feedback-info-title">
+                        <i class="fa-solid fa-book-open"></i> A Better Library Starts With Readers
+                    </h2>
+                    <p class="feedback-info-desc">
+                        Tell us which stories deserve a place on the shelf. Suggest a fresh e-book theme, recommend a title, request a genre, or share an improvement for the reading experience. Clear, specific ideas help us make Mani E-Book more useful for every reader.
+                    </p>
+                    <div class="feedback-trust-chips">
+                        <span class="fb-chip"><i class="fa-solid fa-bookmark"></i> Reader-led discovery</span>
+                        <span class="fb-chip"><i class="fa-solid fa-pen-ruler"></i> Ideas for the editorial desk</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 13. CENTER RED FOOTER WITH WHITE TEXT -->
+    <footer class="site-footer scroll-reveal">
+        <div class="footer-links">
+            <a href="https://www.maniebook.online/">Home</a>
+            <a href="#featured-book">Featured Book</a>
+            <a href="#collections-section">Collections</a>
+            <a href="#all-books-section">All E-Books</a>
+            <a href="mailto:maniebook.online@gmail.com">Submit Your Book</a>
+        </div>
+        <p>&copy; 2026 Mani E-Book. All Rights Reserved.</p>
+        <p>Read Free Books Anytime, Anywhere | Contact: maniebook.online@gmail.com</p>
+    </footer>
+
+    <!-- 13. QUICK SYNOPSIS & E-READER PREVIEW MODAL -->
+    <div class="reader-modal-overlay" id="bookPreviewModal" onclick="closeBookPreview()">
+        <div class="reader-modal-box" onclick="event.stopPropagation()">
+            <div class="reader-modal-header">
+                <div style="font-weight:700; font-size:15px;"><i class="fa-solid fa-book-open"></i> E-Book Quick Preview</div>
+                <div class="reader-theme-controls">
+                    <button class="theme-dot-btn theme-light" onclick="setReaderTheme('light')">Light</button>
+                    <button class="theme-dot-btn theme-sepia" onclick="setReaderTheme('sepia')">Sepia</button>
+                    <button class="theme-dot-btn theme-dark" onclick="setReaderTheme('dark')">Dark</button>
+                    <button onclick="closeBookPreview()" style="background:none; border:none; color:#fff; font-size:24px; cursor:pointer; margin-left:6px;">&times;</button>
+                </div>
+            </div>
+            <div class="reader-modal-body" id="readerModalBody">
+                <div class="reader-book-header">
+                    <img id="previewBookImg" src="" alt="Book Cover">
+                    <div>
+                        <span id="previewBookLang" style="background:#dbeafe; color:#1e40af; font-size:11px; font-weight:700; padding:3px 9px; border-radius:999px;">Digital Edition</span>
+                        <h3 id="previewBookTitle" style="font-size:22px; font-weight:800; margin:6px 0 4px 0;"></h3>
+                        <p id="previewBookAuthor" style="font-size:14px; opacity:0.8; font-weight:600;"></p>
+                        <div class="preview-stats-row">
+                            <span class="preview-stat-chip" id="previewBookGenre"><i class="fa-solid fa-tag"></i> Fiction</span>
+                            <span class="preview-stat-chip" id="previewBookReadTime"><i class="fa-solid fa-clock"></i> ~20 Mins</span>
+                            <span class="preview-stat-chip"><i class="fa-solid fa-unlock"></i> 100% Free</span>
+                        </div>
+                    </div>
+                </div>
+                <h4 style="font-size:15px; font-weight:800; margin-bottom:6px;">About This E-Book:</h4>
+                <p class="reader-sample-text" id="previewBookSynopsis"></p>
+            </div>
+            <div class="reader-modal-footer">
+                <div class="preview-footer-left">
+                    <button class="btn-card-preview" id="previewBookmarkBtn" onclick="togglePreviewBookmark()">
+                        <i class="fa-regular fa-bookmark"></i> Save to My Shelf
+                    </button>
+                    <button type="button" class="btn-share-book" onclick="shareCurrentPreviewBook()">
+                        <i class="fa-solid fa-share-nodes"></i> Share Book
+                    </button>
+                </div>
+                <a id="previewReadFullLink" href="#" class="mebook-button" style="padding:10px 20px;" onclick="trackBookRead(currentPreviewIndex)">
+                    <span>Start Reading Full Book</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 14. SAVED BOOKMARKS ("MY SHELF") MODAL -->
+    <div class="lib-overlay" id="savedShelfOverlay" onclick="closeSavedShelf()">
+        <div class="lib-popup" onclick="event.stopPropagation()">
+            <span class="lib-close" onclick="closeSavedShelf()">&times;</span>
+            <h3 style="margin-bottom: 6px; color: #1e3a8a;"><i class="fa-solid fa-bookmark" style="color:#f17329;"></i> My Saved Reading Shelf</h3>
+            <p style="font-size:13px; color:#64748b; margin-bottom:14px;">Books you bookmark are saved here for quick reading.</p>
+            <div id="savedShelfList"></div>
+        </div>
+    </div>
+
+    <!-- 15. 6-SECOND BOTTOM-MID CONSENT BOX -->
+    <div class="consent-banner" id="consentBox">
+        <p class="consent-text" id="consentText">
+            We use cookies and preferences to improve your reading experience on Mani E-Book. Please choose an option below.
+        </p>
+        <div class="consent-actions">
+            <button type="button" class="consent-btn btn-accept" onclick="handleConsentAction('accepted')">Accept All</button>
+            <button type="button" class="consent-btn btn-reject" onclick="handleConsentAction('rejected')">Reject All</button>
+            <button type="button" class="consent-btn btn-skip" onclick="handleConsentAction('skipped')">Skip</button>
+        </div>
+    </div>
+
+    <!-- ================= POPUPS & FLOATING WIDGETS ================= -->
+    <div class="popup-overlay" id="autoPopup">
+        <div class="popup-content">
+            <button class="close-btn" id="closePopupBtn">&times;</button>
+            <a href="https://www.maniebook.online/2026/11/blog-post.html" target="_blank">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5zjlvmy6grHWv3y1Vkc9fOD9w09z42cvczDaDcf7udIxM-PWQMH0WJLa39Tu-Y7YUIzh143c9MdvkdfHbrNKSc2xeFH6O6x1QZKFBIuKE3PVhH4KGX45BxQEOIZSNPPmq0xtF84hKjJEaTRG4vWbqKPqEchexZpEvEkHzVJg_-z0A-jLvYFlNQCKQShH8/s1600/Copy%20of%20SGMC%20NEW%20(7).jpg" alt="Offer Banner">
+            </a>
+        </div>
+    </div>
+
+    <div class="lib-overlay" id="libOverlay">
+        <div class="lib-popup">
+            <span class="lib-close" onclick="closeLib()">&times;</span>
+            <div id="libMain">
+                <div class="trending-popup-heading">
+                    <span class="trending-kicker"><i class="fa-solid fa-chart-line"></i> READER FAVOURITES</span>
+                    <h3>Top 3 Trending E-Books</h3>
+                    <p>Stories readers are opening, loving and recommending right now.</p>
+                </div>
+                <div class="lib-item">
+                    <div class="lib-img-box"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4eNwAMkfWMDb1zM1z12d4pWzJIqGxUOvtLp2-3U8ki9wK4EdHZhK1H8rh8PD-ErMnxZ1fx83atoJ-8eaGeFWmPBYtK0Gd0bOhrnfbGS_iktd8chD_0G0gb_te_66c3v-x0jkn-KLoBKOKmse9TRCbZnBdamong4Wxm9bZtTEO8HqBSdyGNRsmkab_s61j/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg" alt="Book 1"></div>
+                    <div class="lib-title book-title">माँ जब तू थी, तब सब था</div>
+                    <a class="trend-read-btn" href="https://www.maniebook.online/2026/05/maa-jab-tu-thi-tab-sab-tha.html?m=1"><i class="fa-solid fa-book-open"></i><span>Read Now</span></a>
+                </div>
+                <div class="lib-item">
+                    <div class="lib-img-box"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4kUGF8Mg2sFEy4yIzFtaNwfS4BZstvsqbTvYSSjc7pwBJ35AWuYaC1gggDfgzyV2Bo7dXEPnfaTPldmxtmkL3Z0qokqnz5j_sQj6cdWni-LnBc3wxYDCTssSoqXBm4UjNu5cun6ik-RGt6fhY8sVcvKvlPNPlOoKKwsJYCpuWKdMk2sCwt_1N_VSKduhC/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg" alt="Book 2"></div>
+                    <div class="lib-title book-title">Courtroom 302</div>
+                    <a class="trend-read-btn" href="https://www.maniebook.online/2026/03/courtroom-302.html?m=1"><i class="fa-solid fa-book-open"></i><span>Read Now</span></a>
+                </div>
+                <div class="lib-item">
+                    <div class="lib-img-box"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFxYZW-ckBylySi1rlqLUBryJhN_RfTBOTYMeICvcmJ4J-sn-LpczN-scYlYZBfkDMUJibK3EkRcF0wOBA02ciwrsAm-F2wihxjWFBkt6CtoJymD8BN8olHQsFc_QiXxQAM67W8lVbusJu85mt6Bkd1JRCakzyPKcmfeBSow8vSPAERwG5gP0XPTttfNKK/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg" alt="Book 3"></div>
+                    <div class="lib-title book-title">शहर सो रहा था</div>
+                    <a class="trend-read-btn" href="https://www.maniebook.online/2026/04/sahar-soraha-tha.html?m=1"><i class="fa-solid fa-book-open"></i><span>Read Now</span></a>
+                </div>
+            </div>
+            <div id="libLoader" style="display:none; padding: 20px; text-align:center;">
+                <i class="fa-solid fa-book-open-reader loader-book-icon"></i>
+                <p style="font-weight:bold; margin-top:10px;">Opening Your Digital Book...</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="vPop" class="pop" onclick="closeVid()">
+        <div class="pop-in" onclick="event.stopPropagation()">
+            <span class="cls" onclick="closeVid()">&times;</span>
+            <iframe id="vFrame" src="" title="Mani E-Book video player" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <div id="whats-new-container">
+        <div class="wn-trigger-btn" onclick="toggleWhatsNew()">What's New</div>
+        <div class="wn-image-panel">
+            <a href="https://www.maniebook.online/2026/11/blog-post.html" target="_blank">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5zjlvmy6grHWv3y1Vkc9fOD9w09z42cvczDaDcf7udIxM-PWQMH0WJLa39Tu-Y7YUIzh143c9MdvkdfHbrNKSc2xeFH6O6x1QZKFBIuKE3PVhH4KGX45BxQEOIZSNPPmq0xtF84hKjJEaTRG4vWbqKPqEchexZpEvEkHzVJg_-z0A-jLvYFlNQCKQShH8/s1600/Copy%20of%20SGMC%20NEW%20(7).jpg" alt="Update">
+            </a>
+        </div>
+    </div>
+
+    <a href="mailto:maniebook.online@gmail.com?subject=I want enquiry regarding upload books" target="_blank" class="feedback-btn">ENQUIRY</a>
+
+    <a href="https://whatsapp.com/channel/0029Vb7rRKgG8l5N2QMMpu1e" target="_blank" id="custom-floating-wa" title="Join Mani E-Book WhatsApp Channel">
+        <svg viewBox="0 0 32 32"><path d="M16.002 2.001a14 14 0 0 0-11.83 21.493l-1.928 5.72 5.867-1.895A13.943 13.943 0 0 0 16.002 30a14 14 0 0 0 0-28zm0 25.666c-2.312 0-4.577-.6-6.564-1.74l-.472-.27-3.418 1.104 1.127-3.334-.3-.48a11.666 11.666 0 1 1 9.627 4.72z"/><path d="M22.565 18.066c-.36-.18-2.128-1.05-2.457-1.17-.33-.12-.57-.18-.81.18s-.93 1.17-1.14 1.41c-.21.24-.42.27-.78.09-.36-.18-1.518-.56-2.893-1.787-1.07-1.02-1.79-2.28-2-2.64-.21-.36-.02-.555.16-.735.162-.162.36-.42.54-.63.18-.21.24-.36.36-.6.12-.24.06-.45-.03-.63-.09-.18-.81-1.95-1.11-2.67-.291-.703-.586-.608-.81-.618l-.69-.015c-.24 0-.63.09-.96.45s-1.26 1.23-1.26 3 1.29 3.48 1.47 3.72c.18.24 2.536 3.87 6.145 5.43.86.37 1.53.59 2.052.756.86.273 1.644.234 2.263.142.693-.103 2.128-.87 2.428-1.71.3-.84.3-1.56.21-1.71-.09-.15-.33-.24-.69-.42z"/></svg>
+    </a>
+
+    <script>
+        /* ================= CONFIGURABLE TOTAL VISITORS ================= */
+        const TOTAL_VISITORS = 100000;
+
+        /* ================= LIVE DATE & TIME ================= */
+        function updateLiveClock() {
+            const now = new Date();
+            document.getElementById('liveDateTime').textContent = now.toLocaleString('en-IN', {
+                weekday: 'short',
+                day: '2-digit',
+                month: 'short',
+                year: 'numeric',
+                hour: '2-digit',
+                minute: '2-digit',
+                second: '2-digit',
+                hour12: true
+            });
+        }
+        setInterval(updateLiveClock, 1000);
+        updateLiveClock();
+
+        /* ================= BOOKS DATA ================= */
+        const allBooksData = [
+            { title: "खून के आँसू और काँच का महल", author: "By अनन्या श्रीवास्तव", lang: "Hindi", genre: "Thriller", readTime: "25 Mins", url: "https://www.maniebook.online/2026/11/blog-post.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNr5383ulUBhDpqRe_LAgxXpgpsrvOD2XsC2kS3RwwnTREI0f_fuKrWhyeuuUpcs1DSUCY5M011NMAd_NojYjN0DzSJq7OoXJ86FncYv_Y197UlPd-sku6ltVrQEbZh49DVr6gD4WkkdXnFaEcnF1muxKbi66akjcVwnh1arjkX-jJBGPs8XECLkAkkpH5/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", badge: true, synopsis: "रहस्य, धोखे और एक भव्य काँच के महल के भीतर छिपे गहरे राज़ों की एक रोमांचक हिंदी दास्तान।" },
+            { title: "अभेद्य: अमेज़न का कांच घर", author: "By विशाल सोलंकी", lang: "Hindi", genre: "Thriller", readTime: "22 Mins", url: "https://www.maniebook.online/2026/09/blog-post.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgo794bq3uv-iDAkti0-vDOZKxk2qH0hljeTnYNxt6WjiZ3ybuUlRAmrNaJlAvF11wWvH7RC3DX9eXbbamsKklvW4_sHlzylWBYdOjSYv49dkcTBqe7BKORO9lOjhMeu1kq3bL6g65-lneuDR2O5vfdf7btwq2iPlBDTwFCiLDMvJgSdLcTg2Jk_MdRhQLr/s1600/91cde9d1-149f-485e-9cd7-5306b84cd4f4.jpg", synopsis: "अमेज़न के घने जंगलों के बीच स्थित एक अभेद्य कांच के घर में घटने वाली रहस्यमयी घटनाओं पर आधारित एडवेंचर थ्रिलर।" },
+            { title: "Courtroom 302 (II)", author: "By Manish Chaudhary", lang: "Hindi", genre: "Thriller", readTime: "30 Mins", url: "https://www.maniebook.online/2026/08/courtroom-302-final-verdict.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFM0HidE-LVJmERpe8__VMimxk9GpOYUYGRrD3sLr1yD1HnVGqCJ1yQI22cuo5DaLqA-GiVWk3uuggBr7KyUXmshSJ0SjRL6nwgZEvIP9KzYtsojTTV4HatGJBohFwK0LWoeIkajvEH8VW7EQCr2jf8gzWSZyEj1IWwtwEOXWlyHI8LYm4e-BGq5X-U8ib/s1748/CHAPTER%201%20—%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "सच, खाकी और बदले की अंतिम सुनवाई — कोर्ट रूम 302 की बहुचर्चित कानूनी थ्रिलर श्रृंखला का निर्णायक भाग।" },
+            { title: "बो बचपन", author: "By विक्रम पवार", lang: "Hindi", genre: "Emotional", readTime: "18 Mins", url: "https://www.maniebook.online/2026/06/blog-post.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3hphACv-e8uxehBy4MtEw_NHli4UvTiJh30aiQ_SrA9z5d130iFcCoJ6mRwrbTM71BJY3nU-Z4MltTyoaPGT-M6Bp3Fs5KxZvFE2ivu-ssTI75Vs0gA6svBRoj_DTMyx9IqhScBQa0Q-ra2z26ZymR2llqd8uet3voUdppbMHTWSIcGFusNgHltmiYWaw/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.png", synopsis: "बेफ़िक्र गलियों, मिट्टी के खिलौनों और उन सुनहरी यादों का सफ़र जो हर इंसान के दिल में हमेशा ज़िंदा रहती हैं।" },
+            { title: "माँ जब तू थी, तब सब था", author: "By विद्या शर्मा", lang: "Hindi", genre: "Emotional", readTime: "20 Mins", url: "https://www.maniebook.online/2026/05/maa-jab-tu-thi-tab-sab-tha.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4eNwAMkfWMDb1zM1z12d4pWzJIqGxUOvtLp2-3U8ki9wK4EdHZhK1H8rh8PD-ErMnxZ1fx83atoJ-8eaGeFWmPBYtK0Gd0bOhrnfbGS_iktd8chD_0G0gb_te_66c3v-x0jkn-KLoBKOKmse9TRCbZnBdamong4Wxm9bZtTEO8HqBSdyGNRsmkab_s61j/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", badge: true, synopsis: "माँ सिर्फ़ एक रिश्ता नहीं होती, वो बच्चे की पूरी दुनिया होती है। भावनाओं से भरी एक मार्मिक पारिवारिक कहानी।" },
+            { title: "शहर सो रहा था", author: "By Yamini Pandey", lang: "Hindi", genre: "Emotional", readTime: "18 Mins", url: "https://www.maniebook.online/2026/04/sahar-soraha-tha.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilsckGjT9DsgZPnYdhF2eE41MsI_cHNWETI8KXsMqQCC3sySnDhXXKOvMoCoyp1fdLfuT5lAuADYZGW_sm7Rr3nMJBxwFre-YAiuMIQHb7iIQSJ-Q4avN9ZMfs_4VrHHpZTd37f365jDGPO7cgYBLQZw0XL_xW0QyC3pH6j6jaMsrDttgvl5-PgraZh_sC/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", badge: true, synopsis: "जब पूरा शहर गहरी नींद में सो रहा था, तब खामोश सड़कों पर कुछ अनकही कहानियाँ करवट ले रही थीं।" },
+            { title: "खामोशी का बोज", author: "By Pratibha Saraswat", lang: "Hindi", genre: "Emotional", readTime: "16 Mins", url: "https://www.maniebook.online/2026/04/khaamoshi-ka-bojh.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLxn6c_Ho34qNWoZjTwn5jWXc2qo-09yCF-EpmykBELY081su7rndskWls98LzYVwavqVuRJ3o-ZAMTeDeVXZpH-E7gaEg6jmjUB1VxjAsmZclsXMm_OU_I5aWWTDVbWjmgspzR8wqcbjIIBDqQNZeUjx-A1nHW7KKwYp5Gc_W9S8BOeRrcbINRddaRImh/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "अनकहे शब्दों और रिश्तों की उलझनों के बीच दबे जज़्बातों की एक संवेदनशील कथा।" },
+            { title: "कल की साज़िश", author: "By Dr. Ram Mohan Singh", lang: "Hindi", genre: "Thriller", readTime: "24 Mins", url: "https://www.maniebook.online/2026/04/blog-post_11.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEsnDW4KnzW6YLYZwFirjqu3I7dM17grjhrshTHdsKb6JJXlCOuAVLVJoHoQZuv645HsLAFS02lTrtNcqaWI_VgERSVNfi_fBZ0T7Ap8QLNd0l0zTkUyf6edZr8CZJrWt2TfIoY4rBovxv4V1x-xR_ak0N4jfKOEPE58wL-RrVkUHVXEs-vnRjPeagxVcP/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "सत्ता, रहस्य और आने वाले कल की बिसात पर रची गई एक गहराती साज़िश का पर्दाफ़ाश।" },
+            { title: "क्यो करते है हम पूजा?", author: "By Mahima Srivastav", lang: "Hindi", genre: "Inspirational", readTime: "15 Mins", url: "https://www.maniebook.online/2026/04/blog-post.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaKovyz9UYkQ3xzLE7U8MIuq2btLseD1aXQwOeoKG9VRCQNazWuFZ0ics0M2shNO8W2CHnlPzE9FEemKRoaeSegj6JT7RZLM8fFqNpmJpppbw8KYvl_BGkSacZvlJ12PJD1lOG-08u1CkzxoeVuvfuX9a_fkqrATRWiekkNKbyhPh46bOKY7TPfu2GUFHK/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "आस्था, विज्ञान और भारतीय परंपराओं के पीछे छिपे आध्यात्मिक और मानसिक महत्व की सरल व्याख्या।" },
+            { title: "COURTROOM 302", author: "By Manish Chaudhary", lang: "Hindi", genre: "Thriller", readTime: "28 Mins", url: "https://www.maniebook.online/2026/03/courtroom-302.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4kUGF8Mg2sFEy4yIzFtaNwfS4BZstvsqbTvYSSjc7pwBJ35AWuYaC1gggDfgzyV2Bo7dXEPnfaTPldmxtmkL3Z0qokqnz5j_sQj6cdWni-LnBc3wxYDCTssSoqXBm4UjNu5cun6ik-RGt6fhY8sVcvKvlPNPlOoKKwsJYCpuWKdMk2sCwt_1N_VSKduhC/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", badge: true, synopsis: "एक पेचीदा केस, गवाहों के बदलते बयान और अदालत के भीतर सच की तलाश की रोमांचक कहानी।" },
+            { title: "Still I Rise Again", author: "By Neelam Singh", lang: "English", genre: "Inspirational", readTime: "20 Mins", url: "https://www.maniebook.online/2026/03/still-i-rise-again.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmlLBWl_4wWe0eGbNM_HX2q_2LFUMNdL5dLg7WiZPKhyDYaVeA6ix0FLVRsDeB7wIpezrDmkVLGti1ukplFHMwCyTDRSq0a7kPYa-PZxyF6zaxY-csZ30obiJ680Z4CCgVId2RtWCAiKeStxfqE4ES16xQGUX8C5xIIFJtMcIpPMcAVWs1USagy_YLnNwW/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "An inspiring journey of resilience, self-discovery, and finding strength after life's toughest storms." },
+            { title: "इश्क़ अधूरा सा", author: "By रचना चौधरी", lang: "Hindi", genre: "Emotional", readTime: "17 Mins", url: "https://www.maniebook.online/2026/03/blog-post_25.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEig7m10kdXu-whz5BrLid5_xK6q5U0KYfhcyWcM7T-YOUW4__jDx2X6vQkxxrFZtOYCZj3t7zGVIB-XSIm-ykZX9jV-mLx962A9L3faYpFWdCgCwjVRrwPjcIvtxKkCB4YjIRR6BS7MX66wKNMwikPADxiVXien1XH7vK55_dnDIxg7H2MUerHBUdtefE13/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.png", synopsis: "कुछ मोहब्बतें मुकम्मल न होकर भी पूरी ज़िंदगी की सबसे खूबसूरत याद बन जाती हैं।" },
+            { title: "बदलती दुनिया, बदलते हम", author: "By अरविंद शिदें", lang: "Hindi", genre: "Inspirational", readTime: "19 Mins", url: "https://www.maniebook.online/2026/03/blog-post.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIujDZG088MOVFt2gjpGityYVR4HDBrPVxFCX06XctN6aEU1VqCuJyg6zVI-XmThVpOkQwC12Tosf_m3QECus1ZDx8XIodr30m4EsYsUq7FVCS_4DaxjZEuEKH4tDKYvAeYx-tqrUKpLEddvr_rWhsuDRGeOlu-9HhyphenhyphenwOJetge_lhI2jnoTkQkMhEGuhQF/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "आधुनिक दौर की तेज़ रफ़्तार ज़िंदगी और बदलते मानवीय मूल्यों का सटीक विश्लेषण।" },
+            { title: "Think Like A Thinker", author: "By Manish Chaudhary", lang: "English", genre: "Inspirational", readTime: "22 Mins", url: "https://www.maniebook.online/2026/03/think-like-thinker.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbTG4o4HaUFd4Rh9sXMCHTYKKhvY4exlxqoevvRiVYJmZti7q_ChsrF40jganvZ_TLAlMqXenulioO4HwMlhM3iF1ZrPBXNfv-vgAwI2rZCNJNrYoL9tvLe8NeAe5Fj9VpjF4Nu8glkAeWnIExNk2C6rVkiVd0yZwHApFmBJZ6uM4uGdwIr2-ZqKb2brZP/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "Practical mental models and clarity frameworks to help you make sharper decisions in work and life." },
+            { title: "आईने से आगे", author: "By अनुजा गुप्ता", lang: "Hindi", genre: "Inspirational", readTime: "16 Mins", url: "https://www.maniebook.online/2026/02/maniebookhindi.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiYOsK1lCRVzmM0YVKdROuEEbMqB9DygHRxrz2bGGeSsqX6Jo3Yc7WdX2K7QHOX3Vvr2BZkjmYk3dLu9-HRDxAyYFvUdcbUQmYTTmJHBgU6kXex9R4oXzhYX3BFy4aYYnpQuxd-ZbfRj0jXLcUgiCV-GTmryHzOQE5ROVVhoe2UjoTodjbGy1H8eEZg6bkl/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "बाहरी दिखावे से परे अपने असली वजूद को पहचानने की एक प्रेरणादायक यात्रा।" },
+            { title: "भगवान और मनुष्य", author: "By योगेश सारस्वत", lang: "Hindi", genre: "Inspirational", readTime: "21 Mins", url: "https://www.maniebook.online/2026/02/blog-post.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8kbhxLRR96nCHnYB5DS9HKnzCjs8rbEk9LVgQzll6A0dOtqIFpJMMqMpCqUodUWSOszca3sR2-IaWYiQwbNMDjtqbM_ZnMQb3J4s1zRgwla_F56zM_XF_IBwCO99NREYSKBtMROSMKz2PalTb5vNN233sCRKSiftH68lwDWie4kriF37GsVMM3LjGDCgC/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "ईश्वर, कर्म और इंसान के भीतर की अच्छाई के बीच के गहरे संबंध पर आधारित दार्शनिक रचना।" },
+            { title: "Thinking Machines", author: "By Anurag K Reddy", lang: "English", genre: "Inspirational", readTime: "24 Mins", url: "https://www.maniebook.online/2026/01/thinking-machines.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbKeDfujxGJ_ytuM_wOk75J5tgGwcznTy8D7UwnR6cHX7HEFp0BOBh1pomOG_vXRZXokdRVCHHEGFB1spQU4cwGtGU-1A7ZEbldAmS9NQeFviHcJPPYlIn1WKOjgzmmhGd9VsaQVsGQS-oQfQPoUZ9QhbGrKgEogkUrbqGNz8xbTWOO4_xOcJ38Rl_oG0p/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "A clear and engaging look into how Artificial Intelligence is reshaping human creativity and the future." },
+            { title: "When Love Stayed…", author: "By Neelam Singh", lang: "English", genre: "Emotional", readTime: "19 Mins", url: "https://www.maniebook.online/2026/01/when-love-stayed-till-end.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJkUsWNmR9x4YGieTaD1be7w5dEURkNv-CeVkUip95HXLd3LDj01Hn6dtfP5LfHzWQ8V9K968EwcGiqYqfRcXbF58SmoSMfwsFJuprrGWxZsGRtinITwI6zL0OJ_-IuiT6-0yKYvOGo5E4A-uN447_PvIPVtE7y2ubqyhMM7MNtg-DATHWSyGg2jyrK6oR/s16000/F38677D8-9B1F-4FC5-81BB-6A5D4BB27A78.png", synopsis: "A heartwarming tale of devotion, patience, and unconditional love that endures every test of time." },
+            { title: "She Has Returned…", author: "By Pankaj Kumar", lang: "English", genre: "Thriller", readTime: "23 Mins", url: "https://www.maniebook.online/2026/01/she-has-returned.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMVVVuy0z93xEXSI-wPQHCyUu7wGVc48e7lHaGraFmAE_Zm9YVP6ABgWzu0OnZXPcHuaCOa5wlGo3nQrsIaYCmR1MP26xbJELE6NEyirGQ1cZaKRNZ8WtFirpu2HTa0kcpAkDVlONISe-C7voNV8Uw9geEg90DFlemDIi2VmO6mRCqvxrFD1RfUmxkAgUd/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "A suspenseful mystery about an unexpected return that turns quiet lives upside down." },
+            { title: "रिश्तेदार ख़बरदार", author: "By श्रुति तोमर", lang: "Hindi", genre: "Emotional", readTime: "15 Mins", url: "https://www.maniebook.online/2026/01/blog-post_17.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBZfLJxIaoSKv5D1IMXIE2QTwvlo-SiibZn7Q0anm4KnAQ2Qmm1qPc0Fxpo8Ct5X5t8-mhnbbdeyro1OEQ-L_Wj_MzMEaw6IU-zEsBoYMnZDa3ys1wGVNmyxKyT97qVEfaKVnZtJd16Uuc58P7aFN7yfrXGcYdjUgUhXh6UBGSFoxwn_TXW1ELJ3ErBq0H/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "रिश्तेदारों की मीठी बातों और नोकझोंक पर आधारित एक मज़ेदार और गुदगुदाने वाली व्यंग्य रचना।" },
+            { title: "दो रास्ते", author: "By उन्नति शर्मा", lang: "Hindi", genre: "Emotional", readTime: "16 Mins", url: "https://www.maniebook.online/2026/01/blog-post_79.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizpMlugCOtwNBMUHxdft72zVoLiH7gBEbaQ2iJOyDW5RxtEnc5GDkgP81Kcb1X5eaQZRzeUIw1ZZD0iUdxh4I3LCCx3WCipUqBcm1xnjI6LO6E06LMdP6WmkJa6ySs9xh4dFMOvd2LT3Oq1KLIteQg6tCaLCl5RAV9_bunxjXlnMlzSSKtOTI1KfgdLo9c/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "ज़िंदगी के उस मोड़ की कहानी जहाँ एक सही फ़ैसला पूरी तक़दीर बदल देता है।" },
+            { title: "अमरता की कीमत", author: "By Vijender Singh", lang: "Hindi", genre: "Thriller", readTime: "24 Mins", url: "https://www.maniebook.online/2026/01/maniebookhindi.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIsRL_5rjeCdKy-Vq46neXC5wA1nyOpqnGYG5eF4Kmikj21ObvSU6GKfZbHsuoSUN1Ctd52lAuQK_xUDCVpvwxfFtN46nB-26rh7iLxJIRbiEiGtv8OZOpGDxoQxqKN_9VMXRF1U5VdS-Tfzv_21lA9I4Gl1toerGpq5eZatAkpUzD60hUC22kI9BqzhdP/s2622/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%204.jpeg", synopsis: "अगर इंसान को अमरता मिल जाए, तो क्या वह वरदान होगी या सबसे बड़ा अभिशाप?" },
+            { title: "वर्दी के उस पार", author: "By Manish Chaudhary", lang: "Hindi", genre: "Emotional", readTime: "22 Mins", url: "https://www.maniebook.online/2026/01/blog-post_15.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNClR3ODYJRzVNmjVfRONyB9eW5KusWWjUuupfIV_O2K_00ZpYnJpzU5EoGV8aIS6WcBaQfEI4ZMOm4ztNntD2y70LJBWxqXSDtJimIYVGGCtNjAlPqVTTovfGJeqkE6USLf3HIv1H32IVpA0lOqsuta_8bh4NZV6a5ZHrxp3D1_-8s-iZr0h_4GK3hJQr/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%205.jpeg", synopsis: "खाकी और फ़ौजी वर्दी के पीछे धड़कते एक संवेदनशील इंसान और उसके परिवार के त्याग की कहानी।" },
+            { title: "Silent Eyes", author: "By Monika Sharma", lang: "English", genre: "Emotional", readTime: "18 Mins", url: "https://www.maniebook.online/2026/01/silent-eyes-khamosh-nazrein.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjn7LnnloKIVV8ccthkzilMm7CK8bpMSqw2YUUnbeJ4gDN2SSLbifUlW5Oq3edI43mxbH1zhQd9t74Wtz291_Ay5Jvc5tRlIN5QQfuQq0QCvijf328M4FJikTdwT6YkZVpuWqfuLASCFC3zwvtTN9T13Nhwtg33UTAFODlheBmUKzrZD5kuUV1Q9_3KW302/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "When words fall silent, eyes speak the deepest truths hidden inside the human heart." },
+            { title: "वक्त की धार", author: "By नवनीत गुप्ता", lang: "Hindi", genre: "Inspirational", readTime: "19 Mins", url: "https://www.maniebook.online/2026/01/hindistory_0679415169.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjqVPwXuFAVU8RAqH6qukWu_XifCXB5kZkElVDsGiedudyeyLVZhyjxxEEIT1GZu2xo9wgACGjLGPa21ExV5J2hI0f_XECSItLk6wcWIkudefcVuk1CSd4VRZpAye84gy3vaQ3EndsM27L_VwqCz7TwgvOZ-W_wxeGkWg4ffisBOEGCKcDR18Fh4VnttM9g/s16000/CHAPTER%201%20—%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "समय के साथ बदलते हालातों और संघर्ष से जीतकर निकलने की एक सशक्त गाथा।" },
+            { title: "EMOTION EK HAWA KI TARAH", author: "By Manish Chaudhary", lang: "Hindi", genre: "Inspirational", readTime: "16 Mins", url: "https://www.maniebook.online/2025/12/emotion-ek-hawa-ki-tarah-science-of.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuKb9WGwm3BOHt2qDZSEyD_Z3InCBKsPndBbuoUV1xjksZFxp18_XHrGKDXBbUFBWXX8ttKeyC9y2Ovk32nDz2b_MQfv9Gn4rvdk-k-AVC_elGAiTvKCl2mWdDGiR90S_GuYs9uK99OOH5z3-tjPKZNXY_NUji2ewIb5QLLydCG-lgVzrvpc8fTXfyQrZV/s2622/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%201.jpeg", synopsis: "हमारी भावनाएँ हवा के झोंके की तरह होती हैं — उन्हें समझने और संतुलित रखने का सरल विज्ञान।" },
+            { title: "जंगल की परछाई", author: "By विवेक अवस्थी", lang: "Hindi", genre: "Thriller", readTime: "21 Mins", url: "https://www.maniebook.online/2026/01/blog-post_4.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiR1tOO2r_muhHC2u4bA133NO_VTFVGFpYpl56OrrIXq7YHVAeuYFM4F3pG9E_rgVkWfvnMio2iKpGeENQ4jDitQAaAVp-A7jDIaDsXZdGM4RGDb9W2Xf2H5JO0lhwK0VGjeNNsNqcre3ma-DlZweq0jObDxfzQKb0ufFBRH4OfEh9TgJY7sPaAFWQCHu5A/s2622/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%203.jpeg", synopsis: "घने जंगल की रहस्यमयी रातों में छिपे डर और रोमांच की एक रोंगटे खड़े कर देने वाली कहानी।" },
+            { title: "लाल बर्फ की रात", author: "By एंथनी डिसूजा", lang: "Hindi", genre: "Thriller", readTime: "23 Mins", url: "https://www.maniebook.online/2026/01/hindistory.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZG_-oOFl6D-LPvI_sAtp8EpBm5SKxyf-9ABePe7IiDnbYVRMyi8uIwZJ7hRx3-jqdq8NDbH4nzj8jsx2BPe4OyV-jM-KQnQJe3lgtELefm0Vxl554ChURmSDYQIi04N9GXOXUNlXSxQNWXk5VDHR7mARkBejkNNq7HzLQzO5cwGLi9N1ZOzWvRjoASbXm/s2622/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%206.jpeg", synopsis: "बर्फीली वादियों में एक तूफ़ानी रात और एक अनसुलझे रहस्य की जांच।" },
+            { title: "खुद से जीत", author: "By विवेक अवस्थी", lang: "Hindi", genre: "Inspirational", readTime: "17 Mins", url: "https://www.maniebook.online/2026/01/blog-post_9.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjWrB3zbeRaXCMylf6uFcfMnyjUrVDHpgZ70re_vbCCCdo3Ct8-QGxRiJB8q93HVBh4o_LgBJmimdTilCGeHMi-qotPMpS2BgsQm9Aqi36RHeSoeIHem4HbuG_VK-dJ1wYHuqOAdhnGG8E8UZy46gPNrgHLD0FfcaQRyodhXxu7U1JBNkxsU21rjw6064/s2622/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%207.jpeg", synopsis: "दुनिया जीतने से पहले अपने भीतर के डर और आलस्य को हराने की प्रेरक कहानी।" },
+            { title: "ख़ामोश दीवारें", author: "By विकास दुबे", lang: "Hindi", genre: "Thriller", readTime: "20 Mins", url: "https://www.maniebook.online/2026/01/blog-post.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4oGUfBK3BaCJM070taC74gIfCygJgp39jGyuT2k8cwLeHRiEerDdPFgDQFm41BCRzrUJbzMiiZhLllnxvHlIwfqF8sM88vcuC0IurorQ_-CvcY-WrdPQX2BsZ3VzjNnq2gXdl-1UkBfnUHJOtm2rbh1Izf8J-uxu7jFAhuTwkFW9rIFv_6EfthupVpm1c/s2622/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%208.jpeg", synopsis: "एक पुराने घर की दीवारों में दफ़न राज़ और पारिवारिक रिश्तों की अनकही दास्तान।" },
+            { title: "TWO LIVES, ONE PERSON", author: "By Manish Chaudhary", lang: "English", genre: "Emotional", readTime: "24 Mins", url: "https://www.maniebook.online/2026/01/two-lives-one-person_9.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAdwVanqCKjxoSSTIiHpn1kcJm5f58N4maIpq35VZppyHlncwjBCMLjsamQrl0TTyBEk2XzLTR180dAdvnowbFPCYEjd2DSwvKnP6Eq5o1hofkaTOVTiatNOD6hgwzE1IX9Z_4v_5irVjTG9JY1snT764baXGtoLo-pok14rM8cEESA98nAtzZNUhjPhsR/s2622/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%209.jpeg", synopsis: "A psychological drama exploring dual identities, hidden responsibilities, and the search for one's true self." },
+            { title: "THE TASTE OF STRUGGLE", author: "By Manish Chaudhary", lang: "English", genre: "Inspirational", readTime: "20 Mins", url: "https://www.maniebook.online/2025/12/the-taste-of-struggle-story-of-struggle.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNvVaOKeBpgiCg2bKPRwEekpNMeJmIQJehjAHdJsHK94TH1PbJ2bx3zrBns0G0V6RZidO2q18hrRSAgcDAC2DiSOM5KeDCQIwsPj3BhqBgZS5Bu2BpZ1H8V6agRmbTrBf7FiTqyU2iIqhZZoZXNlecAf7AqhlTZSS-xCx06Q_al-s-RjB8ww1DoxL5pTIB/s2622/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%2013.jpeg", synopsis: "Every success story begins with silent hard work. An inspiring account of turning setbacks into stepping stones." },
+            { title: "बीते कल की क़ीमत", author: "By मनीष चौधरी", lang: "Hindi", genre: "Emotional", readTime: "19 Mins", url: "https://www.maniebook.online/2025/12/blog-post_20.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgh_cIH65hMi_Pwm5gt2pmcgn2lFzPjsbiAC0t3QaLGikzUwcVeUd0Jqqob4hyphenhyphen6hi1GNMZCFudhYsyD7WaMmG5NzukDMvMIXYMeiKF33_ovVGIodPpd9j_YXMcCzoqYzyPBF1KZtrpqgrr3vcqypKAZfCkejP6htarY2LTh4FruzvyaZlRDq72rhyphenhyphenT3nbrf/s2622/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%2014.jpeg", synopsis: "अतीत में लिए गए फ़ैसले जब वर्तमान के सामने आकर खड़े होते हैं, तो उनकी क़ीमत चुकानी ही पड़ती है।" },
+            { title: "त्रिलोकनाथ शंभूः", author: "By मनीष चौधरी", lang: "Hindi", genre: "Inspirational", readTime: "15 Mins", url: "https://www.maniebook.online/2025/12/blog-post.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWgMU8myn9LbMfqjRvAIbQb-IjTc0NoESeYsRw7GrcDF5RmdBQv_6dBzhtgCcmkReOe-XS34qr9Wl-o3V0D8rtdmI8ryXLY5JD7_TcGbNnr8YVdAZIlPIP6f8m_1MEllgaS6dyeGLatvJyCU9pxaZ7V83aPDk0dllYQfBxrVSidUIxQ1ZfZnJfg9447mbe/s2622/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%2015.jpeg", synopsis: "देवाधिदेव महादेव की महिमा, भक्ति और आध्यात्मिक ऊर्जा से ओतप्रोत एक पवित्र रचना।" },
+            { title: "HASTE HASTE SOCHNE LAGE", author: "By Aditya Reddy", lang: "Hindi", genre: "Inspirational", readTime: "16 Mins", url: "https://www.maniebook.online/2025/12/haste-haste-sochne-lage-subtitle-lifes.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6sg15pEmWWgyUAMQpPFs3eYomr2GtfCMG2WEIWyE7wkTp-kLZwadxhG_e8G_85lN1DEWNctvVGxwtagRrE_-x_DnaWxM2BtSn3B-iCUyqjYaqF1EkIRF__9Cqt9kC1i_v91m1DaSamPqUQsyzRqndjPRfj-TmAMnU2KpOAZvxuKt8LxwPizA0VODZpZNF/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "हँसी-मज़ाक के अंदाज़ में ज़िंदगी के गहरे सबक सिखाने वाली एक हल्की-फुल्की मगर असरदार किताब।" },
+            { title: "THE CHILD WHO WASN’T MINE", author: "By Manish Chaudhary", lang: "English", genre: "Emotional", readTime: "22 Mins", url: "https://www.maniebook.online/2025/12/the-child-who-wasnt-mine_27.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEht8BwvoHsfW6sJ21SXY9P7x3hjYDUtI_b1Tv-_TFMZe4ZZS5WUmVVQ1rlb954QDkMLDP_BXKJ1OSdu8M9RtsdlQg-mwS5v7W4xTnHKYsrWiaxMhbT5k6AeoMyKup6KUjTR0tLjZyOoT4793ibQrloVW2Psi8xw6KLwkMOlZBfDvkF1YibfBPMfT5CoykjU/s2622/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%2011.jpeg", synopsis: "An emotional story proving that parenthood is defined not by blood, but by unconditional love and sacrifice." }
+        ];
+
+        /* ================= BOOKMARK / MY SHELF STATE ================= */
+        let savedBookIndices = [];
+        try {
+            const storedShelf = JSON.parse(localStorage.getItem('maniEbookSavedShelf') || '[]');
+            savedBookIndices = Array.isArray(storedShelf)
+                ? [...new Set(storedShelf.map(Number).filter(n => Number.isInteger(n) && n >= 0))]
+                : [];
+        } catch (error) {
+            savedBookIndices = [];
+        }
+        let currentPreviewIndex = 0;
+        let activeCategory = 'all';
+
+        function updateSavedBadge() {
+            document.getElementById('savedCountBadge').textContent = savedBookIndices.length;
+        }
+
+        function toggleBookmark(index, btnEl) {
+            const pos = savedBookIndices.indexOf(index);
+            if (pos === -1) {
+                savedBookIndices.push(index);
+                if (btnEl) btnEl.classList.add('saved');
+            } else {
+                savedBookIndices.splice(pos, 1);
+                if (btnEl) btnEl.classList.remove('saved');
+            }
+            try {
+                localStorage.setItem('maniEbookSavedShelf', JSON.stringify(savedBookIndices));
+            } catch (error) {
+                console.warn('Your browser prevented saving the reading shelf locally.', error);
+            }
+            updateSavedBadge();
+        }
+
+        /* ================= RENDER CATALOG & SLIDER ================= */
+        const gridContainer = document.getElementById('allBooksGrid');
+        const sliderTrack = document.getElementById('bookslider-track');
+
+        /* ================= TOAST NOTIFICATION ================= */
+        let toastTimer = null;
+        function showManiToast(message) {
+            const toast = document.getElementById('maniToast');
+            if (!toast) return;
+            toast.innerHTML = `<i class="fa-solid fa-circle-check" style="color:#4ade80;"></i> <span>${message}</span>`;
+            toast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove('show'), 2800);
+        }
+
+        /* ================= CONTINUE READING & READ HISTORY ================= */
+        let readHistoryIndices = [];
+        try {
+            const storedHistory = JSON.parse(localStorage.getItem('maniEbookReadHistory') || '[]');
+            readHistoryIndices = Array.isArray(storedHistory) ? storedHistory.map(Number) : [];
+        } catch (e) {
+            readHistoryIndices = [];
+        }
+
+        function trackBookRead(index) {
+            const book = allBooksData[index];
+            if (!book) return;
+            if (!readHistoryIndices.includes(index)) {
+                readHistoryIndices.push(index);
+                try {
+                    localStorage.setItem('maniEbookReadHistory', JSON.stringify(readHistoryIndices));
+                } catch (e) {}
+            }
+            try {
+                localStorage.setItem('maniEbookLastRead', JSON.stringify({
+                    index: index,
+                    timestamp: Date.now()
+                }));
+                sessionStorage.removeItem('maniEbookDismissCR');
+            } catch (e) {}
+        }
+
+        function initContinueReadingBar() {
+            const bar = document.getElementById('continueReadingBar');
+            if (!bar) return;
+            try {
+                if (sessionStorage.getItem('maniEbookDismissCR') === '1') return;
+                const lastRead = JSON.parse(localStorage.getItem('maniEbookLastRead') || 'null');
+                if (!lastRead || typeof lastRead.index !== 'number') return;
+                const book = allBooksData[lastRead.index];
+                if (!book) return;
+                document.getElementById('crBookCover').src = book.img;
+                document.getElementById('crBookTitle').textContent = book.title;
+                document.getElementById('crBookMeta').textContent = `${book.lang} • ${book.genre} • ~${book.readTime || '20 Mins'} read`;
+                document.getElementById('crResumeLink').href = book.url;
+                bar.dataset.bookIndex = String(lastRead.index);
+                bar.classList.add('active');
+            } catch (e) {}
+        }
+
+        function recordLastReadFromContinue() {
+            const bar = document.getElementById('continueReadingBar');
+            if (bar && bar.dataset.bookIndex) {
+                trackBookRead(Number(bar.dataset.bookIndex));
+            }
+        }
+
+        function dismissContinueReading() {
+            const bar = document.getElementById('continueReadingBar');
+            if (bar) bar.classList.remove('active');
+            try { sessionStorage.setItem('maniEbookDismissCR', '1'); } catch (e) {}
+        }
+
+        /* ================= DYNAMIC COUNTS SYNC ================= */
+        function syncDynamicBookCounts() {
+            const total = allBooksData.length;
+            const allBtn = document.getElementById('allBooksFilterBtn');
+            const heroText = document.getElementById('heroBrowseBooksText');
+            const metricTotal = document.getElementById('metricTotalBooks');
+            if (allBtn) allBtn.textContent = `All Books (${total})`;
+            if (heroText) heroText.textContent = `Browse All ${total} Books`;
+            if (metricTotal) metricTotal.textContent = `${total} Original Books`;
+        }
+
+        function renderBooksGrid(booksList) {
+            gridContainer.innerHTML = '';
+            const noMsg = document.getElementById('noBooksFoundMsg');
+            if (booksList.length === 0) {
+                noMsg.style.display = 'block';
+                return;
+            }
+            noMsg.style.display = 'none';
+
+            booksList.forEach(({ book, originalIndex }) => {
+                const isSaved = savedBookIndices.includes(originalIndex);
+                const isRead = readHistoryIndices.includes(originalIndex);
+                const card = document.createElement('div');
+                card.className = 'book-card';
+                card.innerHTML = `
+                    <button class="bookmark-icon-btn ${isSaved ? 'saved' : ''}" onclick="toggleBookmark(${originalIndex}, this)" title="Save to My Shelf">
+                        <i class="fa-solid fa-bookmark"></i>
+                    </button>
+                    <div class="book-3d-frame" style="cursor:pointer;" onclick="openBookPreview(${originalIndex})">
+                        ${originalIndex === 0 ? `<span class="new-badge"><i class="fa-solid fa-sparkles"></i> NEW</span>` : ''}
+                        ${isRead ? `<span class="book-read-badge"><i class="fa-solid fa-circle-check"></i> OPENED</span>` : ''}
+                        <div class="book-3d-book">
+                            <div class="book-inside-page">
+                                <div class="book-inside-title">${book.title}</div>
+                                <span class="book-inside-cta">Preview</span>
+                            </div>
+                            <div class="book-flip-sheet"></div>
+                            <div class="book-cover-front">
+                                <img src="${book.img}" alt="${book.title}" loading="eager">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="book-info">
+                        <div>
+                            <div class="book-meta-tags">
+                                <span class="meta-tag">${book.lang}</span>
+                                <span class="book-genre-pill">${book.genre || 'Fiction'}</span>
+                                <span class="meta-tag" style="background:#fef3c7; color:#92400e;">FREE</span>
+                            </div>
+                            <div class="book-title">${book.title}</div>
+                            <div class="book-author">${book.author.replace(/^By\s+Manish\s+Chaudhary$/i, "").replace(/^By\s+मनीष\s+चौधरी$/i, "")}</div>
+                        </div>
+                        <div class="book-card-actions">
+                            <button type="button" class="btn-card-preview" onclick="openBookPreview(${originalIndex})">Preview</button>
+                            <a href="${book.url}" class="btn-card-read" onclick="trackBookRead(${originalIndex})">Read <i class="fa-solid fa-angle-right"></i></a>
+                        </div>
+                    </div>
+                `;
+                gridContainer.appendChild(card);
+            });
+        }
+
+        // Image-only featured collection slider: intentionally non-clickable and without flip effects.
+        allBooksData.forEach((book, idx) => {
+            const sCard = document.createElement('div');
+            sCard.className = 'bookslider-card';
+            sCard.setAttribute('aria-label', `Book cover ${idx + 1}`);
+            sCard.innerHTML = `
+                <div class="collection-cover-wrap">
+                    <img class="collection-cover-image" src="${book.img}" alt="${book.title}" loading="eager">
+                    <span class="collection-cover-reflection" aria-hidden="true"></span>
+                </div>
+            `;
+            sliderTrack.appendChild(sCard);
+        });
+
+        function filterBooksCatalog() {
+            const query = document.getElementById('bookSearchInput').value.toLowerCase().trim();
+            const sortVal = (document.getElementById('bookSortSelect') || { value: 'newest' }).value;
+
+            let filtered = allBooksData
+                .map((book, originalIndex) => ({ book, originalIndex }))
+                .filter(({ book }) => {
+                    const matchesSearch =
+                        book.title.toLowerCase().includes(query) ||
+                        book.author.toLowerCase().includes(query) ||
+                        (book.genre && book.genre.toLowerCase().includes(query));
+                    if (!matchesSearch) return false;
+                    if (activeCategory === 'hindi') return book.lang === 'Hindi';
+                    if (activeCategory === 'english') return book.lang === 'English';
+                    if (['Thriller', 'Emotional', 'Inspirational'].includes(activeCategory)) {
+                        return book.genre === activeCategory;
+                    }
+                    return true;
+                });
+
+            if (sortVal === 'az') {
+                filtered.sort((a, b) => a.book.title.localeCompare(b.book.title, 'hi'));
+            } else if (sortVal === 'za') {
+                filtered.sort((a, b) => b.book.title.localeCompare(a.book.title, 'hi'));
+            }
+
+            renderBooksGrid(filtered);
+        }
+
+        function setCategoryFilter(cat, btn) {
+            activeCategory = cat;
+            document.querySelectorAll('.filter-pill').forEach(p => p.classList.remove('active'));
+            if (btn) btn.classList.add('active');
+            filterBooksCatalog();
+        }
+
+        function filterByAuthor(authorName) {
+            const searchInput = document.getElementById('bookSearchInput');
+            const allBtn = document.getElementById('allBooksFilterBtn');
+            if (searchInput) searchInput.value = authorName;
+            setCategoryFilter('all', allBtn);
+            const catalogSection = document.getElementById('all-books-section');
+            if (catalogSection) catalogSection.scrollIntoView({ behavior: 'smooth' });
+            showManiToast(`Showing books by ${authorName}`);
+        }
+
+        // Render initial full catalog, counts, continue reading & badge
+        syncDynamicBookCounts();
+        filterBooksCatalog();
+        updateSavedBadge();
+        initContinueReadingBar();
+
+        /* ================= SLIDER CONTROLS ================= */
+        let bookIdx = 0;
+        function moveBookSlider(direction) {
+            const visible = window.innerWidth <= 768 ? 3 : 4;
+            bookIdx += (direction < 0 ? -visible : visible);
+            if (bookIdx > allBooksData.length - visible) bookIdx = 0;
+            if (bookIdx < 0) bookIdx = Math.max(0, allBooksData.length - visible);
+            const firstCard = sliderTrack.querySelector('.bookslider-card');
+            if (firstCard) {
+                const dist = bookIdx * (firstCard.offsetWidth + 16);
+                sliderTrack.style.transform = `translate3d(-${dist}px,0,0)`;
+            }
+        }
+        let bookSliderTimer = setInterval(() => moveBookSlider(1), 4800);
+        window.addEventListener('resize', () => {
+            bookIdx = 0;
+            sliderTrack.style.transform = 'translate3d(0,0,0)';
+        });
+
+        /* ================= QUICK PREVIEW & E-READER MODAL ================= */
+        function openBookPreview(index) {
+            currentPreviewIndex = index;
+            const book = allBooksData[index];
+            if (!book) return;
+            document.getElementById('previewBookImg').src = book.img;
+            document.getElementById('previewBookTitle').textContent = book.title;
+            const previewAuthor = document.getElementById('previewBookAuthor');
+            previewAuthor.textContent = /^By\s+Manish\s+Chaudhary$/i.test(book.author) || /^By\s+मनीष\s+चौधरी$/i.test(book.author) ? '' : book.author;
+            previewAuthor.style.display = previewAuthor.textContent ? 'block' : 'none';
+            document.getElementById('previewBookLang').textContent = `${book.lang} Digital Edition`;
+            document.getElementById('previewBookGenre').innerHTML = `<i class="fa-solid fa-tag"></i> ${book.genre || 'Fiction'}`;
+            document.getElementById('previewBookReadTime').innerHTML = `<i class="fa-solid fa-clock"></i> ~${book.readTime || '20 Mins'}`;
+            document.getElementById('previewBookSynopsis').textContent = book.synopsis;
+            document.getElementById('previewReadFullLink').href = book.url;
+
+            const isSaved = savedBookIndices.includes(index);
+            document.getElementById('previewBookmarkBtn').innerHTML = isSaved
+                ? '<i class="fa-solid fa-check"></i> Saved in Shelf'
+                : '<i class="fa-regular fa-bookmark"></i> Save to My Shelf';
+
+            document.getElementById('bookPreviewModal').style.display = 'flex';
+        }
+
+        function shareCurrentPreviewBook() {
+            const book = allBooksData[currentPreviewIndex];
+            if (!book) return;
+            const shareText = `Read "${book.title}" for FREE on Mani E-Book: ${book.url}`;
+            if (navigator.share) {
+                navigator.share({
+                    title: book.title,
+                    text: `Read "${book.title}" on Mani E-Book`,
+                    url: book.url
+                }).catch(() => {});
+            } else if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(shareText).then(() => {
+                    showManiToast('Book link copied! Ready to share.');
+                });
+            } else {
+                showManiToast('Share URL: ' + book.url);
+            }
+        }
+
+        function closeBookPreview() {
+            document.getElementById('bookPreviewModal').style.display = 'none';
+        }
+
+        function togglePreviewBookmark() {
+            toggleBookmark(currentPreviewIndex, null);
+            filterBooksCatalog();
+            const isSaved = savedBookIndices.includes(currentPreviewIndex);
+            document.getElementById('previewBookmarkBtn').innerHTML = isSaved
+                ? '<i class="fa-solid fa-check"></i> Saved in Shelf'
+                : '<i class="fa-regular fa-bookmark"></i> Save to My Shelf';
+        }
+
+        function setReaderTheme(mode) {
+            const body = document.getElementById('readerModalBody');
+            if (mode === 'light') {
+                body.style.background = '#ffffff';
+                body.style.color = '#0f172a';
+            } else if (mode === 'sepia') {
+                body.style.background = '#fdf6e3';
+                body.style.color = '#433422';
+            } else if (mode === 'dark') {
+                body.style.background = '#0f172a';
+                body.style.color = '#f1f5f9';
+            }
+        }
+
+        /* ================= SAVED SHELF MODAL ================= */
+        function openSavedShelf() {
+            const listEl = document.getElementById('savedShelfList');
+            listEl.innerHTML = '';
+            if (savedBookIndices.length === 0) {
+                listEl.innerHTML = '<p style="padding:24px 10px; color:#64748b; font-size:14px;">Your shelf is empty right now. Click the bookmark icon on any book to save it here!</p>';
+            } else {
+                savedBookIndices.forEach(idx => {
+                    const book = allBooksData[idx];
+                    if (!book) return;
+                    const item = document.createElement('div');
+                    item.className = 'lib-item';
+                    item.innerHTML = `
+                        <div class="lib-img-box"><img src="${book.img}" alt="${book.title}"></div>
+                        <div class="lib-title">${book.title}<div style="font-size:11.5px; color:#64748b; font-weight:400;">${book.author.replace(/^By\s+Manish\s+Chaudhary$/i, "").replace(/^By\s+मनीष\s+चौधरी$/i, "")}</div></div>
+                        <a href="${book.url}" class="btn-card-read" style="padding:7px 12px;">Read</a>
+                    `;
+                    listEl.appendChild(item);
+                });
+            }
+            document.getElementById('savedShelfOverlay').style.display = 'flex';
+        }
+
+        function closeSavedShelf() {
+            document.getElementById('savedShelfOverlay').style.display = 'none';
+        }
+
+        /* ================= SCROLL REVEAL, POPUPS & VISITOR COUNTER ================= */
+        document.addEventListener('DOMContentLoaded', () => {
+            const revealItems = Array.from(document.querySelectorAll('.scroll-reveal'));
+            let queue = [];
+            let isProcessing = false;
+
+            function flushQueue() {
+                if (isProcessing || queue.length === 0) return;
+                isProcessing = true;
+                const el = queue.shift();
+                el.classList.add('is-visible');
+                setTimeout(() => {
+                    isProcessing = false;
+                    flushQueue();
+                }, 130);
+            }
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        if (!entry.target.classList.contains('is-visible') && !queue.includes(entry.target)) {
+                            queue.push(entry.target);
+                            flushQueue();
+                        }
+                        if (entry.target.id === 'total-visitors-section' && !entry.target.dataset.counted) {
+                            entry.target.dataset.counted = 'true';
+                            animateVisitorCounter(TOTAL_VISITORS);
+                        }
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.08 });
+
+            revealItems.forEach(item => observer.observe(item));
+
+            const popup = document.getElementById('autoPopup');
+            popup.style.display = 'flex';
+            document.getElementById('closePopupBtn').onclick = () => popup.style.display = 'none';
+            popup.onclick = (e) => { if (e.target === popup) popup.style.display = 'none'; };
+
+            let consentAlreadyChosen = false;
+            try { consentAlreadyChosen = Boolean(sessionStorage.getItem('maniEbookConsentChoice')); } catch (error) { consentAlreadyChosen = false; }
+            if (!consentAlreadyChosen) {
+                setTimeout(() => {
+                    const box = document.getElementById('consentBox');
+                    if (box) { box.style.display = 'block'; requestAnimationFrame(() => box.classList.add('show')); }
+                }, 900);
+            }
+        });
+
+        function animateVisitorCounter(target) {
+            const display = document.getElementById('visitorCounterDisplay');
+            const duration = 1100;
+            const startTime = performance.now();
+
+            function step(now) {
+                const progress = Math.min((now - startTime) / duration, 1);
+                const current = Math.floor(progress * target);
+                display.textContent = current.toLocaleString('en-IN') + '+';
+                if (progress < 1) {
+                    requestAnimationFrame(step);
+                } else {
+                    display.textContent = target.toLocaleString('en-IN') + '+';
+                }
+            }
+            requestAnimationFrame(step);
+        }
+
+        // Set true to enable the featured release button, or false to disable it.
+        function setNewReleaseButtonActive(isActive) {
+            const button = document.getElementById('newReleaseReadButton');
+            if (!button) return;
+            button.dataset.active = String(Boolean(isActive));
+            button.classList.toggle('is-disabled', !isActive);
+            button.setAttribute('aria-disabled', String(!isActive));
+            if (isActive) button.removeAttribute('tabindex');
+            else button.setAttribute('tabindex', '-1');
+        }
+
+        function handleConsentAction(choice) {
+            const box = document.getElementById('consentBox');
+            try { sessionStorage.setItem('maniEbookConsentChoice', choice); } catch (error) { console.warn('Session preference could not be stored.', error); }
+            box.classList.remove('show');
+            setTimeout(() => { box.style.display = 'none'; }, 350);
+        }
+
+        function toggleMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            const isOpen = nav.classList.toggle('open');
+            document.body.classList.toggle('mobile-nav-open', isOpen);
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', String(isOpen));
+        }
+        function closeMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            if (nav) nav.classList.remove('open');
+            document.body.classList.remove('mobile-nav-open');
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', 'false');
+        }
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape') closeMobileNav();
+        });
+        document.querySelectorAll('#navbarLinks a').forEach(link => {
+            link.addEventListener('click', () => closeMobileNav());
+        });
+
+        function toggleWhatsNew() {
+            document.getElementById('whats-new-container').classList.toggle('active');
+        }
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 30) document.getElementById('whats-new-container').classList.add('active');
+        });
+
+        function openLib() {
+            document.getElementById('libOverlay').style.display = 'flex';
+            document.getElementById('libMain').style.display = 'block';
+            document.getElementById('libLoader').style.display = 'none';
+        }
+        function closeLib() { document.getElementById('libOverlay').style.display = 'none'; }
+        function startLoading(url) {
+            document.getElementById('libMain').style.display = 'none';
+            document.getElementById('libLoader').style.display = 'block';
+            setTimeout(() => { window.location.href = url; }, 2000);
+        }
+
+        function playVid(id) {
+            document.getElementById('vFrame').src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0&playsinline=1`;
+            document.getElementById('vPop').style.display = 'flex';
+        }
+        function closeVid() {
+            document.getElementById('vFrame').src = '';
+            document.getElementById('vPop').style.display = 'none';
+        }
+    </script>
+
+    <!-- FULLSCREEN 3-SECOND LOADER & GREEN TICK CONFIRMATION OVERLAY -->
+    <div id="fbFullscreenOverlay" class="fb-fullscreen-overlay" role="dialog" aria-modal="true" aria-live="polite">
+        <div id="fbLoaderState" class="fb-loader-state">
+            <div class="fb-spinner-ring"></div>
+            <div class="fb-loader-title">Preparing your reader idea...</div>
+            <div class="fb-loader-sub">Your submission is being processed</div>
+        </div>
+
+        <div id="fbSuccessState" class="fb-success-state">
+            <div class="fb-tick-circle">
+                <i class="fa-solid fa-check"></i>
+            </div>
+            <h2 class="fb-thankyou-heading">Thank you for sharing your idea!</h2>
+            <p class="fb-thankyou-msg" id="fbThankYouMessage">
+                Your idea has been saved in this browser. To receive submissions online, the site owner must connect a form endpoint.
+            </p>
+            <button type="button" class="fb-home-btn" onclick="returnToHomepage()">
+                <i class="fa-solid fa-house"></i>
+                <span>Back to Homepage</span>
+            </button>
+        </div>
+    </div>
+
+    <script>
+        /* ================= STRICT SECURITY: NO ZOOM, NO COPY, NO IMAGE SAVE/DROP, NO SOURCE CODE ================= */
+        (function enforceStrictSecurity() {
+            // 1. Disable Right-Click Context Menu everywhere
+            document.addEventListener('contextmenu', function (e) {
+                e.preventDefault();
+                return false;
+            }, { capture: true });
+
+            // 2. Disable Copy, Cut, and Content Drag/Drop
+            ['copy', 'cut', 'dragstart', 'drop', 'dragover'].forEach(function (evtName) {
+                document.addEventListener(evtName, function (e) {
+                    e.preventDefault();
+                    return false;
+                }, { capture: true });
+            });
+
+            // 3. Disable Text Selection outside Input & Textarea fields
+            document.addEventListener('selectstart', function (e) {
+                const tag = e.target && e.target.tagName ? e.target.tagName.toUpperCase() : '';
+                if (tag !== 'INPUT' && tag !== 'TEXTAREA') {
+                    e.preventDefault();
+                    return false;
+                }
+            }, { capture: true });
+
+            // 4. Disable View Source, DevTools, Save Page, Print, Copy & Zoom Keyboard Shortcuts
+            document.addEventListener('keydown', function (e) {
+                const key = (e.key || '').toLowerCase();
+                const ctrlOrMeta = e.ctrlKey || e.metaKey;
+                const tag = e.target && e.target.tagName ? e.target.tagName.toUpperCase() : '';
+                const isEditable = (tag === 'INPUT' || tag === 'TEXTAREA');
+
+                // F12
+                if (e.key === 'F12' || e.keyCode === 123) {
+                    e.preventDefault();
+                    return false;
+                }
+
+                // Ctrl+Shift+I / J / C / K (DevTools)
+                if (ctrlOrMeta && e.shiftKey && ['i', 'j', 'c', 'k'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+
+                // Ctrl+U (View Source), Ctrl+S (Save Page), Ctrl+P (Print)
+                if (ctrlOrMeta && ['u', 's', 'p'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+
+                // Ctrl+C / Ctrl+X / Ctrl+A outside inputs
+                if (ctrlOrMeta && !isEditable && ['c', 'x', 'a'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+
+                // Ctrl + Plus / Minus / Equals / Zero (Keyboard Zoom)
+                if (ctrlOrMeta && ['+', '-', '=', '_', '0'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+            }, { capture: true });
+
+            // 5. Disable Ctrl + Mouse Wheel Zoom
+            window.addEventListener('wheel', function (e) {
+                if (e.ctrlKey || e.metaKey) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+
+            // 6. Disable Pinch-to-Zoom & Multi-Touch Gesture Zoom on Mobile/Touchscreens
+            ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (gestureEvt) {
+                document.addEventListener(gestureEvt, function (e) {
+                    e.preventDefault();
+                }, { passive: false, capture: true });
+            });
+
+            document.addEventListener('touchmove', function (e) {
+                if (e.touches && e.touches.length > 1) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+
+            // 7. Lock all current and dynamically added images against dragging/saving
+            function protectAllImages(root) {
+                const imgs = (root || document).querySelectorAll('img');
+                imgs.forEach(function (img) {
+                    img.setAttribute('draggable', 'false');
+                    img.oncontextmenu = function () { return false; };
+                    img.ondragstart = function () { return false; };
+                });
+            }
+
+            protectAllImages(document);
+            const imgObserver = new MutationObserver(function (mutations) {
+                mutations.forEach(function (m) {
+                    m.addedNodes.forEach(function (node) {
+                        if (node.nodeType === 1) {
+                            if (node.tagName === 'IMG') {
+                                node.setAttribute('draggable', 'false');
+                                node.oncontextmenu = function () { return false; };
+                                node.ondragstart = function () { return false; };
+                            } else if (node.querySelectorAll) {
+                                protectAllImages(node);
+                            }
+                        }
+                    });
+                });
+            });
+            imgObserver.observe(document.body, { childList: true, subtree: true });
+        })();
+
+        /* ================= FEEDBACK & SUGGESTION FORM LOGIC (2000 WORDS + 3-SEC LOADER + GREEN TICK) ================= */
+        const MAX_FEEDBACK_WORDS = 2000;
+
+        function getWordList(text) {
+            const trimmed = text.trim();
+            if (!trimmed) return [];
+            return trimmed.split(/\s+/);
+        }
+
+        function updateFeedbackWordCount() {
+            const textarea = document.getElementById('fbSuggestionText');
+            const counterBox = document.getElementById('fbWordCounterBox');
+            const counterNum = document.getElementById('fbWordCountNum');
+            if (!textarea || !counterNum) return;
+
+            let words = getWordList(textarea.value);
+            if (words.length > MAX_FEEDBACK_WORDS) {
+                textarea.value = words.slice(0, MAX_FEEDBACK_WORDS).join(' ');
+                words = words.slice(0, MAX_FEEDBACK_WORDS);
+            }
+
+            const count = words.length;
+            counterNum.textContent = count;
+
+            counterBox.classList.remove('limit-near', 'limit-reached');
+            if (count >= MAX_FEEDBACK_WORDS) {
+                counterBox.classList.add('limit-reached');
+            } else if (count >= 1800) {
+                counterBox.classList.add('limit-near');
+            }
+        }
+
+        // Optional: Paste your Google Apps Script Web App URL or Formspree endpoint below to receive feedback directly
+        const FEEDBACK_ENDPOINT_URL = "";
+
+        function submitFeedbackForm(event) {
+            event.preventDefault();
+
+            const nameInput = document.getElementById('fbFullName');
+            const emailInput = document.getElementById('fbEmailId');
+            const suggestionInput = document.getElementById('fbSuggestionText');
+            const ideaTypeInput = document.getElementById('fbIdeaType');
+            const bookTitleInput = document.getElementById('fbBookTitle');
+
+            const fullName = nameInput.value.trim();
+            const emailId = emailInput.value.trim();
+            const suggestion = suggestionInput.value.trim();
+            const ideaType = ideaTypeInput ? ideaTypeInput.value : 'General feedback';
+            const bookTitle = bookTitleInput ? bookTitleInput.value.trim() : '';
+
+            if (!fullName || !emailId || !ideaType || !suggestion) {
+                showManiToast('Please complete all required fields.');
+                return;
+            }
+            if (getWordList(suggestion).length > MAX_FEEDBACK_WORDS) {
+                showManiToast('Please keep your idea within 2,000 words.');
+                return;
+            }
+
+            const payload = {
+                name: fullName,
+                email: emailId,
+                category: ideaType,
+                bookOrTopic: bookTitle,
+                suggestion: suggestion,
+                submittedAt: new Date().toISOString()
+            };
+
+            // Save locally as backup record
+            try {
+                const existing = JSON.parse(localStorage.getItem('maniEbookFeedbackLog') || '[]');
+                existing.push(payload);
+                localStorage.setItem('maniEbookFeedbackLog', JSON.stringify(existing));
+            } catch (e) {}
+
+            // Send to a configured backend endpoint. Without one, the entry is stored
+            // only in this browser and the confirmation states that clearly.
+            if (FEEDBACK_ENDPOINT_URL) {
+                fetch(FEEDBACK_ENDPOINT_URL, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                    body: JSON.stringify(payload)
+                }).then(function (response) {
+                    if (!response.ok) throw new Error('Submission endpoint returned an error.');
+                }).catch(function (err) {
+                    console.warn('Feedback endpoint delivery notice:', err);
+                    showManiToast('Saved in this browser, but online delivery failed.');
+                });
+            }
+
+            const overlay = document.getElementById('fbFullscreenOverlay');
+            const loaderState = document.getElementById('fbLoaderState');
+            const successState = document.getElementById('fbSuccessState');
+            const confirmedEmailEl = document.getElementById('fbConfirmedEmail');
+            const thankYouMessage = document.getElementById('fbThankYouMessage');
+            if (thankYouMessage) {
+                thankYouMessage.textContent = FEEDBACK_ENDPOINT_URL
+                    ? `Your idea has been sent for online processing. If a reply is needed, the team can contact you at ${emailId}.`
+                    : 'Your idea has been saved in this browser only. The website owner must connect a form endpoint to receive submissions online.';
+            }
+
+            // Show full-screen 3-second loading animation
+            loaderState.style.display = 'flex';
+            successState.classList.remove('active');
+            overlay.classList.add('active');
+            document.body.style.overflow = 'hidden';
+
+            setTimeout(function () {
+                loaderState.style.display = 'none';
+                if (confirmedEmailEl) confirmedEmailEl.textContent = emailId;
+                successState.classList.add('active');
+            }, 3000);
+        }
+
+        function returnToHomepage() {
+            const overlay = document.getElementById('fbFullscreenOverlay');
+            const successState = document.getElementById('fbSuccessState');
+            const form = document.getElementById('maniFeedbackForm');
+
+            overlay.classList.remove('active');
+            successState.classList.remove('active');
+            document.body.style.overflow = '';
+
+            if (form) {
+                form.reset();
+                updateFeedbackWordCount();
+            }
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+
+    <div id="maniToast" class="mani-toast" role="status" aria-live="polite"></div>
+</body>
+</html>
