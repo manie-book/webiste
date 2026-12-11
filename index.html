@@ -44,15 +44,10 @@
             scroll-behavior: smooth;
         }
 
-        html {
-            width: 100%;
-            scroll-behavior: smooth;
-        }
-
-        body {
+        html, body {
             width: 100%;
             max-width: 100%;
-            overflow-x: clip;
+            overflow-x: hidden;
             font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Segoe UI', sans-serif;
             background-color: var(--surface-bg);
             color: var(--text-dark);
@@ -117,17 +112,12 @@
         /* ================= 2. MAIN STICKY HEADER ================= */
         .main-header {
             width: 100%;
-            background-color: rgba(255, 255, 255, 0.97);
+            background-color: rgba(255, 255, 255, 0.96);
             backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.08);
-            position: -webkit-sticky;
+            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
             position: sticky;
             top: 0;
-            left: 0;
-            right: 0;
             z-index: 9990;
-            transition: box-shadow 0.25s ease, background-color 0.25s ease;
         }
 
         .header-inner {
@@ -1683,7 +1673,7 @@
 /* ================= 2026 VISUAL UPGRADE ================= */
 html { scroll-behavior:smooth; }
 
-/* Brown author-publishing hero: 10-second repeating entrance/exit sequence. */
+/* Brown author-publishing hero: 8-second repeating entrance/exit sequence. */
 .publish-hero {
     width:100%; min-height:390px; height:390px; position:relative; overflow:hidden;
     background:linear-gradient(112deg,#2b160d 0%,#56331f 48%,#24130d 100%);
@@ -1700,12 +1690,12 @@ html { scroll-behavior:smooth; }
     position:absolute; left:50%; top:50%; width:auto; height:330px; max-width:38vw;
     object-fit:contain; object-position:center; border:0!important; outline:0!important;
     box-shadow:none!important; border-radius:0!important; transform:translate(-50%,-50%);
-    opacity:0; animation:portraitJourney 10s ease-in-out infinite;
+    opacity:0; animation:portraitJourney 8s ease-in-out infinite;
 }
 .publish-hero-copy {
     position:absolute; left:43%; top:50%; width:53%; transform:translate(115%,-50%);
     opacity:0; text-align:center; padding:12px 22px;
-    animation:publishCopyJourney 10s ease-in-out infinite;
+    animation:publishCopyJourney 8s ease-in-out infinite;
 }
 .publish-hero-kicker { color:#f8dba2; font-size:12px; font-weight:900; letter-spacing:2px; margin-bottom:15px; }
 .publish-hero-kicker i { margin-right:7px; }
@@ -1862,20 +1852,10 @@ html { scroll-behavior:smooth; }
 
 /* ================= REQUESTED RESPONSIVE FINISHING LAYER ================= */
 .publish-hero { height:390px; min-height:390px; }
-.publish-portrait { left:50%; height:340px; max-width:42vw; object-fit:contain; object-position:center; animation:portraitJourney 10s ease-in-out infinite; }
-.publish-hero-copy { left:43%; width:53%; transform:translate(115%,-50%); animation:publishCopyJourney 10s ease-in-out infinite; }
-@keyframes portraitJourney {
-    0%, 3% { opacity: 0; left: 50%; transform: translate(-50%, -50%) scale(0.78); }
-    10% { opacity: 1; left: 50%; transform: translate(-50%, -50%) scale(1.04); }
-    16% { opacity: 1; left: 50%; transform: translate(-50%, -50%) scale(1); }
-    30%, 84% { opacity: 1; left: 13%; transform: translate(-50%, -50%) scale(1); }
-    92%, 100% { opacity: 0; left: 8%; transform: translate(-50%, -50%) scale(0.94); }
-}
-@keyframes publishCopyJourney {
-    0%, 20% { opacity: 0; transform: translate(115%, -50%); }
-    30%, 84% { opacity: 1; transform: translate(0, -50%); }
-    92%, 100% { opacity: 0; transform: translate(115%, -50%); }
-}
+.publish-portrait { left:50%; height:340px; max-width:42vw; object-fit:contain; object-position:center; animation:portraitJourney 9s ease-in-out infinite; }
+.publish-hero-copy { left:43%; width:53%; transform:translate(115%,-50%); animation:publishCopyJourney 9s ease-in-out infinite; }
+@keyframes portraitJourney { 0%,4%{opacity:0;left:50%;transform:translate(-50%,-50%) scale(.78)} 12%{opacity:1;left:50%;transform:translate(-50%,-50%) scale(1.04)} 19%{opacity:1;left:50%;transform:translate(-50%,-50%) scale(1)} 38%,77%{opacity:1;left:13%;transform:translate(-50%,-50%) scale(1)} 89%,100%{opacity:0;left:8%;transform:translate(-50%,-50%) scale(.94)} }
+@keyframes publishCopyJourney { 0%,25%{opacity:0;transform:translate(115%,-50%)} 38%,77%{opacity:1;transform:translate(0,-50%)} 89%,100%{opacity:0;transform:translate(115%,-50%)} }
 .book-cover-front img { object-fit:contain!important; object-position:center!important; background:#fdf8ee; }
 .book-3d-frame { background:#fdf8ee; }
 .book-card .book-3d-frame { height:360px; }
@@ -1885,8 +1865,8 @@ html { scroll-behavior:smooth; }
 .mebook-cover-wrapper .book-3d-book { width:90%; height:96%; }
 .mebook-cover-wrapper .book-cover-front img { object-fit:contain!important; }
 .new-release-section { width:100%;height:300px;min-height:300px;display:flex;align-items:center;gap:34px;padding:20px 34px;margin:24px 0 30px;overflow:hidden;border:1px solid rgba(216,176,91,.55);border-radius:18px;background:radial-gradient(circle at 82% 10%,rgba(255,226,157,.17),transparent 32%),linear-gradient(115deg,#17130e,#302315 55%,#17130e);box-shadow:0 12px 30px rgba(15,23,42,.16); }
-.new-release-cover { height:254px;flex:0 0 178px;display:flex;align-items:center;justify-content:center;padding:0;border:2.5px solid #e6b85c!important;outline:1px solid rgba(255,235,175,0.45)!important;outline-offset:3px;border-radius:8px!important;background:#1f170e;box-shadow:0 10px 24px rgba(0,0,0,0.45), 0 0 16px rgba(230,184,92,0.28)!important;overflow:hidden; }
-.new-release-cover img { display:block;width:100%;height:100%;object-fit:cover;object-position:center;border:0!important;outline:0!important;box-shadow:none!important;border-radius:5px!important;background:transparent; }
+.new-release-cover { height:258px;flex:0 0 176px;display:flex;align-items:center;justify-content:center;padding:0;border:0!important;outline:0!important;border-radius:0;background:transparent;box-shadow:none!important;overflow:hidden; }
+.new-release-cover img { display:block;width:100%;height:100%;object-fit:contain;object-position:center;border:0!important;outline:0!important;box-shadow:none!important;border-radius:0;background:transparent; }
 .new-release-details { margin-left:auto;padding-right:clamp(8px,2vw,28px);text-align:right;display:flex;flex-direction:column;align-items:flex-end; }
 .new-release-details .new-release-author,.new-release-details .new-release-date,.new-release-details .new-release-description { max-width:760px; }
 .new-release-cover img { width:100%;height:100%;object-fit:contain;object-position:center; }
@@ -1928,8 +1908,8 @@ html { scroll-behavior:smooth; }
 .visual-book i { font-size:25px; }.visual-book-one { background:linear-gradient(145deg,#1e3a8a,#2563eb);transform:rotate(-7deg); }.visual-book-two { background:linear-gradient(145deg,#92400e,#d97706);transform:translateY(-7px); }.visual-book-three { background:linear-gradient(145deg,#14532d,#16a34a);transform:rotate(7deg); }
 @media(max-width:768px) {
  .publish-hero{height:270px!important;min-height:270px!important}.publish-portrait{height:220px;max-width:45vw}.publish-hero-copy{left:42%;width:56%;padding:5px 7px}.publish-hero-kicker{font-size:8px;letter-spacing:.7px;margin-bottom:7px}.publish-hero-copy h2{font-size:clamp(15px,4vw,21px)}.publish-hero-copy p{font-size:clamp(13px,3.5vw,17px)}.publish-upload-btn{margin-top:10px;padding:8px 10px;font-size:10px}
- @keyframes portraitJourney{0%,3%{opacity:0;left:53%;transform:translate(-50%,-50%) scale(.76)}10%{opacity:1;left:53%;transform:translate(-50%,-50%) scale(1.02)}16%{opacity:1;left:53%;transform:translate(-50%,-50%) scale(1)}30%,84%{opacity:1;left:24%;transform:translate(-50%,-50%) scale(1)}92%,100%{opacity:0;left:19%;transform:translate(-50%,-50%) scale(.94)}}
- @keyframes publishCopyJourney{0%,20%{opacity:0;transform:translate(115%,-50%)}30%,84%{opacity:1;transform:translate(0,-50%)}92%,100%{opacity:0;transform:translate(115%,-50%)}}
+ @keyframes portraitJourney{0%,4%{opacity:0;left:53%;transform:translate(-50%,-50%) scale(.76)}12%{opacity:1;left:53%;transform:translate(-50%,-50%) scale(1.02)}19%{opacity:1;left:53%;transform:translate(-50%,-50%) scale(1)}38%,77%{opacity:1;left:24%;transform:translate(-50%,-50%) scale(1)}89%,100%{opacity:0;left:19%;transform:translate(-50%,-50%) scale(.94)}}
+ @keyframes publishCopyJourney{0%,25%{opacity:0;transform:translate(115%,-50%)}38%,77%{opacity:1;transform:translate(0,-50%)}89%,100%{opacity:0;transform:translate(115%,-50%)}}
  .mebook-cover-wrapper{display:block!important;width:150px;flex:0 0 150px}.mebook-row{flex-direction:row!important;align-items:center;text-align:left!important;gap:14px!important}.mebook-cover-wrapper .book-3d-frame{height:220px;padding:7px}.mebook-cover-wrapper .book-3d-book{width:100%;height:100%}.mebook-title{font-size:19px}.mebook-description{font-size:12px;line-height:1.5}.mebook-badges-row{justify-content:flex-start!important;gap:5px}.mebook-readers,.mebook-rating{padding:4px 7px;font-size:9px}.mebook-cta-group{justify-content:flex-start!important}.mebook-button,.mebook-preview-btn{padding:8px 10px;font-size:10px}
  .new-release-section{height:auto;min-height:0;gap:13px;padding:14px 12px;margin:18px 0 22px;border-radius:13px;align-items:center}.new-release-cover{flex:0 0 112px;width:112px;height:166px;padding:4px}.new-release-details h2{font-size:15px;line-height:1.3}.new-release-kicker{font-size:8px;letter-spacing:1px;margin-bottom:5px}.new-release-author,.new-release-date{font-size:10px;margin:4px 0}.new-release-description{font-size:10px;line-height:1.4;margin:5px 0 8px}.new-release-button{padding:7px 10px;font-size:10px}
  .social-media-grid{grid-template-columns:1fr;gap:13px}.social-media-card{padding:11px}.social-media-card iframe{height:260px}.linkedin-embed-fallback{min-height:235px}.reading-visual-strip{flex-direction:column;align-items:flex-start;padding:18px 15px;gap:16px}.reading-visual-copy h3{font-size:18px}.reading-visual-books{align-self:center}.visual-book{width:64px;height:88px}.book-card .book-3d-frame{height:250px}.book-3d-book{width:94%}
@@ -1938,8 +1918,8 @@ html { scroll-behavior:smooth; }
 
 
 /* ================= FINAL SOCIAL, COVER & MOBILE POLISH ================= */
-.new-release-cover { border:2.5px solid #e6b85c!important;outline:1px solid rgba(255,235,175,0.45)!important;outline-offset:3px;border-radius:8px!important;box-shadow:0 10px 24px rgba(0,0,0,0.45), 0 0 16px rgba(230,184,92,0.28)!important; }
-.new-release-cover img { border:0!important;outline:0!important;box-shadow:none!important;border-radius:5px!important;object-fit:cover!important;object-position:center!important; }
+.new-release-cover,.new-release-cover img { border:0!important;outline:0!important;box-shadow:none!important;border-radius:0!important; }
+.new-release-cover img { object-fit:contain!important;object-position:center!important; }
 .book-cover-front img,.collection-cover-image,.mebook-cover-wrapper img,.slide-item img {
     object-fit:contain!important;object-position:center!important;max-width:100%;
 }
@@ -1961,7 +1941,7 @@ html { scroll-behavior:smooth; }
     .social-banner small { font-size:10px; }
     .social-follow-button { min-height:38px;padding:8px 10px;font-size:11px; }
     .new-release-section { height:auto!important;min-height:0!important;align-items:center;gap:12px;padding:13px 12px!important; }
-    .new-release-cover { flex:0 0 112px;width:112px;height:164px;padding:0!important; }
+    .new-release-cover { flex:0 0 112px;width:112px;height:166px;padding:0!important; }
     .new-release-details { min-width:0;flex:1;margin-left:0;padding-right:3px;text-align:left;align-items:flex-start; }
     .new-release-details h2 { font-size:clamp(13px,3.8vw,17px);overflow-wrap:anywhere; }
     .new-release-author,.new-release-date { font-size:10px; }
@@ -1986,8 +1966,11 @@ html { scroll-behavior:smooth; }
 }
 
 
-/* ================= CONTENT & IMAGE PROTECTION (ZOOM ENABLED) ================= */
+/* ================= CONTENT, IMAGE & ZOOM SECURITY LOCK ================= */
 html, body {
+    touch-action: pan-x pan-y !important;
+    -ms-touch-action: pan-x pan-y !important;
+    -webkit-text-size-adjust: 100% !important;
     -webkit-user-select: none !important;
     -moz-user-select: none !important;
     -ms-user-select: none !important;
@@ -3126,11 +3109,12 @@ img, svg {
             </div>
         </section>
 
-        <!-- 11. TOTAL VISITORS SECTION (ABOVE FOOTER) — Change data-visitors to any number e.g. 1, 100, 1000, 10000, 100000 -->
-        <section id="total-visitors-section" class="visitor-section scroll-reveal" data-visitors="1,00,000">
-            <div class="visitor-label">TOTAL DIGITAL LIBRARY VISITORS</div>
-            <div class="visitor-count" id="visitorCounterDisplay">1,00,000+</div>
-            <div class="visitor-sub">Thank you for making Mani E-Book a growing community of passionate readers</div>
+        <!-- 11. TOTAL VISITORS SECTION (ABOVE FOOTER) -->
+        <section id="total-visitors-section" class="visitor-section scroll-reveal">
+            <div class="visitor-label">NEW WEBSITE VISITORS</div>
+            <div class="visitor-count" id="visitorCounterDisplay">0</div>
+            <div class="visitor-sub">Thank you for visiting the new Mani E-Book website and becoming part of our growing readers' community.
+</div>
         </section>
 
         <!-- 12. READING COMMUNITY VALUE SECTION -->
@@ -3184,7 +3168,7 @@ img, svg {
                             <div class="fb-input-wrap">
                                 <i class="fa-solid fa-layer-group"></i>
                                 <select id="fbIdeaType" class="fb-input" required>
-                                    <option value="">Choose an idea category</option>
+                                    <option value="">Idea category</option>
                                     <option value="New e-book or story idea">New e-book or story idea</option>
                                     <option value="Genre or topic request">Genre or topic request</option>
                                     <option value="Book recommendation">Recommend a book</option>
@@ -3388,23 +3372,7 @@ img, svg {
 
     <script>
         /* ================= CONFIGURABLE TOTAL VISITORS ================= */
-        // Aap yahan ya upar #total-visitors-section ke data-visitors="" me koi bhi number (jaise 1, 100, 1000, 10000, 1,00,000) daal sakte hain
-        const TOTAL_VISITORS = "1,00,000";
-
-        function parseVisitorNumber(val) {
-            const cleaned = String(val || "0").replace(/[^0-9]/g, "");
-            const num = parseInt(cleaned, 10);
-            return Number.isFinite(num) && num >= 0 ? num : 0;
-        }
-
-        function getConfiguredVisitors() {
-            const sec = document.getElementById('total-visitors-section');
-            const attrVal = sec ? sec.getAttribute('data-visitors') : null;
-            if (attrVal && attrVal.trim() !== '') {
-                return parseVisitorNumber(attrVal);
-            }
-            return parseVisitorNumber(TOTAL_VISITORS);
-        }
+        const TOTAL_VISITORS = 5000;
 
         /* ================= LIVE DATE & TIME ================= */
         function updateLiveClock() {
@@ -3848,7 +3816,7 @@ img, svg {
                         }
                         if (entry.target.id === 'total-visitors-section' && !entry.target.dataset.counted) {
                             entry.target.dataset.counted = 'true';
-                            animateVisitorCounter(getConfiguredVisitors());
+                            animateVisitorCounter(TOTAL_VISITORS);
                         }
                         observer.unobserve(entry.target);
                     }
@@ -3856,13 +3824,6 @@ img, svg {
             }, { threshold: 0.08 });
 
             revealItems.forEach(item => observer.observe(item));
-            setTimeout(() => {
-                revealItems.forEach(item => {
-                    if (!item.classList.contains('is-visible')) {
-                        item.classList.add('is-visible');
-                    }
-                });
-            }, 1500);
 
             const popup = document.getElementById('autoPopup');
             popup.style.display = 'flex';
@@ -3881,33 +3842,20 @@ img, svg {
 
         function animateVisitorCounter(target) {
             const display = document.getElementById('visitorCounterDisplay');
-            if (!display) return;
-            const finalNum = parseVisitorNumber(target);
-            if (finalNum <= 1) {
-                display.textContent = finalNum.toLocaleString('en-IN') + '+';
-                return;
-            }
             const duration = 1100;
             const startTime = performance.now();
 
             function step(now) {
                 const progress = Math.min((now - startTime) / duration, 1);
-                const current = Math.floor(progress * finalNum);
+                const current = Math.floor(progress * target);
                 display.textContent = current.toLocaleString('en-IN') + '+';
                 if (progress < 1) {
                     requestAnimationFrame(step);
                 } else {
-                    display.textContent = finalNum.toLocaleString('en-IN') + '+';
+                    display.textContent = target.toLocaleString('en-IN') + '+';
                 }
             }
             requestAnimationFrame(step);
-        }
-
-        function setTotalVisitors(newCount) {
-            const sec = document.getElementById('total-visitors-section');
-            const parsed = parseVisitorNumber(newCount);
-            if (sec) sec.setAttribute('data-visitors', parsed.toLocaleString('en-IN'));
-            animateVisitorCounter(parsed);
         }
 
         // Set true to enable the featured release button, or false to disable it.
@@ -3953,9 +3901,8 @@ img, svg {
             document.getElementById('whats-new-container').classList.toggle('active');
         }
         window.addEventListener('scroll', () => {
-            const wn = document.getElementById('whats-new-container');
-            if (wn && window.scrollY > 30) wn.classList.add('active');
-        }, { passive: true });
+            if (window.scrollY > 30) document.getElementById('whats-new-container').classList.add('active');
+        });
 
         function openLib() {
             document.getElementById('libOverlay').style.display = 'flex';
@@ -4059,10 +4006,32 @@ img, svg {
                     return false;
                 }
 
-                // Zoom shortcuts allowed
+                // Ctrl + Plus / Minus / Equals / Zero (Keyboard Zoom)
+                if (ctrlOrMeta && ['+', '-', '=', '_', '0'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
             }, { capture: true });
 
-            // Zoom (pinch-to-zoom, Ctrl+wheel, keyboard zoom) is enabled
+            // 5. Disable Ctrl + Mouse Wheel Zoom
+            window.addEventListener('wheel', function (e) {
+                if (e.ctrlKey || e.metaKey) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+
+            // 6. Disable Pinch-to-Zoom & Multi-Touch Gesture Zoom on Mobile/Touchscreens
+            ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (gestureEvt) {
+                document.addEventListener(gestureEvt, function (e) {
+                    e.preventDefault();
+                }, { passive: false, capture: true });
+            });
+
+            document.addEventListener('touchmove', function (e) {
+                if (e.touches && e.touches.length > 1) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
 
             // 7. Lock all current and dynamically added images against dragging/saving
             function protectAllImages(root) {
