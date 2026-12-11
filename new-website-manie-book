@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mani E-Book | Official Website</title>
+  <link rel="icon" type="image/jpeg" href="https://googleusercontent.com">
+  <!-- Font Awesome CDN for fa fa-home icon -->
+  <link rel="stylesheet" href="https://cloudflare.com">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f9fafb;
+      color: #1f2937;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* Header Section */
+    header {
+      background-color: #ffffff;
+      padding: 20px 5%;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .brand img {
+      width: 55px;
+      height: 55px;
+      object-fit: contain;
+      border-radius: 8px;
+    }
+
+    .brand-text h1 {
+      font-size: 1.6rem;
+      font-weight: 800;
+      background: linear-gradient(90deg, #ef233c, #f77f00);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: 0.5px;
+    }
+
+    .brand-text span {
+      display: inline-block;
+      background: linear-gradient(90deg, #ef233c, #f77f00);
+      color: #ffffff;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 3px;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(90deg, #ef233c, #f77f00);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 25px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      box-shadow: 0 3px 10px rgba(239, 35, 60, 0.25);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .back-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 5px 14px rgba(239, 35, 60, 0.35);
+    }
+
+    /* Main Content Container */
+    main {
+      flex: 1;
+      max-width: 850px;
+      width: 92%;
+      margin: 40px auto;
+      background: #ffffff;
+      padding: 40px;
+      border-radius: 14px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+      border-top: 5px solid #f77f00;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      background: linear-gradient(90deg, #ef233c, #f77f00);
+      color: #fff;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 4px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+      letter-spacing: 0.5px;
+    }
+
+    main h2 {
+      font-size: 2rem;
+      color: #111827;
+      margin-bottom: 20px;
+      line-height: 1.3;
+    }
+
+    main p {
+      font-size: 1.05rem;
+      line-height: 1.75;
+      color: #374151;
+      margin-bottom: 18px;
+    }
+
+    .highlights-box {
+      background-color: #fffaf5;
+      border-left: 4px solid #ef233c;
+      padding: 22px 25px;
+      border-radius: 0 8px 8px 0;
+      margin: 25px 0;
+    }
+
+    .highlights-box h3 {
+      font-size: 1.15rem;
+      color: #111827;
+      margin-bottom: 12px;
+    }
+
+    .highlights-box ul {
+      list-style-type: none;
+    }
+
+    .highlights-box ul li {
+      position: relative;
+      padding-left: 22px;
+      margin-bottom: 10px;
+      line-height: 1.6;
+      color: #374151;
+    }
+
+    .highlights-box ul li:last-child {
+      margin-bottom: 0;
+    }
+
+    .highlights-box ul li::before {
+      content: "✔";
+      position: absolute;
+      left: 0;
+      color: #ef233c;
+      font-weight: bold;
+    }
+
+    .sign-off {
+      margin-top: 28px;
+      font-weight: 600;
+      color: #111827;
+    }
+
+    /* Footer Section */
+    footer {
+      background-color: #111827;
+      color: #d1d5db;
+      text-align: center;
+      padding: 28px 5%;
+      margin-top: auto;
+    }
+
+    .footer-brand {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+
+    .footer-tagline {
+      font-size: 0.85rem;
+      color: #f77f00;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+
+    .footer-copy {
+      font-size: 0.85rem;
+      color: #9ca3af;
+    }
+
+    /* Responsive Adjustments */
+    @media (max-width: 600px) {
+      main {
+        padding: 25px 20px;
+        margin: 25px auto;
+      }
+
+      main h2 {
+        font-size: 1.55rem;
+      }
+
+      header {
+        justify-content: center;
+        text-align: center;
+      }
+
+      .brand {
+        flex-direction: column;
+        gap: 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="brand">
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg" alt="Mani E-Book Logo">
+      <div class="brand-text">
+        <h1>MANI E-BOOK</h1>
+        <span>Small Pages, Big Thoughts.</span>
+      </div>
+    </div>
+    <!-- Hyperlink with fa fa-home icon -->
+    <a href="https://mani-ebook.online" class="back-btn">
+      <i class="fa fa-home"></i> Back To Website
+    </a>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <span class="hero-tag">Official Announcement</span>
+    <h2>Welcome to the New Official Website of Mani E-Book!</h2>
+
+    <p>Dear Readers and Writers,</p>
+
+    <p>We are excited to welcome you to the brand-new, <strong>official home of Mani E-Book</strong>! This platform is built to bring you a smoother reading experience and 100% free publishing for your books, stories, and creative ideas.</p>
+
+    <div class="highlights-box">
+      <h3>Important Highlights:</h3>
+      <ul>
+        <li>Starting <strong>December 21</strong>, all our content, new releases, and regular platform operations are officially running right here on this website.</li>
+        <li>Authors can effortlessly upload their books and share their thoughts with readers around the world at zero cost.</li>
+      </ul>
+    </div>
+
+    <p>Thank you for your continued love and support. Bookmark this page, explore our growing library, or publish your own book today!</p>
+
+    <p class="sign-off">Best Regards,<br>Team Mani E-Book</p>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-brand">Mani E-Book</div>
+    <div class="footer-tagline">Small Pages, Big Thoughts.</div>
+    <div class="footer-copy">&copy; 2026 Mani E-Book. All Rights Reserved.</div>
+  </footer>
+
+</body>
+</html>
