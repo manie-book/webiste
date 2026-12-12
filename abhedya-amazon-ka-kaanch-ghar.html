@@ -1,0 +1,1822 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Mani E-Book — Read Full Digital Book Online">
+    <meta name="author" content="Mani E-Book">
+    <title>Mani E-Book | Digital Reader</title>
+
+    <!-- Website Favicon Icon -->
+    <link rel="icon" type="image/jpeg" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+    <link rel="apple-touch-icon" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- =========================================================================
+         YAHAN SE EK HI JAGAH PAR BOOK TITLE AUR VIEWS BADLEIN (SIRF YAHI EDIT KAREIN)
+         ========================================================================= -->
+    <script>
+        const BOOK_SETTINGS = {
+            bookTitle: "अभेद्य: अमेज़न का कांच घर",   // <-- Book Title yahan badlein
+            bookViews: "90K",                        // <-- Views yahan badlein (jaise "250K" ya "1.2M")
+            coverImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNr5383ulUBhDpqRe_LAgxXpgpsrvOD2XsC2kS3RwwnTREI0f_fuKrWhyeuuUpcs1DSUCY5M011NMAd_NojYjN0DzSJq7OoXJ86FncYv_Y197UlPd-sku6ltVrQEbZh49DVr6gD4WkkdXnFaEcnF1muxKbi66akjcVwnh1arjkX-jJBGPs8XECLkAkkpH5/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg",
+            headerBannerUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjel1RMy7ZHZZsNjxrJ30gmmGQQxaA-NE04iGx4KPj5S-Z5JSLztXVz-7vUsSzmEMP0I32bkDMGcgzRGAlOAS9fclrwTv0iiU5wvxVLNyJMajQrg4vEs2AdpM5OU14kwh-E5gXoQnLXs6jyrsY5l8iA1z2MYHAcM7HMsRslv8MQ1hFCsdQ2oktedKU4DSg4/s1600/bookcover.png",
+            siteLogoUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipa2JUqgSdfGTpJvsbhv3CLA1a_r4ReqpLK3Np6aKsQIePitUtvcLnunyfpVeOg5Enuu9LiVwHsuX4hWeq_bokbSE3aB5SHxcWEId95mIul4-Rn_daTv7aInRcR-PP3eKcbnjeDM3qR5OOVAnHp2hX47ZmYfr3kgPd7CEjSyf6DGUb17pVWpPy7i7JLxQ3/s1600/Add%20a%20heading.png"
+        };
+    </script>
+
+    <style>
+        /* ================= GLOBAL RESET & STRICT SECURITY LOCK ================= */
+        :root {
+            --primary-navy: #1e3a8a;
+            --primary-blue: #2563eb;
+            --accent-orange: #f17329;
+            --accent-gold: #d97706;
+            --surface-bg: #f1f5f9;
+            --text-dark: #0f172a;
+            --text-muted: #475569;
+            --footer-red: #d32f2f;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Segoe UI', sans-serif;
+            background-color: var(--surface-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+            touch-action: pan-x pan-y !important;
+            -ms-touch-action: pan-x pan-y !important;
+            -webkit-text-size-adjust: 100% !important;
+            -webkit-user-select: none !important;
+            -moz-user-select: none !important;
+            -ms-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+        }
+
+        img, svg {
+            max-width: 100%;
+            display: block;
+            -webkit-user-drag: none !important;
+            user-drag: none !important;
+            -webkit-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+            pointer-events: none !important;
+        }
+
+        /* ================= 1. TOP UTILITY BAR (DATE & TIME) ================= */
+        .top-utility-bar {
+            width: 100%;
+            background: linear-gradient(90deg, #0f172a 0%, #1e3a8a 100%);
+            color: #ffffff;
+            padding: 8px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12.5px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .utility-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #e2e8f0;
+        }
+
+        .utility-badge {
+            background: rgba(241, 115, 41, 0.22);
+            border: 1px solid rgba(241, 115, 41, 0.55);
+            color: #fdba74;
+            padding: 2px 10px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 11px;
+        }
+
+        .top-utility-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 600;
+        }
+
+        /* ================= 2. MAIN STICKY HEADER ================= */
+        .main-header {
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+            position: sticky;
+            top: 0;
+            z-index: 9990;
+        }
+
+        .header-inner {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 8px 22px;
+            min-height: 64px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .site-logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .site-logo img {
+            height: 46px;
+            width: auto;
+            border-radius: 6px;
+            object-fit: contain;
+        }
+
+        .nav-right-group {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-left: auto;
+        }
+
+        .navbar-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            list-style: none;
+        }
+
+        .navbar-links a {
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 600;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+
+        .navbar-links a:hover {
+            color: var(--accent-orange);
+        }
+
+        .saved-shelf-btn {
+            background: #eff6ff;
+            color: var(--primary-navy);
+            border: 1px solid #bfdbfe;
+            padding: 8px 13px;
+            border-radius: 999px;
+            font-size: 12.5px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            white-space: nowrap;
+            transition: all 0.2s;
+        }
+
+        .saved-shelf-btn:hover {
+            background: var(--primary-navy);
+            color: #ffffff;
+        }
+
+        .saved-count-pill {
+            background: var(--accent-orange);
+            color: #fff;
+            font-size: 11px;
+            padding: 1px 7px;
+            border-radius: 999px;
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 23px;
+            color: #1e293b;
+            cursor: pointer;
+        }
+
+        .mobile-nav-close-row { display: none; }
+
+        /* ================= 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE ================= */
+        .full-bleed-header-banner {
+            width: 100vw;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: linear-gradient(90deg, #1b100a 0%, #2d1a10 50%, #1b100a 100%);
+            line-height: 0;
+            position: relative;
+        }
+
+        .full-bleed-header-banner img {
+            width: 100%;
+            height: clamp(82px, 21vw, 300px);
+            max-height: 300px;
+            object-fit: fill;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .full-bleed-header-banner img {
+                width: 100%;
+                height: clamp(78px, 21vw, 155px);
+                max-height: 155px;
+                object-fit: fill;
+                display: block;
+            }
+        }
+
+        /* ================= 4. FULL-SCREEN BORDERED CONTENT READER CONTAINER ================= */
+        .reader-main-wrapper {
+            width: 100%;
+            padding: 18px 18px 28px 18px;
+        }
+
+        .reader-border-box {
+            width: 100%;
+            background: #ffffff;
+            color: #0f172a;
+            border: 2px solid #cbd5e1;
+            border-radius: 14px;
+            box-shadow: 0 10px 32px rgba(15, 23, 42, 0.08);
+            overflow: hidden;
+            transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+        }
+
+        .reader-border-box.theme-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .reader-border-box.theme-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .reader-border-box.theme-dark {
+            background-color: #0f172a;
+            color: #f1f5f9;
+            border-color: #334155;
+        }
+
+        /* ================= TOP BAR ABOVE TEXT: AI VOICE + THEME BOXES ================= */
+        .reader-controls-bar {
+            width: 100%;
+            padding: 14px 24px;
+            background: rgba(15, 23, 42, 0.04);
+            border-bottom: 1.5px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .reader-border-box.theme-cream .reader-controls-bar {
+            background: rgba(180, 145, 85, 0.12);
+            border-bottom-color: rgba(180, 145, 85, 0.35);
+        }
+
+        .reader-border-box.theme-dark .reader-controls-bar {
+            background: #1e293b;
+            border-bottom-color: #334155;
+        }
+
+        .ai-voice-toolbar {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .ai-voice-btn {
+            background: linear-gradient(135deg, #f17329 0%, #ea580c 100%);
+            color: #ffffff;
+            border: none;
+            padding: 9px 18px;
+            border-radius: 8px;
+            font-size: 13.5px;
+            font-weight: 800;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(234, 88, 12, 0.28);
+            transition: transform 0.15s ease, background 0.2s ease;
+        }
+
+        .ai-voice-btn:hover { transform: translateY(-1px); }
+
+        .ai-voice-btn.playing {
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            box-shadow: 0 4px 12px rgba(22, 163, 74, 0.32);
+        }
+
+        .ai-voice-btn.paused {
+            background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.32);
+        }
+
+        .ai-voice-stop-btn {
+            background: #dc2626;
+            color: #ffffff;
+            border: none;
+            padding: 9px 13px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .ai-voice-stop-btn:hover { background: #b91c1c; }
+
+        .ai-speed-select {
+            background: #ffffff;
+            color: #0f172a;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .ai-speed-select {
+            background: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        .ai-audio-wave {
+            display: none;
+            align-items: flex-end;
+            gap: 3px;
+            height: 16px;
+            padding: 0 4px;
+        }
+
+        .ai-audio-wave.active { display: inline-flex; }
+
+        .ai-audio-wave span {
+            width: 3px;
+            height: 100%;
+            background: #16a34a;
+            border-radius: 2px;
+            animation: audioWaveBounce 0.7s ease-in-out infinite;
+        }
+
+        .ai-audio-wave span:nth-child(2) { animation-delay: 0.15s; }
+        .ai-audio-wave span:nth-child(3) { animation-delay: 0.3s; }
+
+        @keyframes audioWaveBounce {
+            0%, 100% { height: 4px; }
+            50% { height: 16px; }
+        }
+
+        .ai-voice-status-text {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #475569;
+        }
+
+        .reader-border-box.theme-dark .ai-voice-status-text { color: #cbd5e1; }
+
+        .theme-switcher-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .desktop-theme-boxes {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .theme-box-btn {
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+            border: 2px solid transparent;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+        }
+
+        .theme-box-btn:hover { transform: translateY(-1px); }
+
+        .theme-box-btn.box-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .theme-box-btn.box-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .theme-box-btn.box-dark {
+            background-color: #0f172a;
+            color: #ffffff;
+            border-color: #475569;
+        }
+
+        .theme-box-btn.active-theme {
+            border-color: var(--accent-orange) !important;
+            box-shadow: 0 0 0 2px rgba(241, 115, 41, 0.28);
+        }
+
+        .mobile-theme-dropdown {
+            display: none;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            border: 1.5px solid #cbd5e1;
+            background-color: #ffffff;
+            color: #0f172a;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .mobile-theme-dropdown {
+            background-color: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        /* ================= FORMATTED STORY CONTENT AREA ================= */
+        .story-content-area {
+            width: 100%;
+            padding: 28px 34px 36px 34px;
+            text-align: left !important;
+            font-size: 18.5px;
+            line-height: 1.85;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        .story-book-header {
+            text-align: left;
+            padding-bottom: 18px;
+            margin-bottom: 24px;
+            border-bottom: 2px solid rgba(148, 163, 184, 0.35);
+        }
+
+        .story-book-title {
+            font-size: clamp(24px, 3vw, 34px);
+            font-weight: 800;
+            color: var(--primary-navy);
+            line-height: 1.3;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-book-title { color: #fde68a; }
+
+        .story-book-meta {
+            margin-top: 6px;
+            font-size: 13.5px;
+            font-weight: 700;
+            opacity: 0.78;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .story-chapter-heading {
+            font-size: clamp(20px, 2.4vw, 25px);
+            font-weight: 800;
+            color: #b45309;
+            margin-top: 34px;
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 1.5px solid rgba(217, 119, 6, 0.35);
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-chapter-heading {
+            color: #fbbf24;
+            border-bottom-color: rgba(251, 191, 36, 0.35);
+        }
+
+        .story-sub-heading {
+            font-size: clamp(17.5px, 2vw, 20.5px);
+            font-weight: 800;
+            color: #1e3a8a;
+            margin-top: 24px;
+            margin-bottom: 10px;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-sub-heading { color: #93c5fd; }
+
+        .story-divider {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(148, 163, 184, 0.6), rgba(148, 163, 184, 0.1));
+            margin: 26px 0;
+        }
+
+        .story-paragraph {
+            margin-bottom: 14px;
+            text-align: left !important;
+            padding: 3px 6px;
+            border-radius: 6px;
+            transition: background-color 0.2s ease;
+        }
+
+        .story-paragraph.dialogue-line { font-weight: 600; }
+
+        .story-paragraph.speaking-now,
+        .story-chapter-heading.speaking-now,
+        .story-sub-heading.speaking-now {
+            background-color: rgba(241, 115, 41, 0.16);
+            box-shadow: -3px 0 0 #f17329;
+        }
+
+        .reader-border-box.theme-dark .story-paragraph.speaking-now,
+        .reader-border-box.theme-dark .story-chapter-heading.speaking-now,
+        .reader-border-box.theme-dark .story-sub-heading.speaking-now {
+            background-color: rgba(251, 191, 36, 0.18);
+            box-shadow: -3px 0 0 #fbbf24;
+        }
+
+        .story-end-bar {
+            margin-top: 32px;
+            padding-top: 20px;
+            border-top: 2px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            text-align: left;
+        }
+
+        .story-share-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 11px 22px;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(22, 163, 74, 0.28);
+        }
+
+        .story-share-btn:hover { opacity: 0.94; }
+
+        /* ================= SAVED SHELF MODAL ================= */
+        .lib-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.82);
+            backdrop-filter: blur(6px);
+            z-index: 99995;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+        }
+
+        .lib-popup {
+            background: #ffffff;
+            width: 95%;
+            max-width: 520px;
+            padding: 24px;
+            border-radius: 16px;
+            position: relative;
+            text-align: center;
+            max-height: 82vh;
+            overflow-y: auto;
+        }
+
+        .lib-close {
+            position: absolute;
+            top: 10px;
+            right: 16px;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* ================= FOOTER ================= */
+        .site-footer {
+            width: 100%;
+            background-color: var(--footer-red);
+            color: #ffffff;
+            text-align: center;
+            padding: 26px 16px;
+            margin-top: 20px;
+            font-size: 14.5px;
+            font-weight: 600;
+        }
+
+        .site-footer p {
+            margin: 4px 0;
+            color: #ffffff;
+        }
+
+        .mani-toast {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%) translateY(90px);
+            background: #0f172a;
+            color: #ffffff;
+            padding: 11px 20px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 700;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+            z-index: 999999;
+            opacity: 0;
+            transition: transform 0.35s ease, opacity 0.35s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .mani-toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+
+        @media (max-width: 768px) {
+            .utility-left { display: none; }
+            .top-utility-bar { justify-content: center; padding: 7px 12px; }
+            .header-inner { padding: 7px 12px; min-height: 56px; }
+            .site-logo img { height: 38px; }
+            .mobile-menu-toggle { display: inline-flex; position: relative; z-index: 10051; }
+
+            .navbar-links {
+                display: none;
+                position: fixed !important;
+                inset: 0 !important;
+                width: 100vw !important;
+                height: 100dvh !important;
+                background: rgba(5, 8, 15, 0.96) !important;
+                backdrop-filter: blur(14px);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 22px;
+                z-index: 10050 !important;
+            }
+            .navbar-links.open { display: flex !important; }
+            .navbar-links li a { color: #ffffff !important; font-size: 22px !important; font-weight: 800; }
+            .mobile-nav-close-row {
+                display: block !important;
+                position: absolute;
+                top: 16px;
+                right: 20px;
+            }
+            .mobile-nav-close {
+                background: none;
+                border: none;
+                color: #ffffff;
+                font-size: 34px;
+                cursor: pointer;
+            }
+
+            .reader-main-wrapper { padding: 10px 10px 20px 10px; }
+            .reader-border-box { border-radius: 10px; }
+            .reader-controls-bar { padding: 10px 12px; gap: 8px; }
+            .desktop-theme-boxes { display: none !important; }
+            .mobile-theme-dropdown { display: inline-block !important; }
+            .ai-voice-btn { padding: 8px 12px; font-size: 12.5px; }
+            .ai-speed-select { padding: 7px 8px; font-size: 12px; }
+            .story-content-area { padding: 18px 16px 26px 16px; font-size: 16.5px; line-height: 1.78; }
+        }
+    </style>
+</head>
+<body>
+
+    <script type="text/plain" id="rawBookStoryText">
+
+
+प्रस्तावना:
+इंसान ने हमेशा से प्रकृति को अपनी जागीर समझा है। उसने समुद्रों की गहराइयों को नापा है, आसमान के सीने पर अपने विमान दौड़ाए हैं, और पहाड़ों की चोटियों पर अपने झंडे गाड़े हैं। उसे लगता है कि तकनीक और विज्ञान के बल पर वह इस ब्रह्मांड का सबसे बड़ा विजेता बन चुका है। लेकिन इंसान यह भूल जाता है कि पृथ्वी पर एक ऐसी जगह भी है, जहाँ आधुनिकता के सारे हथियार और विज्ञान के सारे समीकरण एक झटके में धूल में मिल जाते हैं—वह है अमेज़न का अजेय, रहस्यमयी और खूंखार हरा जंगल।
+
+दक्षिण अमेरिका के इस विशालकाय वर्षावन को यूं ही धरती का फेफड़ा नहीं कहा जाता। यह ५५ लाख वर्ग किलोमीटर में फैला हुआ एक ऐसा जीवंत नरक है, जहाँ सूर्य की किरणें भी जमीन तक पहुँचने से पहले पेड़ों के उस घने जाल में दम तोड़ देती हैं। यहाँ का हर पत्ता एक रहस्य है, हर सांस में जहर घुला है, और हर साये के पीछे मौत घात लगाए बैठी है।
+
+कहानी की शुरुआत होती है आधुनिक विज्ञान के घमंड से। पुणे की एक प्रयोगशाला में चार युवा दिमाग—राघव (मास्टरमाइंड इंजीनियर), कबीर (वाइल्डलाइफ फोटोग्राफर), सोहम (योजनाकार) और अनय (टेक जीनियस)—एक ऐसा अद्भुत और अभेद्य कांच का केबिन (केज) तैयार करते हैं जिसे प्रकृति की कोई भी ताकत भेद नहीं सकती। बुलेटप्रूफ पॉलीकार्बोनेट की छह इंच मोटी दीवारें, 1000 वॉट का हाई-वोल्टेज करंट सर्किट, और अत्याधुनिक एयर-फिल्टरेशन सिस्टम से लैस यह मशीन उनके लिए किसी अजेय किले से कम नहीं थी।
+
+उन्हें अपनी इस तकनीक पर अंधा भरोसा था। उनका मानना था कि अमेज़न के खूंखार शिकारी—चाहे वह बिजली की रफ्तार वाला जगुआर हो या तीस फीट लंबा प्राचीन एनाकोंडा—उनके इस कांच के घेरे के सामने बिल्कुल बेबस हैं। वे इस भ्रम के साथ उस हरे नरक में उतरते हैं कि वे अमेज़न को मात देने जा रहे हैं।
+
+लेकिन वे नहीं जानते थे कि अमेज़न कोई साधारण जंगल नहीं है। यह एक ऐसा प्राचीन देवता है, जो इंसानी अहंकार को सबसे दर्दनाक और भयानक सजा देता है।
+
+जैसे-जैसे उनका यह बख्तरबंद वाहन जंगल के भीतर उतरता जाता है, वैसे-वैसे उनका वह "सुरक्षित किला" एक ऐसे चक्रव्यूह में बदल जाता है जहाँ से बाहर निकलने का कोई रास्ता नहीं बचता। मूसलाधार बारिश, अंतहीन दलदल, कांच पर रेंगती मौत, और आधुनिक दुनिया से कोसों दूर रहने वाले खूंखार आदिवासियों का हमला—यह कहानी धीरे-धीरे एक ऐसे खौफनाक सफर में तब्दील हो जाती है जहाँ विज्ञान और अहंकार दोनों घुटने टेकने पर मजबूर हो जाते हैं।
+
+क्या इंसान का बनाया हुआ कांच का कवच प्रकृति के इस सबसे बड़े तांडव को झेल पाएगा? या यह अभेद्य केबिन अंत में उनका अपना ही ताबूत बन जाएगा?
+
+आइए, कदम रखें उस हरे नरक में, जहाँ हर पन्ने पर सांसें थम जाती हैं और सस्पेंस की हर एक बूंद आपके रोंगटे खड़े कर देगी।
+
+----------------------------------------------------------------------------------------------------------------------
+
+अध्याय 1: अभेद्य का जन्म
+प्रयोगशाला की ठंडी नीली रोशनी में चमकती हुई वह मशीन किसी विज्ञान कथा फिल्म का सेट नहीं, बल्कि चार इंसानी दिमागों का महीनों का पागलपन थी। पुणे के एक सुनसान औद्योगिक इलाके में बने बड़े से गोदाम के भीतर, राघव, कबीर, सोहम और अनय पसीने से तरबतर खड़े थे। उनके सामने खड़ी थी वह वस्तु, जिसे उन्होंने गर्व से 'केज' (Cage) नाम दिया था—एक ऐसा बख्तरबंद कांच का केबिन, जिसे प्रकृति की कोई भी ताकत भेद नहीं सकती थी।
+
+राघव, जो इस प्रोजेक्ट का मुख्य इंजीनियर और मास्टरमाइंड था, ने अपने माथे का पसीना पोंछते हुए कहा, "दोस्तो, हमने जो बनाया है, वह सिर्फ एक गाड़ी नहीं है। यह विज्ञान का वह ढाल है, जिसके आगे अमेज़न का हरा नरक भी घुटने टेक देगा।"
+
+कबीर, जो एक वाइल्डलाइफ फोटोग्राफर था और जिसकी रगों में एड्रेनालाईन का नशा दौड़ता रहता था, हँसते हुए बोला, "यार राघव, तेरी इस मशीन के अंदर बैठकर ऐसा लगता है कि हम किसी टैंक में नहीं बल्कि भगवान के बंकर में बैठे हैं। बुलेटप्रूफ पॉलीकार्बोनेट की छह इंच मोटी दीवारें, 1000 वॉट का हाई-वोल्टेज करंट सर्किट, जो छूते ही किसी भी हाथी को राख कर दे, और ऊपर से एडवांस्ड एयर-फिल्टरेशन सिस्टम... भाई, अब हमें अमेज़न के उस खूंखार जंगल में जाने से कोई नहीं रोक सकता।"
+
+सोहम, जो इस पूरे अभियान का फाइनेंसर और योजनाकार था, ने अपनी जैकेट की चेन बंद करते हुए कहा, "सब कुछ तैयार है। कार्गो शिपमेंट साजो-सामान के साथ रियो डी जेनेरो पहुँच चुका है। हमारी फ्लाइट कल सुबह की है। बस एक बात याद रखना, अमेज़न के बारे में जो कहानियां लोग सुनाते हैं—कि वहां हवा में जहर घुलता है, कि वहां ऐसे शिकारी रहते हैं जो इंसान की हड्डियों तक का चूरा बना देते हैं—वो सब कमज़ोर दिलों के लिए हैं। हम वहां विज्ञान का झंडा गाड़ने जा रहे हैं।"
+
+चौथा दोस्त, अनय, जो एक सॉफ्टवेयर डेवलपर और टेक जीनियस था, चुपचाप केबिन के अंदर कंसोल पर उंगलियां फेर रहा था। उसकी स्क्रीन पर रिमोट कंट्रोल टायर्स, बैटरी स्टेटस और थर्मल विजन के आंकड़े जगमगा रहे थे। अनय ने गंभीर आवाज में कहा, "मशीन परफेक्ट है, बैटरी बैकअप चौबीस घंटे का है, और सोलर पैनल्स दिनभर में इसे अपने आप रीचार्ज कर लेंगे। लेकिन... जंगल जंगल होता है। वहां प्रकृति अपने नियम खुद तय करती है, हमारे कंप्यूटर के एल्गोरिदम नहीं।"
+
+राघव ने अनय के कंधे पर हाथ रखा और तंज कसते हुए बोला, "अरे अनय भाई, तू हमेशा डरपोक जैसी बातें क्यों करता है? अरे भाई, 1000 वॉट का झटका जब किसी जगुआर या एनाकोंडा को लगेगा ना, तो वो भूल जाएगा कि उसने कभी शिकार करना भी सीखा था। हम उस जंगल में शेर की तरह जाएंगे। हमारे पास सुरक्षा का वह अभेद्य किला है, जिसे परिंदा भी पर नहीं मार सकता।"
+
+उनका यह घमंड, उनका यह अंधा आत्मविश्वास ही उनकी सबसे बड़ी कमजोरी बनने जा रहा था। उन्हें जरा भी अंदाजा नहीं था कि वे जिस जगह की तरफ कदम बढ़ा रहे हैं, वह कोई साधारण जंगल नहीं, बल्कि पृथ्वी का फेफड़ा और एक ऐसा प्राचीन कालकोठरी है, जहाँ इंसानी अहंकार को सबसे दर्दनाक सजा दी जाती है।
+
+रात भर वे अपनी इस मशीन की खूबियों पर चर्चा करते रहे। उन्होंने कांच की मजबूती, उसके हाइड्रोलिक दरवाजों और आपातकालीन बूस्टर सिस्टम का परीक्षण बार-बार किया। हर बार नतीजा उनकी उम्मीद के मुताबिक शत-प्रतिशत सही आ रहा था। उनके भीतर एक अजीब सा नशा था—अजेय होने का नशा। उन्होंने मान लिया था कि आधुनिक तकनीक प्रकृति के हर रहस्य पर भारी पड़ सकती है।
+
+अगले दिन सुबह, उनका यह बख्तरबंद केबिन एक भारी-भरकम ऑल-टेर्रेन चेसिस पर फिट होकर कार्गो प्लेन के जरिए दक्षिण अमेरिका के लिए रवाना हो चुका था। विमान के इंजन की गड़गड़ाहट के साथ उनके दिल की धड़कनें भी तेज हो रही थीं, लेकिन उस धड़कन में डर नहीं, बल्कि रोमांच और विजय का पागलपन था। वे नहीं जानते थे कि वे जिस 'अभेद्य' कवच को लेकर जा रहे हैं, वह असल में एक ऐसा पिंजरा साबित होने वाला है, जिसके अंदर वे खुद अपने ही हाथों कैद होने वाले हैं।
+
+-----------------------------------------------------------------------------------------------------------------------------
+
+अध्याय 2: हरे नरक में प्रवेश
+अमेज़न के उस छोर पर जहाँ इंसानी सूरज की किरणें भी जमीन को छूने से डरती हैं, उनके वाहन के भारी पहिए कीचड़ और सूखी पत्तियों को चीरते हुए आगे बढ़ रहे थे। घने कोहरे, सदाबहार पेड़ों के विशाल तनों और अनगिनत अजीबोगरीब आवाज़ों के बीच उनका यह बख्तरबंद केबिन किसी स्पेसशिप की तरह लग रहा था।
+
+कबीर ने खिड़की के बाहर कैमरे का लेंस सैट करते हुए कहा, "वाह! क्या नजारा है। जरा इन पेड़ों को देखो... लगता है सदियों से यहाँ इंसानों का साया नहीं पड़ा। यह हरा रंग... यह सिर्फ रंग नहीं है, यह एक नशा है।"
+
+सोहम गाड़ी के अंदर लगे लेदर सोफे पर पैर फैलाकर बैठा था और ब्लूटूथ स्पीकर पर धीमी आवाज में जैज म्यूजिक बज रहा था। उसने एक कोल्ड ड्रिंक का कैन खोलते हुए कहा, "कबीर भाई, नशा तब तक अच्छा लगता है जब तक जेब में पैसे और एसी की ठंडी हवा मिलती रहे। शुक्र है राघव की इस मशीन का, वरना इस 95 प्रतिशत ह्यूमिडिटी और कीचड़ में लोग दस मिनट में दम तोड़ दें।"
+
+राघव ड्राइविंग सीट पर बैठा था, स्टीयरिंग व्हील उसके हाथों में था। गाड़ी की विशाल एलईडी स्क्रीन पर चारों तरफ के जंगल का थर्मल और नाइट-विज़न व्यू साफ दिखाई दे रहा था। राघव ने गर्व से मुस्कुराते हुए कहा, "देखा अनय? तू कह रहा था न कि जंगल खतरनाक है। यहाँ तो परिंदा भी पर नहीं मार रहा। हम एयर-कंडीशंड माहौल में बैठकर अमेज़न की सैर कर रहे हैं। बाहर चाहे जितनी गर्मी हो, यहाँ तापमान 22 डिग्री सेल्सियस पर सेट है।"
+
+अनय ने अपनी सीट पर थोड़ा सिकुड़ते हुए बाहर घने जंगल की उस दीवार को देखा, जो सूरज को पूरी तरह निगल चुकी थी। पेड़ों की मोटाई इतनी थी कि दिन के दो बजे भी ऐसा लग रहा था मानो शाम ढलने लगी हो। अनय ने धीरे से कहा, "पेड़ बहुत घने हैं राघव। यहाँ जीपीएस सिग्नल लगातार कमजोर हो रहे हैं। सैटेलाइट लिंक भी बीच-बीच में कट रहा है। हमें मुख्य रास्ते से ज्यादा अंदर नहीं जाना चाहिए।"
+
+कबीर जोर से हँसा, "अरे अनय, तू डरपोक ही मरेगा! हम यहाँ रोमांच के लिए आए हैं, किसी पिकनिक मनाने नहीं। ज़रा उस तरफ देख... वो जो झाड़ियों में हलचल हुई, लगता है कोई दुर्लभ प्रजाति का बंदर है।"
+
+गाड़ी जैसे-जैसे अंदर जा रही थी, जंगल का रूप बदलता जा रहा था। रास्ते संकरे होते जा रहे थे। पेड़ों की शाखाएं इतनी नीचे लटकी हुई थीं कि वे गाड़ी की छत से टकराकर अजीब सी खरोंच की आवाजें पैदा कर रही थीं। बाहर का नजारा बेहद खूबसूरत होने के साथ-साथ एक अजीब सा सिहरन पैदा करने वाला भी था। हर तरफ फैली हुई हरियाली के पीछे एक गहरा सन्नाटा था—वह सन्नाटा जो किसी बड़े तूफान से ठीक पहले होता है।
+
+अंदर का माहौल इसके ठीक विपरीत था। चारों दोस्त म्यूजिक की धुन पर थिरक रहे थे, ठंडी बीयर पी रहे थे और आपस में मजाक कर रहे थे। उन्हें लग रहा था कि वे इस अभेद्य कांच के किले के भीतर पूरी दुनिया से सुरक्षित हैं। वे भूल चुके थे कि आधुनिकता का यह ढाल प्रकृति के विशालकाय और प्राचीन चक्रव्यूह के सामने केवल एक खिलौना मात्र था।
+
+शाम ढलने लगी थी। जंगल का अंधेरा साधारण अंधेरे की तरह नहीं था, बल्कि वह नीला-काला और चिपचिपा था जो धीरे-धीरे हर चीज को अपने आगोश में ले रहा था। राघव ने गाड़ी को एक बड़े मु मुकाम पर रोका और कहा, "रात यहीं बिताते हैं। कल सुबह हम और अंदर जाएंगे। तब तक, इस केबिन के अंदर पार्टी का आनंद लो।"
+
+उन्होंने कांच के बड़े पैनोरमिक व्यू से बाहर देखा। पेड़ों के बीच से जुगनू जैसे चमकने वाले अनगिनत कीट और दूर कहीं किसी रहस्यमयी जानवर की भयानक चीख सुनाई दी। कबीर ने खिड़की पर कैमरा सैट किया और वीडियो रिकॉर्ड करते हुए कहा, "अमेज़न की पहली रात... हमारे इस अभेद्य कांच के घर में। देखते हैं आज रात जंगल हमसे मिलने क्या लेकर आता है।"
+
+-----------------------------------------------------------------------------------------------------------------------------
+
+अध्याय 3: पहली दस्तक और पहला झटका
+रात गहरी हो चुकी थी। अमेज़न का जंगल अपनी पूरी डरावनी भव्यता में जाग चुका था। बाहर पेड़ों के पत्तों पर गिरती ओस की बूंदों की आवाज के अलावा एक भारी, दबा हुआ सन्नाटा छाया हुआ था। केबिन के अंदर चारों दोस्त अपनी-अपनी बर्थ पर सोने की तैयारी कर रहे थे, तभी अचानक अनय की आँख खुली।
+
+उसकी नजर कंसोल पर पड़ी। थर्मल सेंसर स्क्रीन पर कई सारे छोटे-छोटे लाल बिंदु चमक रहे थे, जो गाड़ी के ठीक बाहर मंडरा रहे थे। अनय ने तुरंत राघव और कबीर को जगाया। "उठो! कुछ बाहर है।"
+
+सोहम अपनी नींद से झल्लाते हुए उठा, "अरे यार, सोने भी दोगे या अमेज़न के बंदरों की गिनती रातभर करते रहोगे?"
+
+कबीर ने कैमरा उठाया और खिड़की के पास जाकर बाहर देखने लगा। बाहर घने अंधेरे में अनगिनत छोटी-छोटी लाल और हरी आँखें चमक रही थीं। वे कोई साधारण जानवर नहीं थे—उनकी चमक से साफ पता चल रहा था कि वे मांसाहारी शिकारी हैं, जो अपने शिकार को चारों तरफ से घेर चुके हैं।
+
+तभी, उस अंधेरे को चीरते हुए एक भारी और भयानक छलांग की आवाज गूंजी। 
+
+धड़ाम!
+
+एक विशालकाय जगुआर सीधे गाड़ी की छत पर आ गिरा। उसकी वजनदार देह के गिरने से कांच के ऊपर एक भारी कंपन पैदा हुआ। अंदर बैठे दोस्तों के हलक सूख गए। जगुआर ने गुस्से में आकर अपने नुकीले पंजों से कांच पर खरोंच लगानी शुरू कर दी। कांच के आर-पार उसकी भयानक, खूंखार आंखें और खून टपकाता हुआ मुंह साफ दिखाई दे रहा था।
+
+कबीर सिहरते हुए बोला, "बाप रे... कितना विशालकाय है! अगर यह कांच न होता, तो यह हमें एक सेकंड में फाड़कर रख देता।"
+
+राघव ने आत्मविश्वासी मुस्कान के साथ कहा, "मैंने कहा था न भाई, यह कांच अभेद्य है। और अब देख इसका असली मज़ा।"
+
+राघव ने कंसोल पर बने एक लाल बटन को दबा दिया। वह बटन गाड़ी की बाहरी दीवार पर लिपटे हुए 1000 वॉट के हाई-वोल्टेज करंट कॉइल से जुड़ा था। 
+
+जैसे ही राघव ने बटन दबाया, एक कड़कती हुई बिजली जैसी नीली रोशनी कौंधी और केबिन के बाहर एक भयानक चिंगारी के साथ तेज गड़गड़ाहट गूंजी। 
+
+उस जगुआर को जैसे ही 1000 वॉट का भीषण झटका लगा, वह दर्द और हवा के दबाव से लगभग दस फीट हवा में उछलकर दूर झाड़ियों में जा गिरा। उसके गले से एक दर्दनाक और दबी हुई चीख निकली और फिर वह जंगल के अंधेरे में कहीं गायब हो गया।
+
+केबिन के अंदर एक पल के लिए सन्नाटा छा गया, और फिर सोहम जोर से दहाड़ मारकर हंस पड़ा। "हाहाहा! देखा तुमने?! विज्ञान की ताकत! उस कुत्ते जैसे जगुआर को ऐसा झटका लगा कि जिंदगीभर याद रखेगा। भाई राघव, तू सच में जीनियस है!"
+
+कबीर ने राहत की सांस लेते हुए कहा, "सच में यार, डर तो मुझे भी लग गया था जब वो छत पर कूदा था। लेकिन इस करंट ने तो कमाल कर दिया। अब लगता है वाकई हमें कोई छू नहीं सकता। अमेज़न का जंगल भी हमारे आगे पानी मांग रहा है।"
+
+अनय ने हालांकि अभी भी राहत की सांस नहीं ली थी। उसने अपनी स्क्रीन पर बैटरी का परसेंटेज देखा। उस एक सेकंड के करंट डिस्चार्ज से मुख्य बैटरी का स्तर 3% अचानक गिर गया था। अनय ने धीरे से कहा, "करंट ने काम तो किया, लेकिन बैटरी की खपत बहुत ज्यादा है। अगर ऐसे हमले बार-बार हुए, तो हमारा पावर बैकअप रात भर भी नहीं टिक पाएगा।"
+
+राघव ने अनय के सिर पर चपेटा मारते हुए कहा, "तू हमेशा रोना क्यों रोता रहता है अनय? सोलर पैनल्स दिन में चार्ज कर देंगे। चल, अब सो जा। आज की रात सुरक्षित कट गई है।"
+
+वे लोग अपनी जीत के जश्न में इतनेमग्न थे कि वे यह भूल चुके थे कि अमेज़न का जंगल किसी एक जगुआर या एक रात के खेल का नाम नहीं है। वह एक ऐसा जीवंत दानव है, जो अपनी हर हार का बदला सूद समेत चुकाता है।
+
+----------------------------------------------------------------------------------------------------------------------
+
+अध्याय 4: दलदल का चक्रव्यूह
+सुबह की पहली किरण जब पेड़ों के उस घने जाल को चीरकर नीचे तक पहुँची, तो उसने किसी सुनहरे प्रकाश के बजाय एक भारी, दमघोटू उमस और कोहरे को जन्म दिया। अमेज़न का मौसम पलक झपकते बदल गया था। आसमान में काले, स्याह बादल ऐसे मंडरा रहे थे जैसे किसी बड़े जल प्रलय की तैयारी हो रही हो।
+
+राघव ने उठकर बाहर देखा और कहा, "चलो, आज हमें और आगे निकलना है। यहाँ रुकने का कोई मतलब नहीं है।"
+
+उन्होंने गाड़ी का इंजन स्टार्ट किया और रिमोट कंट्रोल से टायर्स को घुमाकर आगे बढ़ने की कोशिश की। लेकिन तभी... आसमान फट पड़ा। मूसलाधार बारिश शुरू हो गई—ऐसी बारिश जिसमें पानी की बूंदें नहीं बल्कि पानी की दीवारें गिर रही थीं। कुछ ही मिनटों में सूखी जमीन और पत्तों का वह रास्ता एक विशाल, उफनते हुए कीचड़ के समंदर में बदल गया।
+
+अनय ने घबराते हुए कहा, "राघव, रुको! मिट्टी बहुत नरम हो चुकी है। यहाँ गाड़ी धंस सकती है!"
+
+लेकिन तब तक बहुत देर हो चुकी थी। भारी-भरकम ऑल-टेर्रेन वाहन का बायां पहिया अचानक किसी अदृश्य गड्ढे में जा गिरा। कीचड़ इतनी गहरी और चिपचिपी थी कि पहिए जमीन को पकड़ने के बजाय हवा में या कीचड़ में तैरने लगे। 
+
+राघव ने गियर बदला और 'फोर-व्हील ड्राइव' का पूरा जोर लगा दिया। गाड़ी के इंजन से एक भारी चीख सी आवाज निकली। पहिए जोर-शोर से घूमने लगे, जिससे कीचड़ चारों तरफ फव्वारे की तरह उड़ने लगी। लेकिन गाड़ी एक इंच भी आगे नहीं बढ़ी, बल्कि वह धीरे-धीरे और ज्यादा नीचे धंसती चली गई।
+
+सोहम ने चिल्लाकर कहा, "पीछे ले ले! रिवर्स कर!"
+
+राघव ने तुरंत गियर बदलकर गाड़ी को पीछे खींचने की कोशिश की। लेकिन जैसे ही गाड़ी पीछे की तरफ बढ़ी, एक भयानक धातु की खड़खड़ाहट के साथ वह किसी बहुत ही कठोर वस्तु से टकराकर रुक गई।
+
+कबीर ने खिड़की से झाँककर नीचे देखा और उसका चेहरा पीला पड़ गया। "रुको... रुको! पीछे मत जाओ!"
+
+सबने खिड़की से बाहर झाँका। गाड़ी के ठीक पीछे सदियों पुराना एक विशालकाय, मृत पेड़ गिरा हुआ था, जिसकी शाखाएं और जड़ें किसी लोहे के जाल की तरह जमीन में गड़ी हुई थीं। उस गिरे हुए पेड़ ने उनके पीछे का रास्ता पूरी तरह बंद कर दिया था। और आगे... आगे अनगिनत फीट गहरा दलदल था, जिसकी सतह पर बुलबुले उठ रहे थे।
+
+वे चारों तरफ से फंस चुके थे। आगे दलदल, पीछे गिरा हुआ विशाल पेड़, और दोनों तरफ घने, impenetrable जंगल की दीवार। 
+
+अनय ने कंसोल पर तेजी से टाइप करते हुए कहा, "गाड़ी चारों तरफ से लॉक हो चुकी है। इसका वजन लगभग तीन टन है, और कीचड़ का चूषण (suction) इसे तेजी से नीचे खींच रहा है। अगर हमने अगले एक घंटे में इसे बाहर नहीं निकाला, तो यह पूरा केबिन इस दलदल के अंदर दफ़न हो जाएगा।"
+
+केबिन के अंदर का तापमान अचानक बढ़ने लगा। एसी की ठंडी हवा अब उमस के आगे बेबस होने लगी थी। दोस्तों के चेहरों पर जो कल रात तक जीत का गुरूर था, वह अब ठंडे पसीने और खौफ में बदल चुका था।
+
+कबीर ने थरथराती आवाज में पूछा, "अब... अब हम क्या करेंगे? राघव, तेरी इस मशीन के पास कोई क्रेन है? कोई इमरजेंसी बूस्टर है?"
+
+राघव का चेहरा सफेद पड़ चुका था। उसकी उंगलियां कंसोल पर कांप रही थीं। उसने कहा, "इमरजेंसी बूस्टर है... लेकिन वह तभी काम कर सकता है जब गाड़ी किसी ठोस जमीन पर हो। इस दलदल में अगर हमने बूस्टर ऑन किया, तो गाड़ी आगे बढ़ने के बजाय और तेजी से नीचे की तरफ धंस जाएगी।"
+
+कमरे में एक भारी और भयानक सन्नाटा पसर गया। बाहर मूसलाधार बारिश की मूसलाधार आवाज और अंदर दिल की धड़कनों की गड़गड़ाहट—यही दो चीजें बची थीं। वे समझ चुके थे कि उनका वह 'अभेद्य किला' अब उनका अपना ही कब्रिस्ताान बनने जा रहा था।
+
+----------------------------------------------------------------------------------------------------------------------
+
+अध्याय 5: कांच पर रेंगता मौत का साया
+गाड़ी दलदल में लगभग आधी डूब चुकी थी। कीचड़ का दलदल अब दरवाजों के आधे हिस्से तक पहुँच रहा था। अंदर बैठे लोगों को ऐसा महसूस हो रहा था जैसे वे किसी डूबते हुए जहाज के अंदर कैद हैं। हवा में नमी इतनी बढ़ गई थी कि कांच के अंदरूनी हिस्से पर भी पानी की बूंदें और धुंध जमने लगी थी।
+
+तभी, जंगल के उस सन्नाटे को चीरते हुए एक ऐसी आवाज आई जिसने उनके खून को जमा दिया। 
+
+वह कोई सामान्य जानवर की दहाड़ नहीं थी। वह किसी भारी-भरकम और विशालकाय शरीर के पत्तों और कीचड़ पर घिसटने की आवाज थी—एक ऐसी आवाज जो किसी भारी चट्टान के सरकने जैसी लग रही थी।
+
+कबीर ने कांपते हुए हाथ से कैमरा उठाया और थर्मल विजन स्क्रीन पर देखा। उसकी आँखें फटी की फटी रह गईं। स्क्रीन पर जो आकृति उभर रही थी, वह किसी भी ज्ञात जीव से कहीं ज्यादा बड़ी थी। 
+
+"वो... वो क्या है?" कबीर की आवाज लगभग गायब हो चुकी थी।
+
+स्क्रीन पर जो काला, विशालकाय साया दिखाई दे रहा था, उसकी लंबाई कम से कम पैंतीस फीट थी। उसका शरीर किसी ट्रक के टायरों जितना मोटा था। वह अमेज़न का सबसे प्राचीन और खूंखार शिकारी था—एक विशालकाय हरा एनाकोंडा (Green Anaconda), जो इस दलदल का असली राजा था।
+
+सोहम चीख पड़ा, "भगवान के लिए यह क्या बला है! इतना बड़ा सांप... मैंने तो अपनी पूरी जिंदगी में ऐसा कभी नहीं देखा!"
+
+वह विशालकाय एनाकोंडा धीरे-धीरे आगे बढ़ा और उसने अपने भारी-भरकम शरीर को सीधे उनकी गाड़ी के चारों तरफ लपेटना शुरू कर दिया। 
+
+एक चक्रव्यूह की तरह, उस सांप के शरीर के कई फेरे उस बख्तरबंद कांच के केबिन के चारों तरफ कसते चले गए। जब उस दानव ने अपनी मांसपेशियां सिकोड़ीं, तो गाड़ी के अंदर एक भयानक धातु के चटकने जैसी आवाज गूंजी।
+
+कड़... कड़... कड़...
+
+बुलेटप्रूफ कांच अपनी पूरी ताकत से उस दबाव का मुकाबला कर रहा था। कांच के पार से उस सांप की ठंडी, पीली और खौफनाक आंखें ठीक अंदर बैठे राघव की आंखों के सामने थीं। सांप की जीभ बाहर निकलकर कांच को छू रही थी, और उसके मुंह से टपकता हुआ चिपचिपा लार उस पार साफ दिखाई दे रहा था।
+
+राघव ने अपनी चीख को रोकते हुए कहा, "करंट! करंट चालू करो! जल्दी!"
+
+सोहम ने बिना एक पल गंवाए 1000 वॉट के करंट का बटन दबा दिया। 
+
+तुरंत ही गाड़ी की बाहरी दीवार पर लिपटे हुए मेटल कॉइल में करंट दौड़ गया। एक भयानक नीली चिंगारी और बिजली के कड़कने की आवाज के साथ वह हाई-वोल्टेज करंट सीधे उस एनाकोंडा के शरीर से टकराया।
+
+लेकिन इस बार, वह परिणाम नहीं आया जिसकी उन्हें उम्मीद थी। 
+
+इतना विशालकाय शरीर और उस पर पानी और कीचड़ की मोटी परत होने के कारण, करंट ने सांप को एक पल के लिए पीछे तो धकेला, लेकिन उस दर्द ने उस दानव को और अधिक पागल और खूंखार बना दिया। दर्द से बौखलाए उस एनाकोंडा ने अपनी पूरी ताकत से गाड़ी को और कसकर जकड़ लिया। 
+
+उसके शरीर के भारी दबाव और वजन के कारण गाड़ी अब दलदल के अंदर और तेजी से नीचे धंसने लगी। अब दलदल का कीचड़ गाड़ी की खिड़कियों के आधे हिस्से को पार कर चुका था। बाहर का नजारा पूरी तरह छिप चुका था, और सिर्फ उस सांप की विशाल देh और कीचड़ का हरा अंधेरा बचा था।
+
+अनय ने चिल्लाकर कहा, "बैटरी! करंट चलाने के बाद बैटरी अब सिर्फ 45% बची है! और अगर यह सांप इसी तरह दबाता रहा, तो यह कांच भले न टूटे, लेकिन हम इस दलदल के बहुत नीचे हमेशा के लिए दफ़न हो जाएंगे!"
+
+बाहर मूसलाधार बारिश थमने का नाम नहीं ले रही थी, और अंदर चार इंसानों की सांसे धीरे-धीरे उखड़ने लगी थीं। वे उस कांच के पिंजरे के अंदर सुरक्षित तो थे, लेकिन उस सुरक्षा ने ही उन्हें एक ऐसे मकड़जाल में फंसा दिया था जहाँ से बाहर निकलने का कोई रास्ता नहीं था।
+
+----------------------------------------------------------------------------------------------------------------------
+
+अध्याय 6: दम घुटता सन्नाटा
+गाड़ी अब दलदल में तीन-चौथाई डूब चुकी थी। कांच के बाहर का नजारा पूरी तरह गायब हो चुका था। मूसलाधार बारिश के रुकने के बाद जो भीषण उमस और गर्मी पैदा हुई थी, उसने केबिन के बाहर एक अजीब सी हरी फंगस (काई) और उस विशाल एनाकोंडा की लार की एक मोटी, चिपचिपी परत जमा दी थी।
+
+राघव ने तुरंत वाइपर का स्विच ऑन किया। 
+
+ज़्र्प... ज़्र्प... 
+
+वाइपर ने कांच पर चलने की कोशिश की, लेकिन कीचड़ और फंगस इतनी गाढ़ी और चिपचिपी थी कि मोटर पर अत्यधिक भार पड़ने के कारण एक तेज आवाज के साथ वाइपर की मोटर जल गई। अब वाइपर हमेशा के लिए एक तरफ लटक चुका था।
+
+केबिन के अंदर अब बाहर का कुछ भी दिखाई नहीं दे रहा था—सिर्फ कांच पर जमी हुई हरी और भूरी गंदगी की एक पर्दा दीवार बन चुकी थी। 
+
+अंदर का एयर-फिल्टरेशन सिस्टम भी इस अत्यधिक उमस और दलदल की बदबू के आगे हांफने लगा था। केबिन के भीतर ऑक्सीजन का स्तर गिरने लगा था, जिससे चारों दोस्तों के सिर में तेज दर्द होने लगा था। उनके माथे पर पसीने की बूंदें लगातार टपक रही थीं।
+
+सोहम हांफते हुए बोला, "यार... यहाँ सांस लेना मुश्किल हो रहा है। क्या हम इस गाड़ी का दरवाजा खोल सकते हैं?"
+
+अनय ने चीखते हुए कहा, "पागल हो गए हो क्या?! बाहर दलदल है! अगर तुमने दरवाजा खोला, तो एक सेकंड में हजारों गैलन कीचड़ और पानी इस केबिन के अंदर भर जाएगा, और हम सब जिंदा कीचड़ में समा जाएंगे।"
+
+कबीर एक कोने में दुबका हुआ था, उसकी सांसें तेज चल रही थीं। उसने कहा, "बाहर... बाहर कोई आवाज आ रही है। सुनो..."
+
+सबने अपने कान खड़े कर दिए। कांच के उस पार से एक अजीब सी खरोंचने की आवाज आ रही थी—जैसे कोई नुकीली चीज कांच या मेटल पर बार-बार मारी जा रही हो। 
+
+टैप... टैप... ख्र्र्च... ख्र्र्च...
+
+वह सिर्फ एनाकोंडा नहीं था। बाहर कुछ और भी था। कोई ऐसी चीज जो इस घोर अंधेरे और दलदल के बीच भी सक्रिय थी। 
+
+राघव ने अपने हाथ का टॉर्च जलाया और कांच के पास ले जाकर देखने की कोशिश की, लेकिन हरी फंगस और बाहर की मिट्टी के कारण रोशनी अंदर ही परावर्तित होकर वापस आ रही थी। बाहर क्या हो रहा है, यह जानने का अब कोई जरिया नहीं बचा था। वे पूरी तरह अंधेरे, बहरे और असहाय हो चुके थे।
+
+केबिन के अंदर का तापमान 35 डिग्री सेल्सियस को पार कर चुका था। एसी की कंप्रेसर यूनिट दलदल के दबाव और पानी में शॉर्ट सर्किट होने के कारण बंद हो चुकी थी। अब उनके पास सिर्फ एक छोटा सा इमरजेंसी वेंटिलेशन फैन बचा था, जो बहुत धीमी गति से घूम रहा था।
+
+सोहम गुस्से और डर से पागल हो रहा था। उसने चिल्लाकर राघव को कॉलर से पकड़ लिया, "तूने कहा था ना कि यह केबिन अभेद्य है?! देख ले अपनी इस अभेद्य मशीन को! हम यहाँ किसी ताबूत में जिंदा बंद हैं!"
+
+राघव ने सोहम का हाथ झटक दिया, उसके खुद के चेहरे पर खौफ साफ झलक रहा था। उसने कहा, "मैंने यह मशीन बनाई थी, प्रकृति से लड़ने के लिए नहीं! मुझे क्या पता था कि अमेज़न का यह दलदल ऐसा काल साबित होगा?"
+
+अनय ने उन्हें शांत करने की कोशिश करते हुए कहा, "लड़ने से कुछ नहीं होगा। बैटरी अभी भी 25% पर है। अगर हमने आपस में लड़ना शुरू कर दिया, तो हम वैसे ही मर जाएंगे।"
+
+बाहर की तरफ वह खरोंचने की आवाज अब तेज हो गई थी। और उसके साथ ही कुछ अजीब सी आवाजें आने लगी थीं—ऐसी आवाजें जो किसी इंसान के फुसफुसाने जैसी लग रही थीं। लेकिन अमेज़न के इस वीरान और गहरे दलदल में इंसान कहाँ से आ सकते थे?
+
+-----------------------------------------------------------------------------------------------------------------------------
+
+अध्याय 7: परछाइयों का हमला
+कांच की धुंधली और फंगस से ढकी हुई परत के पार, अचानक कुछ आकृतियां उभरने लगीं। 
+
+शुरुआत में राघव को लगा कि यह उनका वहम है या फंगस के कारण बन रहा कोई ऑप्टिकल भ्रम है। लेकिन जैसे-जैसे उन्होंने ध्यान से देखा, उनकी सांसें थम गईं। कांच के बिल्कुल पास कई इंसानी चेहरे चिपके हुए थे—या यूं कहें कि वे इंसानी चेहरे जैसे दिखने वाले लोग थे, जिनके शरीर पर जंगल के पत्तों, कीचड़ और सफेद राख के अजीबोगरीब निशान बने हुए थे।
+
+वे अमेज़न के ऐसे आदिवासी थे, जो आधुनिक दुनिया की रोशनी से कोसों दूर, इस गहरे और अछूते जंगल में सदियों से रहते आए थे। उन्होंने आज तक किसी कार, किसी मशीन या किसी धातु के गोले को नहीं देखा था। उन्होंने इस बख्तरबंद केबिन को कोई जादुई शैतान या लोहे का दानव मान लिया था, जो उनके पवित्र दलदल में आकर उनके देवताओं (जंगल के शिकारियों) को नुकसान पहुँचा रहा था।
+
+कबीर ने कांपती आवाज में कहा, "वो... वे लोग कौन हैं? क्या वे हमारी मदद करने आए हैं?"
+
+अनय ने सिर हिलाते हुए कहा, "मदद? उनकी आँखें देखो कबीर... वे हमें जिंदा चबा जाना चाहते हैं। वे हमें इस दानव का साथी या कोई आफत समझ रहे हैं।"
+
+बाहर खड़े आदिवासियों ने अपनी प्राचीन भाषा में कुछ चिल्लाना शुरू किया। उनकी आवाजें उस कांच के पार से गूंज रही थीं। और उसके तुरंत बाद, उन्होंने अपने हाथों में पकड़े हुए नुकीले पत्थरों और भारी गीली लकड़ियों से गाड़ी पर हमला करना शुरू कर दिया।
+
+धड़... धड़... धड़...
+
+पत्थरों के वार से गाड़ी का बुलेटप्रूफ कांच भले न टूटा हो, लेकिन अंदर बैठे दोस्तों के कान के पर्दे फटने को हो गए। 
+
+सोहम ने घबराकर कहा, "राघव! इन्हें रोको! करंट चलाओ! इन्हें झटका दो!"
+
+राघव ने तुरंत कंसोल की तरफ हाथ बढ़ाया और करंट का बटन दबाने की कोशिश की। लेकिन तभी... अनय की चीख निकली, "रुको! करंट मत चलाना!"
+
+राघव ने रुककर पूछा, "क्यों?! वे गाड़ी तोड़ देंगे!"
+
+अनय ने स्क्रीन की तरफ इशारा करते हुए कहा, "बैटरी... बैटरी सिर्फ 9% बची है! अगर तुमने अब करंट चलाया, तो मुख्य पावर पूरी तरह डेड हो जाएगी। और एक बार पावर गई, तो न तो ऑक्सीजन फिल्टर चलेगा, न ही हमारे पास कोई रोशनी बचेगी। हम इस लोहे और कांच के ताबूत में हमेशा के लिए घुटकर मर जाएंगे!"
+
+बाहर आदिवासियों का हमला और तेज हो गया था। वे अब गाड़ी पर गीली मिट्टी और ऐसे पौधे फेंक रहे थे, जिनका रस उस फंगस के साथ मिलकर कांच को और ज्यादा काला और अपारदर्शी बना रहा था। 
+
+वे आदिवासी गाड़ी को दलदल से बाहर खींचने के बजाय उसे और नीचे धकेलने की कोशिश कर रहे थे। उनके मन में उस लोहे के दैत्य के प्रति खौफ और नफरत दोनों भरी हुई थीं। 
+
+केबिन के अंदर अंधेरा होने लगा था क्योंकि मुख्य बैटरी के साथ-साथ अंदर की इमरजेंसी लाइट्स भी झिलमिलाने लगी थीं। ऑक्सीजन की कमी के कारण चारों दोस्तों के फेफड़े जलने लगे थे। उनके सिर में भारी चक्कर आ रहा था। 
+
+सोहम जमीन पर बैठ गया और रोते हुए बोला, "हम यहाँ से कभी जिंदा नहीं निकल पाएंगे। यह जंगल हमें खा जाएगा।"
+
+कबीर ने अपने कैमरे को एक तरफ रख दिया, जिसकी स्क्रीन पर अब सिर्फ धुंध और अंधेरा दिखाई दे रहा था। राघव चुपचाप अपनी जगह पर बैठा था, उसकी आँखों में उस घमंड के टूटने का दर्द और लाचारी साफ झलक रही थी जो उसने पुणे की प्रयोगशाला में पाला था।
+
+----------------------------------------------------------------------------------------------------------------------
+
+अध्याय 8: बैटरी का अंत
+केबिन के अंदर अब सिवाय इसके और कोई आवाज नहीं थी कि कैसे चार लोग अपनी आखिरी सांसे गिन रहे थे। 
+
+कंसोल पर जलने वाली आखिरी हरी बत्ती भी अब लाल हो चुकी थी। स्क्रीन पर चमक रहा था—`BATTERY: 3% - CRITICAL WARNING`.
+
+अनय ने अपनी ठंडी और कांपती हुई उंगलियों से उस स्क्रीन को छुआ। उसने धीमी, लगभग न सुनाई देने वाली आवाज में कहा, "बस... खेल खत्म। पावर पूरी तरह जाने वाली है। एक मिनट... बस एक मिनट और."
+
+जैसे ही अनय ने यह कहा, केबिन की आखिरी बत्ती भी बुझ गई। 
+
+चारों तरफ गाढ़ा, मखमली और डरावना अंधेरा छा गया। बाहर आदिवासियों की आवाजें अब धीरे-धीरे दूर हो रही थीं, या शायद गाड़ी दलदल में इतनी नीचे चली गई थी कि उनकी आवाजें अंदर आनी बंद हो गई थीं। लेकिन उनके साथ ही, वह वेंटिलेशन फैन भी हमेशा के लिए बंद हो गया, जो उन्हें थोड़ी बहुत ऑक्सीजन दे रहा था।
+
+ऑक्सीजन की आपूर्ति रुकते ही केबिन के अंदर हवा भारी होने लगी। हर सांस लेने के लिए छाती पर एक भारी बोझ महसूस होने लगा था।
+
+सोहम गुस्से और घुटन से छटपटाते हुए चिल्लाया, "यह सब तेरी वजह से हुआ राघव! तेरी उस बेवकूफाना जिद की वजह से! तू कहता था न कि साइंस हर चीज से ताकतवर है? कहाँ गया तेरा साइंस?! कहाँ गया तेरा अभेद्य केबिन?!"
+
+राघव अंधेरे में बैठा था, उसकी आवाज में अब कोई अकड़ नहीं बची थी। उसने धीरे से कहा, "मैंने सिर्फ मशीन बनाई थी... मुझे क्या पता था कि प्रकृति के इस अंतहीन विस्तार के सामने हमारा यह अहंकार एक तिनके से भी ज्यादा कमजोर है।"
+
+कबीर ने अंधेरे में टटोलते हुए कहा, "लड़ने से कुछ नहीं होगा दोस्तों... हमारे पास अब कुछ मिनट बचे हैं। अगर हमने कुछ नहीं किया, तो हम यहीं इस कांच के डिब्बे के अंदर दम तोड़ देंगे, और किसी को पता भी नहीं चलेगा कि हम कहाँ खो गए।"
+
+अनय ने अंधेरे में ही कुछ सोचने की कोशिश की। उसका तकनीकी दिमाग अभी भी आखिरी उम्मीद तलाश रहा था। उसने कहा, "एक रास्ता है... लेकिन वह जुआ है।"
+
+बाकी तीनों ने एक साथ अंधेरे में उसकी तरफ देखा। सोहम ने पूछा, "कैसा जुआ? क्या रास्ता है?"
+
+अनय ने कहा, "गाड़ी के नीचे एक इमरजेंसी मैनुअल एस्केप है—एक ऐसा मैकेनिक है जो ऊपर की छत के उस हिस्से को खोल सकता है जो दलदल के अभी भी थोड़ा ऊपर है। लेकिन उसे खोलने के लिए बाहर निकलना पड़ेगा... या फिर गाड़ी के अंदर से ही किसी को उस लीवर को खींचना होगा, जिसके लिए पूरी बैटरी कीची ऊर्जा को डाइवर्ट करना पड़ेगा। अगर हमने वह किया, तो गाड़ी का पूरा सिस्टम हमेशा के लिए शटडाउन हो जाएगा, और हमारे पास सिर्फ एक मौका होगा—बाहर निकलने का।"
+
+राघव ने गहरी सांस ली। उसने अंधेरे में खड़े होकर कहा, "मैं खोलूंगा।"
+
+कबीर ने चौंककर कहा, "तू पागल है क्या राघव?! बाहर दलदल है, वो विशाल एनाकोंडा है, और वो आदिवासी हैं! तू बाहर गया तो एक सेकंड में चीर दिया जाएगा!"
+
+राघव ने अंधेरे में एक कड़वी मुस्कान के साथ कहा, "तो फिर अंदर बैठकर धीरे-धीरे घुटकर मरने से क्या बेहतर है? मैंने ही इस केबिन को बनाया था, और इस केबिन से बाहर निकलने का रास्ता भी मुझे ही ढूँढना होगा।"
+
+-----------------------------------------------------------------------------------------------------------------------------
+
+
+
+अध्याय 9: आधी रात का जुआ
+केबिन के अंदर सन्नाटा ऐसा था जिसे हाथ से छुआ जा सकता था। बाहर रात का समय था, लेकिन उस घने जंगल में दिन और रात का कोई फर्क नहीं था—सिर्फ एक अंतहीन और काला नरक फैला हुआ था।
+
+राघव ने अपने हाथ में एक छोटी इमरजेंसी फ्लैशलाइट ली, जिसकी बैटरी भी लगभग जवाब दे चुकी थी। उसने अनय की बताई गई हिदायतों के मुताबिक छत के उस आपातकालीन हैच (Hatch) के पास अपनी जगह बनाई।
+
+सोहम और कबीर ने उसकी मदद के लिए अपने हाथ आगे बढ़ाए। कबीर ने कांपते हुए कहा, "राघव... संभलकर भाई। अगर कुछ गड़बड़ हुई, तो हम में से कोई नहीं बचेगा।"
+
+राघव ने सिर हिलाया। उसने छत के उस मैनुअल लीवर पर अपना हाथ रखा। 
+
+"एक... दो... तीन!"
+
+राघव ने पूरी ताकत से उस भारी लीवर को ऊपर की तरफ खींच दिया। 
+
+धड़... श्स्स्स्स्...
+
+एक भारी हाइड्रोलिक हिसिंग साउंड के साथ छत का वह कांच का ढक्कन अपनी जगह से हट गया। जैसे ही वह ढक्कन खुला, बाहर की भारी, घुटन भरी और सड़ी हुई बदबू से भरी हवा का एक झोंका सीधे अंदर आ घुसा। उस हवा में नमी इतनी थी कि ऐसा लगा मानो किसी ने सीधे फेफड़ों में पानी भर दिया हो।
+
+राघव ने अपनी फ्लैशलाइट जलाई और बाहर की तरफ देखने की कोशिश की। 
+
+छत के बिल्कुल ऊपर, घने पेड़ों की शाखाओं के बीच से आसमान का एक छोटा सा टुकड़ा दिखाई दे रहा था, जिस पर बारिश की हल्की बूंदें चमक रही थीं। लेकिन उस रोशनी के ठीक नीचे, गाड़ी की छत के पास ही कुछ ऐसा था जिसने राघव की सांसें रोक दीं।
+
+वह विशालकाय एनाकोंडा अपनी पूंछ को पेड़ की एक मोटी शाखा से लपेटे हुए, अपने सिर को सीधे राघव के ठीक सामने लटकाए हुए था। उस दानव की ठंडी, पीली आँखें सीधे राघव की आँखों में झाँक रही थीं। उसके खुले हुए जबड़े से टपकती हुई लार सीधे राघव के कंधे पर गिरी।
+
+राघव का दिल मानों एक पल के लिए रुक गया। वह अपनी जगह पर जड़ हो चुका था। 
+
+नीचे केबिन के अंदर से कबीर और सोहम ने चिल्लाकर कहा, "राघव! क्या है बाहर?! राघव!"
+
+राघव ने बिना आवाज निकाले अपने कांपते हाथों से उस आपातकालीन बूस्टर के मैनुअल स्विच को टटोलना शुरू किया, जो छत के बिल्कुल पास था। अगर वह इस स्विच को चालू कर देता, तो गाड़ी के बचे-कुचे चारों पहियों में एक साथ ऐसा झटका लगता कि वह उस दलदल को चीरकर आगे निकल सकती थी—बशर्ते वह खुद उस सांप के जबड़े से बच जाए।
+
+तभी, उस एनाकोंडा ने अपने सिर को बिजली की तेजी से आगे बढ़ाया और अपने फन को राघव की तरफ झपटने की कोशिश की। 
+
+राघव ने चीखते हुए अपने सिर को नीचे झुका लिया, और उसी सेकंड उसने अपने हाथ से उस बूस्टर स्विच को पूरी ताकत से नीचे की तरफ धकेल दिया।
+
+---------------------------------------------------------------------------------------------------------------------
+
+अध्याय 10: आख़िरी पलायन
+कड़कड़... कड़कड़... गड़गड़ाहट!
+
+गाड़ी के भीतर और बाहर एक साथ एक ऐसा भयानक भूकम्प जैसा कंपन पैदा हुआ। वह इमरजेंसी बूस्टर—जो आखिरी 3% बैटरी और शार्ट-सर्किट की ऊर्जा पर चल रहा था—उसने अपनी पूरी ताकत उस दलदल में झोंक दी।
+
+गाड़ी के चारों पहियों ने एक साथ ऐसे चक्कर खाए जैसे कोई भूखा शेर अपने शिकार पर झपटता है। उस भारी-भरकम तीन टन की मशीन ने दलदल के उस गहरे चूषण को चीरते हुए एक झटके में खुद को ऊपर उठा लिया। धड़ाम! 
+
+गाड़ी दलदल के उस कीचड़ से निकलकर सामने की सूखी और पथरीली जमीन पर जा गिरी। उस झटके से राघव अपने संतुलन को खो बैठा और वह सीधे छत से नीचे केबिन के फर्श पर आ गिरा। 
+
+एनाकोंडा, जो गाड़ी को जकड़े हुए था, उस अचानक हुए झटके और मशीन की गति से हवा में उछलकर दूर पेड़ों के बीच जा गिरा। उसकी दर्दनाक और गुस्से भरी दहाड़ पूरे जंगल में गूंज उठी।
+
+अनय, सोहम और कबीर ने तुरंत राघव को उठाया। गाड़ी का इंजन अब पूरी तरह शांत हो चुका था—बैटरी 0% पर पहुँच चुकी थी और उसका डिजिटल कंसोल हमेशा के लिए बुझ चुका था। वह कांच का केबिन अब सिर्फ एक शांत, अंधेरा और बेजान लोहे का डिब्बा बनकर रह गया था।
+
+लेकिन वे जिंदा थे।
+
+राघव हाँफते हुए फर्श पर लेटा हुआ था, उसके चेहरे पर खून और कीचड़ की परत थी, लेकिन उसकी आँखों में एक अजीब सी राहत थी। उसने आसमान की तरफ देखा, जो धीरे-धीरे साफ हो रहा था और पेड़ों के बीच से सुबह की पहली वास्तविक सुनहरी किरणें जमीन को छू रही थीं।
+
+सोहम ने रोते हुए राघव को गले लगा लिया। "हम बच गए... भाई, हम सच में बच गए!"
+
+कबीर ने खिड़की के बाहर देखा, जहाँ वह हरा, भयानक और अनंत अमेज़न का जंगल अपनी पूरी रहस्यमयी खामोशी में सो रहा था। उस जंगल ने उन्हें हराया नहीं था, लेकिन उन्हें यह सबक जरूर सिखा दिया था कि इंसान चाहे जितनी भी तकनीक और कांच के कवच बना ले, प्रकृति के इस विशाल और प्राचीन साम्राज्य के सामने उसका अहंकार केवल एक भ्रम मात्र है।
+
+उन्होंने गाड़ी के दरवाजों को मैनुअली खोला और बाहर उस खुली, ताजी हवा में कदम रखा। उनके पैरों के नीचे की जमीन ठोस थी। वे अमेज़न के उस हरे नरक से बाहर निकल चुके थे, लेकिन उनके दिलों पर उस जंगल की छाप हमेशा के लिए अंकित हो चुकी थी—एक ऐसी कहानी के रूप में जिसे वे कभी नहीं भूल सकते थे।
+
+----------------------------------------------------------------------------------------------------------------------
+
+विशाल सोलंकी
+
+
+
+    </script>
+
+    <!-- 1. TOP UTILITY BAR (DATE & TIME) -->
+    <div class="top-utility-bar">
+        <div class="utility-left">
+            <span class="utility-badge">100% FREE DIGITAL LIBRARY</span>
+            <span>Read & Listen Hindi & English E-Books Online Anytime</span>
+        </div>
+        <div class="top-utility-item">
+            <i class="fa-regular fa-clock"></i>
+            <span id="liveDateTime">Loading Date & Time...</span>
+        </div>
+    </div>
+
+    <!-- 2. MAIN STICKY HEADER -->
+    <header class="main-header">
+        <div class="header-inner">
+            <a href="https://www.maniebook.online/" id="headerLogoLink" class="site-logo">
+                <img id="siteLogoImg" src="" alt="Mani E-Book Logo">
+            </a>
+
+            <div class="nav-right-group">
+                <nav>
+                    <ul class="navbar-links" id="navbarLinks" aria-label="Main navigation">
+                        <li class="mobile-nav-close-row">
+                            <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close navigation">
+                                <i class="fa-solid fa-xmark"></i>
+                            </button>
+                        </li>
+                        <li><a href="https://www.maniebook.online/">Home</a></li>
+                        <li><a href="https://www.maniebook.online/#featured-book">About Us</a></li>
+                        <li><a href="https://www.maniebook.online/#videos-section">Authors</a></li>
+                        <li><a href="https://www.maniebook.online/#collections-section">Our Team</a></li>
+                        <li><a href="https://www.maniebook.online/#all-books-section">Become A Author</a></li>
+                        <li><a href="https://www.maniebook.online/">Disclaimer</a></li>
+                    </ul>
+                </nav>
+
+                <button class="saved-shelf-btn" onclick="openSavedShelf()" title="Your Saved Books">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span>My Shelf</span>
+                    <span class="saved-count-pill" id="savedCountBadge">0</span>
+                </button>
+
+                <button class="mobile-menu-toggle" onclick="toggleMobileNav()" aria-label="Toggle Menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE -->
+    <section class="full-bleed-header-banner" aria-label="Book Header Banner">
+        <img id="topHeaderBannerImg" src="" alt="Mani E-Book Header Banner">
+    </section>
+
+    <!-- 4. FULL-SCREEN BORDERED CONTENT SECTION -->
+    <main class="reader-main-wrapper">
+        <div class="reader-border-box theme-white" id="readerBorderBox">
+            <div class="reader-controls-bar">
+                <div class="ai-voice-toolbar" title="Listen Full Content in Clear AI Voice (Hindi & English)">
+                    <button type="button" class="ai-voice-btn" id="aiVoiceToggleBtn" onclick="toggleAIVoice()">
+                        <i class="fa-solid fa-volume-high" id="aiVoiceIcon"></i>
+                        <span id="aiVoiceLabel">Listen E-Book</span>
+                    </button>
+
+                    <div class="ai-audio-wave" id="aiAudioWave" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                    </div>
+
+                    <select id="aiVoiceRateSelect" class="ai-speed-select" onchange="changeAIVoiceSpeed()" title="Voice Speed">
+                        <option value="0.85">0.85x</option>
+                        <option value="1" selected>1.0x</option>
+                        <option value="1.15">1.15x</option>
+                        <option value="1.3">1.3x</option>
+                    </select>
+
+                    <button type="button" class="ai-voice-stop-btn" id="aiVoiceStopBtn" onclick="stopAIVoice(true)" title="Stop Voice">
+                        <i class="fa-solid fa-stop"></i> Stop
+                    </button>
+
+                    <span class="ai-voice-status-text" id="aiVoiceStatus">Listen Hindi &amp; English Voice</span>
+                </div>
+
+                <div class="theme-switcher-wrapper">
+                    <div class="desktop-theme-boxes" role="group" aria-label="Reading Theme">
+                        <button type="button" class="theme-box-btn box-white active-theme" id="themeBtnWhite" onclick="setReaderTheme('white')">
+                            <i class="fa-regular fa-sun"></i> White
+                        </button>
+                        <button type="button" class="theme-box-btn box-cream" id="themeBtnCream" onclick="setReaderTheme('cream')">
+                            <i class="fa-solid fa-book-open"></i> Cream
+                        </button>
+                        <button type="button" class="theme-box-btn box-dark" id="themeBtnDark" onclick="setReaderTheme('dark')">
+                            <i class="fa-solid fa-moon"></i> Dark
+                        </button>
+                    </div>
+
+                    <select id="mobileThemeDropdown" class="mobile-theme-dropdown" onchange="setReaderTheme(this.value)" aria-label="Select Reading Theme">
+                        <option value="white" selected>Theme: White</option>
+                        <option value="cream">Theme: Cream</option>
+                        <option value="dark">Theme: Dark</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- AUTO-FORMATTED LEFT-ALIGNED CONTENT AREA -->
+            <article class="story-content-area" id="storyContentArea">
+                <div class="story-book-header">
+                    <!-- Title & Views automatic BOOK_SETTINGS se load honge -->
+                    <h1 class="story-book-title" data-book-title></h1>
+                    <div class="story-book-meta">
+                        <span><i class="fa-solid fa-eye" style="color:#f17329;"></i> <span data-book-views></span> Views</span>
+                        <span><i class="fa-solid fa-language" style="color:#2563eb;"></i> Listen Hindi &amp; English Voice</span>
+                    </div>
+                </div>
+
+                <div id="formattedStoryBody"></div>
+
+                <div class="story-end-bar">
+                    <div style="font-weight:700; font-size:14px;">&copy; Mani E-Book Digital Edition</div>
+                    <button type="button" class="story-share-btn" onclick="shareThisBook()">
+                        <i class="fa-solid fa-share-nodes"></i> Share This Book
+                    </button>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- SAVED SHELF MODAL -->
+    <div class="lib-overlay" id="savedShelfOverlay" onclick="closeSavedShelf()">
+        <div class="lib-popup" onclick="event.stopPropagation()">
+            <span class="lib-close" onclick="closeSavedShelf()">&times;</span>
+            <h3 style="margin-bottom: 8px; color: #1e3a8a;"><i class="fa-solid fa-bookmark" style="color:#f17329;"></i> My Saved Reading Shelf</h3>
+            <p style="font-size:13px; color:#64748b; margin-bottom:14px;">Click below to bookmark this book anytime.</p>
+            <div id="savedShelfBody" style="padding:14px; border:1px solid #e2e8f0; border-radius:12px;"></div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Mani E-Book. All Rights Reserved.</p>
+        <p>Read Free Books Anytime, Anywhere</p>
+    </footer>
+
+    <div id="maniToast" class="mani-toast" role="status" aria-live="polite"></div>
+
+    <script>
+        /* ================= SINGLE-SOURCE SYNC FOR BOOK TITLE & VIEWS ================= */
+        function syncBookSettings() {
+            const title = (BOOK_SETTINGS.bookTitle || "").trim();
+            const views = (BOOK_SETTINGS.bookViews || "").trim();
+
+            document.querySelectorAll('[data-book-title]').forEach(el => {
+                el.textContent = title;
+            });
+
+            document.querySelectorAll('[data-book-views]').forEach(el => {
+                el.textContent = views;
+            });
+
+            const bannerEl = document.getElementById('topHeaderBannerImg');
+            if (bannerEl && BOOK_SETTINGS.headerBannerUrl) bannerEl.src = BOOK_SETTINGS.headerBannerUrl;
+
+            const logoEl = document.getElementById('siteLogoImg');
+            if (logoEl && BOOK_SETTINGS.siteLogoUrl) logoEl.src = BOOK_SETTINGS.siteLogoUrl;
+
+            document.title = title ? `${title} | Mani E-Book` : "Mani E-Book | Digital Reader";
+        }
+        syncBookSettings();
+
+        /* ================= LIVE DATE & TIME ================= */
+        function updateLiveClock() {
+            const now = new Date();
+            const clockEl = document.getElementById('liveDateTime');
+            if (clockEl) {
+                clockEl.textContent = now.toLocaleString('en-IN', {
+                    weekday: 'short',
+                    day: '2-digit',
+                    month: 'short',
+                    year: 'numeric',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                    second: '2-digit',
+                    hour12: true
+                });
+            }
+        }
+        setInterval(updateLiveClock, 1000);
+        updateLiveClock();
+
+        /* ================= MOBILE NAVIGATION ================= */
+        function toggleMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            const isOpen = nav.classList.toggle('open');
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', String(isOpen));
+        }
+
+        function closeMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            if (nav) nav.classList.remove('open');
+            document.body.style.overflow = '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', 'false');
+        }
+
+        /* ================= TOAST NOTIFICATION ================= */
+        let toastTimer = null;
+        function showManiToast(message) {
+            const toast = document.getElementById('maniToast');
+            if (!toast) return;
+            toast.innerHTML = `<i class="fa-solid fa-circle-check" style="color:#4ade80;"></i> <span>${message}</span>`;
+            toast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove('show'), 2800);
+        }
+
+        /* ================= THEME SWITCHER ================= */
+        function setReaderTheme(themeName) {
+            const box = document.getElementById('readerBorderBox');
+            if (!box) return;
+
+            box.classList.remove('theme-white', 'theme-cream', 'theme-dark');
+            if (themeName === 'cream') box.classList.add('theme-cream');
+            else if (themeName === 'dark') box.classList.add('theme-dark');
+            else {
+                themeName = 'white';
+                box.classList.add('theme-white');
+            }
+
+            const btnWhite = document.getElementById('themeBtnWhite');
+            const btnCream = document.getElementById('themeBtnCream');
+            const btnDark = document.getElementById('themeBtnDark');
+            if (btnWhite) btnWhite.classList.toggle('active-theme', themeName === 'white');
+            if (btnCream) btnCream.classList.toggle('active-theme', themeName === 'cream');
+            if (btnDark) btnDark.classList.toggle('active-theme', themeName === 'dark');
+
+            const mobileSelect = document.getElementById('mobileThemeDropdown');
+            if (mobileSelect && mobileSelect.value !== themeName) {
+                mobileSelect.value = themeName;
+            }
+        }
+
+        /* ================= MY SHELF BOOKMARK SYSTEM ================= */
+        function isCurrentBookSaved() {
+            try {
+                const list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                return list.includes(BOOK_SETTINGS.bookTitle);
+            } catch (e) {
+                return false;
+            }
+        }
+
+        function updateSavedBadge() {
+            const badge = document.getElementById('savedCountBadge');
+            if (badge) badge.textContent = isCurrentBookSaved() ? '1' : '0';
+        }
+
+        function toggleCurrentBookSave() {
+            try {
+                let list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                if (list.includes(BOOK_SETTINGS.bookTitle)) {
+                    list = list.filter(t => t !== BOOK_SETTINGS.bookTitle);
+                    showManiToast('Removed from My Shelf');
+                } else {
+                    list.push(BOOK_SETTINGS.bookTitle);
+                    showManiToast('Saved to My Shelf!');
+                }
+                localStorage.setItem('maniEbookSingleSaved', JSON.stringify(list));
+            } catch (e) {}
+            updateSavedBadge();
+            openSavedShelf();
+        }
+
+        function openSavedShelf() {
+            const body = document.getElementById('savedShelfBody');
+            const saved = isCurrentBookSaved();
+            body.innerHTML = `
+                <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; text-align:left;">
+                    <img src="${BOOK_SETTINGS.coverImageUrl}" alt="${BOOK_SETTINGS.bookTitle}" style="width:52px; height:76px; object-fit:cover; border-radius:6px;">
+                    <div style="flex:1;">
+                        <div style="font-weight:800; color:#0f172a; font-size:14px;">${BOOK_SETTINGS.bookTitle}</div>
+                        <div style="font-size:12px; color:#64748b; margin-top:2px;"><i class="fa-solid fa-eye" style="color:#f17329;"></i> ${BOOK_SETTINGS.bookViews} Views</div>
+                    </div>
+                    <button type="button" onclick="toggleCurrentBookSave()" style="padding:8px 14px; border-radius:8px; border:none; background:${saved ? '#dc2626' : '#1e3a8a'}; color:#fff; font-weight:700; font-size:12px; cursor:pointer;">
+                        ${saved ? 'Remove' : 'Save Book'}
+                    </button>
+                </div>
+            `;
+            document.getElementById('savedShelfOverlay').style.display = 'flex';
+        }
+
+        function closeSavedShelf() {
+            document.getElementById('savedShelfOverlay').style.display = 'none';
+        }
+        updateSavedBadge();
+
+        /* ================= AUTO-FORMATTER FOR RAW SIMPLE CONTENT ================= */
+        let formattedBlocks = [];
+
+        function escapeHTML(str) {
+            return str
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function buildFormattedStoryContent() {
+            const rawScript = document.getElementById('rawBookStoryText');
+            const container = document.getElementById('formattedStoryBody');
+            if (!rawScript || !container) return;
+
+            const rawText = rawScript.textContent || '';
+            const lines = rawText
+                .split(/\r?\n/)
+                .map(line => line.trim())
+                .filter(line => line.length > 0);
+
+            container.innerHTML = '';
+            formattedBlocks = [];
+
+            lines.forEach((line, index) => {
+                if (index === 0 && /^\d+[kKmM]?\s*Views$/i.test(line)) {
+                    return;
+                }
+
+                if (/^[_\-*=]{5,}$/.test(line)) {
+                    const hr = document.createElement('hr');
+                    hr.className = 'story-divider';
+                    container.appendChild(hr);
+                    return;
+                }
+
+                const isMainHeading = /^(भूमिका|प्रस्तावना|उपसंहार|अध्याय\s*\d+|chapter\s*\d+|part\s*\d+|भाग\s*\d+)/i.test(line);
+
+                const isSubHeading = !isMainHeading && (
+                    /^\d+\.\s+[^।.!?]{3,90}$/.test(line) ||
+                    (line.length <= 75 && !/[।.!?,:;"“”'’]$/.test(line) && index > 0)
+                );
+
+                let el;
+                if (isMainHeading) {
+                    el = document.createElement('h2');
+                    el.className = 'story-chapter-heading';
+                    el.innerHTML = escapeHTML(line);
+                } else if (isSubHeading) {
+                    el = document.createElement('h3');
+                    el.className = 'story-sub-heading';
+                    el.innerHTML = escapeHTML(line);
+                } else {
+                    el = document.createElement('p');
+                    el.className = 'story-paragraph';
+                    if (/^["“'‘]/.test(line)) {
+                        el.classList.add('dialogue-line');
+                    }
+                    el.innerHTML = escapeHTML(line);
+                }
+
+                const blockIndex = formattedBlocks.length;
+                el.setAttribute('data-block-index', String(blockIndex));
+                container.appendChild(el);
+
+                formattedBlocks.push({
+                    index: blockIndex,
+                    text: line,
+                    element: el
+                });
+            });
+        }
+
+        buildFormattedStoryContent();
+
+        function shareThisBook() {
+            const pageUrl = window.location.href;
+            const shareText = `पढ़ें "${BOOK_SETTINGS.bookTitle}" पूरी किताब मुफ्त में Mani E-Book पर: ${pageUrl}`;
+            if (navigator.share) {
+                navigator.share({
+                    title: BOOK_SETTINGS.bookTitle,
+                    text: shareText,
+                    url: pageUrl
+                }).catch(() => {});
+            } else if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(shareText).then(() => {
+                    showManiToast('Book link copied! Share with your friends.');
+                });
+            } else {
+                showManiToast('Share link ready: ' + pageUrl);
+            }
+        }
+
+        /* ================= ZERO-ERROR AI VOICE ENGINE ================= */
+        const voiceEngine = {
+            isPlaying: false,
+            isPaused: false,
+            sentenceQueue: [],
+            currentIndex: 0,
+            sessionToken: 0,
+            keepAliveTimer: null,
+            voices: []
+        };
+
+        function loadSystemVoices() {
+            if (!('speechSynthesis' in window)) return;
+            const list = window.speechSynthesis.getVoices();
+            if (list && list.length > 0) {
+                voiceEngine.voices = list;
+            }
+        }
+
+        if ('speechSynthesis' in window) {
+            loadSystemVoices();
+            window.speechSynthesis.onvoiceschanged = loadSystemVoices;
+        }
+
+        function detectTextLanguage(text) {
+            const hindiChars = text.match(/[\u0900-\u097F]/g) || [];
+            const englishChars = text.match(/[A-Za-z]/g) || [];
+            return hindiChars.length >= englishChars.length ? 'hi-IN' : 'en-IN';
+        }
+
+        function getBestVoiceForLang(langCode) {
+            if (!voiceEngine.voices || voiceEngine.voices.length === 0) {
+                loadSystemVoices();
+            }
+            const voices = voiceEngine.voices || [];
+            if (voices.length === 0) return null;
+
+            const isHindi = langCode.startsWith('hi');
+            const preferredNames = isHindi
+                ? ['natural', 'neural', 'swara', 'madhur', 'google हिन्दी', 'google hindi', 'hindi', 'hi-in', 'lekha', 'hemant', 'kalpana']
+                : ['natural', 'neural', 'aria', 'jenny', 'guy', 'neerja', 'prabhat', 'google uk english', 'google us english', 'samantha', 'daniel', 'en-in', 'en-us', 'en-gb'];
+
+            for (const kw of preferredNames) {
+                const match = voices.find(v => {
+                    const nameLow = (v.name || '').toLowerCase();
+                    const langLow = (v.lang || '').toLowerCase();
+                    const langOk = isHindi ? langLow.startsWith('hi') : langLow.startsWith('en');
+                    return langOk && nameLow.includes(kw);
+                });
+                if (match) return match;
+            }
+
+            const fallback = voices.find(v => (v.lang || '').toLowerCase().startsWith(isHindi ? 'hi' : 'en'));
+            return fallback || voices[0];
+        }
+
+        function buildSentenceQueue() {
+            const queue = [];
+            for (const block of formattedBlocks) {
+                const cleaned = block.text
+                    .replace(/[—–]+/g, ', ')
+                    .replace(/\s+/g, ' ')
+                    .trim();
+                if (!cleaned) continue;
+
+                const sentences = cleaned.match(/[^।.!?]+[।.!?]*|[^।.!?]+$/g) || [cleaned];
+                for (let s of sentences) {
+                    s = s.trim();
+                    if (!s) continue;
+                    if (s.length <= 155) {
+                        queue.push({ text: s, blockIndex: block.index });
+                    } else {
+                        const parts = s.split(/([,;:])/);
+                        let buf = '';
+                        for (const p of parts) {
+                            if ((buf + p).length > 155 && buf.trim().length > 0) {
+                                queue.push({ text: buf.trim(), blockIndex: block.index });
+                                buf = p;
+                            } else {
+                                buf += p;
+                            }
+                        }
+                        if (buf.trim()) {
+                            queue.push({ text: buf.trim(), blockIndex: block.index });
+                        }
+                    }
+                }
+            }
+            return queue;
+        }
+
+        function highlightCurrentBlock(blockIndex) {
+            document.querySelectorAll('.speaking-now').forEach(el => el.classList.remove('speaking-now'));
+            if (blockIndex === null || blockIndex === undefined) return;
+            const block = formattedBlocks[blockIndex];
+            if (block && block.element) {
+                block.element.classList.add('speaking-now');
+                const rect = block.element.getBoundingClientRect();
+                const inView = rect.top >= 90 && rect.bottom <= (window.innerHeight - 60);
+                if (!inView) {
+                    block.element.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+            }
+        }
+
+        function updateAIVoiceUI() {
+            const btn = document.getElementById('aiVoiceToggleBtn');
+            const icon = document.getElementById('aiVoiceIcon');
+            const label = document.getElementById('aiVoiceLabel');
+            const wave = document.getElementById('aiAudioWave');
+            const stopBtn = document.getElementById('aiVoiceStopBtn');
+            const statusText = document.getElementById('aiVoiceStatus');
+
+            if (!btn) return;
+
+            btn.classList.remove('playing', 'paused');
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                btn.classList.add('playing');
+                icon.className = 'fa-solid fa-pause';
+                label.textContent = 'Pause Voice';
+                wave.classList.add('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Reading aloud...';
+            } else if (voiceEngine.isPlaying && voiceEngine.isPaused) {
+                btn.classList.add('paused');
+                icon.className = 'fa-solid fa-play';
+                label.textContent = 'Resume Voice';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Paused (Click Resume to continue)';
+            } else {
+                icon.className = 'fa-solid fa-volume-high';
+                label.textContent = 'Listen E-Book';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'none';
+                if (statusText) statusText.textContent = 'Listen Hindi & English Voice';
+            }
+        }
+
+        function startKeepAlive() {
+            stopKeepAlive();
+            voiceEngine.keepAliveTimer = setInterval(() => {
+                if (voiceEngine.isPlaying && !voiceEngine.isPaused && 'speechSynthesis' in window) {
+                    if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+                        window.speechSynthesis.pause();
+                        window.speechSynthesis.resume();
+                    }
+                }
+            }, 8500);
+        }
+
+        function stopKeepAlive() {
+            if (voiceEngine.keepAliveTimer) {
+                clearInterval(voiceEngine.keepAliveTimer);
+                voiceEngine.keepAliveTimer = null;
+            }
+        }
+
+        function cancelSpeechSynthesis() {
+            voiceEngine.sessionToken++;
+            stopKeepAlive();
+            if ('speechSynthesis' in window) {
+                try {
+                    window.speechSynthesis.cancel();
+                } catch (e) {}
+            }
+        }
+
+        function speakFromCurrentIndex(token) {
+            if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+
+            if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                stopAIVoice(false);
+                showManiToast('Complete E-Book Audio Finished');
+                return;
+            }
+
+            const item = voiceEngine.sentenceQueue[voiceEngine.currentIndex];
+            highlightCurrentBlock(item.blockIndex);
+
+            const langCode = detectTextLanguage(item.text);
+            const utterance = new SpeechSynthesisUtterance(item.text);
+            const selectedVoice = getBestVoiceForLang(langCode);
+
+            if (selectedVoice) {
+                utterance.voice = selectedVoice;
+                utterance.lang = selectedVoice.lang || langCode;
+            } else {
+                utterance.lang = langCode;
+            }
+
+            const rateSelect = document.getElementById('aiVoiceRateSelect');
+            utterance.rate = rateSelect ? parseFloat(rateSelect.value) || 1.0 : 1.0;
+            utterance.pitch = 1.0;
+            utterance.volume = 1.0;
+
+            utterance.onend = function () {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                voiceEngine.currentIndex++;
+                speakFromCurrentIndex(token);
+            };
+
+            utterance.onerror = function (event) {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                if (event && (event.error === 'interrupted' || event.error === 'canceled')) return;
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 120);
+            };
+
+            try {
+                window.speechSynthesis.speak(utterance);
+            } catch (e) {
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 150);
+            }
+        }
+
+        function toggleAIVoice() {
+            if (!('speechSynthesis' in window)) {
+                showManiToast('आपके ब्राउज़र में AI Voice उपलब्ध नहीं है।');
+                return;
+            }
+
+            if (!voiceEngine.isPlaying) {
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    voiceEngine.sentenceQueue = buildSentenceQueue();
+                }
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    showManiToast('पढ़ने के लिए कोई कंटेंट नहीं मिला।');
+                    return;
+                }
+                if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                    voiceEngine.currentIndex = 0;
+                }
+
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                voiceEngine.isPlaying = true;
+                voiceEngine.isPaused = false;
+                updateAIVoiceUI();
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+                showManiToast('Start Reading');
+                return;
+            }
+
+            if (!voiceEngine.isPaused) {
+                voiceEngine.isPaused = true;
+                cancelSpeechSynthesis();
+                updateAIVoiceUI();
+                showManiToast('Pause Reading');
+                return;
+            }
+
+            voiceEngine.isPaused = false;
+            const token = ++voiceEngine.sessionToken;
+            updateAIVoiceUI();
+            startKeepAlive();
+            speakFromCurrentIndex(token);
+            showManiToast('Start Again Reading');
+        }
+
+        function changeAIVoiceSpeed() {
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+            }
+        }
+
+        function stopAIVoice(showMsg) {
+            cancelSpeechSynthesis();
+            voiceEngine.isPlaying = false;
+            voiceEngine.isPaused = false;
+            voiceEngine.currentIndex = 0;
+            highlightCurrentBlock(null);
+            updateAIVoiceUI();
+            if (showMsg) {
+                showManiToast('Stop Reading');
+            }
+        }
+
+        window.addEventListener('beforeunload', () => {
+            cancelSpeechSynthesis();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeMobileNav();
+                closeSavedShelf();
+            }
+        });
+
+        /* ================= STRICT SECURITY ================= */
+        (function enforceStrictSecurity() {
+            document.addEventListener('contextmenu', function (e) {
+                e.preventDefault();
+                return false;
+            }, { capture: true });
+
+            ['copy', 'cut', 'dragstart', 'drop', 'dragover', 'selectstart'].forEach(function (evt) {
+                document.addEventListener(evt, function (e) {
+                    e.preventDefault();
+                    return false;
+                }, { capture: true });
+            });
+
+            document.addEventListener('keydown', function (e) {
+                const key = (e.key || '').toLowerCase();
+                const ctrlOrMeta = e.ctrlKey || e.metaKey;
+
+                if (e.key === 'F12' || e.keyCode === 123) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && e.shiftKey && ['i', 'j', 'c', 'k', 'm'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && ['u', 's', 'p', 'c', 'x', 'a', '+', '-', '=', '_', '0'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+            }, { capture: true });
+
+            window.addEventListener('wheel', function (e) {
+                if (e.ctrlKey || e.metaKey) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+
+            ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (gEvt) {
+                document.addEventListener(gEvt, function (e) {
+                    e.preventDefault();
+                }, { passive: false, capture: true });
+            });
+
+            document.addEventListener('touchmove', function (e) {
+                if (e.touches && e.touches.length > 1) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+        })();
+    </script>
+</body>
+</html>
