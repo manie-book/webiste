@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Page Title -->
+  <title>About Our Team – Mani E-Book</title>
+  
+  <!-- Favicon (Apne icon ka link href="" me daalein) -->
+  <link rel="icon" type="image/png" href="https://via.placeholder.com/32x32/d32f2f/ffffff?text=M">
+  <link rel="apple-touch-icon" href="https://via.placeholder.com/180x180/d32f2f/ffffff?text=M">
+
+  <!-- Font Awesome Icon Link -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  
+  <style>
+    /* Basic Reset & Full Content Protection */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      /* Text selection aur copy block karne ke liye */
+      -webkit-user-select: none; /* Safari */
+      -moz-user-select: none;    /* Firefox */
+      -ms-user-select: none;     /* IE10+/Edge */
+      user-select: none;         /* Standard */
+      -webkit-touch-callout: none; /* Mobile long-press menu block */
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background-color: #f9f9f9;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* Sabhi images par click, drag aur save block karne ke liye */
+    img {
+      pointer-events: none;
+      -webkit-user-drag: none;
+      user-drag: none;
+    }
+
+    /* Header Section */
+    .header-bar {
+      background-color: #ffffff;
+      padding: 15px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    /* Logo Container (Rectangular & Responsive) */
+    .logo-link {
+      display: inline-block;
+      width: 180px;
+      height: 55px;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .logo-link img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: left center;
+      display: block;
+    }
+
+    /* Back to Homepage Button */
+    .home-btn {
+      text-decoration: none;
+      color: #d32f2f;
+      font-weight: 600;
+      font-size: 16px;
+      padding: 8px 15px;
+      border: 1.5px solid #d32f2f;
+      border-radius: 5px;
+      transition: all 0.3s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+    }
+
+    .home-btn:hover {
+      background-color: #d32f2f;
+      color: #ffffff;
+    }
+
+    /* Main Content Container */
+    .container {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 25px;
+      background: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      flex: 1;
+    }
+
+    .page-title {
+      font-family: "Times New Roman", Times, serif;
+      font-size: 28px;
+      font-weight: bold;
+      font-style: italic;
+      color: #111;
+      margin-bottom: 25px;
+      border-bottom: 2px solid #d32f2f;
+      padding-bottom: 10px;
+    }
+
+    /* Content Sections (Desktop Side-by-Side) */
+    .content-row {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      margin-bottom: 30px;
+    }
+
+    .content-row img {
+      width: 300px;
+      max-width: 100%;
+      height: auto;
+      border-radius: 6px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      flex-shrink: 0;
+    }
+
+    .content-text {
+      font-family: "Times New Roman", Times, serif;
+      font-size: 20px;
+      font-style: italic;
+      color: #222;
+      text-align: left;
+    }
+
+    .full-width-text {
+      font-family: "Times New Roman", Times, serif;
+      font-size: 20px;
+      font-style: italic;
+      color: #222;
+      margin-top: 10px;
+    }
+
+    /* Red Footer */
+    .footer {
+      background-color: #d32f2f;
+      color: #ffffff;
+      text-align: center;
+      padding: 20px 15px;
+      margin-top: auto;
+      font-size: 15px;
+    }
+
+    /* Mobile View Adjustments */
+    @media (max-width: 768px) {
+      .header-bar {
+        padding: 12px 15px;
+      }
+
+      .logo-link {
+        width: 130px;
+        height: 45px;
+      }
+
+      .home-btn {
+        font-size: 14px;
+        padding: 6px 10px;
+      }
+
+      .container {
+        margin: 15px;
+        padding: 15px;
+      }
+
+      .page-title {
+        font-size: 24px;
+      }
+
+      .content-row {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+      }
+
+      .content-row img {
+        width: 100%;
+        max-width: 320px;
+      }
+
+      .content-text, .full-width-text {
+        font-size: 18px;
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body oncontextmenu="return false;" onselectstart="return false;" ondragstart="return false;">
+
+  <!-- Header Section -->
+  <header class="header-bar">
+    <!-- Left Side Rectangular Logo Hyperlink (Sirf logo aur home button clickable rahenge) -->
+    <a href="https://www.manie-book.online/" class="logo-link">
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipa2JUqgSdfGTpJvsbhv3CLA1a_r4ReqpLK3Np6aKsQIePitUtvcLnunyfpVeOg5Enuu9LiVwHsuX4hWeq_bokbSE3aB5SHxcWEId95mIul4-Rn_daTv7aInRcR-PP3eKcbnjeDM3qR5OOVAnHp2hX47ZmYfr3kgPd7CEjSyf6DGUb17pVWpPy7i7JLxQ3/s1600/Add%20a%20heading.pngtext=MANI+E-BOOK" alt="Mani E-Book Logo">
+    </a>
+
+    <!-- Right Side Back to Homepage with Home Icon -->
+    <a href="https://www.manie-book.online/" class="home-btn">
+      <i class="fa fa-home"></i> Back to Homepage
+    </a>
+  </header>
+
+  <!-- Main Content Section -->
+  <main class="container">
+    <h1 class="page-title">About Our Team – Mani E-Book</h1>
+
+    <!-- First Image & Text Row -->
+    <div class="content-row">
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgskeZRl-x_uz5clMjm4PP62u12GbQHAQi9F4wtCvjpUGeqC_zDS-PCAhC-rXxo48lqubbubNiBvDEjpL1pDA_jPmQPGWB4dkDX9nOXN4AxShBLM0nQOZBD5qcZedlDfjEPhRU5QMNppJ3ZWMMZpcQoVt4wQ8AVXIhz9O6BjqHTrdXBfDJrZ9O7Q0zRwoDl/s320/IMG_1220.jpeg" alt="Mani E-Book Team">
+      <div class="content-text">
+        The Mani EBook team is a dedicated group of individuals who work continuously to develop, manage, and maintain the website in a smooth and professional manner. Our team ensures that the platform remains user-friendly, well-organized, and technically sound at all times.
+      </div>
+    </div>
+
+    <!-- Second Image & Text Row (Anchor tag hata diya gaya hai taaki image clickable na rahe) -->
+    <div class="content-row">
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaFMz-3b5NbBhnP_i1HrSlmGhoHY9EhuTbCKlD4i46L2B2llWFbhj1QNjOLhv4vf7CsAVrmJ0B_1lIbG3LCq8N9MntCSZcuXbej5jOhkrAtxzHqAwmYga4wiG7OZUwmYZlpS43wBdsJP8FFWawjRzPdLV29RoUxQF_WCn_rZuXy6lK5GF5BezL6WdsEJIm/s320/IMG_1223.jpeg" alt="Book Formatting">
+      <div class="content-text">
+        We carefully review and properly format every small book submitted by authors. Each book is thoughtfully set, structured, and uploaded to the website so that readers can enjoy a clean, clear, and engaging reading experience.
+      </div>
+    </div>
+
+    <!-- Bottom Paragraph -->
+    <div class="full-width-text">
+      Behind the scenes, our team focuses on quality, consistency, and timely updates—making sure that every piece of content reflects the values and vision of Mani EBook. Through teamwork and commitment, we strive to support writers and provide readers with meaningful digital reading content.
+    </div>
+  </main>
+
+  <!-- Red Footer with White Text -->
+  <footer class="footer">
+    <p>&copy; 2026 Mani E-Book. All Rights Reserved.</p>
+        <p>Read Free Books Anytime, Anywhere</p>
+  </footer>
+
+  <!-- Keyboard Shortcuts (Copy, Save, Inspect, Source Code) Block Script -->
+  <script>
+    // Right-click disable
+    document.addEventListener('contextmenu', function(e) {
+      e.preventDefault();
+    });
+
+    // Keyboard shortcuts disable (Ctrl+C, Ctrl+S, Ctrl+U, Ctrl+P, F12)
+    document.addEventListener('keydown', function(e) {
+      if (
+        e.key === 'F12' || 
+        (e.ctrlKey && (e.key === 'c' || e.key === 'C' || e.key === 's' || e.key === 'S' || e.key === 'u' || e.key === 'U' || e.key === 'p' || e.key === 'P')) ||
+        (e.ctrlKey && e.shiftKey && (e.key === 'I' || e.key === 'i' || e.key === 'J' || e.key === 'j' || e.key === 'C' || e.key === 'c'))
+      ) {
+        e.preventDefault();
+        return false;
+      }
+    });
+  </script>
+
+</body>
+</html>
