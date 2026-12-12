@@ -1,0 +1,2893 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Mani E-Book — Read Full Digital Book Online">
+    <meta name="author" content="Mani E-Book">
+    <title>Mani E-Book | Digital Reader</title>
+
+    <!-- Website Favicon Icon -->
+    <link rel="icon" type="image/jpeg" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+    <link rel="apple-touch-icon" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- =========================================================================
+         YAHAN SE EK HI JAGAH PAR BOOK TITLE AUR VIEWS BADLEIN (SIRF YAHI EDIT KAREIN)
+         ========================================================================= -->
+    <script>
+        const BOOK_SETTINGS = {
+            bookTitle: "माँ जब तू थी, तब सब था",   // <-- Book Title yahan badlein
+            bookViews: "640K",                        // <-- Views yahan badlein (jaise "250K" ya "1.2M")
+            coverImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNr5383ulUBhDpqRe_LAgxXpgpsrvOD2XsC2kS3RwwnTREI0f_fuKrWhyeuuUpcs1DSUCY5M011NMAd_NojYjN0DzSJq7OoXJ86FncYv_Y197UlPd-sku6ltVrQEbZh49DVr6gD4WkkdXnFaEcnF1muxKbi66akjcVwnh1arjkX-jJBGPs8XECLkAkkpH5/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg",
+            headerBannerUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjel1RMy7ZHZZsNjxrJ30gmmGQQxaA-NE04iGx4KPj5S-Z5JSLztXVz-7vUsSzmEMP0I32bkDMGcgzRGAlOAS9fclrwTv0iiU5wvxVLNyJMajQrg4vEs2AdpM5OU14kwh-E5gXoQnLXs6jyrsY5l8iA1z2MYHAcM7HMsRslv8MQ1hFCsdQ2oktedKU4DSg4/s1600/bookcover.png",
+            siteLogoUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipa2JUqgSdfGTpJvsbhv3CLA1a_r4ReqpLK3Np6aKsQIePitUtvcLnunyfpVeOg5Enuu9LiVwHsuX4hWeq_bokbSE3aB5SHxcWEId95mIul4-Rn_daTv7aInRcR-PP3eKcbnjeDM3qR5OOVAnHp2hX47ZmYfr3kgPd7CEjSyf6DGUb17pVWpPy7i7JLxQ3/s1600/Add%20a%20heading.png"
+        };
+    </script>
+
+    <style>
+        /* ================= GLOBAL RESET & STRICT SECURITY LOCK ================= */
+        :root {
+            --primary-navy: #1e3a8a;
+            --primary-blue: #2563eb;
+            --accent-orange: #f17329;
+            --accent-gold: #d97706;
+            --surface-bg: #f1f5f9;
+            --text-dark: #0f172a;
+            --text-muted: #475569;
+            --footer-red: #d32f2f;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Segoe UI', sans-serif;
+            background-color: var(--surface-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+            touch-action: pan-x pan-y !important;
+            -ms-touch-action: pan-x pan-y !important;
+            -webkit-text-size-adjust: 100% !important;
+            -webkit-user-select: none !important;
+            -moz-user-select: none !important;
+            -ms-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+        }
+
+        img, svg {
+            max-width: 100%;
+            display: block;
+            -webkit-user-drag: none !important;
+            user-drag: none !important;
+            -webkit-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+            pointer-events: none !important;
+        }
+
+        /* ================= 1. TOP UTILITY BAR (DATE & TIME) ================= */
+        .top-utility-bar {
+            width: 100%;
+            background: linear-gradient(90deg, #0f172a 0%, #1e3a8a 100%);
+            color: #ffffff;
+            padding: 8px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12.5px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .utility-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #e2e8f0;
+        }
+
+        .utility-badge {
+            background: rgba(241, 115, 41, 0.22);
+            border: 1px solid rgba(241, 115, 41, 0.55);
+            color: #fdba74;
+            padding: 2px 10px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 11px;
+        }
+
+        .top-utility-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 600;
+        }
+
+        /* ================= 2. MAIN STICKY HEADER ================= */
+        .main-header {
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+            position: sticky;
+            top: 0;
+            z-index: 9990;
+        }
+
+        .header-inner {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 8px 22px;
+            min-height: 64px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .site-logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .site-logo img {
+            height: 46px;
+            width: auto;
+            border-radius: 6px;
+            object-fit: contain;
+        }
+
+        .nav-right-group {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-left: auto;
+        }
+
+        .navbar-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            list-style: none;
+        }
+
+        .navbar-links a {
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 600;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+
+        .navbar-links a:hover {
+            color: var(--accent-orange);
+        }
+
+        .saved-shelf-btn {
+            background: #eff6ff;
+            color: var(--primary-navy);
+            border: 1px solid #bfdbfe;
+            padding: 8px 13px;
+            border-radius: 999px;
+            font-size: 12.5px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            white-space: nowrap;
+            transition: all 0.2s;
+        }
+
+        .saved-shelf-btn:hover {
+            background: var(--primary-navy);
+            color: #ffffff;
+        }
+
+        .saved-count-pill {
+            background: var(--accent-orange);
+            color: #fff;
+            font-size: 11px;
+            padding: 1px 7px;
+            border-radius: 999px;
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 23px;
+            color: #1e293b;
+            cursor: pointer;
+        }
+
+        .mobile-nav-close-row { display: none; }
+
+        /* ================= 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE ================= */
+        .full-bleed-header-banner {
+            width: 100vw;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: linear-gradient(90deg, #1b100a 0%, #2d1a10 50%, #1b100a 100%);
+            line-height: 0;
+            position: relative;
+        }
+
+        .full-bleed-header-banner img {
+            width: 100%;
+            height: clamp(82px, 21vw, 300px);
+            max-height: 300px;
+            object-fit: fill;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .full-bleed-header-banner img {
+                width: 100%;
+                height: clamp(78px, 21vw, 155px);
+                max-height: 155px;
+                object-fit: fill;
+                display: block;
+            }
+        }
+
+        /* ================= 4. FULL-SCREEN BORDERED CONTENT READER CONTAINER ================= */
+        .reader-main-wrapper {
+            width: 100%;
+            padding: 18px 18px 28px 18px;
+        }
+
+        .reader-border-box {
+            width: 100%;
+            background: #ffffff;
+            color: #0f172a;
+            border: 2px solid #cbd5e1;
+            border-radius: 14px;
+            box-shadow: 0 10px 32px rgba(15, 23, 42, 0.08);
+            overflow: hidden;
+            transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+        }
+
+        .reader-border-box.theme-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .reader-border-box.theme-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .reader-border-box.theme-dark {
+            background-color: #0f172a;
+            color: #f1f5f9;
+            border-color: #334155;
+        }
+
+        /* ================= TOP BAR ABOVE TEXT: AI VOICE + THEME BOXES ================= */
+        .reader-controls-bar {
+            width: 100%;
+            padding: 14px 24px;
+            background: rgba(15, 23, 42, 0.04);
+            border-bottom: 1.5px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .reader-border-box.theme-cream .reader-controls-bar {
+            background: rgba(180, 145, 85, 0.12);
+            border-bottom-color: rgba(180, 145, 85, 0.35);
+        }
+
+        .reader-border-box.theme-dark .reader-controls-bar {
+            background: #1e293b;
+            border-bottom-color: #334155;
+        }
+
+        .ai-voice-toolbar {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .ai-voice-btn {
+            background: linear-gradient(135deg, #f17329 0%, #ea580c 100%);
+            color: #ffffff;
+            border: none;
+            padding: 9px 18px;
+            border-radius: 8px;
+            font-size: 13.5px;
+            font-weight: 800;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(234, 88, 12, 0.28);
+            transition: transform 0.15s ease, background 0.2s ease;
+        }
+
+        .ai-voice-btn:hover { transform: translateY(-1px); }
+
+        .ai-voice-btn.playing {
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            box-shadow: 0 4px 12px rgba(22, 163, 74, 0.32);
+        }
+
+        .ai-voice-btn.paused {
+            background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.32);
+        }
+
+        .ai-voice-stop-btn {
+            background: #dc2626;
+            color: #ffffff;
+            border: none;
+            padding: 9px 13px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .ai-voice-stop-btn:hover { background: #b91c1c; }
+
+        .ai-speed-select {
+            background: #ffffff;
+            color: #0f172a;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .ai-speed-select {
+            background: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        .ai-audio-wave {
+            display: none;
+            align-items: flex-end;
+            gap: 3px;
+            height: 16px;
+            padding: 0 4px;
+        }
+
+        .ai-audio-wave.active { display: inline-flex; }
+
+        .ai-audio-wave span {
+            width: 3px;
+            height: 100%;
+            background: #16a34a;
+            border-radius: 2px;
+            animation: audioWaveBounce 0.7s ease-in-out infinite;
+        }
+
+        .ai-audio-wave span:nth-child(2) { animation-delay: 0.15s; }
+        .ai-audio-wave span:nth-child(3) { animation-delay: 0.3s; }
+
+        @keyframes audioWaveBounce {
+            0%, 100% { height: 4px; }
+            50% { height: 16px; }
+        }
+
+        .ai-voice-status-text {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #475569;
+        }
+
+        .reader-border-box.theme-dark .ai-voice-status-text { color: #cbd5e1; }
+
+        .theme-switcher-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .desktop-theme-boxes {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .theme-box-btn {
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+            border: 2px solid transparent;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+        }
+
+        .theme-box-btn:hover { transform: translateY(-1px); }
+
+        .theme-box-btn.box-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .theme-box-btn.box-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .theme-box-btn.box-dark {
+            background-color: #0f172a;
+            color: #ffffff;
+            border-color: #475569;
+        }
+
+        .theme-box-btn.active-theme {
+            border-color: var(--accent-orange) !important;
+            box-shadow: 0 0 0 2px rgba(241, 115, 41, 0.28);
+        }
+
+        .mobile-theme-dropdown {
+            display: none;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            border: 1.5px solid #cbd5e1;
+            background-color: #ffffff;
+            color: #0f172a;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .mobile-theme-dropdown {
+            background-color: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        /* ================= FORMATTED STORY CONTENT AREA ================= */
+        .story-content-area {
+            width: 100%;
+            padding: 28px 34px 36px 34px;
+            text-align: left !important;
+            font-size: 18.5px;
+            line-height: 1.85;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        .story-book-header {
+            text-align: left;
+            padding-bottom: 18px;
+            margin-bottom: 24px;
+            border-bottom: 2px solid rgba(148, 163, 184, 0.35);
+        }
+
+        .story-book-title {
+            font-size: clamp(24px, 3vw, 34px);
+            font-weight: 800;
+            color: var(--primary-navy);
+            line-height: 1.3;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-book-title { color: #fde68a; }
+
+        .story-book-meta {
+            margin-top: 6px;
+            font-size: 13.5px;
+            font-weight: 700;
+            opacity: 0.78;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .story-chapter-heading {
+            font-size: clamp(20px, 2.4vw, 25px);
+            font-weight: 800;
+            color: #b45309;
+            margin-top: 34px;
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 1.5px solid rgba(217, 119, 6, 0.35);
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-chapter-heading {
+            color: #fbbf24;
+            border-bottom-color: rgba(251, 191, 36, 0.35);
+        }
+
+        .story-sub-heading {
+            font-size: clamp(17.5px, 2vw, 20.5px);
+            font-weight: 800;
+            color: #1e3a8a;
+            margin-top: 24px;
+            margin-bottom: 10px;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-sub-heading { color: #93c5fd; }
+
+        .story-divider {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(148, 163, 184, 0.6), rgba(148, 163, 184, 0.1));
+            margin: 26px 0;
+        }
+
+        .story-paragraph {
+            margin-bottom: 14px;
+            text-align: left !important;
+            padding: 3px 6px;
+            border-radius: 6px;
+            transition: background-color 0.2s ease;
+        }
+
+        .story-paragraph.dialogue-line { font-weight: 600; }
+
+        .story-paragraph.speaking-now,
+        .story-chapter-heading.speaking-now,
+        .story-sub-heading.speaking-now {
+            background-color: rgba(241, 115, 41, 0.16);
+            box-shadow: -3px 0 0 #f17329;
+        }
+
+        .reader-border-box.theme-dark .story-paragraph.speaking-now,
+        .reader-border-box.theme-dark .story-chapter-heading.speaking-now,
+        .reader-border-box.theme-dark .story-sub-heading.speaking-now {
+            background-color: rgba(251, 191, 36, 0.18);
+            box-shadow: -3px 0 0 #fbbf24;
+        }
+
+        .story-end-bar {
+            margin-top: 32px;
+            padding-top: 20px;
+            border-top: 2px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            text-align: left;
+        }
+
+        .story-share-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 11px 22px;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(22, 163, 74, 0.28);
+        }
+
+        .story-share-btn:hover { opacity: 0.94; }
+
+        /* ================= SAVED SHELF MODAL ================= */
+        .lib-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.82);
+            backdrop-filter: blur(6px);
+            z-index: 99995;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+        }
+
+        .lib-popup {
+            background: #ffffff;
+            width: 95%;
+            max-width: 520px;
+            padding: 24px;
+            border-radius: 16px;
+            position: relative;
+            text-align: center;
+            max-height: 82vh;
+            overflow-y: auto;
+        }
+
+        .lib-close {
+            position: absolute;
+            top: 10px;
+            right: 16px;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* ================= FOOTER ================= */
+        .site-footer {
+            width: 100%;
+            background-color: var(--footer-red);
+            color: #ffffff;
+            text-align: center;
+            padding: 26px 16px;
+            margin-top: 20px;
+            font-size: 14.5px;
+            font-weight: 600;
+        }
+
+        .site-footer p {
+            margin: 4px 0;
+            color: #ffffff;
+        }
+
+        .mani-toast {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%) translateY(90px);
+            background: #0f172a;
+            color: #ffffff;
+            padding: 11px 20px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 700;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+            z-index: 999999;
+            opacity: 0;
+            transition: transform 0.35s ease, opacity 0.35s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .mani-toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+
+        @media (max-width: 768px) {
+            .utility-left { display: none; }
+            .top-utility-bar { justify-content: center; padding: 7px 12px; }
+            .header-inner { padding: 7px 12px; min-height: 56px; }
+            .site-logo img { height: 38px; }
+            .mobile-menu-toggle { display: inline-flex; position: relative; z-index: 10051; }
+
+            .navbar-links {
+                display: none;
+                position: fixed !important;
+                inset: 0 !important;
+                width: 100vw !important;
+                height: 100dvh !important;
+                background: rgba(5, 8, 15, 0.96) !important;
+                backdrop-filter: blur(14px);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 22px;
+                z-index: 10050 !important;
+            }
+            .navbar-links.open { display: flex !important; }
+            .navbar-links li a { color: #ffffff !important; font-size: 22px !important; font-weight: 800; }
+            .mobile-nav-close-row {
+                display: block !important;
+                position: absolute;
+                top: 16px;
+                right: 20px;
+            }
+            .mobile-nav-close {
+                background: none;
+                border: none;
+                color: #ffffff;
+                font-size: 34px;
+                cursor: pointer;
+            }
+
+            .reader-main-wrapper { padding: 10px 10px 20px 10px; }
+            .reader-border-box { border-radius: 10px; }
+            .reader-controls-bar { padding: 10px 12px; gap: 8px; }
+            .desktop-theme-boxes { display: none !important; }
+            .mobile-theme-dropdown { display: inline-block !important; }
+            .ai-voice-btn { padding: 8px 12px; font-size: 12.5px; }
+            .ai-speed-select { padding: 7px 8px; font-size: 12px; }
+            .story-content-area { padding: 18px 16px 26px 16px; font-size: 16.5px; line-height: 1.78; }
+        }
+    </style>
+</head>
+<body>
+
+    <script type="text/plain" id="rawBookStoryText">
+
+
+परिचय
+
+कुछ कहानियाँ सिर्फ़ पढ़ी नहीं जातीं…
+उन्हें महसूस किया जाता है।
+यह कहानी भी एक ऐसी ही बेटी की कहानी है,
+जिसकी पूरी दुनिया उसकी माँ थी।
+एक छोटा सा घर…
+बहुत सारी परेशानियाँ…
+अधूरे सपने…
+और उन सबके बीच एक माँ,
+जो हर दर्द छुपाकर सिर्फ़ अपनी बेटी की मुस्कान के लिए जीती रही।
+“माँ… जब तू थी, तब सब था”
+सिर्फ़ एक कहानी नहीं,
+बल्कि हर उस दिल की आवाज़ है
+जिसने कभी माँ का प्यार महसूस किया है…
+और उसे खोने का दर्द भी।
+इस किताब में एक बेटी का बचपन है,
+माँ का त्याग है,
+गरीबी का संघर्ष है,
+और वो खामोशी भी…
+जो माँ के जाने के बाद घर में हमेशा के लिए रह जाती है।
+कई जगह ये कहानी आपको रुलाएगी…
+कई जगह आपकी अपनी माँ की याद दिलाएगी…
+और शायद आख़िरी पन्ने तक पहुँचते-पहुँचते
+आपके दिल में बस एक ही बात रह जाएगी—
+“माँ जैसा इस दुनिया में कोई नहीं होता।”
+यह कहानी उन सभी माँओं को समर्पित है,
+जो खुद टूटकर भी
+अपने बच्चों को कभी टूटने नहीं देतीं।
+
+
+
+
+
+अध्याय 1 - 
+माँ की गोद में छोटी सी दुनिया
+
+बारिश की हल्की-हल्की बूंदें उस पुराने टूटे हुए मकान की टीन की छत पर गिर रही थीं। रात बहुत गहरी हो चुकी थी, लेकिन उस छोटे से घर के एक कोने में अब भी धीमी रोशनी जल रही थी। मिट्टी के चूल्हे की बुझती हुई आग के पास बैठी एक औरत अपने आँचल से बार-बार पसीना पोंछ रही थी। उसके चेहरे पर थकान साफ दिखाई दे रही थी, लेकिन उसकी आँखों में एक अजीब सी शांति थी।
+उसके पास ही एक छोटी सी बच्ची उसकी गोद में सिर रखकर सो रही थी।
+औरत बार-बार उस बच्ची के बालों में हाथ फेरती और उसे देख मुस्कुरा देती। जैसे उसकी सारी दुनिया बस उसी छोटी सी जान में सिमटकर रह गई हो।
+उस बच्ची का नाम था — आर्या।
+आर्या की उम्र मुश्किल से पाँच साल रही होगी। छोटी-छोटी आँखें, मासूम चेहरा और हर वक्त माँ के पीछे-पीछे घूमने वाली आदत। उसे दुनिया की कोई समझ नहीं थी। उसके लिए दुनिया का मतलब सिर्फ़ उसकी माँ थी।
+वो अक्सर अपनी माँ से पूछा करती थी—
+“माँ… ये दुनिया कितनी बड़ी होती है?”
+और उसकी माँ मुस्कुराकर कहती—
+“इतनी बड़ी भी नहीं होती बेटा… अगर माँ साथ हो ना, तो पूरी दुनिया छोटी लगने लगती है।”
+आर्या उस बात को समझती नहीं थी, लेकिन फिर भी खुश होकर माँ के गले लग जाती थी।
+उस छोटे से घर में ना कोई बड़ी खुशियाँ थीं, ना महंगे खिलौने, ना अच्छे कपड़े। लेकिन फिर भी वहाँ सुकून था। क्योंकि उस घर में एक माँ थी, जो हर दर्द छुपाकर अपनी बेटी के चेहरे पर मुस्कान देखना चाहती थी।
+सुबह होते ही माँ काम पर निकल जाती थी। कभी लोगों के घरों में बर्तन मांजती, कभी कपड़े धोती, तो कभी किसी के घर खाना बनाने चली जाती। दिनभर मेहनत करने के बाद जब वो शाम को घर लौटती, तब उसके पैरों में जान नहीं बचती थी। लेकिन जैसे ही दरवाज़े के पीछे खड़ी आर्या दौड़कर उसकी गोद में आती, उसकी सारी थकान अचानक कहीं गायब हो जाती।
+“माँ… आज देखो मैंने क्या बनाया!”
+आर्या मिट्टी से बना हुआ छोटा सा टूटा-फूटा खिलौना दिखाती और उसकी माँ ऐसे खुश होती जैसे किसी ने उसे दुनिया का सबसे कीमती तोहफा दे दिया हो।
+“अरे वाह… मेरी बेटी तो बहुत बड़ी कलाकार बनेगी।”
+आर्या खिलखिलाकर हँस पड़ती।
+उस घर में खुशियाँ बहुत छोटी थीं… लेकिन सच्ची थीं।
+रात को जब बिजली चली जाती, तब उसकी माँ उसे अपनी गोद में लिटाकर कहानियाँ सुनाया करती थी। कभी परियों की कहानी, कभी किसी राजकुमारी की, तो कभी ऐसी माँ की कहानी जो अपनी बेटी के लिए भगवान से भी लड़ गई थी।
+आर्या हर कहानी सुनते-सुनते सो जाती।
+लेकिन उसकी माँ देर रात तक जागती रहती।
+कभी छत को देखती…
+कभी सोती हुई बेटी को…
+और कभी चुपचाप रो लेती।
+क्योंकि वो जानती थी कि जिंदगी इतनी आसान नहीं है।
+उसके पति ने आर्या के जन्म के कुछ महीनों बाद ही उन्हें छोड़ दिया था। वो किसी दूसरी औरत के साथ चला गया था। जाते-जाते उसने सिर्फ़ इतना कहा था—
+“मैं इस गरीबी में नहीं जी सकता।”
+उस दिन के बाद उस औरत ने कभी किसी के सामने शिकायत नहीं की।
+उसने अपनी सारी तकलीफें अपने अंदर दफना लीं।
+अब उसकी पूरी जिंदगी सिर्फ़ आर्या थी।
+वो खुद भूखी रह जाती, लेकिन अपनी बेटी को कभी भूखा नहीं सुलाती थी।
+कई बार रात में जब घर में खाने को सिर्फ़ एक रोटी बचती, तब वो मुस्कुराकर कहती—
+“मुझे भूख नहीं है बेटा… तू खा ले।”
+और छोटी सी आर्या सच मान लेती।
+उसे कहाँ पता था कि उसकी माँ पूरे दिन से भूखी है।
+एक दिन स्कूल में टीचर ने बच्चों से पूछा—
+“सबसे ज्यादा प्यार कौन करता है तुमसे?”
+किसी ने कहा पापा…
+किसी ने कहा दादी…
+लेकिन आर्या तुरंत खड़ी होकर बोली—
+“मेरी माँ।”
+“क्यों?”
+टीचर ने मुस्कुराकर पूछा।
+आर्या ने बहुत मासूमियत से जवाब दिया—
+“क्योंकि मेरी माँ खुद रोती है… लेकिन मुझे कभी रोने नहीं देती।”
+पूरी क्लास कुछ पल के लिए चुप हो गई।
+टीचर की आँखें भी भर आईं।
+उस दिन पहली बार किसी ने उस छोटी बच्ची की बातों में छुपा दर्द महसूस किया था।
+धीरे-धीरे वक्त बीतता गया।
+आर्या बड़ी हो रही थी।
+लेकिन उसके साथ-साथ उसकी माँ की परेशानियाँ भी बढ़ती जा रही थीं।
+अब काम पहले से ज्यादा करना पड़ता था। शरीर जवाब देने लगा था। कई बार तेज बुखार में भी वो काम पर चली जाती।
+एक रात आर्या की आँख अचानक खुली।
+उसने देखा कि उसकी माँ चुपचाप खांस रही थी। खाँसी इतनी तेज थी कि उसके होंठों से हल्का सा खून निकल आया था।
+“माँ…”
+आर्या डर गई।
+उसकी माँ तुरंत मुस्कुरा दी।
+“कुछ नहीं बेटा… बस पुरानी खाँसी है।”
+लेकिन उस रात पहली बार आर्या ने अपनी माँ को बहुत कमजोर देखा था।
+वो धीरे से उठी और अपनी छोटी हथेलियों से माँ का चेहरा पकड़कर बोली—
+“माँ… तुम मुझे छोड़कर तो नहीं जाओगी ना?”
+उस औरत की आँखें अचानक भर आईं।
+उसने तुरंत आर्या को सीने से लगा लिया।
+“पागल… माँ कहीं जाती है क्या?”
+आर्या मुस्कुराकर फिर से सो गई।
+लेकिन उसकी माँ सारी रात जागती रही।
+उसकी आँखों से आँसू लगातार बहते रहे।
+क्योंकि शायद वो जानती थी कि जिंदगी उसके साथ बहुत लंबा सफर तय नहीं करने वाली।
+अगले दिन बारिश बहुत तेज हो रही थी।
+घर की छत टपक रही थी।
+चारों तरफ पानी भर चुका था।
+लेकिन फिर भी उसकी माँ सुबह-सुबह काम पर जाने लगी।
+आर्या ने उसका हाथ पकड़ लिया।
+“माँ… मत जाओ ना। बाहर बहुत बारिश है।”
+उसकी माँ घुटनों के बल बैठ गई।
+उसने प्यार से आर्या का चेहरा चूमा और बोली—
+“अगर मैं नहीं जाऊँगी ना बेटा… तो आज तू खाना कैसे खाएगी?”
+आर्या चुप हो गई।
+वो समझ नहीं पाई…
+लेकिन उसकी छोटी आँखों में उदासी उतर आई।
+उसकी माँ भीगती हुई घर से निकल गई।
+आर्या दरवाज़े पर खड़ी बहुत देर तक उसे जाती हुई देखती रही।
+उस दिन ना जाने क्यों उसका दिल बहुत घबरा रहा था।
+शाम हो गई…
+फिर रात होने लगी…
+लेकिन उसकी माँ वापस नहीं आई।
+आर्या दरवाज़े पर बैठी इंतजार करती रही।
+हर आहट पर उसे लगता—
+“माँ आ गई…”
+लेकिन दरवाज़ा हर बार खाली रह जाता।
+रात काफी देर बाद पड़ोस का एक आदमी उसकी माँ को सहारा देकर घर तक लाया।
+वो पूरी तरह भीग चुकी थी।
+तेज बुखार से उसका शरीर काँप रहा था।
+आर्या डरकर रोने लगी—
+“माँ…”
+उसकी माँ ने काँपते हाथों से उसका चेहरा छुआ और धीरे से बोली—
+“मैं ठीक हूँ बेटा…”
+लेकिन वो ठीक नहीं थी।
+उस रात आर्या पहली बार अपनी माँ के पास बैठकर रोई थी।
+वो छोटी सी बच्ची बार-बार भगवान से कह रही थी—
+“मेरी माँ को ठीक कर दो… मैं कभी जिद नहीं करूँगी…”
+उसकी माँ दर्द में भी मुस्कुरा रही थी।
+क्योंकि माँएँ शायद ऐसी ही होती हैं।
+वो टूटती रहती हैं…
+लेकिन बच्चों को हमेशा मजबूत दिखती हैं।
+कुछ दिनों बाद जब माँ की तबीयत थोड़ी ठीक हुई, तब वो फिर काम पर जाने लगी।
+गरीबी इंसान को आराम करने का मौका नहीं देती।
+एक दिन आर्या ने अपनी माँ से पूछा—
+“माँ… हमारे पास बड़ा घर क्यों नहीं है?”
+उसकी माँ कुछ पल चुप रही।
+फिर मुस्कुराकर बोली—
+“क्योंकि भगवान ने हमें छोटा घर दिया है… लेकिन बड़ा दिल दिया है।”
+“और जिनके पास बड़ा दिल होता है ना बेटा… वो सबसे अमीर होते हैं।”
+आर्या खुश हो गई।
+उसे लगा सच में वो बहुत अमीर हैं।
+उस रात उसने अपनी माँ को कसकर पकड़ लिया और बोली—
+“मुझे बड़ा घर नहीं चाहिए… बस तुम चाहिए।”
+उसकी माँ अचानक रो पड़ी।
+उसने तुरंत अपना चेहरा दूसरी तरफ घुमा लिया ताकि आर्या उसके आँसू ना देख सके।
+लेकिन बच्चे माँ के दर्द को महसूस कर लेते हैं।
+आर्या ने धीरे से पूछा—
+“माँ… तुम रो रही हो?”
+उसने तुरंत मुस्कुराने की कोशिश की।
+“नहीं पगली… ये तो खुशी के आँसू हैं।”
+फिर उसने आर्या को अपनी गोद में सुला लिया।
+बाहर रात बहुत शांत थी।
+लेकिन उस छोटी सी दुनिया के अंदर एक माँ हर रोज़ थोड़ा-थोड़ा टूट रही थी…
+और एक बेटी अपनी माँ की गोद में खुद को दुनिया की सबसे सुरक्षित जगह पर महसूस कर रही थी।
+उसे नहीं पता था कि जिंदगी धीरे-धीरे उसकी सबसे बड़ी खुशी उससे छीनने की तैयारी कर रही है।
+
+
+
+
+अध्याय 2 - 
+जब माँ ने अपने सपने छोड़ दिए
+
+सुबह का समय था। आसमान में हल्की धूप फैल चुकी थी, लेकिन उस छोटे से घर के अंदर अब भी रात जैसी थकान पसरी हुई थी। मिट्टी की दीवारों के बीच रखा पुराना पंखा बंद पड़ा था। बिजली रात से ही नहीं आई थी। गर्मी इतनी थी कि साँस लेना भी भारी लग रहा था।
+फिर भी उस घर में एक आवाज़ रोज़ की तरह सबसे पहले सुनाई दी—
+“आर्या… उठ जा बेटा, स्कूल नहीं जाना क्या?”
+आर्या ने उनींदी आँखें खोलीं। सामने उसकी माँ बैठी थी। चेहरे पर वही थकी हुई मुस्कान, आँखों के नीचे गहरे काले घेरे और माथे पर पसीने की बूंदें।
+लेकिन उसके हाथ अब भी वैसे ही प्यार से आर्या के बाल सहला रहे थे जैसे दुनिया में कोई दुख हो ही नहीं।
+“माँ… थोड़ी देर और सोने दो ना…”
+आर्या ने मासूमियत से कहा और माँ की गोद में सिर छुपा लिया।
+उसकी माँ हल्का सा हँसी।
+“अगर मेरी बेटी पढ़-लिखकर बड़ी अफसर बनेगी ना… तब जितना मन करे सो लेना।”
+“और तुम?”
+आर्या ने आँखें मलते हुए पूछा।
+“मैं?”
+“हाँ… जब मैं बड़ी अफसर बन जाऊँगी तब तुम क्या करोगी?”
+उसकी माँ कुछ पल चुप रही। शायद उसने कभी अपने बारे में सोचा ही नहीं था।
+फिर मुस्कुराकर बोली—
+“तब मैं बस बैठकर तुझे देखूँगी… और भगवान को धन्यवाद दूँगी।”
+आर्या खुश होकर उठ गई।
+उसे कहाँ पता था कि उसकी माँ ने अपने लिए सपने देखना बहुत पहले ही छोड़ दिया था।
+एक समय था जब वो औरत भी सपने देखा करती थी। उसे पढ़ने का बहुत शौक था। स्कूल की सबसे होशियार लड़कियों में उसका नाम आता था। वो टीचर बनना चाहती थी।
+उसे किताबों की खुशबू बहुत पसंद थी।
+वो घंटों बैठकर कविताएँ लिखा करती थी।
+लेकिन गरीबी ने उससे बचपन में ही सब छीन लिया।
+पिता बीमार रहने लगे, घर की हालत खराब हो गई, और एक दिन उसकी पढ़ाई हमेशा के लिए रुक गई।
+फिर जल्दी शादी कर दी गई।
+उसने सोचा था शादी के बाद जिंदगी बदल जाएगी।
+लेकिन जिंदगी और मुश्किल होती चली गई।
+पति का गुस्सा, ताने, गरीबी और हर दिन टूटते सपने…
+धीरे-धीरे उसने अपने सारे अरमान दिल में दफना दिए।
+फिर जब आर्या उसकी जिंदगी में आई, तब पहली बार उसे लगा कि शायद भगवान ने उसे जीने की एक वजह दी है।
+अब उसके सारे सपने सिर्फ़ अपनी बेटी के लिए थे।
+वो चाहती थी कि आर्या वो सब हासिल करे जो वो कभी नहीं कर पाई।
+इसीलिए वो खुद दर्द सह लेती थी, लेकिन बेटी की पढ़ाई में कभी कमी नहीं आने देती थी।
+उस दिन भी वो सुबह से काम पर निकल गई।
+तेज धूप थी। सड़कें तप रही थीं। लेकिन वो एक घर से दूसरे घर तक काम करती रही।
+किसी के बर्तन…
+किसी के कपड़े…
+किसी का फर्श…
+उसके हाथों की चमड़ी तक उतरने लगी थी।
+लेकिन शाम को जब उसे मजदूरी के कुछ पैसे मिले, तब उसके चेहरे पर राहत आ गई।
+क्योंकि अगले दिन आर्या की स्कूल फीस जमा करनी थी।
+रास्ते में एक दुकान पर उसकी नजर गई।
+दुकान में लाल रंग की एक छोटी सी फ्रॉक टंगी हुई थी।
+वो कुछ पल उसे देखती रही।
+उसे याद आया कि पिछले हफ्ते आर्या ने वही फ्रॉक देखकर कहा था—
+“माँ… ये कितनी सुंदर है ना?”
+उसने धीरे से दुकानदार से कीमत पूछी।
+कीमत सुनते ही उसके चेहरे की मुस्कान गायब हो गई।
+उसके पास इतने पैसे नहीं थे।
+उसने चुपचाप अपनी नजरें हटा लीं और आगे बढ़ गई।
+लेकिन चलते-चलते उसने पीछे मुड़कर उस फ्रॉक को फिर देखा।
+उसकी आँखों में दर्द उतर आया।
+माँओं का दिल शायद सबसे ज्यादा तब टूटता है जब वो अपने बच्चों की छोटी-छोटी इच्छाएँ भी पूरी नहीं कर पातीं।
+रात को जब वो घर पहुँची, तब आर्या बाहर बैठी उसका इंतजार कर रही थी।
+“माँ!”
+वो दौड़कर उससे लिपट गई।
+“आज स्कूल में सब नए कपड़े पहनकर आए थे।”
+माँ कुछ पल चुप रही।
+“अच्छा?”
+“हाँ… लेकिन मुझे फर्क नहीं पड़ा।”
+“क्यों?”
+आर्या मुस्कुराई।
+“क्योंकि मेरी माँ सबसे अच्छी है।”
+उस औरत की आँखें भर आईं।
+वो जल्दी से दूसरी तरफ देखने लगी।
+कभी-कभी बच्चों की छोटी बातें इंसान को अंदर तक तोड़ देती हैं।
+उस रात घर में खाने को बहुत कम था।
+बस थोड़ी सी दाल और दो रोटियाँ।
+माँ ने एक रोटी आर्या की प्लेट में रख दी और दूसरी खुद के सामने।
+लेकिन जब आर्या पानी लेने अंदर गई, तब उसने अपनी रोटी भी चुपके से उसकी प्लेट में रख दी।
+आर्या वापस आई तो बोली—
+“माँ… तुम्हारी रोटी?”
+“मुझे भूख नहीं है बेटा।”
+“झूठ।”
+आर्या ने तुरंत कहा।
+माँ चौंक गई।
+“तुम हमेशा यही बोलती हो।”
+उस औरत के होंठ काँप गए।
+आर्या ने अपनी छोटी सी रोटी तोड़कर आधी माँ की तरफ बढ़ाई।
+“हम दोनों खाएँगे।”
+उसकी माँ उसे देखती रह गई।
+फिर अचानक उसकी आँखों से आँसू गिरने लगे।
+वो सोचने लगी—
+जिस बच्ची को वो भूख से बचाने की कोशिश कर रही है, वही बच्ची अब उसकी भूख समझने लगी है।
+उस रात बहुत देर तक वो सो नहीं पाई।
+आर्या उसकी गोद में सो चुकी थी।
+लेकिन माँ की आँखें छत पर टिकी थीं।
+वो धीरे-धीरे आर्या के बाल सहला रही थी।
+और मन ही मन भगवान से सिर्फ़ एक बात कह रही थी—
+“मेरी जिंदगी जैसी भी रही… बस मेरी बेटी की जिंदगी आसान कर देना।”
+अगले दिन स्कूल में फीस जमा करने का आखिरी दिन था।
+अगर फीस जमा नहीं होती, तो आर्या का नाम काट दिया जाता।
+सुबह से ही उसकी माँ परेशान थी।
+उसने अपने पुराने बक्से में रखी चीजें निकालीं।
+कुछ पुराने कपड़े…
+एक टूटी चूड़ी…
+और एक छोटा सा चाँदी का पायल।
+वो पायल उसकी माँ ने उसे शादी में दी थी।
+उसकी आखिरी निशानी।
+उसने उसे हाथ में लिया और बहुत देर तक देखती रही।
+फिर आँखें बंद कर लीं।
+कुछ रिश्ते इंसान के दिल के बहुत करीब होते हैं…
+लेकिन औलाद की जरूरतों के सामने माँ हर चीज़ हार जाती है।
+वो पायल बेचने बाजार चली गई।
+दुकानदार ने बहुत कम पैसे दिए।
+उसका दिल रो पड़ा।
+लेकिन उसने बिना कुछ कहे पैसे ले लिए।
+क्योंकि उसे अपनी बेटी का भविष्य बचाना था।
+जब वो स्कूल पहुँची और फीस जमा की, तब उसके चेहरे पर एक अजीब सी शांति थी।
+जैसे उसने कोई बहुत बड़ी लड़ाई जीत ली हो।
+स्कूल से बाहर निकलते वक्त उसने दूर से आर्या को खेलते देखा।
+वो हँस रही थी…
+खुश थी…
+और अपनी छोटी सी दुनिया में मग्न थी।
+माँ वहीं खड़ी उसे देखती रही।
+उसकी आँखों में आँसू थे…
+लेकिन होंठ मुस्कुरा रहे थे।
+क्योंकि माँओं की खुशी अक्सर अपने हिस्से में नहीं होती…
+वो तो बस बच्चों की मुस्कान में छुपी होती है।
+उस शाम जब आर्या घर आई, तब उसने खुश होकर कहा—
+“माँ! मेरी फीस जमा हो गई!”
+“हाँ बेटा।”
+“तुमने कैसे किया?”
+उसकी माँ मुस्कुरा दी।
+“माँ सब कर लेती है।”
+आर्या ने मासूमियत से पूछा—
+“माँ… क्या तुम कभी थकती नहीं हो?”
+उसने कुछ पल सोचा।
+फिर धीरे से कहा—
+“माँएँ थकती तो हैं बेटा… लेकिन रुकती नहीं।”
+आर्या उसकी बात पूरी तरह समझ नहीं पाई।
+लेकिन उसने माँ को कसकर गले लगा लिया।
+उस रात बाहर चाँद बहुत सुंदर था।
+लेकिन उस छोटे से घर में एक माँ अपने सारे सपनों की कब्र पर बैठकर सिर्फ़ अपनी बेटी के भविष्य का सपना देख रही थी।
+उसे अपने लिए अब कुछ नहीं चाहिए था।
+ना अच्छे कपड़े…
+ना आराम…
+ना कोई खुशी…
+अगर कुछ बचा था, तो बस एक इच्छा—
+कि उसकी बेटी कभी जिंदगी के सामने हारकर ना रोए।
+और शायद यही वजह थी कि वो हर दिन खुद टूटकर भी अपनी बेटी के सामने मुस्कुराती रहती थी।
+
+
+
+अध्याय 3 - 
+एक थाली, दो भूखे दिल
+
+सर्दियों की एक ठंडी सुबह थी। धुंध इतनी घनी थी कि सामने का रास्ता भी ठीक से दिखाई नहीं दे रहा था। छोटे से घर की टूटी खिड़कियों से ठंडी हवा अंदर आ रही थी। कमरे के कोने में रखी पुरानी रजाई के अंदर दुबकी आर्या अब भी सो रही थी।
+लेकिन उसकी माँ काफी देर पहले उठ चुकी थी।
+उसने धीरे-धीरे चूल्हे में आग जलाने की कोशिश की, मगर लकड़ियाँ गीली थीं। धुआँ पूरे कमरे में फैल गया। उसकी आँखों से पानी निकलने लगा, लेकिन फिर भी वो लगातार फूँक मारती रही।
+क्योंकि उसे पता था कि अगर आज भी चूल्हा नहीं जला, तो आर्या खाली पेट स्कूल जाएगी।
+काफी कोशिशों के बाद आखिर आग जल गई।
+उसने डिब्बों में रखा सामान देखा।
+आटे का डिब्बा लगभग खाली था।
+दाल खत्म हो चुकी थी।
+चावल बस मुट्ठीभर बचे थे।
+उसने गहरी साँस ली और चुपचाप एक छोटी सी रोटी बनाई।
+बस एक।
+फिर वो कुछ पल उस रोटी को देखती रही।
+उसकी आँखों में वही रोज़ वाला सवाल उतर आया—
+“आज फिर कैसे होगा?”
+तभी पीछे से आर्या की नींद भरी आवाज़ आई—
+“माँ…”
+वो तुरंत मुस्कुरा दी।
+“उठ गई मेरी गुड़िया?”
+आर्या धीरे-धीरे चलकर उसके पास आई और उसकी कमर से लिपट गई।
+“बहुत ठंड लग रही है…”
+उसकी माँ ने तुरंत अपना पुराना शॉल उसके ऊपर डाल दिया।
+खुद ठंडी हवा में बैठी रही।
+“अब ठीक है?”
+आर्या मुस्कुरा दी।
+फिर उसकी नजर चूल्हे पर रखी थाली पर गई।
+“आज सिर्फ़ एक रोटी?”
+उसकी माँ कुछ पल चुप रही।
+फिर बोली—
+“मुझे भूख नहीं है बेटा… तू खा ले।”
+आर्या अब बड़ी हो रही थी।
+उसे धीरे-धीरे समझ आने लगा था कि उसकी माँ हर बार झूठ बोलती है।
+उसने रोटी का छोटा सा टुकड़ा तोड़ा और माँ के मुँह की तरफ बढ़ाया।
+“पहले तुम।”
+उसकी माँ मुस्कुराने की कोशिश करने लगी।
+“अरे पगली…”
+लेकिन उसके होंठ काँप रहे थे।
+आर्या ज़िद करने लगी—
+“नहीं… हम दोनों साथ खाएँगे।”
+उस दिन उस छोटी सी थाली में सिर्फ़ एक रोटी नहीं थी…
+उसमें एक माँ का त्याग और एक बेटी का प्यार रखा था।
+दोनों छोटे-छोटे टुकड़े करके खाते रहे।
+दोनों का पेट पूरा नहीं भरा…
+लेकिन दोनों एक-दूसरे के सामने मुस्कुराते रहे।
+गरीबी शायद इंसान से सब कुछ छीन लेती है…
+लेकिन अगर दिलों में प्यार बचा हो, तो भूख भी छोटी लगने लगती है।
+स्कूल जाते समय आर्या ने अपनी माँ का हाथ पकड़ा हुआ था।
+ठंडी हवा चल रही थी।
+रास्ते में कई बच्चे अपने माता-पिता के साथ गर्म कपड़ों में जा रहे थे।
+किसी के हाथ में नया बैग था…
+किसी के हाथ में टिफिन…
+और आर्या अपने पुराने स्वेटर में चुपचाप चल रही थी।
+उसकी माँ बार-बार उसके हाथ रगड़ रही थी ताकि उसे ठंड कम लगे।
+स्कूल के बाहर पहुँचकर उसने प्यार से कहा—
+“ध्यान से पढ़ना।”
+आर्या ने धीरे से पूछा—
+“माँ… तुमने कुछ खाया नहीं ना?”
+उसकी माँ एक पल के लिए चौंक गई।
+फिर मुस्कुराकर बोली—
+“मैंने खा लिया था।”
+आर्या उसकी आँखों में देखती रही।
+उसे सच समझ आ गया था।
+लेकिन वो कुछ नहीं बोली।
+बस धीरे से जाकर माँ के गले लग गई।
+उस दिन क्लास में टीचर बच्चों से पूछ रही थीं—
+“बड़े होकर क्या बनना चाहते हो?”
+कोई डॉक्टर बनना चाहता था…
+कोई पुलिस…
+कोई इंजीनियर…
+जब आर्या की बारी आई, तब वो कुछ देर चुप रही।
+फिर बोली—
+“मैं बड़ी होकर अपनी माँ को आराम देना चाहती हूँ।”
+पूरी क्लास अचानक शांत हो गई।
+टीचर ने प्यार से पूछा—
+“और कुछ?”
+आर्या की आँखें भर आईं।
+“मैं बस इतना चाहती हूँ कि मेरी माँ कभी भूखी ना सोए…”
+टीचर कुछ बोल नहीं पाईं।
+उनकी आँखें नम हो गईं।
+क्योंकि कई बार बच्चों के सपने खिलौनों से नहीं…
+दर्द से बनते हैं।
+शाम को जब आर्या घर लौटी, तब उसने देखा उसकी माँ तेज बुखार में भी कपड़े धो रही थी।
+ठंडे पानी में उसके हाथ काँप रहे थे।
+“माँ!”
+आर्या भागकर उसके पास गई।
+“तुम आराम क्यों नहीं करती?”
+उसकी माँ हल्का सा हँसी।
+“अगर मैं रुक गई ना बेटा… तो घर भी रुक जाएगा।”
+“लेकिन तुम बीमार हो…”
+“गरीब लोगों को बीमार होने की इजाज़त नहीं होती।”
+ये कहते हुए उसने फिर कपड़े धोने शुरू कर दिए।
+आर्या चुपचाप उसे देखती रही।
+उस दिन पहली बार उसे अपनी माँ बहुत अकेली लगी।
+रात को बिजली चली गई।
+चारों तरफ अंधेरा फैल गया।
+ठंडी हवा और बढ़ गई थी।
+माँ ने पुरानी रजाई आर्या को ओढ़ा दी और खुद बिना रजाई के दीवार से टिककर बैठ गई।
+आर्या ने धीरे से पूछा—
+“माँ… तुम्हें ठंड नहीं लग रही?”
+“नहीं।”
+“फिर तुम्हारे हाथ इतने ठंडे क्यों हैं?”
+उसकी माँ कुछ नहीं बोली।
+बस मुस्कुरा दी।
+आर्या उठी और अपनी रजाई का आधा हिस्सा माँ पर डाल दिया।
+फिर धीरे से बोली—
+“जब मैं बड़ी हो जाऊँगी ना… तब तुम्हें कभी काम नहीं करने दूँगी।”
+उसकी माँ की आँखें भर आईं।
+उसने तुरंत आर्या को सीने से लगा लिया।
+“तू बस खुश रहना बेटा…”
+“लेकिन तुम भी।”
+माँ जवाब नहीं दे पाई।
+क्योंकि शायद वो जानती थी कि उसकी खुशियाँ अब बहुत पीछे छूट चुकी हैं।
+अगले कुछ दिन और मुश्किल होते चले गए।
+काम कम मिलने लगा था।
+घर में राशन लगभग खत्म हो चुका था।
+एक दिन पूरा दिन गुजर गया…
+लेकिन घर में कुछ पक नहीं पाया।
+रात को आर्या चुपचाप बैठी थी।
+उसकी माँ बार-बार खाली डिब्बों को देख रही थी।
+फिर अचानक वो उठी और पड़ोस में चली गई।
+काफी देर बाद लौटी तो उसके हाथ में थोड़ा सा आटा था।
+उसकी आँखें झुकी हुई थीं।
+शायद उसने उधार माँगा था।
+उस रात उसने जल्दी से दो पतली रोटियाँ बनाई।
+लेकिन खुद फिर नहीं खाई।
+आर्या ने इस बार कुछ नहीं कहा।
+वो समझ चुकी थी।
+उसने चुपचाप अपनी आधी रोटी माँ की थाली में रख दी।
+माँ उसे देखती रह गई।
+फिर अचानक रो पड़ी।
+“ऐसे मत किया कर बेटा…”
+“क्यों?”
+“माँ का पेट अपनी औलाद को खाकर भर जाता है।”
+आर्या ने मासूमियत से पूछा—
+“लेकिन माँ का दिल?”
+उस औरत के पास उस सवाल का कोई जवाब नहीं था।
+उसने बस आर्या को गले से लगा लिया।
+दोनों बहुत देर तक वैसे ही बैठे रहे।
+उस छोटे से घर में ना कोई बड़ी चीज़ थी…
+ना कोई अमीरी…
+लेकिन वहाँ दो दिल थे जो एक-दूसरे के लिए हर दर्द सह रहे थे।
+रात गहरी होती गई।
+ठंडी हवा खिड़की से अंदर आती रही।
+और उस अंधेरे कमरे में एक माँ अपनी बेटी को सीने से लगाए बस यही सोचती रही—
+“काश… मेरी बच्ची को कभी ये दिन याद ना रहें…”
+लेकिन कुछ दर्द ऐसे होते हैं जो बचपन में ही आत्मा पर लिख जाते हैं।
+और फिर जिंदगी भर मिटते नहीं।
+
+
+
+अध्याय 4 - 
+वो रात जब माँ बहुत रोई थी
+
+उस रात आसमान बिल्कुल शांत था। ना बारिश थी, ना हवा, ना किसी पक्षी की आवाज़। पूरा मोहल्ला गहरी नींद में डूबा हुआ था। लेकिन उस छोटे से घर के अंदर एक बेचैनी फैली हुई थी, जिसे सिर्फ़ दीवारें महसूस कर रही थीं।
+कमरे के कोने में पुरानी चारपाई पर आर्या गहरी नींद में सो रही थी। उसके चेहरे पर मासूम सुकून था। जैसे दुनिया में कोई दुख हो ही नहीं। लेकिन उसकी माँ अब भी जाग रही थी।
+वो चुपचाप दरवाज़े के पास बैठी थी।
+हाथों में पुरानी साड़ी का किनारा था, जिसे वो बार-बार मरोड़ रही थी। उसकी आँखें सूज चुकी थीं। ऐसा लग रहा था जैसे वो बहुत देर से रो रही हो।
+उस दिन उसे काम से निकाल दिया गया था।
+जिस घर में वो पिछले तीन साल से काम कर रही थी, वहाँ मालकिन ने बिना किसी गलती के उसे कह दिया—
+“अब तुम्हारी जरूरत नहीं है।”
+बस इतना ही।
+ना उसके हालात देखे गए…
+ना उसकी मजबूरी…
+ना उसकी बेटी…
+वो हाथ जोड़कर खड़ी रही।
+“दीदी… काम मत हटाइए… मेरी बेटी है…”
+लेकिन सामने वाले चेहरे पर कोई फर्क नहीं पड़ा।
+“देखो, हमें अब दूसरी कामवाली मिल गई है।”
+और उसके हाथ से काम छिन गया।
+घर लौटते समय उसकी आँखों में बार-बार आर्या का चेहरा आ रहा था।
+“माँ… कल मेरे स्कूल में पिकनिक के पैसे जमा करने हैं…”
+उसकी मासूम आवाज़ उसके कानों में गूंज रही थी।
+उसके पास सिर्फ़ बीस रुपये बचे थे।
+और वो जानती थी कि अगले दिन घर में खाने के लिए भी कुछ नहीं होगा।
+उस रात वो खुद को बहुत कमजोर महसूस कर रही थी।
+पहली बार उसे जिंदगी से डर लग रहा था।
+वो धीरे-धीरे उठी और सोती हुई आर्या के पास जाकर बैठ गई।
+उसने प्यार से उसके बालों में हाथ फेरा।
+आर्या नींद में हल्का सा मुस्कुराई और माँ का हाथ पकड़ लिया।
+उस छोटे से स्पर्श ने उसकी आँखें फिर भर दीं।
+उसने जल्दी से अपना चेहरा दूसरी तरफ कर लिया ताकि उसके आँसू आर्या पर ना गिरें।
+लेकिन दर्द कब तक छुपता?
+उस रात उसके अंदर जमा हर तकलीफ टूटकर बाहर आने लगी।
+वो धीरे-धीरे रोने लगी।
+पहले धीमे…
+फिर और ज्यादा…
+और फिर ऐसा लगा जैसे बरसों से दबे आँसू आज रास्ता खोज चुके हों।
+उसने अपने मुँह पर हाथ रख लिया ताकि उसकी आवाज़ बाहर ना जाए।
+क्योंकि वो नहीं चाहती थी कि उसकी बेटी उसकी टूटन देखे।
+माँएँ अक्सर बच्चों के सामने मजबूत बनती हैं…
+लेकिन जब पूरी दुनिया सो जाती है, तब वो चुपके से बिखर जाती हैं।
+वो बार-बार भगवान से पूछ रही थी—
+“मैं और कितना सहूँ?”
+“मेरी बच्ची का क्या होगा?”
+“क्या उसकी किस्मत भी मेरी जैसी होगी?”
+उसकी सिसकियाँ कमरे की खामोशी में घुलती जा रही थीं।
+तभी अचानक आर्या की नींद खुल गई।
+उसने आधी खुली आँखों से देखा—
+माँ रो रही थी।
+वो तुरंत उठकर बैठ गई।
+“माँ…?”
+उसकी माँ घबरा गई।
+उसने जल्दी से आँसू पोंछे और मुस्कुराने की कोशिश की।
+“सो जा बेटा… कुछ नहीं।”
+लेकिन बच्चे झूठ पहचान लेते हैं।
+आर्या धीरे-धीरे उसके पास आई और उसके सामने बैठ गई।
+“तुम रो क्यों रही हो?”
+“मैं नहीं रो रही…”
+“फिर आँखों में आँसू क्यों हैं?”
+उसकी माँ चुप हो गई।
+उसके पास कोई जवाब नहीं था।
+आर्या ने पहली बार अपनी माँ का चेहरा इतने करीब से देखा।
+थकी हुई आँखें…
+उदास चेहरा…
+और मुस्कुराने की जबरदस्ती।
+उसे अचानक बहुत डर लगा।
+उसने धीरे से माँ के आँसू अपने छोटे हाथों से पोंछे।
+“माँ… क्या मैं अच्छी बेटी नहीं हूँ?”
+ये सुनते ही उसकी माँ का दिल जैसे टूट गया।
+उसने तुरंत आर्या को सीने से लगा लिया।
+“ऐसा मत बोल बेटा… तू तो मेरी पूरी दुनिया है…”
+“फिर तुम रो क्यों रही हो?”
+उसकी आवाज़ काँप गई।
+“बस… थोड़ा थक गई हूँ।”
+आर्या कुछ पल चुप रही।
+फिर मासूमियत से बोली—
+“तो मैं बड़ी होकर काम करूँगी… तुम आराम करना।”
+उस औरत की रुलाई फिर छूट गई।
+जिस उम्र में बच्चों को खिलौनों की बातें करनी चाहिए…
+उस उम्र में उसकी बेटी जिम्मेदारियों की बातें कर रही थी।
+उसने आर्या को और कसकर गले लगा लिया।
+“नहीं… तू बस पढ़ेगी।”
+“लेकिन अगर तुम बीमार हो गई तो?”
+“माँ को कुछ नहीं होता।”
+“सबको होता है माँ…”
+उसकी माँ कुछ बोल नहीं पाई।
+क्योंकि वो जानती थी कि उसकी बेटी अब धीरे-धीरे जिंदगी की सच्चाई समझने लगी है।
+उस रात दोनों बहुत देर तक जागते रहे।
+आर्या माँ की गोद में सिर रखे लेटी थी।
+और उसकी माँ उसके बाल सहला रही थी।
+अचानक आर्या ने पूछा—
+“माँ… अगर मैं कभी खो जाऊँ तो?”
+“मैं पूरी दुनिया ढूँढ लूँगी।”
+“और अगर तुम खो गई तो?”
+उस सवाल ने उसकी माँ की साँस रोक दी।
+कुछ पल तक कमरे में सिर्फ़ खामोशी रही।
+फिर उसने काँपती आवाज़ में कहा—
+“माँएँ कभी पूरी तरह नहीं खोतीं बेटा…”
+“मतलब?”
+“जब माँ पास ना भी हो ना… तब भी उसकी दुआएँ बच्चों के साथ रहती हैं।”
+आर्या उसकी बात समझ नहीं पाई।
+उसने बस माँ को कसकर पकड़ लिया।
+जैसे उसे डर हो कि कहीं वो सच में खो ना जाए।
+रात और गहरी होती गई।
+दूर कहीं कुत्तों के भौंकने की आवाज़ आ रही थी।
+लेकिन उस छोटे से घर में सिर्फ़ एक माँ के टूटते हुए दिल की आवाज़ थी।
+वो सोच रही थी—
+“अगर कल भी काम नहीं मिला तो?”
+“अगर मैं बीमार पड़ गई तो?”
+“अगर मेरी बेटी अकेली रह गई तो?”
+हर सवाल उसके सीने पर पत्थर बनकर गिर रहा था।
+फिर उसने धीरे से सोती हुई आर्या का माथा चूमा।
+और मन ही मन कहा—
+“हे भगवान… चाहे मेरी सारी खुशियाँ ले लो… लेकिन मेरी बेटी की मुस्कान कभी मत छीनना।”
+धीरे-धीरे उसकी आँखें भी बंद होने लगीं।
+लेकिन आँसू अब भी उसके गालों पर थे।
+उस रात पहली बार आर्या ने महसूस किया था कि उसकी माँ सिर्फ़ माँ नहीं…
+एक इंसान भी है…
+जो हर दिन दर्द से लड़ते-लड़ते थक जाती है।
+और शायद उसी रात एक छोटी बच्ची का बचपन थोड़ा और बड़ा हो गया था।
+
+
+
+अध्याय 5-
+बेटी बड़ी हो रही थी, माँ टूट रही थी
+
+समय धीरे-धीरे आगे बढ़ रहा था। वही छोटा सा घर, वही टूटी दीवारें, वही पुराना चूल्हा… लेकिन अब बहुत कुछ बदलने लगा था।
+आर्या अब छोटी बच्ची नहीं रही थी।
+उसकी बातों में समझ आने लगी थी। उसकी आँखों में बचपन की शरारतें कम और जिम्मेदारियों की परछाइयाँ ज्यादा दिखने लगी थीं। वो अब अपनी माँ के चेहरे को पढ़ना सीख गई थी।
+माँ मुस्कुराती थी…
+लेकिन आर्या समझ जाती थी कि अंदर बहुत दर्द छुपा है।
+सुबह पहले की तरह जल्दी होती थी। फर्क बस इतना था कि अब आर्या भी माँ के साथ जल्दी उठ जाती थी। वो चुपचाप पानी भर लाती, घर साफ करती और माँ के साथ चूल्हे के पास बैठ जाती।
+एक दिन उसकी माँ ने मुस्कुराकर कहा—
+“अरे… मेरी बेटी तो बड़ी हो गई।”
+आर्या हल्का सा मुस्कुराई।
+“जल्दी बड़ी होना पड़ता है माँ… गरीब बच्चों को।”
+उसकी माँ कुछ पल उसे देखती रह गई।
+उसके पास उस बात का कोई जवाब नहीं था।
+क्योंकि वो जानती थी कि जिंदगी ने उसकी बेटी से बचपन बहुत जल्दी छीन लिया है।
+उस दिन माँ की तबीयत फिर खराब थी। लगातार खाँसी अब पहले से ज्यादा बढ़ गई थी। कई बार खाँसते-खाँसते उसकी साँस रुकने लगती। लेकिन वो फिर भी काम पर जाने की तैयारी कर रही थी।
+आर्या ने उसका हाथ पकड़ लिया।
+“मत जाओ ना माँ…”
+“जाना पड़ेगा बेटा।”
+“लेकिन तुम ठीक नहीं हो।”
+उसकी माँ ने प्यार से उसके गाल छुए।
+“अगर मैं रुक गई… तो घर कैसे चलेगा?”
+आर्या चुप हो गई।
+वो हर बार यही जवाब सुनती थी।
+और हर बार उसकी आँखें भर जाती थीं।
+उस दिन स्कूल में आर्या का ध्यान पढ़ाई में बिल्कुल नहीं लगा। उसे बार-बार अपनी माँ की खाँसी याद आ रही थी। छुट्टी होते ही वो भागती हुई घर पहुँची।
+दरवाज़ा आधा खुला था।
+अंदर उसकी माँ दीवार का सहारा लेकर बैठी थी। उसके माथे पर तेज बुखार था और साँसें बहुत तेज चल रही थीं।
+“माँ!”
+आर्या घबरा गई।
+वो तुरंत उसके पास बैठ गई।
+“तुमने दवा ली?”
+उसकी माँ मुस्कुराने की कोशिश करने लगी।
+“कुछ नहीं हुआ…”
+लेकिन उसकी आवाज़ बहुत कमजोर थी।
+आर्या की आँखों में आँसू आ गए।
+“तुम हमेशा झूठ बोलती हो…”
+उसकी माँ चुप रही।
+क्योंकि कई बार माँओं के पास सच बोलने की हिम्मत नहीं बचती।
+उस रात आर्या ने पहली बार अपनी माँ के सिर पर पानी की पट्टियाँ रखीं। छोटी-छोटी हथेलियों से वो माँ का माथा सहला रही थी।
+माँ उसे देख रही थी।
+उसकी आँखों में दर्द भी था…
+और गर्व भी।
+उसे लग रहा था कि उसकी छोटी सी बेटी अचानक बहुत बड़ी हो गई है।
+रात के करीब दो बजे माँ की खाँसी अचानक बहुत तेज हो गई।
+इतनी तेज कि उसके मुँह से हल्का खून निकल आया।
+आर्या डर से काँप गई।
+“माँ…!”
+उसकी आवाज़ टूट गई।
+माँ ने तुरंत चेहरा दूसरी तरफ कर लिया।
+“कुछ नहीं बेटा…”
+लेकिन इस बार आर्या समझ चुकी थी कि बात बहुत आगे बढ़ चुकी है।
+उसने पूरी रात जागकर माँ का हाथ पकड़े रखा।
+और पहली बार उसने भगवान से शिकायत की—
+“सबकी माँ ठीक रहती हैं… मेरी माँ ही इतनी बीमार क्यों रहती है?”
+उसकी आँखों से आँसू लगातार गिरते रहे।
+सुबह होने तक उसकी माँ को थोड़ा आराम मिला।
+लेकिन उसका शरीर अब पहले जैसा नहीं रहा था।
+चेहरा कमजोर पड़ गया था।
+आँखों की चमक धीरे-धीरे खत्म हो रही थी।
+फिर भी वो हर सुबह मुस्कुराकर आर्या को स्कूल भेजती।
+एक दिन स्कूल में टीचर ने कहा—
+“अगले हफ्ते मदर्स डे है। सभी बच्चे अपनी माँ के लिए कुछ बनाएँगे।”
+बाकी बच्चे खुश हो गए।
+कोई कार्ड बनाने की बात कर रहा था…
+कोई गिफ्ट की…
+लेकिन आर्या चुप बैठी रही।
+घर लौटते वक्त वो रास्तेभर सोचती रही—
+“मैं माँ को क्या दूँ?”
+उसके पास पैसे नहीं थे।
+वो कुछ खरीद भी नहीं सकती थी।
+रात को उसने चुपके से एक पुरानी कॉपी निकाली और उसमें अपनी माँ के लिए कुछ लिखने लगी।
+उसने लिखा—
+“मेरी माँ दुनिया की सबसे अच्छी माँ है। वो खुद रोती है लेकिन मुझे हँसाती है। वो खुद भूखी रहती है लेकिन मुझे खिलाती है। अगर भगवान सच में होते हैं, तो मैं उनसे सिर्फ़ अपनी माँ माँगूँगी… हर जन्म में।”
+लिखते-लिखते उसकी आँखें भर आईं।
+उसने वो पन्ना छुपाकर रख दिया।
+अगले दिन जब उसकी माँ काम पर गई हुई थी, तब आर्या ने पुराने रंगों से एक छोटा सा कार्ड बनाया।
+उस पर टेढ़े-मेढ़े अक्षरों में लिखा था—
+“आई लव यू माँ।”
+शाम को जब उसकी माँ लौटी, तब आर्या दौड़कर उसके पास आई।
+“आँखें बंद करो!”
+उसकी माँ हल्का सा हँसी।
+“अच्छा बाबा…”
+आर्या ने कार्ड उसके हाथ में रख दिया।
+“अब खोलो।”
+उसकी माँ ने जैसे ही कार्ड देखा, वो कुछ पल के लिए बिल्कुल शांत हो गई।
+उसके हाथ काँपने लगे।
+वो उस छोटे से कार्ड को ऐसे देख रही थी जैसे दुनिया का सबसे कीमती तोहफा हो।
+फिर उसने धीरे से पूछा—
+“ये तूने बनाया?”
+आर्या मुस्कुराई।
+“हाँ।”
+उसकी माँ अचानक रो पड़ी।
+“अरे माँ… रो क्यों रही हो?”
+वो कुछ बोल नहीं पाई।
+बस उसने आर्या को कसकर सीने से लगा लिया।
+क्योंकि जिंदगी में पहली बार किसी ने उसके त्याग को शब्दों में महसूस किया था।
+उस रात उसने वो कार्ड अपने तकिए के नीचे रखकर सोया।
+शायद वो उसके लिए किसी खजाने से कम नहीं था।
+लेकिन उसी रात उसकी तबीयत फिर बिगड़ गई।
+तेज बुखार…
+लगातार खाँसी…
+और साँस लेने में तकलीफ।
+आर्या पूरी रात उसके पास बैठी रही।
+उसने धीरे से माँ का हाथ पकड़कर पूछा—
+“माँ… तुम ठीक हो जाओगी ना?”
+उसकी माँ ने बहुत मुश्किल से मुस्कुराने की कोशिश की।
+“हाँ बेटा…”
+लेकिन इस बार उसकी आवाज़ में भरोसा नहीं था।
+आर्या डर गई।
+उसे पहली बार ऐसा लगा जैसे जिंदगी उससे कुछ बहुत कीमती छीनने की तैयारी कर रही है।
+अगले कुछ दिनों में माँ और कमजोर होती चली गई।
+अब चलते वक्त भी उसे सहारा लेना पड़ता था।
+लेकिन वो फिर भी काम करती रही।
+क्योंकि गरीबी इंसान को मरने तक आराम नहीं करने देती।
+एक शाम जब वो काम से लौटी, तब अचानक दरवाज़े पर ही गिर पड़ी।
+“माँ!”
+आर्या चीख पड़ी।
+वो दौड़कर उसके पास गई।
+माँ की आँखें आधी बंद थीं।
+साँसें बहुत तेज चल रही थीं।
+पड़ोसी इकट्ठा हो गए।
+किसी ने पानी दिया…
+किसी ने डॉक्टर बुलाने की बात कही…
+लेकिन आर्या सिर्फ़ अपनी माँ का हाथ पकड़कर रो रही थी।
+“माँ… आँखें खोलो ना…”
+कुछ देर बाद उसकी माँ ने धीरे-धीरे आँखें खोलीं।
+सबसे पहले उसकी नजर आर्या पर गई।
+और वो हल्का सा मुस्कुरा दी।
+इतनी तकलीफ में भी उसकी मुस्कान वही थी…
+जो हमेशा अपनी बेटी को डरने नहीं देती थी।
+लेकिन उस दिन आर्या समझ गई थी—
+उसकी माँ अब अंदर से बहुत ज्यादा टूट चुकी है।
+और शायद जिंदगी की सबसे बड़ी लड़ाई अब शुरू होने वाली है।
+
+
+
+अध्याय 6 - 
+अस्पताल की सफ़ेद दीवारें
+
+उस रात के बाद सब कुछ बदल गया।
+घर की हवा तक बदल गई थी। पहले जहाँ छोटी-छोटी बातों में हँसी सुनाई देती थी, अब वहाँ खामोशी रहने लगी थी। माँ पहले की तरह काम पर जाने की कोशिश तो करती, लेकिन अब उसका शरीर साथ नहीं देता था। दो कदम चलने पर ही साँस फूल जाती। खाँसी लगातार बढ़ती जा रही थी।
+और आर्या…
+वो अब हर समय डरी रहती थी।
+उसे हर पल लगता था कि कहीं उसकी माँ उससे दूर ना चली जाए।
+सुबह का समय था। माँ चारपाई पर बैठी थी। उसके हाथ काँप रहे थे। सामने रखा पानी का गिलास उठाने की भी ताकत जैसे खत्म हो चुकी थी।
+आर्या उसके पास बैठी थी।
+“माँ… आज काम पर मत जाना।”
+माँ ने धीमी आवाज़ में कहा—
+“अगर नहीं गई… तो दवा कैसे आएगी?”
+“मुझे दवा नहीं चाहिए… मुझे बस तुम ठीक चाहिए।”
+उसकी माँ हल्का सा मुस्कुराई।
+लेकिन उस मुस्कान में दर्द साफ दिखाई दे रहा था।
+अचानक उसे तेज खाँसी शुरू हो गई।
+इतनी तेज कि इस बार उसके हाथों पर साफ खून आ गया।
+आर्या की चीख निकल गई।
+“माँ!”
+उसके हाथ काँपने लगे।
+वो घबराकर बाहर भागी और पड़ोसियों को बुलाकर लाई।
+कुछ ही देर में दो लोग उसकी माँ को सहारा देकर पास के सरकारी अस्पताल ले गए।
+आर्या पूरी राह माँ का हाथ पकड़े रही।
+अस्पताल पहुँचते ही दवाइयों की गंध, लोगों की भीड़ और सफ़ेद दीवारों ने उसे डरा दिया।
+चारों तरफ मरीज थे।
+कहीं कोई रो रहा था…
+कहीं कोई दर्द से कराह रहा था…
+और उन सबके बीच उसकी माँ स्ट्रेचर पर लेटी थी।
+डॉक्टर ने जल्दी से जाँच शुरू की।
+आर्या दरवाज़े के बाहर खड़ी काँप रही थी।
+उसकी छोटी आँखों में सिर्फ़ डर था।
+कुछ देर बाद डॉक्टर बाहर आए।
+उन्होंने गंभीर आवाज़ में कहा—
+“इनकी हालत काफी खराब है। बहुत समय से बीमारी बढ़ रही थी।”
+आर्या कुछ समझ नहीं पाई।
+उसने सिर्फ़ इतना पूछा—
+“मेरी माँ ठीक हो जाएँगी ना?”
+डॉक्टर कुछ पल चुप रहे।
+फिर बोले—
+“हम पूरी कोशिश करेंगे।”
+लेकिन डॉक्टर की आँखों में जो सच था, वो आर्या के दिल तक पहुँच गया।
+उसे पहली बार लगा जैसे उसकी दुनिया उसके हाथों से फिसल रही है।
+उस दिन माँ को अस्पताल में भर्ती कर लिया गया।
+आर्या पहली बार अपनी माँ के बिना उस छोटे घर में लौटी।
+घर का दरवाज़ा खोलते ही उसे अजीब डर महसूस हुआ।
+हर चीज़ में माँ की खुशबू थी।
+चारपाई…
+पुराना चूल्हा…
+दीवार पर टंगी साड़ी…
+सब कुछ जैसे उसे देखकर रो रहा था।
+वो धीरे-धीरे माँ की चारपाई पर बैठ गई।
+और अचानक फूट-फूटकर रोने लगी।
+“माँ… तुम जल्दी वापस आ जाओ ना…”
+उसकी आवाज़ पूरे कमरे में गूँजती रही।
+लेकिन जवाब में सिर्फ़ खामोशी थी।
+अगले दिन वो सुबह-सुबह अस्पताल पहुँच गई।
+माँ बेड पर लेटी थी।
+हाथ में सलाइन लगी थी।
+चेहरा बहुत कमजोर हो चुका था।
+लेकिन जैसे ही उसने आर्या को देखा, उसके होंठों पर हल्की मुस्कान आ गई।
+“आ गई मेरी गुड़िया…”
+आर्या तुरंत उसके सीने से लग गई।
+“माँ… घर बिल्कुल अच्छा नहीं लगता तुम्हारे बिना…”
+उसकी माँ ने काँपते हाथों से उसके बाल सहलाए।
+“कुछ दिनों की बात है बेटा… फिर हम घर चलेंगे।”
+लेकिन उसकी आवाज़ में अब पहले जैसी ताकत नहीं थी।
+आर्या ने पहली बार अस्पताल की उन सफ़ेद दीवारों को ध्यान से देखा।
+उसे लगा जैसे ये दीवारें लोगों का दर्द अपने अंदर छुपाकर रखती हैं।
+हर कमरे में कोई ना कोई जिंदगी से लड़ रहा था।
+कोई माँ अपने बच्चे के लिए रो रही थी…
+कोई बच्चा अपने पिता का हाथ पकड़े बैठा था…
+और एक कोने में आर्या अपनी माँ को खोने के डर से टूट रही थी।
+दिन बीतते गए।
+माँ की हालत कभी थोड़ी ठीक लगती…
+कभी अचानक बिगड़ जाती।
+डॉक्टर बार-बार दवाइयाँ लिखते।
+लेकिन पैसों की कमी हर जगह सामने खड़ी हो जाती।
+एक दिन डॉक्टर ने कुछ जरूरी टेस्ट करवाने को कहा।
+आर्या चुपचाप बाहर बैठी थी।
+उसने अपनी छोटी मुट्ठी खोली।
+उसमें कुछ सिक्के थे।
+बस इतने ही।
+वो उन्हें बहुत देर तक देखती रही।
+फिर धीरे-धीरे रोने लगी।
+उसे पहली बार गरीबी से नफरत हुई थी।
+क्योंकि गरीबी सिर्फ़ भूख नहीं देती…
+कई बार अपनों को बचाने की ताकत भी छीन लेती है।
+उसी शाम उसने देखा कि उसकी माँ अकेले में रो रही थी।
+आर्या धीरे से उसके पास गई।
+“माँ…”
+उसकी माँ जल्दी से आँसू पोंछने लगी।
+“कुछ नहीं बेटा।”
+“तुम फिर रो रही हो…”
+माँ ने उसकी तरफ देखा।
+और बहुत देर तक देखती रही।
+फिर धीरे से बोली—
+“अगर कभी मैं…”
+लेकिन वो रुक गई।
+“क्या?”
+उसकी माँ की आँखें भर आईं।
+“कुछ नहीं।”
+आर्या घबरा गई।
+उसने तुरंत माँ का हाथ कसकर पकड़ लिया।
+“तुम मुझे छोड़कर नहीं जाओगी ना?”
+उस सवाल ने जैसे माँ की आत्मा तक तोड़ दी।
+उसने तुरंत आर्या को सीने से लगा लिया।
+“नहीं बेटा… मैं हमेशा तेरे साथ रहूँगी।”
+आर्या ने आँखें बंद कर लीं।
+उसे उस पल अपनी माँ की धड़कन सुनाई दे रही थी।
+धीमी…
+बहुत धीमी…
+और ना जाने क्यों उसे डर लग रहा था।
+उस रात अस्पताल की खिड़की से चाँद दिखाई दे रहा था।
+आर्या अपनी माँ के पास कुर्सी पर बैठी थी।
+उसकी आँखों में नींद थी…
+लेकिन डर उससे ज्यादा बड़ा था।
+धीरे-धीरे उसकी आँख लग गई।
+और माँ उसे देखती रही।
+बहुत देर तक।
+शायद वो अपनी बेटी का चेहरा याद कर लेना चाहती थी।
+उसने काँपते हाथों से उसके बाल पीछे किए और धीरे से माथा चूम लिया।
+उसकी आँखों से आँसू लगातार बह रहे थे।
+वो मन ही मन भगवान से कह रही थी—
+“मेरी जिंदगी ले लो… लेकिन मेरी बेटी को कभी अकेला मत छोड़ना…”
+सुबह होने से पहले अचानक अस्पताल में भागदौड़ शुरू हो गई।
+डॉक्टर तेजी से कमरे में आए।
+मशीनों की आवाज़ बढ़ने लगी।
+आर्या घबराकर उठी।
+“क्या हुआ मेरी माँ को?”
+कोई उसे जवाब नहीं दे रहा था।
+वो रोते हुए दरवाज़े के बाहर खड़ी रही।
+उसका दिल बहुत तेज धड़क रहा था।
+कुछ देर बाद डॉक्टर बाहर आए।
+उनके चेहरे पर चिंता साफ दिखाई दे रही थी।
+उन्होंने धीमी आवाज़ में कहा—
+“अब हमें बहुत ध्यान रखना होगा…”
+आर्या की आँखों से आँसू बहने लगे।
+उसे पहली बार महसूस हुआ—
+जिंदगी और मौत के बीच की दूरी बहुत छोटी होती है।
+और वो डर…
+कि कहीं उसकी माँ उससे दूर ना चली जाए…
+अब हर साँस के साथ और बड़ा होता जा रहा था।
+
+
+
+अध्याय 7 - 
+माँ की आख़िरी चिट्ठी
+
+अस्पताल की वो सफ़ेद दीवारें अब आर्या को डराने लगी थीं। हर सुबह उसे यही डर लेकर जगाती थी कि कहीं आज का दिन उसकी जिंदगी का सबसे बुरा दिन ना बन जाए।
+माँ की हालत अब पहले से ज्यादा खराब रहने लगी थी।
+चेहरा बिल्कुल पीला पड़ चुका था। आँखों के नीचे गहरे काले घेरे थे। शरीर इतना कमजोर हो गया था कि उठकर बैठने में भी तकलीफ होती थी।
+लेकिन एक चीज़ अब भी वैसी ही थी—
+उसकी माँ की मुस्कान।
+वो हर बार आर्या को देखकर मुस्कुरा देती थी।
+जैसे वो खुद दर्द में नहीं… बल्कि सिर्फ़ अपनी बेटी की चिंता में जी रही हो।
+एक शाम अस्पताल के कमरे में हल्की बारिश की आवाज़ आ रही थी। खिड़की के बाहर आसमान धुंधला था। कमरे में सिर्फ़ मशीनों की धीमी बीप सुनाई दे रही थी।
+आर्या माँ के पास बैठी उसका हाथ पकड़े हुए थी।
+उसकी माँ बहुत देर से उसे देख रही थी।
+ऐसे… जैसे आँखों में उसे हमेशा के लिए बसा लेना चाहती हो।
+फिर उसने धीमी आवाज़ में कहा—
+“आर्या…”
+“हाँ माँ…”
+“अगर मैं तुझसे कभी दूर चली जाऊँ ना…”
+“बस!”
+आर्या अचानक रो पड़ी।
+“ऐसी बातें मत करो…”
+उसकी माँ चुप हो गई।
+उसने काँपते हाथों से आर्या के आँसू पोंछे।
+“पगली… सुन तो ले।”
+“नहीं सुनना मुझे…”
+आर्या ने उसका हाथ कसकर पकड़ लिया।
+“तुम कहीं नहीं जाओगी।”
+उसकी माँ मुस्कुराने की कोशिश करने लगी।
+लेकिन उसकी आँखें बता रही थीं कि वो सच जान चुकी है।
+उस रात जब आर्या थोड़ी देर के लिए अस्पताल के बाहर पानी लेने गई, तब उसकी माँ ने धीरे-धीरे अपने तकिए के नीचे से एक पुरानी कॉपी निकाली।
+उसके हाथ बहुत काँप रहे थे।
+उसने बड़ी मुश्किल से एक पेन पकड़ा।
+और लिखना शुरू किया।
+हर शब्द के साथ उसकी साँसें और भारी होती जा रही थीं।
+लेकिन शायद उसके दिल में कुछ बातें ऐसी थीं जो वो अपनी बेटी से कहे बिना नहीं जाना चाहती थी।
+वो लिखती रही…
+और आँसू कागज़ पर गिरते रहे।
+करीब आधे घंटे बाद उसने वो पन्ना मोड़ा और तकिए के नीचे रख दिया।
+तभी आर्या वापस आ गई।
+उसने जल्दी से आँखें बंद कर लीं।
+जैसे कुछ हुआ ही ना हो।
+“माँ… पानी।”
+उसकी माँ ने धीरे से पानी पिया।
+फिर मुस्कुराकर बोली—
+“तू थक गई होगी ना?”
+“नहीं।”
+“झूठ।”
+आर्या हल्का सा मुस्कुराई।
+“जब तक तुम ठीक नहीं हो जाती… मुझे थकान नहीं होगी।”
+उसकी माँ उसे देखती रही।
+उस पल उसकी आँखों में इतना प्यार था कि शब्द भी छोटा पड़ जाए।
+अगले दिन डॉक्टर ने कुछ और दवाइयाँ लिखीं।
+लेकिन पैसे खत्म हो चुके थे।
+आर्या अस्पताल के बाहर बैठी रो रही थी।
+उसे समझ नहीं आ रहा था कि वो क्या करे।
+तभी उसकी माँ ने दूर से उसे देखा।
+और शायद पहली बार उसे खुद से ज्यादा अपनी बेटी के भविष्य का डर लगा।
+उस रात माँ ने आर्या को अपने पास बुलाया।
+“मेरे पास आ…”
+आर्या उसके सीने से लग गई।
+उसकी माँ धीरे-धीरे उसके बाल सहलाने लगी।
+“तू हमेशा पढ़ाई करना…”
+“हूँ…”
+“कभी किसी के सामने खुद को कमजोर मत समझना…”
+आर्या चुप रही।
+उसका दिल घबरा रहा था।
+“और एक बात…”
+“क्या?”
+“अगर कभी मैं तेरे पास ना रहूँ… तब भी ये मत सोचना कि तू अकेली है।”
+आर्या की आँखों से आँसू गिरने लगे।
+“मुझे कुछ नहीं सुनना…”
+वो रोते हुए माँ से लिपट गई।
+“भगवान इतने बुरे नहीं हो सकते…”
+उसकी माँ की आँखें भी भर आईं।
+उसने पहली बार महसूस किया कि मौत से ज्यादा दर्द पीछे छूट जाने वालों के लिए होता है।
+उस रात बहुत देर तक दोनों एक-दूसरे का हाथ पकड़े बैठे रहे।
+ना कोई सोया…
+ना किसी ने कुछ कहा…
+बस खामोशी दोनों के बीच बैठी रही।
+सुबह जब आर्या की आँख खुली, तब उसकी माँ सो रही थी।
+बहुत शांत…
+बहुत कमजोर…
+आर्या धीरे से उठी और बाहर जाकर डॉक्टर को बुलाने चली गई।
+वापस आई तो देखा—
+माँ जाग चुकी थी।
+उसने धीरे से कहा—
+“तकिए के नीचे… तेरे लिए कुछ रखा है।”
+आर्या ने चौंककर तकिए के नीचे हाथ डाला।
+वहाँ एक मोड़ा हुआ कागज़ था।
+“ये क्या है?”
+उसकी माँ हल्का सा मुस्कुराई।
+“बाद में पढ़ना…”
+आर्या ने कागज़ अपने सीने से लगा लिया।
+उसे नहीं पता था कि उस छोटे से कागज़ में उसकी पूरी जिंदगी छुपी हुई है।
+उस दिन माँ की हालत और बिगड़ गई।
+डॉक्टर बार-बार कमरे में आ रहे थे।
+मशीनों की आवाज़ें तेज होती जा रही थीं।
+आर्या घबराकर एक कोने में खड़ी थी।
+उसकी आँखें लगातार अपनी माँ पर टिकी थीं।
+उसे ऐसा लग रहा था जैसे समय बहुत तेजी से उसके हाथों से निकल रहा है।
+शाम होते-होते माँ की साँसें और धीमी हो गईं।
+उसने बहुत मुश्किल से हाथ उठाया।
+“आर्या…”
+आर्या तुरंत उसके पास आई।
+“हाँ माँ…”
+“रोना मत…”
+बस इतना ही।
+और फिर उसकी आँखों से दो आँसू बह निकले।
+आर्या उसका हाथ पकड़कर लगातार रो रही थी।
+“माँ… मुझे छोड़कर मत जाओ…”
+लेकिन शायद कुछ सफर ऐसे होते हैं जहाँ इंसान चाहकर भी रुक नहीं पाता।
+रात को अस्पताल के बाहर बैठी आर्या ने काँपते हाथों से वो चिट्ठी खोली।
+उसमें लिखा था—
+“मेरी प्यारी आर्या,
+अगर तू ये चिट्ठी पढ़ रही है, तो शायद मैं तेरे सामने नहीं हूँ। मुझे माफ़ कर देना बेटा… मैं तुझे अकेला छोड़कर जाना नहीं चाहती थी।
+तू मेरी जिंदगी की सबसे खूबसूरत चीज़ थी। जब तू पहली बार मेरी गोद में आई थी ना… उसी दिन मुझे लगा था कि भगवान ने मुझे जीने की वजह दे दी।
+मैंने जिंदगी में बहुत दुख देखे, लेकिन तेरी हँसी हर दर्द भुला देती थी।
+मुझे दुख इस बात का नहीं कि मैं जा रही हूँ… दुख सिर्फ़ इतना है कि अब जब तुझे मेरी सबसे ज्यादा जरूरत है, तब मैं तेरे पास नहीं रहूँगी।
+लेकिन एक बात हमेशा याद रखना—
+तू कभी कमजोर मत पड़ना।
+जब भी तुझे लगे कि तू अकेली है… आसमान की तरफ देख लेना। मैं वहीं कहीं तुझे देख रही होऊँगी।
+और हाँ…
+खाना समय पर खाया कर।
+क्योंकि तेरी माँ को सबसे ज्यादा चिंता तेरी भूख की रहती है।
+— माँ”
+चिट्ठी पढ़ते-पढ़ते आर्या की दुनिया जैसे रुक गई।
+उसकी आँखों से आँसू गिरते रहे।
+उसने वो चिट्ठी अपने सीने से लगा ली और पहली बार उसे महसूस हुआ—
+कुछ लोग जिंदगी से जाते नहीं…
+अपने पीछे हमेशा के लिए एक खालीपन छोड़ जाते हैं।
+
+
+
+अध्याय 8
+वो आख़िरी “बेटा”
+
+अस्पताल की उस रात में एक अजीब सी खामोशी थी।
+गलियारों में हल्की पीली रोशनी जल रही थी। दूर कहीं मशीनों की धीमी आवाज़ें सुनाई दे रही थीं। कुछ लोग कुर्सियों पर सिर झुकाए बैठे थे, कुछ भगवान से दुआ कर रहे थे।
+और उन सबके बीच…
+आर्या अपनी माँ के बेड के पास बैठी थी।
+उसकी आँखें पूरी रात नहीं झपकी थीं।
+उसने अपनी माँ का हाथ कसकर पकड़ा हुआ था, जैसे अगर उसने हाथ छोड़ दिया… तो उसकी माँ उससे हमेशा के लिए दूर चली जाएगी।
+माँ की साँसें अब बहुत धीमी हो चुकी थीं।
+हर साँस जैसे किसी अधूरी लड़ाई की आख़िरी कोशिश लग रही थी।
+लेकिन जब भी वो आँखें खोलती…
+सबसे पहले आर्या को ही देखती।
+उस रात आर्या बार-बार भगवान से बस एक ही बात कह रही थी—
+“मेरी माँ को बचा लो…”
+“मेरी उम्र भी उन्हें दे दो…”
+“मैं कुछ नहीं माँगूँगी…”
+लेकिन शायद कुछ दुआएँ भी वक्त के आगे हार जाती हैं।
+करीब आधी रात का समय था।
+बाहर हल्की बारिश शुरू हो चुकी थी।
+बारिश की बूंदें अस्पताल की खिड़की पर गिर रही थीं।
+माँ ने बहुत मुश्किल से अपनी आँखें खोलीं।
+“आर्या…”
+उसकी आवाज़ इतनी धीमी थी कि जैसे हवा में टूट रही हो।
+आर्या तुरंत उसके पास झुक गई।
+“हाँ माँ… मैं यहीं हूँ।”
+माँ ने काँपते हाथों से उसका चेहरा छूने की कोशिश की।
+लेकिन हाथ बीच में ही काँपकर नीचे गिर गया।
+आर्या ने तुरंत उसका हाथ पकड़ लिया और अपने गाल से लगा लिया।
+उसकी आँखों से आँसू लगातार बह रहे थे।
+“माँ… तुम ठीक हो जाओगी ना?”
+उसकी माँ ने जवाब नहीं दिया।
+बस बहुत देर तक उसे देखती रही।
+जैसे वो अपनी बेटी का चेहरा आख़िरी बार याद कर लेना चाहती हो।
+फिर उसने धीमी आवाज़ में कहा—
+“तू… बिल्कुल मत रोना…”
+आर्या फूट पड़ी।
+“मैं नहीं रह सकती तुम्हारे बिना…”
+माँ की आँखों में आँसू आ गए।
+उसने बहुत मुश्किल से मुस्कुराने की कोशिश की।
+“जब तू छोटी थी ना… तू डर जाती थी तो मेरी उंगली पकड़ लेती थी…”
+आर्या रोते हुए सिर हिलाने लगी।
+“आज भी पकड़ ले…”
+उसने माँ का हाथ और कसकर पकड़ लिया।
+लेकिन इस बार उसकी उँगलियों में पहले जैसी गर्माहट नहीं थी।
+आर्या का दिल डर से काँपने लगा।
+अचानक मशीन की आवाज़ थोड़ी तेज होने लगी।
+नर्स अंदर आई।
+उसने जल्दी से डॉक्टर को बुलाया।
+कुछ ही सेकंड में कमरे में हलचल बढ़ गई।
+डॉक्टर मशीनें देखने लगे।
+नर्स दवाइयाँ तैयार करने लगी।
+लेकिन आर्या को कुछ समझ नहीं आ रहा था।
+वो सिर्फ़ अपनी माँ को देख रही थी।
+उसकी माँ की साँसें अब टूट-टूटकर चल रही थीं।
+फिर अचानक उसने बहुत मुश्किल से आँखें खोलीं।
+उसकी नजर सीधे आर्या पर पड़ी।
+और काँपते होंठों से सिर्फ़ एक शब्द निकला—
+“बेटा…”
+बस इतना ही।
+उस आवाज़ में पूरी जिंदगी का प्यार था…
+हर त्याग था…
+हर दुआ थी…
+हर अधूरा सपना था…
+और शायद आख़िरी विदाई भी।
+अगले ही पल मशीन की आवाज़ लगातार बजने लगी।
+कमरे में अचानक सन्नाटा फैल गया।
+डॉक्टर कुछ देर तक कोशिश करते रहे।
+लेकिन फिर धीरे-धीरे सब रुक गया।
+एक डॉक्टर ने चुपचाप सफ़ेद चादर उठाई…
+और माँ के चेहरे तक ले आया।
+“नहीं…!”
+आर्या चीख पड़ी।
+उसकी आवाज़ पूरे अस्पताल में गूँज गई।
+वो तुरंत माँ के ऊपर झुक गई।
+“माँ उठो ना…”
+“देखो मैं रो रही हूँ…”
+“तुम बोलती थीं ना कि मुझे कभी रोने नहीं दोगी…”
+उसके हाथ काँप रहे थे।
+वो बार-बार माँ का चेहरा पकड़ रही थी।
+“माँ… एक बार बोलो ना…”
+लेकिन इस बार कोई जवाब नहीं आया।
+पहली बार उसकी माँ बिल्कुल शांत थी।
+इतनी शांत…
+कि उस खामोशी ने आर्या की पूरी दुनिया तोड़ दी।
+आर्या फूट-फूटकर रोने लगी।
+उसकी चीखें सुनकर अस्पताल के बाहर बैठे लोग भी रो पड़े।
+क्योंकि कुछ दर्द शब्दों से नहीं…
+आवाज़ से महसूस होते हैं।
+कुछ देर बाद नर्स ने धीरे से आर्या को माँ से अलग किया।
+लेकिन वो लगातार माँ का हाथ पकड़ने की कोशिश कर रही थी।
+“मुझे मेरी माँ के पास जाने दो…”
+“वो अकेली डर जाएँगी…”
+उसकी हर बात सुनकर लोगों की आँखें भर रही थीं।
+लेकिन मौत के सामने कोई कुछ नहीं कर सकता।
+सुबह होने लगी थी।
+बारिश अब रुक चुकी थी।
+लेकिन आर्या की जिंदगी में जो तूफान आया था… वो कभी नहीं रुकने वाला था।
+अस्पताल से माँ का शरीर सफ़ेद कपड़े में बाहर लाया गया।
+आर्या उसके पीछे-पीछे चल रही थी।
+उसकी आँखें सूज चुकी थीं।
+लेकिन वो अब भी विश्वास नहीं कर पा रही थी कि उसकी माँ सच में चली गई है।
+उसे बार-बार लग रहा था—
+अभी माँ उठेगी…
+उसे गले लगाएगी…
+और कहेगी—
+“पगली… मैं यहीं हूँ।”
+लेकिन जिंदगी इतनी दयालु नहीं थी।
+घर पहुँचते ही वो छोटा सा कमरा और भी खाली लगने लगा।
+वही दीवारें…
+वही चूल्हा…
+वही चारपाई…
+लेकिन अब वहाँ माँ नहीं थी।
+और बिना माँ के घर सिर्फ़ ईंट-पत्थर रह जाता है।
+जब लोगों ने माँ को आख़िरी विदाई देने के लिए उठाया, तब आर्या अचानक उनके सामने खड़ी हो गई।
+“मेरी माँ को कहाँ ले जा रहे हो?”
+उसकी आवाज़ काँप रही थी।
+किसी के पास जवाब नहीं था।
+वो दौड़कर माँ के पास गई और उसके सीने पर सिर रखकर रोने लगी।
+“माँ… मुझे भी साथ ले चलो…”
+“मैं अकेली कैसे रहूँगी…”
+उस पल वहाँ खड़ा हर इंसान रो रहा था।
+क्योंकि दुनिया में सबसे दर्दनाक आवाज़ शायद एक बेटी की होती है…
+जो अपनी माँ को आख़िरी बार पुकार रही हो।
+धीरे-धीरे लोग माँ को लेकर चले गए।
+और आर्या दरवाज़े पर खड़ी बस उन्हें जाते हुए देखती रही।
+जब तक वो सफ़ेद कपड़ा उसकी आँखों से ओझल नहीं हो गया।
+उस दिन सिर्फ़ एक माँ नहीं गई थी…
+एक बेटी की पूरी दुनिया चली गई थी।
+और उसके दिल में हमेशा के लिए बस गया था—
+उसकी माँ का वो आख़िरी शब्द—
+“बेटा…”
+
+
+
+अध्याय 9 - 
+माँ के बिना खाली घर
+
+घर वही था…
+लेकिन अब उसमें घर जैसी कोई बात नहीं बची थी।
+दरवाज़ा खोलते ही अब कोई आवाज़ नहीं आती थी—
+“आ गई मेरी गुड़िया?”
+अब चूल्हे से रोटी की खुशबू नहीं आती थी।
+अब रात को कोई उसके बालों में हाथ फेरकर कहानियाँ नहीं सुनाता था।
+अब उस छोटे से घर में सिर्फ़ खामोशी रहती थी।
+और उस खामोशी के बीच…
+आर्या अकेली रह गई थी।
+माँ को गए कई दिन हो चुके थे, लेकिन आर्या अब भी हर सुबह यही सोचकर उठती थी कि शायद ये सब एक बुरा सपना हो।
+वो कई बार नींद से घबराकर उठ जाती और जल्दी से माँ की चारपाई की तरफ देखती।
+लेकिन हर बार वहाँ सिर्फ़ खाली बिस्तर होता।
+और फिर उसकी आँखें भर आतीं।
+उसने धीरे-धीरे लोगों से बात करना कम कर दिया था।
+स्कूल जाना भी बंद कर दिया।
+क्योंकि हर रास्ता उसे माँ की याद दिलाता था।
+हर चीज़ में माँ थी…
+लेकिन माँ कहीं नहीं थी।
+एक शाम वो अकेली बैठी थी।
+बाहर बारिश हो रही थी।
+उसी तरह जैसे उस रात हुई थी जब माँ पहली बार अस्पताल गई थी।
+आर्या धीरे-धीरे उठी और माँ के पुराने बक्से के पास जाकर बैठ गई।
+उसने काँपते हाथों से बक्सा खोला।
+अंदर माँ की कुछ पुरानी साड़ियाँ थीं।
+एक टूटी चूड़ी…
+पुराना शॉल…
+और वही छोटा सा कार्ड—
+“आई लव यू माँ”
+जिसे उसने मदर्स डे पर बनाया था।
+कार्ड देखते ही उसकी आँखों से आँसू गिरने लगे।
+उसने उसे सीने से लगा लिया।
+और फूट-फूटकर रोने लगी।
+“माँ… तुम वापस आ जाओ ना…”
+उसकी आवाज़ कमरे की दीवारों से टकराकर वापस लौट आई।
+लेकिन जवाब में सिर्फ़ सन्नाटा था।
+उस रात उसने खाना नहीं खाया।
+उसे भूख लगती ही नहीं थी।
+क्योंकि अब उसे खाने के लिए कोई प्यार से डाँटने वाला नहीं था।
+वो चुपचाप माँ की चारपाई पर जाकर लेट गई।
+तकिए में अब भी माँ की हल्की खुशबू थी।
+उसने आँखें बंद कर लीं।
+और अचानक उसे ऐसा लगा जैसे कोई उसके बालों में हाथ फेर रहा हो।
+वो तुरंत उठ बैठी।
+“माँ…?”
+लेकिन वहाँ कोई नहीं था।
+उसका दिल फिर टूट गया।
+वो धीरे-धीरे घुटनों में चेहरा छुपाकर रोने लगी।
+गरीबी का दर्द बड़ा होता है…
+लेकिन माँ के बिना अकेलापन उससे भी बड़ा होता है।
+अगले दिन पड़ोस की एक औरत उसके लिए खाना लेकर आई।
+“बेटा… थोड़ा खा ले।”
+आर्या ने सिर हिला दिया।
+“मुझे नहीं खाना।”
+“ऐसे कब तक चलेगा?”
+ये सुनते ही उसकी आँखें भर आईं।
+“जब माँ थी ना… तब भूख भी लगती थी…”
+उस औरत के पास कोई जवाब नहीं था।
+उसने बस प्यार से उसके सिर पर हाथ रख दिया।
+दिन बीतते गए।
+लेकिन आर्या का दर्द कम नहीं हुआ।
+अब वो अक्सर रात को छत पर जाकर बैठ जाती।
+आसमान को देर तक देखती रहती।
+उसे माँ की वो बात याद आती—
+“जब भी लगे कि तू अकेली है… आसमान की तरफ देख लेना।”
+और फिर वो धीरे से पूछती—
+“माँ… क्या तुम सच में मुझे देख रही हो?”
+हवा चलती…
+लेकिन जवाब नहीं आता।
+एक रात उसने माँ की चिट्ठी फिर खोली।
+हर शब्द पढ़ते-पढ़ते उसकी साँसें भारी होने लगीं।
+“खाना समय पर खाया कर…”
+ये पढ़ते ही वो जोर से रो पड़ी।
+“तुम्हें अब भी मेरी चिंता है ना माँ…”
+उसने चिट्ठी को अपने सीने से लगा लिया।
+और पहली बार उसे एहसास हुआ—
+माँ मरने के बाद भी बेटी को अकेला नहीं छोड़ती।
+वो याद बनकर…
+दुआ बनकर…
+साँसों में बस जाती है।
+लेकिन यादें भी कई बार बहुत दर्द देती हैं।
+एक दिन स्कूल की टीचर उससे मिलने आईं।
+उन्होंने प्यार से पूछा—
+“स्कूल क्यों नहीं आ रही?”
+आर्या चुप रही।
+फिर धीरे से बोली—
+“अब पढ़कर क्या करूँगी?”
+टीचर की आँखें भर आईं।
+“तुम्हारी माँ चाहती थीं ना कि तुम पढ़ो?”
+ये सुनते ही आर्या का चेहरा टूट गया।
+उसे वो रात याद आ गई जब माँ ने कहा था—
+“तू बस पढ़ाई करना…”
+उसने रोते हुए सिर झुका लिया।
+टीचर ने उसका हाथ पकड़ा।
+“अगर तुम हार गई ना… तो तुम्हारी माँ का सपना भी हार जाएगा।”
+उस रात आर्या बहुत देर तक जागती रही।
+उसने माँ की चिट्ठी बार-बार पढ़ी।
+फिर धीरे-धीरे उठी और आईने के सामने जाकर खड़ी हो गई।
+उसकी आँखें सूजी हुई थीं।
+चेहरा कमजोर लग रहा था।
+लेकिन अचानक उसे अपनी माँ की आवाज़ याद आई—
+“कभी खुद को कमजोर मत समझना…”
+उसकी आँखों से आँसू फिर बह निकले।
+लेकिन इस बार उन आँसुओं में सिर्फ़ दर्द नहीं था…
+एक अधूरी हिम्मत भी थी।
+अगली सुबह कई दिनों बाद उसने स्कूल का बैग उठाया।
+जब वो दरवाज़े तक पहुँची, तब अचानक उसकी नजर माँ की चारपाई पर गई।
+कुछ पल के लिए उसके कदम रुक गए।
+उसकी आँखें भर आईं।
+फिर उसने धीरे से कहा—
+“मैं कोशिश करूँगी माँ…”
+और घर से बाहर निकल गई।
+लेकिन बाहर की दुनिया अब पहले जैसी नहीं थी।
+अब हर खुशी अधूरी लगती थी।
+स्कूल में बच्चे हँस रहे थे…
+खेल रहे थे…
+लेकिन आर्या अब पहले जैसी नहीं रही थी।
+उसकी मुस्कान कहीं पीछे छूट चुकी थी।
+उस दिन छुट्टी के बाद वो अकेले घर लौटी।
+दरवाज़ा खोला…
+और हमेशा की तरह सन्नाटा उसका इंतजार कर रहा था।
+वो धीरे-धीरे अंदर आई।
+फिर अचानक जोर से बोली—
+“माँ… मैं आ गई…”
+और अगले ही पल उसे याद आया—
+अब जवाब कभी नहीं आएगा।
+उसका गला भर आया।
+वो वहीं जमीन पर बैठ गई और रोने लगी।
+क्योंकि कुछ आदतें इंसान से कभी नहीं जातीं…
+खासकर माँ को पुकारने की आदत।
+उस रात चाँद बहुत साफ था।
+आर्या छत पर बैठी आसमान देख रही थी।
+उसकी आँखों में आँसू थे।
+लेकिन होंठों पर हल्की सी मुस्कान थी।
+उसने धीरे से आसमान की तरफ देखा और कहा—
+“माँ… मैं अब भी तुम्हारी बेटी हूँ ना?”
+हवा धीरे से उसके चेहरे को छूकर गुजरी।
+और ना जाने क्यों…
+उसे पहली बार ऐसा लगा जैसे कहीं ना कहीं उसकी माँ अब भी उसके बहुत करीब है।
+
+
+
+अध्याय 10 - 
+जब बेटी ने आसमान से बात की
+
+समय धीरे-धीरे आगे बढ़ता रहा।
+दिन बीतते गए…
+मौसम बदलते गए…
+लेकिन आर्या के अंदर जो खालीपन था, वो कभी नहीं बदला।
+माँ के जाने के बाद जिंदगी जैसे रुक गई थी। पहले हर सुबह माँ की आवाज़ से शुरू होती थी, और अब हर सुबह एक भारी खामोशी के साथ खुलती थी।
+फिर भी…
+वो जी रही थी।
+शायद सिर्फ़ इसलिए क्योंकि उसकी माँ चाहती थी कि वो हार ना माने।
+अब आर्या पहले से ज्यादा शांत रहने लगी थी। उसकी हँसी लगभग खो चुकी थी। लेकिन उसकी आँखों में एक अजीब सी गहराई आ गई थी।
+ऐसी गहराई…
+जो अक्सर बहुत दर्द सहने के बाद आती है।
+हर रात वो छत पर जाकर बैठती और आसमान को देखती रहती।
+उसे लगता था कि उन तारों के बीच कहीं उसकी माँ है।
+उसे देख रही है…
+उसकी बातें सुन रही है…
+और चुपचाप उसके साथ बैठी है।
+एक रात आसमान बहुत साफ था।
+हवा धीमे-धीमे चल रही थी।
+आर्या छत पर बैठी थी और उसके हाथ में माँ की वही पुरानी चिट्ठी थी।
+वो उसे बार-बार पढ़ती…
+फिर सीने से लगा लेती।
+उसने धीरे से आसमान की तरफ देखा और कहा—
+“माँ… आज स्कूल में मेरी तारीफ हुई।”
+कुछ पल वो चुप रही।
+फिर हल्का सा मुस्कुराई।
+“देखा… मैं कोशिश कर रही हूँ।”
+उसकी आँखें भर आईं।
+“लेकिन माँ… बहुत मुश्किल होता है तुम्हारे बिना।”
+हवा उसके बालों को हल्के से छूकर गुजर गई।
+और ना जाने क्यों…
+उसे ऐसा लगा जैसे माँ ने उसके सिर पर हाथ फेरा हो।
+धीरे-धीरे उसने फिर से पढ़ाई शुरू कर दी थी।
+लेकिन हर छोटी खुशी उसे माँ की याद दिला देती थी।
+जब अच्छे नंबर आते—
+तो उसे माँ याद आती।
+जब वो बीमार पड़ती—
+तो माँ याद आती।
+जब रात को डर लगता—
+तो माँ याद आती।
+माँ अब उसकी जिंदगी में नहीं थी…
+लेकिन उसकी जिंदगी का हर हिस्सा अब भी माँ से भरा हुआ था।
+एक दिन स्कूल में “मदर्स डे” का कार्यक्रम था।
+सभी बच्चे अपनी माँओं के साथ आए थे।
+कहीं हँसी थी…
+कहीं तस्वीरें खिंच रही थीं…
+कहीं बच्चे अपनी माँ का हाथ पकड़े घूम रहे थे।
+और एक कोने में आर्या अकेली खड़ी थी।
+उसकी आँखें बार-बार उन बच्चों की तरफ जा रही थीं।
+अचानक उसकी साँसें भारी होने लगीं।
+वो चुपचाप वहाँ से निकलकर स्कूल की छत पर चली गई।
+आसमान की तरफ देखते ही उसकी आँखों से आँसू बहने लगे।
+“माँ… सबके साथ उनकी माँ है…”
+उसकी आवाज़ काँप रही थी।
+“तुम मेरे साथ क्यों नहीं हो…”
+वो वहीं बैठकर रोने लगी।
+बहुत देर तक।
+उस दिन पहली बार उसने अपनी माँ से शिकायत की थी।
+“तुमने कहा था ना कि तुम हमेशा मेरे साथ रहोगी…”
+“फिर क्यों चली गई…”
+उसका दिल दर्द से भर चुका था।
+लेकिन रोते-रोते अचानक उसे माँ की आख़िरी बातें याद आईं—
+“जब भी लगे कि तू अकेली है… आसमान की तरफ देख लेना।”
+आर्या ने आँसू पोंछे और ऊपर देखा।
+नीले आसमान में एक सफेद बादल धीरे-धीरे चल रहा था।
+वो उसे बहुत देर तक देखती रही।
+फिर उसकी आँखों में हल्की सी मुस्कान आ गई।
+“माँ… तुम सच में वहीं हो ना?”
+उस पल उसे ऐसा महसूस हुआ जैसे उसके अंदर का बोझ थोड़ा हल्का हो गया हो।
+उस दिन के बाद उसने हर दर्द माँ से कहना शुरू कर दिया।
+जब वो खुश होती—
+तो आसमान से बात करती।
+जब उदास होती—
+तो आसमान से बात करती।
+जब डरती—
+तो आसमान से बात करती।
+धीरे-धीरे आसमान ही उसकी माँ बन गया था।
+वक्त गुजरता गया।
+आर्या अब बड़ी हो चुकी थी।
+उसकी आँखों में अब भी वही दर्द था, लेकिन उसके अंदर माँ की दी हुई ताकत भी थी।
+उसने पढ़ाई पूरी की।
+बहुत संघर्ष किया।
+कई रातें भूखी सोई…
+कई बार टूट गई…
+लेकिन हर बार उसे अपनी माँ की आवाज़ सुनाई देती—
+“तू कमजोर मत पड़ना…”
+और वो फिर उठ खड़ी होती।
+एक दिन उसे नौकरी मिली।
+बहुत छोटी नौकरी थी…
+लेकिन उस दिन सबसे ज्यादा उसे माँ की याद आई।
+वो भागती हुई घर आई।
+उसी पुराने घर में…
+जहाँ अब भी माँ की यादें रहती थीं।
+उसने दरवाज़ा खोला और रोते हुए कहा—
+“माँ… मुझे नौकरी मिल गई…”
+खामोशी थी।
+लेकिन इस बार उसे वो खामोशी खाली नहीं लगी।
+जैसे कहीं ना कहीं उसकी माँ सच में सुन रही हो।
+उस रात वो छत पर गई।
+आसमान तारों से भरा हुआ था।
+उसने ऊपर देखते हुए कहा—
+“देखो माँ… मैं हार नहीं मानी।”
+उसकी आँखों से आँसू बह रहे थे।
+लेकिन इस बार वो सिर्फ़ दर्द के आँसू नहीं थे…
+उनमें गर्व भी था।
+उसे महसूस हो रहा था कि उसकी माँ जहाँ भी होगी…
+आज मुस्कुरा रही होगी।
+धीरे-धीरे उसने जिंदगी को स्वीकार करना सीख लिया।
+लेकिन उसने अपनी माँ को कभी भुलाया नहीं।
+क्योंकि माँ को भुलाया नहीं जाता…
+माँ तो इंसान की साँसों में बस जाती है।
+एक रात वो फिर आसमान देख रही थी।
+हवा बहुत शांत थी।
+उसने धीरे से मुस्कुराकर कहा—
+“माँ… अब मैं ठीक हूँ।”
+कुछ पल वो चुप रही।
+फिर उसकी आँखें भर आईं।
+“लेकिन एक बात सच है…”
+“तुम्हारी जगह इस दुनिया में कोई कभी नहीं ले पाया।”
+उसने आँखें बंद कर लीं।
+और उसी पल उसे ऐसा लगा जैसे कोई बहुत प्यार से उसे गले लगा रहा हो।
+जैसे एक माँ…
+अपनी बेटी को दूर आसमान से भी छोड़ नहीं पाती।
+
+_________________________________
+
+विद्या शर्मा, उदयपुर
+
+
+
+
+
+
+
+    </script>
+
+    <!-- 1. TOP UTILITY BAR (DATE & TIME) -->
+    <div class="top-utility-bar">
+        <div class="utility-left">
+            <span class="utility-badge">100% FREE DIGITAL LIBRARY</span>
+            <span>Read & Listen Hindi & English E-Books Online Anytime</span>
+        </div>
+        <div class="top-utility-item">
+            <i class="fa-regular fa-clock"></i>
+            <span id="liveDateTime">Loading Date & Time...</span>
+        </div>
+    </div>
+
+    <!-- 2. MAIN STICKY HEADER -->
+    <header class="main-header">
+        <div class="header-inner">
+            <a href="https://www.maniebook.online/" id="headerLogoLink" class="site-logo">
+                <img id="siteLogoImg" src="" alt="Mani E-Book Logo">
+            </a>
+
+            <div class="nav-right-group">
+                <nav>
+                    <ul class="navbar-links" id="navbarLinks" aria-label="Main navigation">
+                        <li class="mobile-nav-close-row">
+                            <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close navigation">
+                                <i class="fa-solid fa-xmark"></i>
+                            </button>
+                        </li>
+                        <li><a href="https://www.maniebook.online/">Home</a></li>
+                        <li><a href="https://www.maniebook.online/#featured-book">About Us</a></li>
+                        <li><a href="https://www.maniebook.online/#videos-section">Authors</a></li>
+                        <li><a href="https://www.maniebook.online/#collections-section">Our Team</a></li>
+                        <li><a href="https://www.maniebook.online/#all-books-section">Become A Author</a></li>
+                        <li><a href="https://www.maniebook.online/">Disclaimer</a></li>
+                    </ul>
+                </nav>
+
+                <button class="saved-shelf-btn" onclick="openSavedShelf()" title="Your Saved Books">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span>My Shelf</span>
+                    <span class="saved-count-pill" id="savedCountBadge">0</span>
+                </button>
+
+                <button class="mobile-menu-toggle" onclick="toggleMobileNav()" aria-label="Toggle Menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE -->
+    <section class="full-bleed-header-banner" aria-label="Book Header Banner">
+        <img id="topHeaderBannerImg" src="" alt="Mani E-Book Header Banner">
+    </section>
+
+    <!-- 4. FULL-SCREEN BORDERED CONTENT SECTION -->
+    <main class="reader-main-wrapper">
+        <div class="reader-border-box theme-white" id="readerBorderBox">
+            <div class="reader-controls-bar">
+                <div class="ai-voice-toolbar" title="Listen Full Content in Clear AI Voice (Hindi & English)">
+                    <button type="button" class="ai-voice-btn" id="aiVoiceToggleBtn" onclick="toggleAIVoice()">
+                        <i class="fa-solid fa-volume-high" id="aiVoiceIcon"></i>
+                        <span id="aiVoiceLabel">Listen E-Book</span>
+                    </button>
+
+                    <div class="ai-audio-wave" id="aiAudioWave" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                    </div>
+
+                    <select id="aiVoiceRateSelect" class="ai-speed-select" onchange="changeAIVoiceSpeed()" title="Voice Speed">
+                        <option value="0.85">0.85x</option>
+                        <option value="1" selected>1.0x</option>
+                        <option value="1.15">1.15x</option>
+                        <option value="1.3">1.3x</option>
+                    </select>
+
+                    <button type="button" class="ai-voice-stop-btn" id="aiVoiceStopBtn" onclick="stopAIVoice(true)" title="Stop Voice">
+                        <i class="fa-solid fa-stop"></i> Stop
+                    </button>
+
+                    <span class="ai-voice-status-text" id="aiVoiceStatus">Listen Hindi &amp; English Voice</span>
+                </div>
+
+                <div class="theme-switcher-wrapper">
+                    <div class="desktop-theme-boxes" role="group" aria-label="Reading Theme">
+                        <button type="button" class="theme-box-btn box-white active-theme" id="themeBtnWhite" onclick="setReaderTheme('white')">
+                            <i class="fa-regular fa-sun"></i> White
+                        </button>
+                        <button type="button" class="theme-box-btn box-cream" id="themeBtnCream" onclick="setReaderTheme('cream')">
+                            <i class="fa-solid fa-book-open"></i> Cream
+                        </button>
+                        <button type="button" class="theme-box-btn box-dark" id="themeBtnDark" onclick="setReaderTheme('dark')">
+                            <i class="fa-solid fa-moon"></i> Dark
+                        </button>
+                    </div>
+
+                    <select id="mobileThemeDropdown" class="mobile-theme-dropdown" onchange="setReaderTheme(this.value)" aria-label="Select Reading Theme">
+                        <option value="white" selected>Theme: White</option>
+                        <option value="cream">Theme: Cream</option>
+                        <option value="dark">Theme: Dark</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- AUTO-FORMATTED LEFT-ALIGNED CONTENT AREA -->
+            <article class="story-content-area" id="storyContentArea">
+                <div class="story-book-header">
+                    <!-- Title & Views automatic BOOK_SETTINGS se load honge -->
+                    <h1 class="story-book-title" data-book-title></h1>
+                    <div class="story-book-meta">
+                        <span><i class="fa-solid fa-eye" style="color:#f17329;"></i> <span data-book-views></span> Views</span>
+                        <span><i class="fa-solid fa-language" style="color:#2563eb;"></i> Listen Hindi &amp; English Voice</span>
+                    </div>
+                </div>
+
+                <div id="formattedStoryBody"></div>
+
+                <div class="story-end-bar">
+                    <div style="font-weight:700; font-size:14px;">&copy; Mani E-Book Digital Edition</div>
+                    <button type="button" class="story-share-btn" onclick="shareThisBook()">
+                        <i class="fa-solid fa-share-nodes"></i> Share This Book
+                    </button>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- SAVED SHELF MODAL -->
+    <div class="lib-overlay" id="savedShelfOverlay" onclick="closeSavedShelf()">
+        <div class="lib-popup" onclick="event.stopPropagation()">
+            <span class="lib-close" onclick="closeSavedShelf()">&times;</span>
+            <h3 style="margin-bottom: 8px; color: #1e3a8a;"><i class="fa-solid fa-bookmark" style="color:#f17329;"></i> My Saved Reading Shelf</h3>
+            <p style="font-size:13px; color:#64748b; margin-bottom:14px;">Click below to bookmark this book anytime.</p>
+            <div id="savedShelfBody" style="padding:14px; border:1px solid #e2e8f0; border-radius:12px;"></div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Mani E-Book. All Rights Reserved.</p>
+        <p>Read Free Books Anytime, Anywhere</p>
+    </footer>
+
+    <div id="maniToast" class="mani-toast" role="status" aria-live="polite"></div>
+
+    <script>
+        /* ================= SINGLE-SOURCE SYNC FOR BOOK TITLE & VIEWS ================= */
+        function syncBookSettings() {
+            const title = (BOOK_SETTINGS.bookTitle || "").trim();
+            const views = (BOOK_SETTINGS.bookViews || "").trim();
+
+            document.querySelectorAll('[data-book-title]').forEach(el => {
+                el.textContent = title;
+            });
+
+            document.querySelectorAll('[data-book-views]').forEach(el => {
+                el.textContent = views;
+            });
+
+            const bannerEl = document.getElementById('topHeaderBannerImg');
+            if (bannerEl && BOOK_SETTINGS.headerBannerUrl) bannerEl.src = BOOK_SETTINGS.headerBannerUrl;
+
+            const logoEl = document.getElementById('siteLogoImg');
+            if (logoEl && BOOK_SETTINGS.siteLogoUrl) logoEl.src = BOOK_SETTINGS.siteLogoUrl;
+
+            document.title = title ? `${title} | Mani E-Book` : "Mani E-Book | Digital Reader";
+        }
+        syncBookSettings();
+
+        /* ================= LIVE DATE & TIME ================= */
+        function updateLiveClock() {
+            const now = new Date();
+            const clockEl = document.getElementById('liveDateTime');
+            if (clockEl) {
+                clockEl.textContent = now.toLocaleString('en-IN', {
+                    weekday: 'short',
+                    day: '2-digit',
+                    month: 'short',
+                    year: 'numeric',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                    second: '2-digit',
+                    hour12: true
+                });
+            }
+        }
+        setInterval(updateLiveClock, 1000);
+        updateLiveClock();
+
+        /* ================= MOBILE NAVIGATION ================= */
+        function toggleMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            const isOpen = nav.classList.toggle('open');
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', String(isOpen));
+        }
+
+        function closeMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            if (nav) nav.classList.remove('open');
+            document.body.style.overflow = '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', 'false');
+        }
+
+        /* ================= TOAST NOTIFICATION ================= */
+        let toastTimer = null;
+        function showManiToast(message) {
+            const toast = document.getElementById('maniToast');
+            if (!toast) return;
+            toast.innerHTML = `<i class="fa-solid fa-circle-check" style="color:#4ade80;"></i> <span>${message}</span>`;
+            toast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove('show'), 2800);
+        }
+
+        /* ================= THEME SWITCHER ================= */
+        function setReaderTheme(themeName) {
+            const box = document.getElementById('readerBorderBox');
+            if (!box) return;
+
+            box.classList.remove('theme-white', 'theme-cream', 'theme-dark');
+            if (themeName === 'cream') box.classList.add('theme-cream');
+            else if (themeName === 'dark') box.classList.add('theme-dark');
+            else {
+                themeName = 'white';
+                box.classList.add('theme-white');
+            }
+
+            const btnWhite = document.getElementById('themeBtnWhite');
+            const btnCream = document.getElementById('themeBtnCream');
+            const btnDark = document.getElementById('themeBtnDark');
+            if (btnWhite) btnWhite.classList.toggle('active-theme', themeName === 'white');
+            if (btnCream) btnCream.classList.toggle('active-theme', themeName === 'cream');
+            if (btnDark) btnDark.classList.toggle('active-theme', themeName === 'dark');
+
+            const mobileSelect = document.getElementById('mobileThemeDropdown');
+            if (mobileSelect && mobileSelect.value !== themeName) {
+                mobileSelect.value = themeName;
+            }
+        }
+
+        /* ================= MY SHELF BOOKMARK SYSTEM ================= */
+        function isCurrentBookSaved() {
+            try {
+                const list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                return list.includes(BOOK_SETTINGS.bookTitle);
+            } catch (e) {
+                return false;
+            }
+        }
+
+        function updateSavedBadge() {
+            const badge = document.getElementById('savedCountBadge');
+            if (badge) badge.textContent = isCurrentBookSaved() ? '1' : '0';
+        }
+
+        function toggleCurrentBookSave() {
+            try {
+                let list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                if (list.includes(BOOK_SETTINGS.bookTitle)) {
+                    list = list.filter(t => t !== BOOK_SETTINGS.bookTitle);
+                    showManiToast('Removed from My Shelf');
+                } else {
+                    list.push(BOOK_SETTINGS.bookTitle);
+                    showManiToast('Saved to My Shelf!');
+                }
+                localStorage.setItem('maniEbookSingleSaved', JSON.stringify(list));
+            } catch (e) {}
+            updateSavedBadge();
+            openSavedShelf();
+        }
+
+        function openSavedShelf() {
+            const body = document.getElementById('savedShelfBody');
+            const saved = isCurrentBookSaved();
+            body.innerHTML = `
+                <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; text-align:left;">
+                    <img src="${BOOK_SETTINGS.coverImageUrl}" alt="${BOOK_SETTINGS.bookTitle}" style="width:52px; height:76px; object-fit:cover; border-radius:6px;">
+                    <div style="flex:1;">
+                        <div style="font-weight:800; color:#0f172a; font-size:14px;">${BOOK_SETTINGS.bookTitle}</div>
+                        <div style="font-size:12px; color:#64748b; margin-top:2px;"><i class="fa-solid fa-eye" style="color:#f17329;"></i> ${BOOK_SETTINGS.bookViews} Views</div>
+                    </div>
+                    <button type="button" onclick="toggleCurrentBookSave()" style="padding:8px 14px; border-radius:8px; border:none; background:${saved ? '#dc2626' : '#1e3a8a'}; color:#fff; font-weight:700; font-size:12px; cursor:pointer;">
+                        ${saved ? 'Remove' : 'Save Book'}
+                    </button>
+                </div>
+            `;
+            document.getElementById('savedShelfOverlay').style.display = 'flex';
+        }
+
+        function closeSavedShelf() {
+            document.getElementById('savedShelfOverlay').style.display = 'none';
+        }
+        updateSavedBadge();
+
+        /* ================= AUTO-FORMATTER FOR RAW SIMPLE CONTENT ================= */
+        let formattedBlocks = [];
+
+        function escapeHTML(str) {
+            return str
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function buildFormattedStoryContent() {
+            const rawScript = document.getElementById('rawBookStoryText');
+            const container = document.getElementById('formattedStoryBody');
+            if (!rawScript || !container) return;
+
+            const rawText = rawScript.textContent || '';
+            const lines = rawText
+                .split(/\r?\n/)
+                .map(line => line.trim())
+                .filter(line => line.length > 0);
+
+            container.innerHTML = '';
+            formattedBlocks = [];
+
+            lines.forEach((line, index) => {
+                if (index === 0 && /^\d+[kKmM]?\s*Views$/i.test(line)) {
+                    return;
+                }
+
+                if (/^[_\-*=]{5,}$/.test(line)) {
+                    const hr = document.createElement('hr');
+                    hr.className = 'story-divider';
+                    container.appendChild(hr);
+                    return;
+                }
+
+                const isMainHeading = /^(भूमिका|प्रस्तावना|उपसंहार|अध्याय\s*\d+|chapter\s*\d+|part\s*\d+|भाग\s*\d+)/i.test(line);
+
+                const isSubHeading = !isMainHeading && (
+                    /^\d+\.\s+[^।.!?]{3,90}$/.test(line) ||
+                    (line.length <= 75 && !/[।.!?,:;"“”'’]$/.test(line) && index > 0)
+                );
+
+                let el;
+                if (isMainHeading) {
+                    el = document.createElement('h2');
+                    el.className = 'story-chapter-heading';
+                    el.innerHTML = escapeHTML(line);
+                } else if (isSubHeading) {
+                    el = document.createElement('h3');
+                    el.className = 'story-sub-heading';
+                    el.innerHTML = escapeHTML(line);
+                } else {
+                    el = document.createElement('p');
+                    el.className = 'story-paragraph';
+                    if (/^["“'‘]/.test(line)) {
+                        el.classList.add('dialogue-line');
+                    }
+                    el.innerHTML = escapeHTML(line);
+                }
+
+                const blockIndex = formattedBlocks.length;
+                el.setAttribute('data-block-index', String(blockIndex));
+                container.appendChild(el);
+
+                formattedBlocks.push({
+                    index: blockIndex,
+                    text: line,
+                    element: el
+                });
+            });
+        }
+
+        buildFormattedStoryContent();
+
+        function shareThisBook() {
+            const pageUrl = window.location.href;
+            const shareText = `पढ़ें "${BOOK_SETTINGS.bookTitle}" पूरी किताब मुफ्त में Mani E-Book पर: ${pageUrl}`;
+            if (navigator.share) {
+                navigator.share({
+                    title: BOOK_SETTINGS.bookTitle,
+                    text: shareText,
+                    url: pageUrl
+                }).catch(() => {});
+            } else if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(shareText).then(() => {
+                    showManiToast('Book link copied! Share with your friends.');
+                });
+            } else {
+                showManiToast('Share link ready: ' + pageUrl);
+            }
+        }
+
+        /* ================= ZERO-ERROR AI VOICE ENGINE ================= */
+        const voiceEngine = {
+            isPlaying: false,
+            isPaused: false,
+            sentenceQueue: [],
+            currentIndex: 0,
+            sessionToken: 0,
+            keepAliveTimer: null,
+            voices: []
+        };
+
+        function loadSystemVoices() {
+            if (!('speechSynthesis' in window)) return;
+            const list = window.speechSynthesis.getVoices();
+            if (list && list.length > 0) {
+                voiceEngine.voices = list;
+            }
+        }
+
+        if ('speechSynthesis' in window) {
+            loadSystemVoices();
+            window.speechSynthesis.onvoiceschanged = loadSystemVoices;
+        }
+
+        function detectTextLanguage(text) {
+            const hindiChars = text.match(/[\u0900-\u097F]/g) || [];
+            const englishChars = text.match(/[A-Za-z]/g) || [];
+            return hindiChars.length >= englishChars.length ? 'hi-IN' : 'en-IN';
+        }
+
+        function getBestVoiceForLang(langCode) {
+            if (!voiceEngine.voices || voiceEngine.voices.length === 0) {
+                loadSystemVoices();
+            }
+            const voices = voiceEngine.voices || [];
+            if (voices.length === 0) return null;
+
+            const isHindi = langCode.startsWith('hi');
+            const preferredNames = isHindi
+                ? ['natural', 'neural', 'swara', 'madhur', 'google हिन्दी', 'google hindi', 'hindi', 'hi-in', 'lekha', 'hemant', 'kalpana']
+                : ['natural', 'neural', 'aria', 'jenny', 'guy', 'neerja', 'prabhat', 'google uk english', 'google us english', 'samantha', 'daniel', 'en-in', 'en-us', 'en-gb'];
+
+            for (const kw of preferredNames) {
+                const match = voices.find(v => {
+                    const nameLow = (v.name || '').toLowerCase();
+                    const langLow = (v.lang || '').toLowerCase();
+                    const langOk = isHindi ? langLow.startsWith('hi') : langLow.startsWith('en');
+                    return langOk && nameLow.includes(kw);
+                });
+                if (match) return match;
+            }
+
+            const fallback = voices.find(v => (v.lang || '').toLowerCase().startsWith(isHindi ? 'hi' : 'en'));
+            return fallback || voices[0];
+        }
+
+        function buildSentenceQueue() {
+            const queue = [];
+            for (const block of formattedBlocks) {
+                const cleaned = block.text
+                    .replace(/[—–]+/g, ', ')
+                    .replace(/\s+/g, ' ')
+                    .trim();
+                if (!cleaned) continue;
+
+                const sentences = cleaned.match(/[^।.!?]+[।.!?]*|[^।.!?]+$/g) || [cleaned];
+                for (let s of sentences) {
+                    s = s.trim();
+                    if (!s) continue;
+                    if (s.length <= 155) {
+                        queue.push({ text: s, blockIndex: block.index });
+                    } else {
+                        const parts = s.split(/([,;:])/);
+                        let buf = '';
+                        for (const p of parts) {
+                            if ((buf + p).length > 155 && buf.trim().length > 0) {
+                                queue.push({ text: buf.trim(), blockIndex: block.index });
+                                buf = p;
+                            } else {
+                                buf += p;
+                            }
+                        }
+                        if (buf.trim()) {
+                            queue.push({ text: buf.trim(), blockIndex: block.index });
+                        }
+                    }
+                }
+            }
+            return queue;
+        }
+
+        function highlightCurrentBlock(blockIndex) {
+            document.querySelectorAll('.speaking-now').forEach(el => el.classList.remove('speaking-now'));
+            if (blockIndex === null || blockIndex === undefined) return;
+            const block = formattedBlocks[blockIndex];
+            if (block && block.element) {
+                block.element.classList.add('speaking-now');
+                const rect = block.element.getBoundingClientRect();
+                const inView = rect.top >= 90 && rect.bottom <= (window.innerHeight - 60);
+                if (!inView) {
+                    block.element.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+            }
+        }
+
+        function updateAIVoiceUI() {
+            const btn = document.getElementById('aiVoiceToggleBtn');
+            const icon = document.getElementById('aiVoiceIcon');
+            const label = document.getElementById('aiVoiceLabel');
+            const wave = document.getElementById('aiAudioWave');
+            const stopBtn = document.getElementById('aiVoiceStopBtn');
+            const statusText = document.getElementById('aiVoiceStatus');
+
+            if (!btn) return;
+
+            btn.classList.remove('playing', 'paused');
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                btn.classList.add('playing');
+                icon.className = 'fa-solid fa-pause';
+                label.textContent = 'Pause Voice';
+                wave.classList.add('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Reading aloud...';
+            } else if (voiceEngine.isPlaying && voiceEngine.isPaused) {
+                btn.classList.add('paused');
+                icon.className = 'fa-solid fa-play';
+                label.textContent = 'Resume Voice';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Paused (Click Resume to continue)';
+            } else {
+                icon.className = 'fa-solid fa-volume-high';
+                label.textContent = 'Listen E-Book';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'none';
+                if (statusText) statusText.textContent = 'Listen Hindi & English Voice';
+            }
+        }
+
+        function startKeepAlive() {
+            stopKeepAlive();
+            voiceEngine.keepAliveTimer = setInterval(() => {
+                if (voiceEngine.isPlaying && !voiceEngine.isPaused && 'speechSynthesis' in window) {
+                    if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+                        window.speechSynthesis.pause();
+                        window.speechSynthesis.resume();
+                    }
+                }
+            }, 8500);
+        }
+
+        function stopKeepAlive() {
+            if (voiceEngine.keepAliveTimer) {
+                clearInterval(voiceEngine.keepAliveTimer);
+                voiceEngine.keepAliveTimer = null;
+            }
+        }
+
+        function cancelSpeechSynthesis() {
+            voiceEngine.sessionToken++;
+            stopKeepAlive();
+            if ('speechSynthesis' in window) {
+                try {
+                    window.speechSynthesis.cancel();
+                } catch (e) {}
+            }
+        }
+
+        function speakFromCurrentIndex(token) {
+            if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+
+            if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                stopAIVoice(false);
+                showManiToast('Complete E-Book Audio Finished');
+                return;
+            }
+
+            const item = voiceEngine.sentenceQueue[voiceEngine.currentIndex];
+            highlightCurrentBlock(item.blockIndex);
+
+            const langCode = detectTextLanguage(item.text);
+            const utterance = new SpeechSynthesisUtterance(item.text);
+            const selectedVoice = getBestVoiceForLang(langCode);
+
+            if (selectedVoice) {
+                utterance.voice = selectedVoice;
+                utterance.lang = selectedVoice.lang || langCode;
+            } else {
+                utterance.lang = langCode;
+            }
+
+            const rateSelect = document.getElementById('aiVoiceRateSelect');
+            utterance.rate = rateSelect ? parseFloat(rateSelect.value) || 1.0 : 1.0;
+            utterance.pitch = 1.0;
+            utterance.volume = 1.0;
+
+            utterance.onend = function () {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                voiceEngine.currentIndex++;
+                speakFromCurrentIndex(token);
+            };
+
+            utterance.onerror = function (event) {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                if (event && (event.error === 'interrupted' || event.error === 'canceled')) return;
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 120);
+            };
+
+            try {
+                window.speechSynthesis.speak(utterance);
+            } catch (e) {
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 150);
+            }
+        }
+
+        function toggleAIVoice() {
+            if (!('speechSynthesis' in window)) {
+                showManiToast('आपके ब्राउज़र में AI Voice उपलब्ध नहीं है।');
+                return;
+            }
+
+            if (!voiceEngine.isPlaying) {
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    voiceEngine.sentenceQueue = buildSentenceQueue();
+                }
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    showManiToast('पढ़ने के लिए कोई कंटेंट नहीं मिला।');
+                    return;
+                }
+                if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                    voiceEngine.currentIndex = 0;
+                }
+
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                voiceEngine.isPlaying = true;
+                voiceEngine.isPaused = false;
+                updateAIVoiceUI();
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+                showManiToast('Start Reading');
+                return;
+            }
+
+            if (!voiceEngine.isPaused) {
+                voiceEngine.isPaused = true;
+                cancelSpeechSynthesis();
+                updateAIVoiceUI();
+                showManiToast('Pause Reading');
+                return;
+            }
+
+            voiceEngine.isPaused = false;
+            const token = ++voiceEngine.sessionToken;
+            updateAIVoiceUI();
+            startKeepAlive();
+            speakFromCurrentIndex(token);
+            showManiToast('Start Again Reading');
+        }
+
+        function changeAIVoiceSpeed() {
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+            }
+        }
+
+        function stopAIVoice(showMsg) {
+            cancelSpeechSynthesis();
+            voiceEngine.isPlaying = false;
+            voiceEngine.isPaused = false;
+            voiceEngine.currentIndex = 0;
+            highlightCurrentBlock(null);
+            updateAIVoiceUI();
+            if (showMsg) {
+                showManiToast('Stop Reading');
+            }
+        }
+
+        window.addEventListener('beforeunload', () => {
+            cancelSpeechSynthesis();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeMobileNav();
+                closeSavedShelf();
+            }
+        });
+
+        /* ================= STRICT SECURITY ================= */
+        (function enforceStrictSecurity() {
+            document.addEventListener('contextmenu', function (e) {
+                e.preventDefault();
+                return false;
+            }, { capture: true });
+
+            ['copy', 'cut', 'dragstart', 'drop', 'dragover', 'selectstart'].forEach(function (evt) {
+                document.addEventListener(evt, function (e) {
+                    e.preventDefault();
+                    return false;
+                }, { capture: true });
+            });
+
+            document.addEventListener('keydown', function (e) {
+                const key = (e.key || '').toLowerCase();
+                const ctrlOrMeta = e.ctrlKey || e.metaKey;
+
+                if (e.key === 'F12' || e.keyCode === 123) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && e.shiftKey && ['i', 'j', 'c', 'k', 'm'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && ['u', 's', 'p', 'c', 'x', 'a', '+', '-', '=', '_', '0'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+            }, { capture: true });
+
+            window.addEventListener('wheel', function (e) {
+                if (e.ctrlKey || e.metaKey) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+
+            ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (gEvt) {
+                document.addEventListener(gEvt, function (e) {
+                    e.preventDefault();
+                }, { passive: false, capture: true });
+            });
+
+            document.addEventListener('touchmove', function (e) {
+                if (e.touches && e.touches.length > 1) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+        })();
+    </script>
+</body>
+</html>
