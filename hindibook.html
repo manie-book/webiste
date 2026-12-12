@@ -1,0 +1,1769 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Mani E-Book — Read Full Digital Book Online">
+    <meta name="author" content="Mani E-Book">
+    <title>Mani E-Book | Digital Reader</title>
+
+    <!-- Website Favicon Icon -->
+    <link rel="icon" type="image/jpeg" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+    <link rel="apple-touch-icon" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- =========================================================================
+         YAHAN SE EK HI JAGAH PAR BOOK TITLE AUR VIEWS BADLEIN (SIRF YAHI EDIT KAREIN)
+         ========================================================================= -->
+    <script>
+        const BOOK_SETTINGS = {
+            bookTitle: "त्रिलोकनाथ शंभू: समय से परे एक सत्य",   // <-- Book Title yahan badlein
+            bookViews: "7.3K",                        // <-- Views yahan badlein (jaise "250K" ya "1.2M")
+            coverImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNr5383ulUBhDpqRe_LAgxXpgpsrvOD2XsC2kS3RwwnTREI0f_fuKrWhyeuuUpcs1DSUCY5M011NMAd_NojYjN0DzSJq7OoXJ86FncYv_Y197UlPd-sku6ltVrQEbZh49DVr6gD4WkkdXnFaEcnF1muxKbi66akjcVwnh1arjkX-jJBGPs8XECLkAkkpH5/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg",
+            headerBannerUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjel1RMy7ZHZZsNjxrJ30gmmGQQxaA-NE04iGx4KPj5S-Z5JSLztXVz-7vUsSzmEMP0I32bkDMGcgzRGAlOAS9fclrwTv0iiU5wvxVLNyJMajQrg4vEs2AdpM5OU14kwh-E5gXoQnLXs6jyrsY5l8iA1z2MYHAcM7HMsRslv8MQ1hFCsdQ2oktedKU4DSg4/s1600/bookcover.png",
+            siteLogoUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipa2JUqgSdfGTpJvsbhv3CLA1a_r4ReqpLK3Np6aKsQIePitUtvcLnunyfpVeOg5Enuu9LiVwHsuX4hWeq_bokbSE3aB5SHxcWEId95mIul4-Rn_daTv7aInRcR-PP3eKcbnjeDM3qR5OOVAnHp2hX47ZmYfr3kgPd7CEjSyf6DGUb17pVWpPy7i7JLxQ3/s1600/Add%20a%20heading.png"
+        };
+    </script>
+
+    <style>
+        /* ================= GLOBAL RESET & STRICT SECURITY LOCK ================= */
+        :root {
+            --primary-navy: #1e3a8a;
+            --primary-blue: #2563eb;
+            --accent-orange: #f17329;
+            --accent-gold: #d97706;
+            --surface-bg: #f1f5f9;
+            --text-dark: #0f172a;
+            --text-muted: #475569;
+            --footer-red: #d32f2f;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Segoe UI', sans-serif;
+            background-color: var(--surface-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+            touch-action: pan-x pan-y !important;
+            -ms-touch-action: pan-x pan-y !important;
+            -webkit-text-size-adjust: 100% !important;
+            -webkit-user-select: none !important;
+            -moz-user-select: none !important;
+            -ms-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+        }
+
+        img, svg {
+            max-width: 100%;
+            display: block;
+            -webkit-user-drag: none !important;
+            user-drag: none !important;
+            -webkit-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+            pointer-events: none !important;
+        }
+
+        /* ================= 1. TOP UTILITY BAR (DATE & TIME) ================= */
+        .top-utility-bar {
+            width: 100%;
+            background: linear-gradient(90deg, #0f172a 0%, #1e3a8a 100%);
+            color: #ffffff;
+            padding: 8px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12.5px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .utility-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #e2e8f0;
+        }
+
+        .utility-badge {
+            background: rgba(241, 115, 41, 0.22);
+            border: 1px solid rgba(241, 115, 41, 0.55);
+            color: #fdba74;
+            padding: 2px 10px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 11px;
+        }
+
+        .top-utility-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 600;
+        }
+
+        /* ================= 2. MAIN STICKY HEADER ================= */
+        .main-header {
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+            position: sticky;
+            top: 0;
+            z-index: 9990;
+        }
+
+        .header-inner {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 8px 22px;
+            min-height: 64px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .site-logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .site-logo img {
+            height: 46px;
+            width: auto;
+            border-radius: 6px;
+            object-fit: contain;
+        }
+
+        .nav-right-group {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-left: auto;
+        }
+
+        .navbar-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            list-style: none;
+        }
+
+        .navbar-links a {
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 600;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+
+        .navbar-links a:hover {
+            color: var(--accent-orange);
+        }
+
+        .saved-shelf-btn {
+            background: #eff6ff;
+            color: var(--primary-navy);
+            border: 1px solid #bfdbfe;
+            padding: 8px 13px;
+            border-radius: 999px;
+            font-size: 12.5px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            white-space: nowrap;
+            transition: all 0.2s;
+        }
+
+        .saved-shelf-btn:hover {
+            background: var(--primary-navy);
+            color: #ffffff;
+        }
+
+        .saved-count-pill {
+            background: var(--accent-orange);
+            color: #fff;
+            font-size: 11px;
+            padding: 1px 7px;
+            border-radius: 999px;
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 23px;
+            color: #1e293b;
+            cursor: pointer;
+        }
+
+        .mobile-nav-close-row { display: none; }
+
+        /* ================= 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE ================= */
+        .full-bleed-header-banner {
+            width: 100vw;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: linear-gradient(90deg, #1b100a 0%, #2d1a10 50%, #1b100a 100%);
+            line-height: 0;
+            position: relative;
+        }
+
+        .full-bleed-header-banner img {
+            width: 100%;
+            height: clamp(82px, 21vw, 300px);
+            max-height: 300px;
+            object-fit: fill;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .full-bleed-header-banner img {
+                width: 100%;
+                height: clamp(78px, 21vw, 155px);
+                max-height: 155px;
+                object-fit: fill;
+                display: block;
+            }
+        }
+
+        /* ================= 4. FULL-SCREEN BORDERED CONTENT READER CONTAINER ================= */
+        .reader-main-wrapper {
+            width: 100%;
+            padding: 18px 18px 28px 18px;
+        }
+
+        .reader-border-box {
+            width: 100%;
+            background: #ffffff;
+            color: #0f172a;
+            border: 2px solid #cbd5e1;
+            border-radius: 14px;
+            box-shadow: 0 10px 32px rgba(15, 23, 42, 0.08);
+            overflow: hidden;
+            transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+        }
+
+        .reader-border-box.theme-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .reader-border-box.theme-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .reader-border-box.theme-dark {
+            background-color: #0f172a;
+            color: #f1f5f9;
+            border-color: #334155;
+        }
+
+        /* ================= TOP BAR ABOVE TEXT: AI VOICE + THEME BOXES ================= */
+        .reader-controls-bar {
+            width: 100%;
+            padding: 14px 24px;
+            background: rgba(15, 23, 42, 0.04);
+            border-bottom: 1.5px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .reader-border-box.theme-cream .reader-controls-bar {
+            background: rgba(180, 145, 85, 0.12);
+            border-bottom-color: rgba(180, 145, 85, 0.35);
+        }
+
+        .reader-border-box.theme-dark .reader-controls-bar {
+            background: #1e293b;
+            border-bottom-color: #334155;
+        }
+
+        .ai-voice-toolbar {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .ai-voice-btn {
+            background: linear-gradient(135deg, #f17329 0%, #ea580c 100%);
+            color: #ffffff;
+            border: none;
+            padding: 9px 18px;
+            border-radius: 8px;
+            font-size: 13.5px;
+            font-weight: 800;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(234, 88, 12, 0.28);
+            transition: transform 0.15s ease, background 0.2s ease;
+        }
+
+        .ai-voice-btn:hover { transform: translateY(-1px); }
+
+        .ai-voice-btn.playing {
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            box-shadow: 0 4px 12px rgba(22, 163, 74, 0.32);
+        }
+
+        .ai-voice-btn.paused {
+            background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.32);
+        }
+
+        .ai-voice-stop-btn {
+            background: #dc2626;
+            color: #ffffff;
+            border: none;
+            padding: 9px 13px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .ai-voice-stop-btn:hover { background: #b91c1c; }
+
+        .ai-speed-select {
+            background: #ffffff;
+            color: #0f172a;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .ai-speed-select {
+            background: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        .ai-audio-wave {
+            display: none;
+            align-items: flex-end;
+            gap: 3px;
+            height: 16px;
+            padding: 0 4px;
+        }
+
+        .ai-audio-wave.active { display: inline-flex; }
+
+        .ai-audio-wave span {
+            width: 3px;
+            height: 100%;
+            background: #16a34a;
+            border-radius: 2px;
+            animation: audioWaveBounce 0.7s ease-in-out infinite;
+        }
+
+        .ai-audio-wave span:nth-child(2) { animation-delay: 0.15s; }
+        .ai-audio-wave span:nth-child(3) { animation-delay: 0.3s; }
+
+        @keyframes audioWaveBounce {
+            0%, 100% { height: 4px; }
+            50% { height: 16px; }
+        }
+
+        .ai-voice-status-text {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #475569;
+        }
+
+        .reader-border-box.theme-dark .ai-voice-status-text { color: #cbd5e1; }
+
+        .theme-switcher-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .desktop-theme-boxes {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .theme-box-btn {
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+            border: 2px solid transparent;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+        }
+
+        .theme-box-btn:hover { transform: translateY(-1px); }
+
+        .theme-box-btn.box-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .theme-box-btn.box-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .theme-box-btn.box-dark {
+            background-color: #0f172a;
+            color: #ffffff;
+            border-color: #475569;
+        }
+
+        .theme-box-btn.active-theme {
+            border-color: var(--accent-orange) !important;
+            box-shadow: 0 0 0 2px rgba(241, 115, 41, 0.28);
+        }
+
+        .mobile-theme-dropdown {
+            display: none;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            border: 1.5px solid #cbd5e1;
+            background-color: #ffffff;
+            color: #0f172a;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .mobile-theme-dropdown {
+            background-color: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        /* ================= FORMATTED STORY CONTENT AREA ================= */
+        .story-content-area {
+            width: 100%;
+            padding: 28px 34px 36px 34px;
+            text-align: left !important;
+            font-size: 18.5px;
+            line-height: 1.85;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        .story-book-header {
+            text-align: left;
+            padding-bottom: 18px;
+            margin-bottom: 24px;
+            border-bottom: 2px solid rgba(148, 163, 184, 0.35);
+        }
+
+        .story-book-title {
+            font-size: clamp(24px, 3vw, 34px);
+            font-weight: 800;
+            color: var(--primary-navy);
+            line-height: 1.3;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-book-title { color: #fde68a; }
+
+        .story-book-meta {
+            margin-top: 6px;
+            font-size: 13.5px;
+            font-weight: 700;
+            opacity: 0.78;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .story-chapter-heading {
+            font-size: clamp(20px, 2.4vw, 25px);
+            font-weight: 800;
+            color: #b45309;
+            margin-top: 34px;
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 1.5px solid rgba(217, 119, 6, 0.35);
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-chapter-heading {
+            color: #fbbf24;
+            border-bottom-color: rgba(251, 191, 36, 0.35);
+        }
+
+        .story-sub-heading {
+            font-size: clamp(17.5px, 2vw, 20.5px);
+            font-weight: 800;
+            color: #1e3a8a;
+            margin-top: 24px;
+            margin-bottom: 10px;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-sub-heading { color: #93c5fd; }
+
+        .story-divider {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(148, 163, 184, 0.6), rgba(148, 163, 184, 0.1));
+            margin: 26px 0;
+        }
+
+        .story-paragraph {
+            margin-bottom: 14px;
+            text-align: left !important;
+            padding: 3px 6px;
+            border-radius: 6px;
+            transition: background-color 0.2s ease;
+        }
+
+        .story-paragraph.dialogue-line { font-weight: 600; }
+
+        .story-paragraph.speaking-now,
+        .story-chapter-heading.speaking-now,
+        .story-sub-heading.speaking-now {
+            background-color: rgba(241, 115, 41, 0.16);
+            box-shadow: -3px 0 0 #f17329;
+        }
+
+        .reader-border-box.theme-dark .story-paragraph.speaking-now,
+        .reader-border-box.theme-dark .story-chapter-heading.speaking-now,
+        .reader-border-box.theme-dark .story-sub-heading.speaking-now {
+            background-color: rgba(251, 191, 36, 0.18);
+            box-shadow: -3px 0 0 #fbbf24;
+        }
+
+        .story-end-bar {
+            margin-top: 32px;
+            padding-top: 20px;
+            border-top: 2px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            text-align: left;
+        }
+
+        .story-share-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 11px 22px;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(22, 163, 74, 0.28);
+        }
+
+        .story-share-btn:hover { opacity: 0.94; }
+
+        /* ================= SAVED SHELF MODAL ================= */
+        .lib-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.82);
+            backdrop-filter: blur(6px);
+            z-index: 99995;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+        }
+
+        .lib-popup {
+            background: #ffffff;
+            width: 95%;
+            max-width: 520px;
+            padding: 24px;
+            border-radius: 16px;
+            position: relative;
+            text-align: center;
+            max-height: 82vh;
+            overflow-y: auto;
+        }
+
+        .lib-close {
+            position: absolute;
+            top: 10px;
+            right: 16px;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* ================= FOOTER ================= */
+        .site-footer {
+            width: 100%;
+            background-color: var(--footer-red);
+            color: #ffffff;
+            text-align: center;
+            padding: 26px 16px;
+            margin-top: 20px;
+            font-size: 14.5px;
+            font-weight: 600;
+        }
+
+        .site-footer p {
+            margin: 4px 0;
+            color: #ffffff;
+        }
+
+        .mani-toast {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%) translateY(90px);
+            background: #0f172a;
+            color: #ffffff;
+            padding: 11px 20px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 700;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+            z-index: 999999;
+            opacity: 0;
+            transition: transform 0.35s ease, opacity 0.35s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .mani-toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+
+        @media (max-width: 768px) {
+            .utility-left { display: none; }
+            .top-utility-bar { justify-content: center; padding: 7px 12px; }
+            .header-inner { padding: 7px 12px; min-height: 56px; }
+            .site-logo img { height: 38px; }
+            .mobile-menu-toggle { display: inline-flex; position: relative; z-index: 10051; }
+
+            .navbar-links {
+                display: none;
+                position: fixed !important;
+                inset: 0 !important;
+                width: 100vw !important;
+                height: 100dvh !important;
+                background: rgba(5, 8, 15, 0.96) !important;
+                backdrop-filter: blur(14px);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 22px;
+                z-index: 10050 !important;
+            }
+            .navbar-links.open { display: flex !important; }
+            .navbar-links li a { color: #ffffff !important; font-size: 22px !important; font-weight: 800; }
+            .mobile-nav-close-row {
+                display: block !important;
+                position: absolute;
+                top: 16px;
+                right: 20px;
+            }
+            .mobile-nav-close {
+                background: none;
+                border: none;
+                color: #ffffff;
+                font-size: 34px;
+                cursor: pointer;
+            }
+
+            .reader-main-wrapper { padding: 10px 10px 20px 10px; }
+            .reader-border-box { border-radius: 10px; }
+            .reader-controls-bar { padding: 10px 12px; gap: 8px; }
+            .desktop-theme-boxes { display: none !important; }
+            .mobile-theme-dropdown { display: inline-block !important; }
+            .ai-voice-btn { padding: 8px 12px; font-size: 12.5px; }
+            .ai-speed-select { padding: 7px 8px; font-size: 12px; }
+            .story-content-area { padding: 18px 16px 26px 16px; font-size: 16.5px; line-height: 1.78; }
+        }
+    </style>
+</head>
+<body>
+
+    <script type="text/plain" id="rawBookStoryText">
+
+भूमिका — लेखक की टिप्पणी
+
+यह पुस्तक किसी सिद्धांत को स्थापित करने के लिए नहीं लिखी गई है, न ही किसी निष्कर्ष पर पहुँचने के आग्रह से। यह एक यात्रा का दस्तावेज़ है—एक ऐसी यात्रा, जो शब्दों से शुरू होकर मौन में समाप्त होती है। “त्रिलोकनाथ शंभू: समय से परे एक सत्य” मेरे लिए लेखन नहीं, स्मरण रहा है। स्मरण उस सत्य का, जिसे हम जानते हुए भी भूल जाते हैं।
+
+शंभू को मैंने यहाँ किसी मूर्ति, किसी परंपरा या किसी विशेष पूजा-पद्धति के रूप में प्रस्तुत करने का प्रयास नहीं किया है। शंभू मेरे लिए वह चेतना हैं, जो हर मनुष्य के भीतर समान रूप से उपस्थित है—चाहे वह उसे किसी नाम से पुकारे या किसी नाम से नहीं। यह पुस्तक किसी धर्म की सीमा में नहीं बँधती; यह उस अनुभव की ओर संकेत करती है, जो धर्मों से पहले भी था और उनके बाद भी रहेगा।
+
+इस ग्रंथ के अध्याय किसी क्रमबद्ध उपदेश की तरह नहीं रचे गए हैं। वे जीवन की तरह हैं—कभी उग्र, कभी मौन, कभी प्रश्नों से भरे, कभी उत्तरों से मुक्त। यदि कहीं आपको उत्तर मिले हों, तो उन्हें पकड़ने का आग्रह नहीं है। और यदि कहीं प्रश्न शेष रह जाएँ, तो यही इस पुस्तक की पूर्णता है। क्योंकि शंभू प्रश्नों को समाप्त नहीं करते—वे प्रश्न पूछने वाले को बदल देते हैं।
+
+यह पुस्तक उन लोगों के लिए नहीं है, जो किसी निश्चित मार्गदर्शन की तलाश में हैं। यह उन लोगों के लिए है, जो खोज में हैं। जो टूट चुके हैं, पर फिर भी भीतर से पुकार महसूस करते हैं। जो संसार में रहते हुए भी कहीं गहरे मौन को सुनते हैं। यदि यह पुस्तक आपको शांत कर दे—तो अच्छा है। और यदि यह आपको बेचैन कर दे—तो भी अच्छा है। क्योंकि दोनों ही स्थितियाँ जागरण की ओर ले जाती हैं।
+
+लेखन के इस क्रम में मैंने यह जानने का दावा नहीं किया कि शंभू क्या हैं। मैंने केवल यह स्वीकार किया है कि शंभू को जाना नहीं जा सकता—उन्हें जिया जा सकता है। इसीलिए इस पुस्तक में शब्दों से अधिक रिक्त स्थान हैं, और कथनों से अधिक संकेत। पाठक यदि उन रिक्त स्थानों को अपने अनुभव से भर सके, तो यही इस पुस्तक की सफलता होगी।
+
+यदि इस पुस्तक का कोई एक भी वाक्य आपको भीतर की ओर मोड़ दे, यदि किसी पंक्ति के बाद आप कुछ क्षण मौन में ठहर जाएँ, यदि कहीं पढ़ते-पढ़ते आपकी श्वास धीमी हो जाए—तो समझिए कि शंभू वहाँ उपस्थित हैं। क्योंकि वे तभी आते हैं, जब शब्द पीछे हटते हैं।
+
+मैं इस पुस्तक को किसी निष्कर्ष के साथ समाप्त नहीं करना चाहता। शंभू निष्कर्ष नहीं हैं; वे निरंतरता हैं। इसलिए यह लेखक की टिप्पणी भी अंत नहीं, एक द्वार है। उस द्वार से आगे पाठक स्वयं जाएगा—अपने समय में, अपनी गति से।
+
+यदि यह पुस्तक आपको अपने भीतर कुछ कम कर दे—अहंकार, भय, अपेक्षा—तो यही इसका उद्देश्य है। और यदि यह पुस्तक आपको कुछ दे—शांति, स्पष्टता, साहस—तो वह पहले से ही आपके भीतर था।
+
+मैं केवल स्मरण कराने आया हूँ।
+
+शेष—
+शंभू पर छोड़ता हूँ।
+
+Chapter 1
+समय के आर-पार खड़ा एक नाम : शंभू
+
+समय—जिसे मनुष्य ने अपनी सुविधा के लिए मापा, बाँटा और सीमित किया—वास्तव में कभी भी वैसा नहीं रहा जैसा उसे समझा गया। घड़ी की सुइयों में बँधा समय, कैलेंडर के पन्नों में सिमटा हुआ समय, जन्म और मृत्यु के बीच खिंची हुई एक पतली रेखा—ये सब मनुष्य की दृष्टि की सीमाएँ हैं, सत्य नहीं। सत्य तो वह है जो समय से पहले भी था, समय में भी है और समय के बाद भी रहेगा। उसी सत्य का एक नाम है—शंभू। त्रिलोकों के स्वामी, सृष्टि के मौन साक्षी, और चेतना के उस शिखर पर स्थित जहाँ पहुँचकर शब्द थक जाते हैं।
+
+शंभू कोई केवल देवता नहीं हैं, कोई मूर्ति नहीं, कोई परंपरा नहीं। वे एक स्थिति (State of Being) हैं—जहाँ अहंकार गलकर शून्य हो जाता है और शून्य स्वयं प्रकाशमान हो उठता है। उन्हें समझने के लिए इतिहास नहीं, अनुभव चाहिए; उन्हें जानने के लिए तर्क नहीं, समर्पण चाहिए; और उन्हें पाने के लिए कोई यात्रा नहीं, क्योंकि वे पहले से ही भीतर उपस्थित हैं। यही कारण है कि शंभू को “त्रिलोकनाथ” कहा गया—भूलोक, भुवर्लोक और स्वर्लोक के स्वामी—पर वास्तव में वे लोकों से परे हैं, क्योंकि लोक स्वयं उन्हीं की चेतना से उत्पन्न हुए हैं।
+
+जब सृष्टि का कोई स्वरूप नहीं था, जब न आकाश था, न पृथ्वी, न प्रकाश और न अंधकार—तब भी कुछ था। वह “कुछ” कोई वस्तु नहीं था, बल्कि एक अपरिभाषित चेतना थी। उसी चेतना ने स्वयं को जानने की इच्छा की, और वही इच्छा सृष्टि का प्रथम स्पंदन बनी। उसी स्पंदन से नाद उत्पन्न हुआ, और उसी नाद का आदिस्वर था—ॐ। उस ॐ का ही साकार और निराकार संगम हैं—शंभू। इसलिए कहा गया कि शिव आदिदेव हैं, क्योंकि वे किसी के बाद नहीं आए; सब कुछ उनके बाद आया।
+
+मनुष्य जब शंभू को देखता है, तो उन्हें भस्म लिप्त शरीर में, जटाओं में गंगा धारण किए, ललाट पर चंद्र सजाए हुए देखता है। पर यह दृश्य केवल प्रतीक है। भस्म बताती है कि सब कुछ नश्वर है; जटाएँ बताती हैं कि विचारों को बाँधने की नहीं, साधने की आवश्यकता है; गंगा बताती है कि करुणा निरंतर बहनी चाहिए; और चंद्र बताता है कि शीतलता शक्ति से बड़ी होती है। शंभू का प्रत्येक रूप, प्रत्येक आभूषण, प्रत्येक मौन—एक गूढ़ दर्शन है।
+
+इस संसार में अधिकतर लोग शक्ति की कामना करते हैं—सत्ता की शक्ति, धन की शक्ति, ज्ञान की शक्ति। पर शंभू उस शक्ति के प्रतीक हैं जो कुछ न चाहने से उत्पन्न होती है। वे वैराग्य के देवता हैं, पर पलायन के नहीं; वे संन्यास के प्रतीक हैं, पर जीवन से विमुख होने के नहीं। वे गृहस्थ भी हैं—पार्वती के पति, गणेश और कार्तिकेय के पिता—और फिर भी पूर्णतः आसक्ति-रहित। यही विरोधाभास शंभू को समझना कठिन और अनिवार्य बनाता है।
+
+समय के साथ-साथ मनुष्य ने देवताओं को भी अपने जैसा बना लिया—उनसे माँगने लगा, उनसे सौदे करने लगा, उनसे डरने लगा। पर शंभू ऐसे देव हैं जो माँगने वाले से पहले देने को तैयार रहते हैं, और डरने वाले को अपने मौन से निर्भय बना देते हैं। वे “भोलेनाथ” कहलाते हैं, क्योंकि उन्हें छल समझ में नहीं आता; पर यही भोलेपन में छिपी है उनकी परम गहनता। वे विष भी पी जाते हैं, पर अमृत का ढिंढोरा नहीं पीटते।
+
+समुद्र मंथन की कथा केवल एक पौराणिक घटना नहीं है; वह जीवन का रूपक है। जब जीवन का समुद्र मथा जाता है—संघर्षों, द्वंद्वों और पीड़ाओं से—तो सबसे पहले विष निकलता है। अधिकांश लोग उस विष को दूसरों पर डाल देते हैं, पर शंभू उसे स्वयं पी लेते हैं। वे विष को कंठ में रोक लेते हैं, जीवन में नहीं उतरने देते। इसीलिए उनका कंठ नीला है, पर उनका हृदय करुणा से भरा हुआ। यह हमें सिखाता है कि पीड़ा को आत्मा तक मत पहुँचने दो; उसे चेतना के स्तर पर रोक लो।
+
+शंभू का नृत्य—तांडव—भी अक्सर गलत समझा गया है। लोग उसे विनाश का नृत्य मानते हैं, पर वास्तव में वह परिवर्तन का नृत्य है। जो जड़ है, जो सड़ चुका है, जो आगे बढ़ने में बाधा है—उसे तोड़ना ही पड़ेगा। तांडव विनाश नहीं, शुद्धिकरण है। उसी तांडव के बाद लास्य आता है—सृजन, सौंदर्य और संतुलन। शंभू के बिना सृष्टि स्थिर हो जाएगी, और बिना शक्ति के सृष्टि अराजक।
+
+इस अध्याय में शंभू को किसी मंदिर की सीमा में बाँधने का प्रयास नहीं है। यहाँ शंभू को उस अनुभव के रूप में देखने का प्रयास है जो हर मनुष्य के जीवन में किसी न किसी क्षण प्रकट होता है—जब वह टूटकर भी शांत होता है, जब वह हारकर भी हल्का महसूस करता है, जब वह सब कुछ खोकर भी भीतर से पूर्ण होता है। वही क्षण शंभू का स्पर्श है।
+
+मनुष्य बार-बार पूछता है—मैं कौन हूँ? मेरा उद्देश्य क्या है? मेरा मार्ग कौन सा है? शंभू इन प्रश्नों का उत्तर शब्दों में नहीं देते। वे उत्तर को अनुभव बना देते हैं। जब साधक ध्यान में बैठता है और विचार शिथिल होने लगते हैं, जब श्वास और प्रश्वास के बीच एक क्षण का मौन उतरता है—उसी मौन में शंभू उपस्थित होते हैं। वे कहते नहीं, दिखाते हैं।
+
+“त्रिलोकनाथ शंभू: समय से परे एक सत्य” केवल एक पुस्तक का शीर्षक नहीं, बल्कि एक आमंत्रण है—अपने भीतर उतरने का, अपने अहंकार को भस्म करने का, और उस सत्य से मिलने का जो न जन्म लेता है, न मरता है। इस पहले अध्याय का उद्देश्य किसी निष्कर्ष पर पहुँचना नहीं है, बल्कि पाठक को उस द्वार तक ले जाना है जहाँ से यात्रा स्वयं आरंभ होती है।
+
+क्योंकि शंभू कोई गंतव्य नहीं हैं।
+वे स्वयं यात्रा हैं।
+
+और जब यात्रा स्वयं शंभू हो,
+तो समय अपने आप पीछे छूट जाता है।
+
+Chapter 2
+भस्म से चेतना तक : अहंकार का विसर्जन
+
+मनुष्य का सबसे बड़ा भ्रम यह है कि वह स्वयं को वही मान लेता है जो वह दिखता है। शरीर, नाम, पद, संबंध, उपलब्धियाँ—इन सबको जोड़कर वह “मैं” बना लेता है और उसी “मैं” की रक्षा में पूरा जीवन व्यतीत कर देता है। पर शंभू के मार्ग में पहला सत्य यही है कि जो दिखता है, वही सत्य नहीं होता। सत्य वह है जो दिखने से पहले भी था और दिखना समाप्त होने के बाद भी रहेगा। इसीलिए शंभू के शरीर पर भस्म है—क्योंकि भस्म स्मरण कराती है कि अंततः सब कुछ इसी में परिवर्तित होना है।
+
+भस्म मृत्यु का नहीं, अहंकार के अंत का प्रतीक है। शंभू मृत्यु से भयभीत नहीं करते; वे भय से मुक्त करते हैं। जब साधक पहली बार इस सत्य से साक्षात्कार करता है कि उसका शरीर नश्वर है, तो वह घबरा जाता है। पर यही घबराहट धीरे-धीरे विवेक बनती है। शंभू उस विवेक का नाम हैं, जो कहता है—जो बदल रहा है, वह तुम नहीं हो।
+
+अहंकार केवल “मैं” कहने का भाव नहीं है; अहंकार वह गाँठ है जो चेतना को सीमित कर देती है। “मेरा”, “मेरी पहचान”, “मेरी प्रतिष्ठा”—यही वह विष है जिसे मनुष्य रोज़-रोज़ पीता है और फिर भी स्वयं को निर्दोष मानता है। शंभू का मार्ग इस विष को बाहर फेंकने का नहीं, बल्कि उसे पहचानकर उससे ऊपर उठने का मार्ग है। ठीक वैसे ही जैसे उन्होंने समुद्र मंथन में विष पिया, पर उसे हृदय तक नहीं जाने दिया।
+
+भस्म का लेपन यह भी सिखाता है कि सजावट सत्य नहीं है। संसार चमक से प्रभावित होता है, पर शंभू सादगी में स्थित हैं। उनके पास कोई सिंहासन नहीं, कोई स्वर्ण-मुकुट नहीं, कोई ऐश्वर्य-प्रदर्शन नहीं। उनका निवास कैलाश है—जो बर्फ़ से ढका, निर्जन और मौन है। यह मौन ही उनकी भाषा है। वहाँ शब्द नहीं, केवल अनुभूति है।
+
+शंभू के मार्ग में चलने वाला साधक धीरे-धीरे यह समझने लगता है कि जीवन का उद्देश्य संग्रह नहीं, त्याग है। जितना अधिक तुम छोड़ते हो, उतना अधिक हल्के होते हो। और जितना हल्के होते हो, उतना ही ऊपर उठते हो। यह कोई पलायन नहीं है; यह भारमुक्ति है। शंभू संसार छोड़ने को नहीं कहते, वे संसार का बोझ छोड़ने को कहते हैं।
+
+मनुष्य अक्सर पूछता है—यदि सब कुछ छोड़ दूँ, तो मेरा क्या बचेगा? यही प्रश्न अहंकार की अंतिम चाल है। शंभू का उत्तर सीधा है—जब सब कुछ झूठा छूट जाता है, तब जो बचता है, वही सत्य है। वही आत्मा है। वही चेतना है। वही शंभू है।
+
+ध्यान की अवस्था में, जब विचार धीरे-धीरे शांत होते हैं, जब मन की लहरें थमने लगती हैं, तब एक अजीब-सी शून्यता प्रकट होती है। अधिकतर लोग उस शून्यता से डर जाते हैं, क्योंकि उन्हें लगता है कि वे स्वयं को खो रहे हैं। पर वास्तव में वे पहली बार स्वयं को पा रहे होते हैं। शंभू उसी शून्यता के देवता हैं—पर वह शून्यता रिक्त नहीं है, वह संभावनाओं से भरी हुई पूर्णता है।
+
+जटाओं में बँधी गंगा केवल नदी नहीं है। वह चेतना की धारा है, जो उग्र भी है और पवित्र भी। यदि उसे खुला छोड़ दिया जाए, तो वह सब कुछ बहा ले जाए; और यदि उसे बाँध दिया जाए, तो वह जीवनदायिनी बन जाती है। शंभू ने गंगा को जटाओं में धारण कर यह सिखाया कि ऊर्जा को दबाना नहीं है, संयमित करना है। यही योग है। यही साधना है।
+
+शंभू के त्रिनेत्र को भी अक्सर भय के रूप में देखा गया है। पर तीसरी आँख विनाश की नहीं, जागरण की आँख है। जब वह खुलती है, तब भ्रम जल जाता है। तब व्यक्ति स्वयं को केंद्र में रखकर संसार को देखना बंद कर देता है, और संसार के केंद्र में स्वयं को देखना शुरू करता है। यही दृष्टि परिवर्तन है। यही मुक्ति का द्वार है।
+
+इस अध्याय में शंभू को उस शिक्षक के रूप में देखा जाना चाहिए, जो शब्दों से नहीं, स्थिति से सिखाते हैं। वे उपदेश नहीं देते, वे उदाहरण बनते हैं। उनका जीवन ही उनका शास्त्र है। उनका मौन ही उनका प्रवचन है।
+
+मनुष्य अक्सर पूछता है—क्या शंभू तक पहुँचना संभव है? पर सही प्रश्न यह नहीं है। सही प्रश्न यह है—क्या मैं अपने झूठे स्वरूप को छोड़ने को तैयार हूँ? क्योंकि शंभू कहीं दूर नहीं हैं। वे उसी क्षण प्रकट हो जाते हैं, जिस क्षण तुम स्वयं होने का अभिनय छोड़ देते हो।
+
+“त्रिलोकनाथ शंभू” इस अध्याय में किसी देवालय में विराजमान मूर्ति नहीं हैं। वे उस आंतरिक अग्नि के रूप में उपस्थित हैं, जो असत्य को जलाती है, पर सत्य को प्रकाशित करती है। वे उस भस्म के रूप में हैं, जो अंत नहीं, आरंभ का संकेत है।
+
+और जब साधक यह समझ लेता है कि भस्म में लिपटना मृत्यु नहीं, बल्कि मुक्ति है—
+तभी उसकी चेतना पहली बार वास्तव में जीवित होती है।
+
+Chapter 3
+तांडव : परिवर्तन का शाश्वत नृत्य
+
+मनुष्य को सबसे अधिक भय परिवर्तन से लगता है। वह जो है, जहाँ है, जैसा है—उसी को स्थायी मान लेना चाहता है। वह चाहता है कि जीवन एक सीधी रेखा की तरह चले, बिना झटकों के, बिना टूटन के, बिना प्रश्नों के। पर अस्तित्व की प्रकृति ऐसी नहीं है। अस्तित्व गतिशील है, प्रवाही है, निरंतर बदलता हुआ। और इसी परिवर्तन का सबसे सशक्त, सबसे उग्र और सबसे पवित्र प्रतीक है—तांडव।
+
+तांडव को अक्सर विनाश का नृत्य कहा गया, पर यह अधूरा सत्य है। विनाश केवल एक चरण है, लक्ष्य नहीं। तांडव वास्तव में उस प्रक्रिया का नाम है जिसमें पुराना टूटता है, ताकि नया जन्म ले सके। यदि बीज मिट्टी में टूटे नहीं, तो अंकुर कैसे फूटेगा? यदि रात समाप्त न हो, तो सुबह कैसे आएगी? शंभू का तांडव इसी अनिवार्य टूटन का उत्सव है।
+
+शंभू जब नृत्य करते हैं, तो उनके चरण पृथ्वी पर नहीं पड़ते—वे चेतना पर पड़ते हैं। हर एक पदचाप जड़ता को हिलाती है, हर एक घूमना समय की सीमाओं को तोड़ता है, और हर एक ठहराव उस मौन को प्रकट करता है जिसमें सम्पूर्ण सृष्टि विश्राम करती है। तांडव उग्र है, क्योंकि सत्य को प्रकट करने के लिए कभी-कभी उग्र होना आवश्यक होता है। झूठ को सहलाकर हटाया नहीं जा सकता; उसे तोड़ना पड़ता है।
+
+मनुष्य के भीतर भी एक तांडव घटित होता है। जब कोई व्यक्ति पहली बार अपने विश्वासों पर प्रश्न उठाता है, जब वह अपनी पहचानों से असहज होने लगता है, जब उसे लगने लगता है कि जो वह वर्षों से मानता आया है, वह अधूरा या असत्य है—वही भीतर का तांडव है। यह समय पीड़ादायक होता है, क्योंकि जो परिचित था, वह टूट रहा होता है। पर यही पीड़ा चेतना के विस्तार का संकेत है।
+
+शंभू के तांडव में क्रोध नहीं है, घृणा नहीं है, प्रतिशोध नहीं है। वहाँ केवल न्यायपूर्ण परिवर्तन है। यह नृत्य किसी के विरुद्ध नहीं, बल्कि जड़ता के विरुद्ध है। जब संसार में संतुलन बिगड़ता है, जब अहंकार सत्य पर हावी होने लगता है, तब तांडव आवश्यक हो जाता है। यह ब्रह्मांड का स्व-नियमन है।
+
+नटराज का स्वरूप इसी तांडव का साकार दर्शन है। एक हाथ में डमरू—सृजन का नाद। दूसरे हाथ में अग्नि—विनाश की ज्वाला। एक पाँव उठाया हुआ—मुक्ति का संकेत। दूसरा पाँव अपस्मार पुरुष पर रखा हुआ—अज्ञान का दमन। और मुख पर—पूर्ण शांति। यही शंभू का रहस्य है: भीतर असीम ऊर्जा, बाहर अटूट शांति।
+
+मनुष्य अक्सर शक्ति और शांति को अलग-अलग समझता है। उसे लगता है कि जो शक्तिशाली है, वह अशांत होगा; और जो शांत है, वह निर्बल होगा। शंभू इस भ्रम को तोड़ते हैं। वे दिखाते हैं कि परम शक्ति परम शांति से ही जन्म लेती है। तांडव और मौन उनके दो अलग रूप नहीं, बल्कि एक ही सत्य के दो छोर हैं।
+
+जीवन में जब कुछ टूटता है—रिश्ते, सपने, पहचान, विश्वास—तो मनुष्य उसे दुर्भाग्य मान लेता है। पर शंभू का तांडव कहता है: देखो, यह अंत नहीं है। यह वह क्षण है जब असत्य हट रहा है। यह वह द्वार है, जिसके पार तुम्हारा वास्तविक स्वरूप प्रतीक्षा कर रहा है। परंतु इस द्वार से वही गुजर सकता है, जो टूटने का साहस रखता है।
+
+तांडव नियंत्रण का नहीं, समर्पण का नृत्य है। शंभू नृत्य को दिशा नहीं देते; वे स्वयं नृत्य बन जाते हैं। इसी प्रकार जीवन को नियंत्रित करने का प्रयास ही सबसे बड़ा संघर्ष है। जब मनुष्य जीवन के प्रवाह के साथ नृत्य करना सीख लेता है, तब संघर्ष समाप्त होने लगता है। तब वह पीड़ा में भी अर्थ देख पाता है, और अराजकता में भी व्यवस्था।
+
+शंभू का तांडव यह भी सिखाता है कि स्थिरता मृत्यु है। जो रुका हुआ है, वही सड़ता है। चेतना का स्वभाव है—बहना। और जब बहाव रुकता है, तब तांडव उसे पुनः प्रवाहित करता है। इसीलिए शंभू को कालों का काल कहा गया—वे समय को नष्ट नहीं करते, वे उसे आगे बढ़ाते हैं।
+
+मनुष्य समाज भी तांडव से गुजरता है। जब परंपराएँ बोझ बन जाती हैं, जब नियम मानवता को कुचलने लगते हैं, जब धर्म करुणा से खाली हो जाता है—तब परिवर्तन अपरिहार्य हो जाता है। उस समय तांडव घटित होता है। इतिहास के हर बड़े परिवर्तन के पीछे एक तांडव छिपा है—कभी विचारों का, कभी व्यवस्थाओं का, कभी चेतना का।
+
+यह अध्याय यह नहीं कहता कि तांडव को बुलाया जाए। तांडव को बुलाने की आवश्यकता नहीं होती; वह स्वयं आता है। प्रश्न केवल यह है—जब वह आए, तो क्या तुम भागोगे, या उसके साथ नृत्य करोगे? क्योंकि जो भागता है, वह टूटता है; और जो नृत्य करता है, वह रूपांतरित होता है।
+
+शंभू का तांडव अंततः हमें इस सत्य तक ले जाता है कि जीवन का उद्देश्य सुरक्षा नहीं, जागरण है। जो पूरी तरह सुरक्षित है, वह मृत है। जो जीवित है, वह परिवर्तनशील है। और जो परिवर्तनशील है, वही शंभू के निकट है।
+
+“त्रिलोकनाथ शंभू: समय से परे एक सत्य” का यह अध्याय पाठक को उस बिंदु तक लाता है, जहाँ वह परिवर्तन को शत्रु नहीं, गुरु के रूप में देखने लगता है। जहाँ टूटन भय नहीं, प्रसाद बन जाती है। जहाँ तांडव विनाश नहीं, नव-जन्म का गीत बन जाता है।
+
+और जब यह समझ उतर जाती है—
+तब जीवन स्वयं एक तांडव बन जाता है,
+और साधक—नर्तक नहीं,
+नृत्य स्वयं हो जाता है।
+
+Chapter 4
+ध्यान : मौन में घटित होता शंभू
+
+मनुष्य बाहर बहुत कुछ खोज लेता है—ज्ञान, सफलता, संबंध, ईश्वर—पर भीतर झाँकने से वह अक्सर बचता है। भीतर उतरना सरल नहीं होता, क्योंकि वहाँ कोई सजावट नहीं होती, कोई भूमिका नहीं होती, कोई मुखौटा नहीं होता। वहाँ केवल वही बचता है, जो वास्तव में है। और इसी कारण ध्यान का मार्ग सबसे कठिन भी है और सबसे सत्य भी। शंभू का मार्ग ध्यान का मार्ग है, क्योंकि शंभू बाहर नहीं मिलते—वे भीतर घटित होते हैं।
+
+ध्यान कोई क्रिया नहीं है, जिसे किया जाए। यह कोई तकनीक नहीं, जिसे सीखकर लागू कर लिया जाए। ध्यान एक स्थिति है—जहाँ करने वाला धीरे-धीरे लुप्त हो जाता है। शंभू उसी स्थिति का नाम हैं। जब मन शांत नहीं, बल्कि थककर रुक जाता है, जब विचार दबाए नहीं जाते, बल्कि स्वयं गिर जाते हैं—तब जो शेष रहता है, वही शंभू है।
+
+मनुष्य जब पहली बार ध्यान में बैठता है, तो उसे शांति नहीं, अशांति मिलती है। उसे लगता है कि उसके भीतर विचारों का शोर बढ़ गया है। पर वास्तव में शोर बढ़ता नहीं—वह पहली बार दिखने लगता है। जैसे गंदे पानी को हिलाने पर तलछट ऊपर आ जाती है, वैसे ही चेतना को स्थिर करने पर अव्यवस्था प्रकट होती है। यही वह क्षण है, जहाँ अधिकांश लोग ध्यान छोड़ देते हैं। पर जो टिक जाता है, वही शंभू के द्वार तक पहुँचता है।
+
+शंभू मौन के देवता हैं। पर यह मौन शब्दों की अनुपस्थिति नहीं है; यह अहंकार की अनुपस्थिति है। जब “मैं” कुछ नहीं कहना चाहता, कुछ पाना नहीं चाहता, कुछ साबित नहीं करना चाहता—तभी मौन उतरता है। उसी मौन में शंभू प्रकट होते हैं। वे किसी आवाज़ में नहीं बोलते; वे स्थिति बदलकर उत्तर देते हैं।
+
+ध्यान में समय का बोध बदलने लगता है। कभी कुछ क्षण अनंत लगते हैं, और कभी लंबा समय एक पल में सिमट जाता है। यह इसलिए होता है, क्योंकि समय मन का निर्माण है। जहाँ मन नहीं, वहाँ समय भी नहीं। शंभू को “कालातीत” इसलिए कहा गया, क्योंकि वे उस अवस्था का प्रतिनिधित्व करते हैं जहाँ समय का कोई अधिकार नहीं चलता।
+
+श्वास और प्रश्वास—जो सामान्यतः अनदेखे रहते हैं—ध्यान में प्रवेश के द्वार बन जाते हैं। जब श्वास को नियंत्रित करने का प्रयास छोड़ा जाता है, और केवल उसे देखा जाता है, तब देखने वाला धीरे-धीरे देखे जाने में विलीन होने लगता है। यही ध्यान का गूढ़ रहस्य है। यहाँ साधक कुछ नहीं करता, फिर भी सब कुछ घटित होता है।
+
+शंभू का ध्यान पलायन नहीं है। यह संसार से भागना नहीं सिखाता, बल्कि संसार को सही दूरी से देखने की क्षमता देता है। जब ध्यान गहरा होता है, तब सुख भी बाँधता नहीं और दुःख तोड़ता नहीं। दोनों आते हैं, दोनों जाते हैं। साधक बीच में स्थिर रहता है। यही शंभू की अवस्था है—स्थितप्रज्ञता।
+
+ध्यान के मार्ग पर कई अनुभव आते हैं—प्रकाश, शून्यता, आनंद, कंपन, कभी-कभी भय भी। पर शंभू का मार्ग इन अनुभवों में उलझने का नहीं है। अनुभव आते-जाते रहते हैं; साक्षी बना रहना ही साधना है। जो अनुभवों से चिपक जाता है, वह आगे नहीं बढ़ पाता। शंभू वहाँ मिलते हैं, जहाँ अनुभव भी छूट जाते हैं।
+
+मनुष्य अक्सर ध्यान को किसी लक्ष्य से जोड़ देता है—शांति पाने के लिए, दुख मिटाने के लिए, ईश्वर देखने के लिए। पर शंभू का ध्यान लक्ष्यहीन है। जहाँ लक्ष्य होता है, वहाँ इच्छा होती है। और जहाँ इच्छा होती है, वहाँ अशांति होती है। जब ध्यान केवल ध्यान रह जाता है, तब शंभू अपने आप प्रकट होते हैं।
+
+कैलाश कोई भौगोलिक पर्वत नहीं है। कैलाश वह आंतरिक शिखर है, जहाँ चेतना पूर्णतः स्थिर हो जाती है। ध्यान उसी कैलाश की यात्रा है। यह यात्रा बाहर से भीतर की ओर है, शब्द से मौन की ओर है, रूप से निराकार की ओर है। और इस यात्रा में कोई साथी नहीं होता—सिवाय स्वयं के।
+
+शंभू के साथ ध्यान का अर्थ है—अपने ही भीतर गुरु को स्वीकार करना। यहाँ कोई आदेश नहीं देता, कोई नियम नहीं थोपता। चेतना स्वयं अपना मार्ग खोजती है। यह स्वतंत्रता भयावह भी हो सकती है, क्योंकि यहाँ सहारे नहीं होते। पर यही स्वतंत्रता मुक्ति की पहली शर्त है।
+
+इस अध्याय का उद्देश्य ध्यान को आदर्श बनाना नहीं, बल्कि उसे सहज बनाना है। ध्यान कोई विशेष लोगों के लिए नहीं है। जो साँस ले रहा है, वही ध्यान के योग्य है। जो जागरूक हो सकता है, वही शंभू के निकट है।
+
+और जब साधक पहली बार ध्यान से उठता है—
+तो वह पाता है कि संसार वही है,
+पर देखने वाला बदल चुका है।
+
+वही क्षण शंभू का स्पर्श है।
+वही क्षण ध्यान का फल है।
+
+क्योंकि शंभू कहीं और नहीं—
+वे उसी मौन में हैं,
+जिसे तुम अब तक सुन नहीं पा रहे थे।
+
+Chapter 5
+कैलाश : चेतना का परम शिखर
+
+मनुष्य शिखरों की ओर आकर्षित होता है। ऊँचाई उसे बुलाती है—कभी पहाड़ों के रूप में, कभी पद और प्रतिष्ठा के रूप में, और कभी आध्यात्मिक उपलब्धि के रूप में। पर बहुत कम लोग यह समझ पाते हैं कि वास्तविक शिखर बाहर नहीं, भीतर होता है। कैलाश उसी आंतरिक शिखर का प्रतीक है। वह कोई केवल हिमालय में स्थित पर्वत नहीं, बल्कि चेतना की वह अवस्था है, जहाँ पहुँचकर खोज समाप्त हो जाती है।
+
+कैलाश तक कोई रास्ता नहीं जाता, क्योंकि जो पहुँचा दिया जाए, वह अंतिम नहीं हो सकता। कैलाश तक केवल उतरा जाता है—अहंकार से, इच्छाओं से, भय से, स्मृतियों से। यह उतरना ही वास्तव में चढ़ना है। यही शंभू का विरोधाभासी मार्ग है, जहाँ खोना ही पाना बन जाता है।
+
+शंभू कैलाश पर विराजमान हैं, इसका अर्थ यह नहीं कि वे संसार से दूर हैं। इसका अर्थ यह है कि वे दृष्टा हैं, भागीदार नहीं। वे सब कुछ देखते हैं, पर किसी में उलझते नहीं। यही वह अवस्था है, जिसे साधक जीवन भर खोजता है—संसार में रहते हुए संसार से बँधना नहीं।
+
+कैलाश पर कोई हलचल नहीं है। वहाँ न उत्सव है, न शोक। न वहाँ विजय का गर्व है, न पराजय का विषाद। वहाँ केवल स्थिति है—पूर्ण, अडिग, शांत। यह शांति निष्क्रिय नहीं है; यह वह शांति है, जिसमें संपूर्ण सृष्टि की ऊर्जा विश्राम करती है। जैसे समुद्र की सतह पर लहरें उठती रहती हैं, पर गहराई में सब स्थिर रहता है।
+
+मनुष्य का जीवन भी लहरों से भरा है—भावनाओं की लहरें, घटनाओं की लहरें, संबंधों की लहरें। अधिकांश लोग उन्हीं लहरों में स्वयं को खो देते हैं। पर शंभू हमें गहराई में उतरना सिखाते हैं। वहाँ जहाँ सुख और दुःख दोनों अपनी धार खो देते हैं। वही गहराई कैलाश है।
+
+कैलाश पर पहुँचने का अर्थ संसार छोड़ना नहीं है। इसका अर्थ है संसार को उसकी सही जगह पर रखना। जब संसार केंद्र बन जाता है, तब पीड़ा जन्म लेती है। जब चेतना केंद्र बन जाती है, तब संसार केवल एक अनुभव बनकर रह जाता है। शंभू इसी केंद्र-बोध के देवता हैं।
+
+शंभू का कैलाश बर्फ़ से ढका है—शीतल, उजला, निर्विकार। यह बर्फ़ भावनाओं की ठंडक नहीं, बल्कि आसक्ति की समाप्ति का प्रतीक है। जहाँ चाह कम हो जाती है, वहाँ पीड़ा स्वयं पिघल जाती है। और जहाँ चाह समाप्त हो जाती है, वहाँ आनंद अपने आप प्रकट होता है।
+
+कैलाश पर पार्वती का वास यह दर्शाता है कि शंभू की चेतना निर्जीव नहीं है। वहाँ करुणा है, प्रेम है, सृजन है। पर यह प्रेम अधिकार नहीं बनता, और यह करुणा दुर्बलता नहीं बनती। शिव–शक्ति का यह संतुलन ही पूर्णता है। केवल शिव शून्य हैं; केवल शक्ति अराजक। दोनों साथ हों, तभी सृष्टि संभव है।
+
+मनुष्य अक्सर या तो भोग में डूब जाता है, या त्याग में कठोर हो जाता है। कैलाश इन दोनों के बीच का मार्ग है—जहाँ भोग बंधन नहीं बनता, और त्याग पलायन नहीं बनता। यह संतुलन साधना का चरम है।
+
+कैलाश पर कोई भी स्थायी रूप से नहीं रहता—सिवाय शंभू के। इसका अर्थ यह है कि मनुष्य उस अवस्था को छू सकता है, अनुभव कर सकता है, पर उसे पकड़े नहीं रख सकता। जो उसे पकड़ने की कोशिश करता है, वह नीचे गिर जाता है। शंभू केवल उन्हें स्वीकार करते हैं, जो न पकड़ने का साहस रखते हैं।
+
+कैलाश पहुँचने के बाद भी जीवन चलता रहता है। फर्क केवल इतना होता है कि अब जीवन साधक को नहीं चलाता—साधक जीवन को जीता है। प्रतिक्रियाएँ कम हो जाती हैं, और उत्तरदायित्व बढ़ जाता है। यही परिपक्वता है। यही शिवत्व है।
+
+इस अध्याय में कैलाश किसी कल्पना का पर्वत नहीं है, बल्कि वह आंतरिक स्थिति है, जहाँ पहुँचकर प्रश्न अपने आप गिर जाते हैं। वहाँ “क्यों” नहीं रहता, केवल “है” बचता है। और जहाँ “है” बचता है, वहीं शंभू उपस्थित होते हैं।
+
+जब साधक जीवन की भीड़ में भी भीतर से अकेला नहीं होता,
+जब शोर में भी उसका मौन सुरक्षित रहता है,
+जब सफलता उसे फुलाती नहीं और असफलता तोड़ती नहीं—
+तब समझ लेना चाहिए कि उसने कैलाश को छू लिया है।
+
+क्योंकि कैलाश कोई स्थान नहीं है।
+वह एक स्थिति है।
+और शंभू उस स्थिति का नाम हैं,
+जहाँ पहुँचकर मनुष्य
+स्वयं से आगे नहीं जाना चाहता।
+
+
+
+Chapter 6
+शिव–शक्ति : द्वैत में पूर्णता
+
+मनुष्य की समझ प्रायः विभाजन से आरंभ होती है। वह संसार को दो हिस्सों में बाँटकर देखता है—अच्छा और बुरा, प्रकाश और अंधकार, पुरुष और स्त्री, आत्मा और पदार्थ। यह विभाजन उसे चीज़ों को समझने में सुविधा देता है, पर सत्य को जानने से दूर भी ले जाता है। शंभू का मार्ग विभाजन का नहीं, समन्वय का मार्ग है। और इसी समन्वय का परम प्रतीक है—शिव–शक्ति।
+
+शिव अकेले हों तो वे पूर्ण नहीं हैं। शक्ति अकेली हो तो वह दिशाहीन हो जाती है। शिव चेतना हैं—स्थिर, मौन, साक्षी। शक्ति ऊर्जा हैं—प्रवाही, सृजनशील, गतिमान। जब चेतना ऊर्जा से मिलती है, तभी सृष्टि घटित होती है। यही मिलन शिव–शक्ति है। यह विवाह नहीं, यह अस्तित्व का मूल सूत्र है।
+
+मनुष्य अक्सर शिव को त्याग, वैराग्य और मौन से जोड़ता है, और शक्ति को संसार, भोग और क्रिया से। इसी गलत समझ के कारण वह या तो संसार में उलझ जाता है, या संसार से भागने लगता है। शंभू का संदेश इससे कहीं गहरा है—संसार में रहते हुए भी बँधना मत, और त्याग में रहते हुए भी जीवन से कटो मत। यही शिव–शक्ति का संतुलन है।
+
+पार्वती केवल शंभू की अर्धांगिनी नहीं हैं; वे शंभू की अभिव्यक्ति हैं। जो शिव भीतर मौन हैं, वही शक्ति में बाहर प्रकट होते हैं। पार्वती का तप यह दर्शाता है कि ऊर्जा को चेतना से मिलने के लिए स्वयं को शुद्ध करना पड़ता है। और शंभू का स्वीकार यह बताता है कि चेतना बिना ऊर्जा के अधूरी है।
+
+शिव–शक्ति का संबंध अधिकार का नहीं है। वहाँ कोई अधीन नहीं, कोई श्रेष्ठ नहीं। वहाँ केवल पूरकता है। यही कारण है कि अर्धनारीश्वर का स्वरूप उत्पन्न हुआ—आधा शिव, आधी शक्ति। यह रूप समाज को नहीं, चेतना को संबोधित करता है। यह कहता है कि पूर्णता किसी एक ध्रुव में नहीं, बल्कि दोनों के संतुलन में है।
+
+मनुष्य के भीतर भी शिव और शक्ति दोनों हैं। उसकी चेतना शिव है, और उसकी इच्छाएँ, भावनाएँ, क्रियाएँ शक्ति हैं। जब शक्ति चेतना के बिना चलती है, तो मनुष्य भटकता है। और जब चेतना शक्ति के बिना रह जाती है, तो जीवन निष्क्रिय हो जाता है। साधना का अर्थ है—इन दोनों को एक लय में लाना।
+
+भक्ति शक्ति है। ज्ञान शिव है। कर्म शक्ति है। विवेक शिव है। जब भक्ति में ज्ञान जुड़ता है, तब अंधश्रद्धा समाप्त होती है। जब ज्ञान में करुणा जुड़ती है, तब अहंकार गलता है। शंभू का मार्ग इन दोनों का संगम है—जहाँ न भक्ति अंधी है, न ज्ञान रूखा।
+
+शक्ति सृजन चाहती है। वह नृत्य करना चाहती है, गाना चाहती है, जीवन को महसूस करना चाहती है। शिव उसे रोकते नहीं; वे उसे दिशा देते हैं। यही कारण है कि तांडव उग्र होते हुए भी अराजक नहीं है। उसमें लय है, मर्यादा है, संतुलन है। यह लय ही शिव–शक्ति का संगीत है।
+
+मनुष्य जब अपने भीतर स्त्री और पुरुष ऊर्जा के संतुलन को समझ लेता है, तब उसके संबंध बदलने लगते हैं। तब प्रेम स्वामित्व नहीं बनता, और स्वतंत्रता दूरी नहीं बनती। तब आकर्षण केवल शरीर तक सीमित नहीं रहता, और वैराग्य कठोर नहीं होता। यह परिपक्वता शिव–शक्ति की कृपा से ही आती है।
+
+शिव–शक्ति हमें यह भी सिखाते हैं कि संघर्ष विरोध में नहीं, असंतुलन में होता है। जब जीवन का कोई एक पक्ष अत्यधिक हावी हो जाता है—भोग या त्याग, तर्क या भावना, कर्म या ध्यान—तब पीड़ा जन्म लेती है। शंभू उस पीड़ा को दंड नहीं मानते; वे उसे संकेत मानते हैं कि संतुलन बिगड़ गया है।
+
+इस अध्याय में शिव–शक्ति को किसी पौराणिक कथा के रूप में नहीं, बल्कि जीवन-दर्शन के रूप में देखा जाना चाहिए। यह दर्शन कहता है कि पूर्णता कहीं बाहर नहीं, बल्कि भीतर के संतुलन में है। जब भीतर शिव मौन में स्थित हो, और शक्ति प्रेम से बह रही हो—तभी जीवन पूजा बन जाता है।
+
+और जब यह समझ उतर जाती है—
+तब मनुष्य न शिव को छोड़ना चाहता है,
+न शक्ति से डरता है।
+
+तब वह जीवन को स्वीकार करता है—
+पूरी तीव्रता के साथ,
+पूरे विवेक के साथ।
+
+क्योंकि शिव–शक्ति कोई दो नहीं हैं।
+वे एक ही सत्य के
+दो स्वर हैं।
+
+और उस सत्य का नाम है—
+शंभू।
+
+Chapter 7
+मोक्ष : जीवन में ही मुक्ति
+
+मनुष्य मोक्ष को अक्सर मृत्यु के बाद घटित होने वाली कोई अवस्था मान लेता है। उसे लगता है कि जीवन एक परीक्षा है और मोक्ष उसका परिणाम। इसी भ्रम में वह जीवन को बोझ की तरह ढोता है—सहता है, झेलता है, काटता है। पर शंभू का दर्शन इस सोच को जड़ से उलट देता है। शंभू कहते हैं—मोक्ष मृत्यु के बाद नहीं, जीवन के भीतर घटित होता है। और जो जीवन में मुक्त नहीं हुआ, वह मृत्यु में भी बंधन से बाहर नहीं जा सकता।
+
+मोक्ष का अर्थ संसार छोड़ना नहीं है। यह शरीर त्यागना नहीं है। यह इच्छाओं का गला घोंटना नहीं है। मोक्ष का अर्थ है—बंधन से जागरूकता। जब मनुष्य यह जान लेता है कि जो उसे बाँध रहा था, वह वास्तव में उसकी अपनी पहचान थी, तब जंजीरें अपने आप गिर जाती हैं। शंभू उसी बोध का नाम हैं।
+
+मनुष्य का सबसे गहरा बंधन है—“मैं”।
+मैं दुखी हूँ।
+मैं सुखी हूँ।
+मैं सफल हूँ।
+मैं असफल हूँ।
+
+यह “मैं” ही वह केंद्र है, जहाँ से पीड़ा जन्म लेती है। शंभू इस “मैं” को मिटाते नहीं, वे इसे विस्तृत कर देते हैं। जब “मैं” सीमित नहीं रहता, तब पीड़ा का आधार ही समाप्त हो जाता है। यही मोक्ष है—अपने छोटे से घेरे से बाहर आ जाना।
+
+शंभू का मोक्ष पलायन नहीं है। वे जीवन से मुँह मोड़ने वालों के देव नहीं हैं। वे जीवन को पूरी तीव्रता से जीने वालों के साक्षी हैं—पर आसक्ति के बिना। वे कहते हैं: हँसो, पर हँसी में खो मत जाओ। रोओ, पर आँसुओं में डूब मत जाओ। प्रेम करो, पर प्रेम को कैद मत बनाओ। यही मुक्त जीवन है।
+
+मोक्ष का पहला संकेत यह होता है कि मनुष्य प्रतिक्रिया देना बंद कर देता है और उत्तर देना सीख लेता है। प्रतिक्रिया अचेतन होती है; उत्तर चेतन। कोई अपमान करे और भीतर शांति बनी रहे—यह सहनशीलता नहीं, यह मुक्ति का संकेत है। कोई प्रशंसा करे और भीतर अहंकार न उठे—यह उदासीनता नहीं, यह शिवत्व का स्पर्श है।
+
+शंभू का मोक्ष मौन में प्रकट होता है, पर संसार से काटता नहीं। मुक्त व्यक्ति बोलता भी है, हँसता भी है, कार्य भी करता है—पर भीतर कहीं कुछ अडिग रहता है। जैसे तूफ़ान में भी पर्वत अचल रहता है। वही अचलता शंभू हैं।
+
+मृत्यु का भय मोक्ष के मार्ग की सबसे बड़ी बाधा है। पर शंभू मृत्यु से नहीं डरते, क्योंकि वे जानते हैं कि मृत्यु केवल रूप का अंत है, अस्तित्व का नहीं। जब यह समझ उतर जाती है, तब जीवन की हर घड़ी पवित्र हो जाती है। तब हर साँस उपहार बन जाती है।
+
+मोक्ष कोई विशेष उपलब्धि नहीं है, जिसे गिना जाए। जो उसे उपलब्धि मान लेता है, वही फिर बंधन में पड़ जाता है। मोक्ष तो तब घटित होता है, जब खोज समाप्त हो जाती है। जब मनुष्य पूछना छोड़ देता है—“और क्या चाहिए?”—तब जो है, वही पर्याप्त हो जाता है।
+
+शंभू के मार्ग में मोक्ष का अर्थ है—स्वयं से युद्ध का अंत। जब मनुष्य स्वयं को सुधारने, बदलने, आदर्श बनाने की हिंसा छोड़ देता है, तब भीतर गहरी शांति उतरती है। शंभू कहते हैं—जैसे हो, वैसे ही स्वीकार करो। यही स्वीकार धीरे-धीरे रूपांतरण बन जाता है।
+
+मुक्त व्यक्ति संसार के बीच रहकर भी अकेला नहीं होता, और अकेले रहकर भी अधूरा नहीं होता। वह संबंधों में रहता है, पर निर्भर नहीं होता। वह जिम्मेदारियाँ निभाता है, पर उनसे दबता नहीं। यही संतुलन मोक्ष का व्यवहारिक रूप है।
+
+इस पुस्तक के पहले अध्याय से यहाँ तक की यात्रा बाहर से भीतर की रही है—
+समय से परे शंभू,
+अहंकार का भस्म होना,
+तांडव का परिवर्तन,
+ध्यान का मौन,
+कैलाश की स्थिरता,
+और शिव–शक्ति का संतुलन—
+ये सब मिलकर इसी एक सत्य की ओर इशारा करते हैं:
+मुक्ति कहीं दूर नहीं है।
+
+जब मनुष्य यह समझ लेता है कि उसे कहीं पहुँचना नहीं है,
+कि उसे कुछ बनना नहीं है,
+कि उसे केवल जागना है—
+तभी मोक्ष घटित होता है।
+
+शंभू उस जागरण का नाम हैं।
+वे किसी आकाश में नहीं बैठे।
+वे किसी निर्णय के बाद नहीं मिलते।
+
+वे उसी क्षण प्रकट होते हैं,
+जिस क्षण मनुष्य
+अपने भीतर शांत होकर कहता है—
+अब कुछ भी पाना शेष नहीं है।
+
+और जब यह वाक्य सत्य बन जाता है,
+तब जीवन स्वयं
+एक मुक्त उत्सव बन जाता है।
+
+क्योंकि मोक्ष अंत नहीं है।
+मोक्ष प्रारंभ है—
+शिवत्व में जीने का।
+
+    </script>
+
+    <!-- 1. TOP UTILITY BAR (DATE & TIME) -->
+    <div class="top-utility-bar">
+        <div class="utility-left">
+            <span class="utility-badge">100% FREE DIGITAL LIBRARY</span>
+            <span>Read & Listen Hindi & English E-Books Online Anytime</span>
+        </div>
+        <div class="top-utility-item">
+            <i class="fa-regular fa-clock"></i>
+            <span id="liveDateTime">Loading Date & Time...</span>
+        </div>
+    </div>
+
+    <!-- 2. MAIN STICKY HEADER -->
+    <header class="main-header">
+        <div class="header-inner">
+            <a href="https://www.maniebook.online/" id="headerLogoLink" class="site-logo">
+                <img id="siteLogoImg" src="" alt="Mani E-Book Logo">
+            </a>
+
+            <div class="nav-right-group">
+                <nav>
+                    <ul class="navbar-links" id="navbarLinks" aria-label="Main navigation">
+                        <li class="mobile-nav-close-row">
+                            <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close navigation">
+                                <i class="fa-solid fa-xmark"></i>
+                            </button>
+                        </li>
+                        <li><a href="https://www.maniebook.online/">Home</a></li>
+                        <li><a href="https://www.maniebook.online/#featured-book">About Us</a></li>
+                        <li><a href="https://www.maniebook.online/#videos-section">Authors</a></li>
+                        <li><a href="https://www.maniebook.online/#collections-section">Our Team</a></li>
+                        <li><a href="https://www.maniebook.online/#all-books-section">Become A Author</a></li>
+                        <li><a href="https://www.maniebook.online/">Disclaimer</a></li>
+                    </ul>
+                </nav>
+
+                <button class="saved-shelf-btn" onclick="openSavedShelf()" title="Your Saved Books">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span>My Shelf</span>
+                    <span class="saved-count-pill" id="savedCountBadge">0</span>
+                </button>
+
+                <button class="mobile-menu-toggle" onclick="toggleMobileNav()" aria-label="Toggle Menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE -->
+    <section class="full-bleed-header-banner" aria-label="Book Header Banner">
+        <img id="topHeaderBannerImg" src="" alt="Mani E-Book Header Banner">
+    </section>
+
+    <!-- 4. FULL-SCREEN BORDERED CONTENT SECTION -->
+    <main class="reader-main-wrapper">
+        <div class="reader-border-box theme-white" id="readerBorderBox">
+            <div class="reader-controls-bar">
+                <div class="ai-voice-toolbar" title="Listen Full Content in Clear AI Voice (Hindi & English)">
+                    <button type="button" class="ai-voice-btn" id="aiVoiceToggleBtn" onclick="toggleAIVoice()">
+                        <i class="fa-solid fa-volume-high" id="aiVoiceIcon"></i>
+                        <span id="aiVoiceLabel">Listen E-Book</span>
+                    </button>
+
+                    <div class="ai-audio-wave" id="aiAudioWave" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                    </div>
+
+                    <select id="aiVoiceRateSelect" class="ai-speed-select" onchange="changeAIVoiceSpeed()" title="Voice Speed">
+                        <option value="0.85">0.85x</option>
+                        <option value="1" selected>1.0x</option>
+                        <option value="1.15">1.15x</option>
+                        <option value="1.3">1.3x</option>
+                    </select>
+
+                    <button type="button" class="ai-voice-stop-btn" id="aiVoiceStopBtn" onclick="stopAIVoice(true)" title="Stop Voice">
+                        <i class="fa-solid fa-stop"></i> Stop
+                    </button>
+
+                    <span class="ai-voice-status-text" id="aiVoiceStatus">Listen Hindi &amp; English Voice</span>
+                </div>
+
+                <div class="theme-switcher-wrapper">
+                    <div class="desktop-theme-boxes" role="group" aria-label="Reading Theme">
+                        <button type="button" class="theme-box-btn box-white active-theme" id="themeBtnWhite" onclick="setReaderTheme('white')">
+                            <i class="fa-regular fa-sun"></i> White
+                        </button>
+                        <button type="button" class="theme-box-btn box-cream" id="themeBtnCream" onclick="setReaderTheme('cream')">
+                            <i class="fa-solid fa-book-open"></i> Cream
+                        </button>
+                        <button type="button" class="theme-box-btn box-dark" id="themeBtnDark" onclick="setReaderTheme('dark')">
+                            <i class="fa-solid fa-moon"></i> Dark
+                        </button>
+                    </div>
+
+                    <select id="mobileThemeDropdown" class="mobile-theme-dropdown" onchange="setReaderTheme(this.value)" aria-label="Select Reading Theme">
+                        <option value="white" selected>Theme: White</option>
+                        <option value="cream">Theme: Cream</option>
+                        <option value="dark">Theme: Dark</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- AUTO-FORMATTED LEFT-ALIGNED CONTENT AREA -->
+            <article class="story-content-area" id="storyContentArea">
+                <div class="story-book-header">
+                    <!-- Title & Views automatic BOOK_SETTINGS se load honge -->
+                    <h1 class="story-book-title" data-book-title></h1>
+                    <div class="story-book-meta">
+                        <span><i class="fa-solid fa-eye" style="color:#f17329;"></i> <span data-book-views></span> Views</span>
+                        <span><i class="fa-solid fa-language" style="color:#2563eb;"></i> Listen Hindi &amp; English Voice</span>
+                    </div>
+                </div>
+
+                <div id="formattedStoryBody"></div>
+
+                <div class="story-end-bar">
+                    <div style="font-weight:700; font-size:14px;">&copy; Mani E-Book Digital Edition</div>
+                    <button type="button" class="story-share-btn" onclick="shareThisBook()">
+                        <i class="fa-solid fa-share-nodes"></i> Share This Book
+                    </button>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- SAVED SHELF MODAL -->
+    <div class="lib-overlay" id="savedShelfOverlay" onclick="closeSavedShelf()">
+        <div class="lib-popup" onclick="event.stopPropagation()">
+            <span class="lib-close" onclick="closeSavedShelf()">&times;</span>
+            <h3 style="margin-bottom: 8px; color: #1e3a8a;"><i class="fa-solid fa-bookmark" style="color:#f17329;"></i> My Saved Reading Shelf</h3>
+            <p style="font-size:13px; color:#64748b; margin-bottom:14px;">Click below to bookmark this book anytime.</p>
+            <div id="savedShelfBody" style="padding:14px; border:1px solid #e2e8f0; border-radius:12px;"></div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Mani E-Book. All Rights Reserved.</p>
+        <p>Read Free Books Anytime, Anywhere</p>
+    </footer>
+
+    <div id="maniToast" class="mani-toast" role="status" aria-live="polite"></div>
+
+    <script>
+        /* ================= SINGLE-SOURCE SYNC FOR BOOK TITLE & VIEWS ================= */
+        function syncBookSettings() {
+            const title = (BOOK_SETTINGS.bookTitle || "").trim();
+            const views = (BOOK_SETTINGS.bookViews || "").trim();
+
+            document.querySelectorAll('[data-book-title]').forEach(el => {
+                el.textContent = title;
+            });
+
+            document.querySelectorAll('[data-book-views]').forEach(el => {
+                el.textContent = views;
+            });
+
+            const bannerEl = document.getElementById('topHeaderBannerImg');
+            if (bannerEl && BOOK_SETTINGS.headerBannerUrl) bannerEl.src = BOOK_SETTINGS.headerBannerUrl;
+
+            const logoEl = document.getElementById('siteLogoImg');
+            if (logoEl && BOOK_SETTINGS.siteLogoUrl) logoEl.src = BOOK_SETTINGS.siteLogoUrl;
+
+            document.title = title ? `${title} | Mani E-Book` : "Mani E-Book | Digital Reader";
+        }
+        syncBookSettings();
+
+        /* ================= LIVE DATE & TIME ================= */
+        function updateLiveClock() {
+            const now = new Date();
+            const clockEl = document.getElementById('liveDateTime');
+            if (clockEl) {
+                clockEl.textContent = now.toLocaleString('en-IN', {
+                    weekday: 'short',
+                    day: '2-digit',
+                    month: 'short',
+                    year: 'numeric',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                    second: '2-digit',
+                    hour12: true
+                });
+            }
+        }
+        setInterval(updateLiveClock, 1000);
+        updateLiveClock();
+
+        /* ================= MOBILE NAVIGATION ================= */
+        function toggleMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            const isOpen = nav.classList.toggle('open');
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', String(isOpen));
+        }
+
+        function closeMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            if (nav) nav.classList.remove('open');
+            document.body.style.overflow = '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', 'false');
+        }
+
+        /* ================= TOAST NOTIFICATION ================= */
+        let toastTimer = null;
+        function showManiToast(message) {
+            const toast = document.getElementById('maniToast');
+            if (!toast) return;
+            toast.innerHTML = `<i class="fa-solid fa-circle-check" style="color:#4ade80;"></i> <span>${message}</span>`;
+            toast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove('show'), 2800);
+        }
+
+        /* ================= THEME SWITCHER ================= */
+        function setReaderTheme(themeName) {
+            const box = document.getElementById('readerBorderBox');
+            if (!box) return;
+
+            box.classList.remove('theme-white', 'theme-cream', 'theme-dark');
+            if (themeName === 'cream') box.classList.add('theme-cream');
+            else if (themeName === 'dark') box.classList.add('theme-dark');
+            else {
+                themeName = 'white';
+                box.classList.add('theme-white');
+            }
+
+            const btnWhite = document.getElementById('themeBtnWhite');
+            const btnCream = document.getElementById('themeBtnCream');
+            const btnDark = document.getElementById('themeBtnDark');
+            if (btnWhite) btnWhite.classList.toggle('active-theme', themeName === 'white');
+            if (btnCream) btnCream.classList.toggle('active-theme', themeName === 'cream');
+            if (btnDark) btnDark.classList.toggle('active-theme', themeName === 'dark');
+
+            const mobileSelect = document.getElementById('mobileThemeDropdown');
+            if (mobileSelect && mobileSelect.value !== themeName) {
+                mobileSelect.value = themeName;
+            }
+        }
+
+        /* ================= MY SHELF BOOKMARK SYSTEM ================= */
+        function isCurrentBookSaved() {
+            try {
+                const list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                return list.includes(BOOK_SETTINGS.bookTitle);
+            } catch (e) {
+                return false;
+            }
+        }
+
+        function updateSavedBadge() {
+            const badge = document.getElementById('savedCountBadge');
+            if (badge) badge.textContent = isCurrentBookSaved() ? '1' : '0';
+        }
+
+        function toggleCurrentBookSave() {
+            try {
+                let list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                if (list.includes(BOOK_SETTINGS.bookTitle)) {
+                    list = list.filter(t => t !== BOOK_SETTINGS.bookTitle);
+                    showManiToast('Removed from My Shelf');
+                } else {
+                    list.push(BOOK_SETTINGS.bookTitle);
+                    showManiToast('Saved to My Shelf!');
+                }
+                localStorage.setItem('maniEbookSingleSaved', JSON.stringify(list));
+            } catch (e) {}
+            updateSavedBadge();
+            openSavedShelf();
+        }
+
+        function openSavedShelf() {
+            const body = document.getElementById('savedShelfBody');
+            const saved = isCurrentBookSaved();
+            body.innerHTML = `
+                <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; text-align:left;">
+                    <img src="${BOOK_SETTINGS.coverImageUrl}" alt="${BOOK_SETTINGS.bookTitle}" style="width:52px; height:76px; object-fit:cover; border-radius:6px;">
+                    <div style="flex:1;">
+                        <div style="font-weight:800; color:#0f172a; font-size:14px;">${BOOK_SETTINGS.bookTitle}</div>
+                        <div style="font-size:12px; color:#64748b; margin-top:2px;"><i class="fa-solid fa-eye" style="color:#f17329;"></i> ${BOOK_SETTINGS.bookViews} Views</div>
+                    </div>
+                    <button type="button" onclick="toggleCurrentBookSave()" style="padding:8px 14px; border-radius:8px; border:none; background:${saved ? '#dc2626' : '#1e3a8a'}; color:#fff; font-weight:700; font-size:12px; cursor:pointer;">
+                        ${saved ? 'Remove' : 'Save Book'}
+                    </button>
+                </div>
+            `;
+            document.getElementById('savedShelfOverlay').style.display = 'flex';
+        }
+
+        function closeSavedShelf() {
+            document.getElementById('savedShelfOverlay').style.display = 'none';
+        }
+        updateSavedBadge();
+
+        /* ================= AUTO-FORMATTER FOR RAW SIMPLE CONTENT ================= */
+        let formattedBlocks = [];
+
+        function escapeHTML(str) {
+            return str
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function buildFormattedStoryContent() {
+            const rawScript = document.getElementById('rawBookStoryText');
+            const container = document.getElementById('formattedStoryBody');
+            if (!rawScript || !container) return;
+
+            const rawText = rawScript.textContent || '';
+            const lines = rawText
+                .split(/\r?\n/)
+                .map(line => line.trim())
+                .filter(line => line.length > 0);
+
+            container.innerHTML = '';
+            formattedBlocks = [];
+
+            lines.forEach((line, index) => {
+                if (index === 0 && /^\d+[kKmM]?\s*Views$/i.test(line)) {
+                    return;
+                }
+
+                if (/^[_\-*=]{5,}$/.test(line)) {
+                    const hr = document.createElement('hr');
+                    hr.className = 'story-divider';
+                    container.appendChild(hr);
+                    return;
+                }
+
+                const isMainHeading = /^(भूमिका|प्रस्तावना|उपसंहार|अध्याय\s*\d+|chapter\s*\d+|part\s*\d+|भाग\s*\d+)/i.test(line);
+
+                const isSubHeading = !isMainHeading && (
+                    /^\d+\.\s+[^।.!?]{3,90}$/.test(line) ||
+                    (line.length <= 75 && !/[।.!?,:;"“”'’]$/.test(line) && index > 0)
+                );
+
+                let el;
+                if (isMainHeading) {
+                    el = document.createElement('h2');
+                    el.className = 'story-chapter-heading';
+                    el.innerHTML = escapeHTML(line);
+                } else if (isSubHeading) {
+                    el = document.createElement('h3');
+                    el.className = 'story-sub-heading';
+                    el.innerHTML = escapeHTML(line);
+                } else {
+                    el = document.createElement('p');
+                    el.className = 'story-paragraph';
+                    if (/^["“'‘]/.test(line)) {
+                        el.classList.add('dialogue-line');
+                    }
+                    el.innerHTML = escapeHTML(line);
+                }
+
+                const blockIndex = formattedBlocks.length;
+                el.setAttribute('data-block-index', String(blockIndex));
+                container.appendChild(el);
+
+                formattedBlocks.push({
+                    index: blockIndex,
+                    text: line,
+                    element: el
+                });
+            });
+        }
+
+        buildFormattedStoryContent();
+
+        function shareThisBook() {
+            const pageUrl = window.location.href;
+            const shareText = `पढ़ें "${BOOK_SETTINGS.bookTitle}" पूरी किताब मुफ्त में Mani E-Book पर: ${pageUrl}`;
+            if (navigator.share) {
+                navigator.share({
+                    title: BOOK_SETTINGS.bookTitle,
+                    text: shareText,
+                    url: pageUrl
+                }).catch(() => {});
+            } else if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(shareText).then(() => {
+                    showManiToast('Book link copied! Share with your friends.');
+                });
+            } else {
+                showManiToast('Share link ready: ' + pageUrl);
+            }
+        }
+
+        /* ================= ZERO-ERROR AI VOICE ENGINE ================= */
+        const voiceEngine = {
+            isPlaying: false,
+            isPaused: false,
+            sentenceQueue: [],
+            currentIndex: 0,
+            sessionToken: 0,
+            keepAliveTimer: null,
+            voices: []
+        };
+
+        function loadSystemVoices() {
+            if (!('speechSynthesis' in window)) return;
+            const list = window.speechSynthesis.getVoices();
+            if (list && list.length > 0) {
+                voiceEngine.voices = list;
+            }
+        }
+
+        if ('speechSynthesis' in window) {
+            loadSystemVoices();
+            window.speechSynthesis.onvoiceschanged = loadSystemVoices;
+        }
+
+        function detectTextLanguage(text) {
+            const hindiChars = text.match(/[\u0900-\u097F]/g) || [];
+            const englishChars = text.match(/[A-Za-z]/g) || [];
+            return hindiChars.length >= englishChars.length ? 'hi-IN' : 'en-IN';
+        }
+
+        function getBestVoiceForLang(langCode) {
+            if (!voiceEngine.voices || voiceEngine.voices.length === 0) {
+                loadSystemVoices();
+            }
+            const voices = voiceEngine.voices || [];
+            if (voices.length === 0) return null;
+
+            const isHindi = langCode.startsWith('hi');
+            const preferredNames = isHindi
+                ? ['natural', 'neural', 'swara', 'madhur', 'google हिन्दी', 'google hindi', 'hindi', 'hi-in', 'lekha', 'hemant', 'kalpana']
+                : ['natural', 'neural', 'aria', 'jenny', 'guy', 'neerja', 'prabhat', 'google uk english', 'google us english', 'samantha', 'daniel', 'en-in', 'en-us', 'en-gb'];
+
+            for (const kw of preferredNames) {
+                const match = voices.find(v => {
+                    const nameLow = (v.name || '').toLowerCase();
+                    const langLow = (v.lang || '').toLowerCase();
+                    const langOk = isHindi ? langLow.startsWith('hi') : langLow.startsWith('en');
+                    return langOk && nameLow.includes(kw);
+                });
+                if (match) return match;
+            }
+
+            const fallback = voices.find(v => (v.lang || '').toLowerCase().startsWith(isHindi ? 'hi' : 'en'));
+            return fallback || voices[0];
+        }
+
+        function buildSentenceQueue() {
+            const queue = [];
+            for (const block of formattedBlocks) {
+                const cleaned = block.text
+                    .replace(/[—–]+/g, ', ')
+                    .replace(/\s+/g, ' ')
+                    .trim();
+                if (!cleaned) continue;
+
+                const sentences = cleaned.match(/[^।.!?]+[।.!?]*|[^।.!?]+$/g) || [cleaned];
+                for (let s of sentences) {
+                    s = s.trim();
+                    if (!s) continue;
+                    if (s.length <= 155) {
+                        queue.push({ text: s, blockIndex: block.index });
+                    } else {
+                        const parts = s.split(/([,;:])/);
+                        let buf = '';
+                        for (const p of parts) {
+                            if ((buf + p).length > 155 && buf.trim().length > 0) {
+                                queue.push({ text: buf.trim(), blockIndex: block.index });
+                                buf = p;
+                            } else {
+                                buf += p;
+                            }
+                        }
+                        if (buf.trim()) {
+                            queue.push({ text: buf.trim(), blockIndex: block.index });
+                        }
+                    }
+                }
+            }
+            return queue;
+        }
+
+        function highlightCurrentBlock(blockIndex) {
+            document.querySelectorAll('.speaking-now').forEach(el => el.classList.remove('speaking-now'));
+            if (blockIndex === null || blockIndex === undefined) return;
+            const block = formattedBlocks[blockIndex];
+            if (block && block.element) {
+                block.element.classList.add('speaking-now');
+                const rect = block.element.getBoundingClientRect();
+                const inView = rect.top >= 90 && rect.bottom <= (window.innerHeight - 60);
+                if (!inView) {
+                    block.element.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+            }
+        }
+
+        function updateAIVoiceUI() {
+            const btn = document.getElementById('aiVoiceToggleBtn');
+            const icon = document.getElementById('aiVoiceIcon');
+            const label = document.getElementById('aiVoiceLabel');
+            const wave = document.getElementById('aiAudioWave');
+            const stopBtn = document.getElementById('aiVoiceStopBtn');
+            const statusText = document.getElementById('aiVoiceStatus');
+
+            if (!btn) return;
+
+            btn.classList.remove('playing', 'paused');
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                btn.classList.add('playing');
+                icon.className = 'fa-solid fa-pause';
+                label.textContent = 'Pause Voice';
+                wave.classList.add('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Reading aloud...';
+            } else if (voiceEngine.isPlaying && voiceEngine.isPaused) {
+                btn.classList.add('paused');
+                icon.className = 'fa-solid fa-play';
+                label.textContent = 'Resume Voice';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Paused (Click Resume to continue)';
+            } else {
+                icon.className = 'fa-solid fa-volume-high';
+                label.textContent = 'Listen E-Book';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'none';
+                if (statusText) statusText.textContent = 'Listen Hindi & English Voice';
+            }
+        }
+
+        function startKeepAlive() {
+            stopKeepAlive();
+            voiceEngine.keepAliveTimer = setInterval(() => {
+                if (voiceEngine.isPlaying && !voiceEngine.isPaused && 'speechSynthesis' in window) {
+                    if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+                        window.speechSynthesis.pause();
+                        window.speechSynthesis.resume();
+                    }
+                }
+            }, 8500);
+        }
+
+        function stopKeepAlive() {
+            if (voiceEngine.keepAliveTimer) {
+                clearInterval(voiceEngine.keepAliveTimer);
+                voiceEngine.keepAliveTimer = null;
+            }
+        }
+
+        function cancelSpeechSynthesis() {
+            voiceEngine.sessionToken++;
+            stopKeepAlive();
+            if ('speechSynthesis' in window) {
+                try {
+                    window.speechSynthesis.cancel();
+                } catch (e) {}
+            }
+        }
+
+        function speakFromCurrentIndex(token) {
+            if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+
+            if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                stopAIVoice(false);
+                showManiToast('Complete E-Book Audio Finished');
+                return;
+            }
+
+            const item = voiceEngine.sentenceQueue[voiceEngine.currentIndex];
+            highlightCurrentBlock(item.blockIndex);
+
+            const langCode = detectTextLanguage(item.text);
+            const utterance = new SpeechSynthesisUtterance(item.text);
+            const selectedVoice = getBestVoiceForLang(langCode);
+
+            if (selectedVoice) {
+                utterance.voice = selectedVoice;
+                utterance.lang = selectedVoice.lang || langCode;
+            } else {
+                utterance.lang = langCode;
+            }
+
+            const rateSelect = document.getElementById('aiVoiceRateSelect');
+            utterance.rate = rateSelect ? parseFloat(rateSelect.value) || 1.0 : 1.0;
+            utterance.pitch = 1.0;
+            utterance.volume = 1.0;
+
+            utterance.onend = function () {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                voiceEngine.currentIndex++;
+                speakFromCurrentIndex(token);
+            };
+
+            utterance.onerror = function (event) {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                if (event && (event.error === 'interrupted' || event.error === 'canceled')) return;
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 120);
+            };
+
+            try {
+                window.speechSynthesis.speak(utterance);
+            } catch (e) {
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 150);
+            }
+        }
+
+        function toggleAIVoice() {
+            if (!('speechSynthesis' in window)) {
+                showManiToast('आपके ब्राउज़र में AI Voice उपलब्ध नहीं है।');
+                return;
+            }
+
+            if (!voiceEngine.isPlaying) {
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    voiceEngine.sentenceQueue = buildSentenceQueue();
+                }
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    showManiToast('पढ़ने के लिए कोई कंटेंट नहीं मिला।');
+                    return;
+                }
+                if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                    voiceEngine.currentIndex = 0;
+                }
+
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                voiceEngine.isPlaying = true;
+                voiceEngine.isPaused = false;
+                updateAIVoiceUI();
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+                showManiToast('Start Reading');
+                return;
+            }
+
+            if (!voiceEngine.isPaused) {
+                voiceEngine.isPaused = true;
+                cancelSpeechSynthesis();
+                updateAIVoiceUI();
+                showManiToast('Pause Reading');
+                return;
+            }
+
+            voiceEngine.isPaused = false;
+            const token = ++voiceEngine.sessionToken;
+            updateAIVoiceUI();
+            startKeepAlive();
+            speakFromCurrentIndex(token);
+            showManiToast('Start Again Reading');
+        }
+
+        function changeAIVoiceSpeed() {
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+            }
+        }
+
+        function stopAIVoice(showMsg) {
+            cancelSpeechSynthesis();
+            voiceEngine.isPlaying = false;
+            voiceEngine.isPaused = false;
+            voiceEngine.currentIndex = 0;
+            highlightCurrentBlock(null);
+            updateAIVoiceUI();
+            if (showMsg) {
+                showManiToast('Stop Reading');
+            }
+        }
+
+        window.addEventListener('beforeunload', () => {
+            cancelSpeechSynthesis();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeMobileNav();
+                closeSavedShelf();
+            }
+        });
+
+        /* ================= STRICT SECURITY ================= */
+        (function enforceStrictSecurity() {
+            document.addEventListener('contextmenu', function (e) {
+                e.preventDefault();
+                return false;
+            }, { capture: true });
+
+            ['copy', 'cut', 'dragstart', 'drop', 'dragover', 'selectstart'].forEach(function (evt) {
+                document.addEventListener(evt, function (e) {
+                    e.preventDefault();
+                    return false;
+                }, { capture: true });
+            });
+
+            document.addEventListener('keydown', function (e) {
+                const key = (e.key || '').toLowerCase();
+                const ctrlOrMeta = e.ctrlKey || e.metaKey;
+
+                if (e.key === 'F12' || e.keyCode === 123) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && e.shiftKey && ['i', 'j', 'c', 'k', 'm'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && ['u', 's', 'p', 'c', 'x', 'a', '+', '-', '=', '_', '0'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+            }, { capture: true });
+
+            window.addEventListener('wheel', function (e) {
+                if (e.ctrlKey || e.metaKey) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+
+            ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (gEvt) {
+                document.addEventListener(gEvt, function (e) {
+                    e.preventDefault();
+                }, { passive: false, capture: true });
+            });
+
+            document.addEventListener('touchmove', function (e) {
+                if (e.touches && e.touches.length > 1) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+        })();
+    </script>
+</body>
+</html>
