@@ -1,0 +1,6178 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Mani E-Book — Read Full Digital Book Online">
+    <meta name="author" content="Mani E-Book">
+    <title>Mani E-Book | Digital Reader</title>
+
+    <!-- Website Favicon Icon -->
+    <link rel="icon" type="image/jpeg" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+    <link rel="apple-touch-icon" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- =========================================================================
+         YAHAN SE EK HI JAGAH PAR BOOK TITLE AUR VIEWS BADLEIN (SIRF YAHI EDIT KAREIN)
+         ========================================================================= -->
+    <script>
+        const BOOK_SETTINGS = {
+            bookTitle: "शहर सो रहा था",   // <-- Book Title yahan badlein
+            bookViews: "389K",                        // <-- Views yahan badlein (jaise "250K" ya "1.2M")
+            coverImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNr5383ulUBhDpqRe_LAgxXpgpsrvOD2XsC2kS3RwwnTREI0f_fuKrWhyeuuUpcs1DSUCY5M011NMAd_NojYjN0DzSJq7OoXJ86FncYv_Y197UlPd-sku6ltVrQEbZh49DVr6gD4WkkdXnFaEcnF1muxKbi66akjcVwnh1arjkX-jJBGPs8XECLkAkkpH5/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg",
+            headerBannerUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjel1RMy7ZHZZsNjxrJ30gmmGQQxaA-NE04iGx4KPj5S-Z5JSLztXVz-7vUsSzmEMP0I32bkDMGcgzRGAlOAS9fclrwTv0iiU5wvxVLNyJMajQrg4vEs2AdpM5OU14kwh-E5gXoQnLXs6jyrsY5l8iA1z2MYHAcM7HMsRslv8MQ1hFCsdQ2oktedKU4DSg4/s1600/bookcover.png",
+            siteLogoUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipa2JUqgSdfGTpJvsbhv3CLA1a_r4ReqpLK3Np6aKsQIePitUtvcLnunyfpVeOg5Enuu9LiVwHsuX4hWeq_bokbSE3aB5SHxcWEId95mIul4-Rn_daTv7aInRcR-PP3eKcbnjeDM3qR5OOVAnHp2hX47ZmYfr3kgPd7CEjSyf6DGUb17pVWpPy7i7JLxQ3/s1600/Add%20a%20heading.png"
+        };
+    </script>
+
+    <style>
+        /* ================= GLOBAL RESET & STRICT SECURITY LOCK ================= */
+        :root {
+            --primary-navy: #1e3a8a;
+            --primary-blue: #2563eb;
+            --accent-orange: #f17329;
+            --accent-gold: #d97706;
+            --surface-bg: #f1f5f9;
+            --text-dark: #0f172a;
+            --text-muted: #475569;
+            --footer-red: #d32f2f;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Segoe UI', sans-serif;
+            background-color: var(--surface-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+            touch-action: pan-x pan-y !important;
+            -ms-touch-action: pan-x pan-y !important;
+            -webkit-text-size-adjust: 100% !important;
+            -webkit-user-select: none !important;
+            -moz-user-select: none !important;
+            -ms-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+        }
+
+        img, svg {
+            max-width: 100%;
+            display: block;
+            -webkit-user-drag: none !important;
+            user-drag: none !important;
+            -webkit-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+            pointer-events: none !important;
+        }
+
+        /* ================= 1. TOP UTILITY BAR (DATE & TIME) ================= */
+        .top-utility-bar {
+            width: 100%;
+            background: linear-gradient(90deg, #0f172a 0%, #1e3a8a 100%);
+            color: #ffffff;
+            padding: 8px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12.5px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .utility-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #e2e8f0;
+        }
+
+        .utility-badge {
+            background: rgba(241, 115, 41, 0.22);
+            border: 1px solid rgba(241, 115, 41, 0.55);
+            color: #fdba74;
+            padding: 2px 10px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 11px;
+        }
+
+        .top-utility-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 600;
+        }
+
+        /* ================= 2. MAIN STICKY HEADER ================= */
+        .main-header {
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+            position: sticky;
+            top: 0;
+            z-index: 9990;
+        }
+
+        .header-inner {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 8px 22px;
+            min-height: 64px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .site-logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .site-logo img {
+            height: 46px;
+            width: auto;
+            border-radius: 6px;
+            object-fit: contain;
+        }
+
+        .nav-right-group {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-left: auto;
+        }
+
+        .navbar-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            list-style: none;
+        }
+
+        .navbar-links a {
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 600;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+
+        .navbar-links a:hover {
+            color: var(--accent-orange);
+        }
+
+        .saved-shelf-btn {
+            background: #eff6ff;
+            color: var(--primary-navy);
+            border: 1px solid #bfdbfe;
+            padding: 8px 13px;
+            border-radius: 999px;
+            font-size: 12.5px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            white-space: nowrap;
+            transition: all 0.2s;
+        }
+
+        .saved-shelf-btn:hover {
+            background: var(--primary-navy);
+            color: #ffffff;
+        }
+
+        .saved-count-pill {
+            background: var(--accent-orange);
+            color: #fff;
+            font-size: 11px;
+            padding: 1px 7px;
+            border-radius: 999px;
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 23px;
+            color: #1e293b;
+            cursor: pointer;
+        }
+
+        .mobile-nav-close-row { display: none; }
+
+        /* ================= 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE ================= */
+        .full-bleed-header-banner {
+            width: 100vw;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: linear-gradient(90deg, #1b100a 0%, #2d1a10 50%, #1b100a 100%);
+            line-height: 0;
+            position: relative;
+        }
+
+        .full-bleed-header-banner img {
+            width: 100%;
+            height: clamp(82px, 21vw, 300px);
+            max-height: 300px;
+            object-fit: fill;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .full-bleed-header-banner img {
+                width: 100%;
+                height: clamp(78px, 21vw, 155px);
+                max-height: 155px;
+                object-fit: fill;
+                display: block;
+            }
+        }
+
+        /* ================= 4. FULL-SCREEN BORDERED CONTENT READER CONTAINER ================= */
+        .reader-main-wrapper {
+            width: 100%;
+            padding: 18px 18px 28px 18px;
+        }
+
+        .reader-border-box {
+            width: 100%;
+            background: #ffffff;
+            color: #0f172a;
+            border: 2px solid #cbd5e1;
+            border-radius: 14px;
+            box-shadow: 0 10px 32px rgba(15, 23, 42, 0.08);
+            overflow: hidden;
+            transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+        }
+
+        .reader-border-box.theme-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .reader-border-box.theme-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .reader-border-box.theme-dark {
+            background-color: #0f172a;
+            color: #f1f5f9;
+            border-color: #334155;
+        }
+
+        /* ================= TOP BAR ABOVE TEXT: AI VOICE + THEME BOXES ================= */
+        .reader-controls-bar {
+            width: 100%;
+            padding: 14px 24px;
+            background: rgba(15, 23, 42, 0.04);
+            border-bottom: 1.5px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .reader-border-box.theme-cream .reader-controls-bar {
+            background: rgba(180, 145, 85, 0.12);
+            border-bottom-color: rgba(180, 145, 85, 0.35);
+        }
+
+        .reader-border-box.theme-dark .reader-controls-bar {
+            background: #1e293b;
+            border-bottom-color: #334155;
+        }
+
+        .ai-voice-toolbar {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .ai-voice-btn {
+            background: linear-gradient(135deg, #f17329 0%, #ea580c 100%);
+            color: #ffffff;
+            border: none;
+            padding: 9px 18px;
+            border-radius: 8px;
+            font-size: 13.5px;
+            font-weight: 800;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(234, 88, 12, 0.28);
+            transition: transform 0.15s ease, background 0.2s ease;
+        }
+
+        .ai-voice-btn:hover { transform: translateY(-1px); }
+
+        .ai-voice-btn.playing {
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            box-shadow: 0 4px 12px rgba(22, 163, 74, 0.32);
+        }
+
+        .ai-voice-btn.paused {
+            background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.32);
+        }
+
+        .ai-voice-stop-btn {
+            background: #dc2626;
+            color: #ffffff;
+            border: none;
+            padding: 9px 13px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .ai-voice-stop-btn:hover { background: #b91c1c; }
+
+        .ai-speed-select {
+            background: #ffffff;
+            color: #0f172a;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .ai-speed-select {
+            background: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        .ai-audio-wave {
+            display: none;
+            align-items: flex-end;
+            gap: 3px;
+            height: 16px;
+            padding: 0 4px;
+        }
+
+        .ai-audio-wave.active { display: inline-flex; }
+
+        .ai-audio-wave span {
+            width: 3px;
+            height: 100%;
+            background: #16a34a;
+            border-radius: 2px;
+            animation: audioWaveBounce 0.7s ease-in-out infinite;
+        }
+
+        .ai-audio-wave span:nth-child(2) { animation-delay: 0.15s; }
+        .ai-audio-wave span:nth-child(3) { animation-delay: 0.3s; }
+
+        @keyframes audioWaveBounce {
+            0%, 100% { height: 4px; }
+            50% { height: 16px; }
+        }
+
+        .ai-voice-status-text {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #475569;
+        }
+
+        .reader-border-box.theme-dark .ai-voice-status-text { color: #cbd5e1; }
+
+        .theme-switcher-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .desktop-theme-boxes {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .theme-box-btn {
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+            border: 2px solid transparent;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+        }
+
+        .theme-box-btn:hover { transform: translateY(-1px); }
+
+        .theme-box-btn.box-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .theme-box-btn.box-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .theme-box-btn.box-dark {
+            background-color: #0f172a;
+            color: #ffffff;
+            border-color: #475569;
+        }
+
+        .theme-box-btn.active-theme {
+            border-color: var(--accent-orange) !important;
+            box-shadow: 0 0 0 2px rgba(241, 115, 41, 0.28);
+        }
+
+        .mobile-theme-dropdown {
+            display: none;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            border: 1.5px solid #cbd5e1;
+            background-color: #ffffff;
+            color: #0f172a;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .mobile-theme-dropdown {
+            background-color: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        /* ================= FORMATTED STORY CONTENT AREA ================= */
+        .story-content-area {
+            width: 100%;
+            padding: 28px 34px 36px 34px;
+            text-align: left !important;
+            font-size: 18.5px;
+            line-height: 1.85;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        .story-book-header {
+            text-align: left;
+            padding-bottom: 18px;
+            margin-bottom: 24px;
+            border-bottom: 2px solid rgba(148, 163, 184, 0.35);
+        }
+
+        .story-book-title {
+            font-size: clamp(24px, 3vw, 34px);
+            font-weight: 800;
+            color: var(--primary-navy);
+            line-height: 1.3;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-book-title { color: #fde68a; }
+
+        .story-book-meta {
+            margin-top: 6px;
+            font-size: 13.5px;
+            font-weight: 700;
+            opacity: 0.78;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .story-chapter-heading {
+            font-size: clamp(20px, 2.4vw, 25px);
+            font-weight: 800;
+            color: #b45309;
+            margin-top: 34px;
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 1.5px solid rgba(217, 119, 6, 0.35);
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-chapter-heading {
+            color: #fbbf24;
+            border-bottom-color: rgba(251, 191, 36, 0.35);
+        }
+
+        .story-sub-heading {
+            font-size: clamp(17.5px, 2vw, 20.5px);
+            font-weight: 800;
+            color: #1e3a8a;
+            margin-top: 24px;
+            margin-bottom: 10px;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-sub-heading { color: #93c5fd; }
+
+        .story-divider {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(148, 163, 184, 0.6), rgba(148, 163, 184, 0.1));
+            margin: 26px 0;
+        }
+
+        .story-paragraph {
+            margin-bottom: 14px;
+            text-align: left !important;
+            padding: 3px 6px;
+            border-radius: 6px;
+            transition: background-color 0.2s ease;
+        }
+
+        .story-paragraph.dialogue-line { font-weight: 600; }
+
+        .story-paragraph.speaking-now,
+        .story-chapter-heading.speaking-now,
+        .story-sub-heading.speaking-now {
+            background-color: rgba(241, 115, 41, 0.16);
+            box-shadow: -3px 0 0 #f17329;
+        }
+
+        .reader-border-box.theme-dark .story-paragraph.speaking-now,
+        .reader-border-box.theme-dark .story-chapter-heading.speaking-now,
+        .reader-border-box.theme-dark .story-sub-heading.speaking-now {
+            background-color: rgba(251, 191, 36, 0.18);
+            box-shadow: -3px 0 0 #fbbf24;
+        }
+
+        .story-end-bar {
+            margin-top: 32px;
+            padding-top: 20px;
+            border-top: 2px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            text-align: left;
+        }
+
+        .story-share-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 11px 22px;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(22, 163, 74, 0.28);
+        }
+
+        .story-share-btn:hover { opacity: 0.94; }
+
+        /* ================= SAVED SHELF MODAL ================= */
+        .lib-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.82);
+            backdrop-filter: blur(6px);
+            z-index: 99995;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+        }
+
+        .lib-popup {
+            background: #ffffff;
+            width: 95%;
+            max-width: 520px;
+            padding: 24px;
+            border-radius: 16px;
+            position: relative;
+            text-align: center;
+            max-height: 82vh;
+            overflow-y: auto;
+        }
+
+        .lib-close {
+            position: absolute;
+            top: 10px;
+            right: 16px;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* ================= FOOTER ================= */
+        .site-footer {
+            width: 100%;
+            background-color: var(--footer-red);
+            color: #ffffff;
+            text-align: center;
+            padding: 26px 16px;
+            margin-top: 20px;
+            font-size: 14.5px;
+            font-weight: 600;
+        }
+
+        .site-footer p {
+            margin: 4px 0;
+            color: #ffffff;
+        }
+
+        .mani-toast {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%) translateY(90px);
+            background: #0f172a;
+            color: #ffffff;
+            padding: 11px 20px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 700;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+            z-index: 999999;
+            opacity: 0;
+            transition: transform 0.35s ease, opacity 0.35s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .mani-toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+
+        @media (max-width: 768px) {
+            .utility-left { display: none; }
+            .top-utility-bar { justify-content: center; padding: 7px 12px; }
+            .header-inner { padding: 7px 12px; min-height: 56px; }
+            .site-logo img { height: 38px; }
+            .mobile-menu-toggle { display: inline-flex; position: relative; z-index: 10051; }
+
+            .navbar-links {
+                display: none;
+                position: fixed !important;
+                inset: 0 !important;
+                width: 100vw !important;
+                height: 100dvh !important;
+                background: rgba(5, 8, 15, 0.96) !important;
+                backdrop-filter: blur(14px);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 22px;
+                z-index: 10050 !important;
+            }
+            .navbar-links.open { display: flex !important; }
+            .navbar-links li a { color: #ffffff !important; font-size: 22px !important; font-weight: 800; }
+            .mobile-nav-close-row {
+                display: block !important;
+                position: absolute;
+                top: 16px;
+                right: 20px;
+            }
+            .mobile-nav-close {
+                background: none;
+                border: none;
+                color: #ffffff;
+                font-size: 34px;
+                cursor: pointer;
+            }
+
+            .reader-main-wrapper { padding: 10px 10px 20px 10px; }
+            .reader-border-box { border-radius: 10px; }
+            .reader-controls-bar { padding: 10px 12px; gap: 8px; }
+            .desktop-theme-boxes { display: none !important; }
+            .mobile-theme-dropdown { display: inline-block !important; }
+            .ai-voice-btn { padding: 8px 12px; font-size: 12.5px; }
+            .ai-speed-select { padding: 7px 8px; font-size: 12px; }
+            .story-content-area { padding: 18px 16px 26px 16px; font-size: 16.5px; line-height: 1.78; }
+        }
+    </style>
+</head>
+<body>
+
+    <script type="text/plain" id="rawBookStoryText">
+
+
+
+परिचय 
+
+
+“शहर सो रहा था”
+
+यह सिर्फ़ एक कहानी नहीं है…
+
+यह एक आईना है।
+
+
+
+एक ऐसा आईना… जिसमें हम सब खुद को देख सकते हैं—
+
+अपने डर को…
+
+अपनी चुप्पी को…
+
+और अपनी इंसानियत को।
+
+
+
+यह कहानी एक ऐसी रात की है…
+
+जब एक पूरा शहर सो रहा था…
+
+लेकिन एक ज़िंदगी… मदद के लिए पुकार रही थी।
+
+
+
+उसकी आवाज़ गूंज रही थी—
+
+गलियों में…
+
+दीवारों में…
+
+लोगों के कानों में…
+
+
+
+लेकिन शायद…
+
+किसी के दिल तक नहीं पहुँची।
+
+
+
+यह कहानी सिर्फ़ आर्या की नहीं है।
+
+यह कहानी उस हर इंसान की है…
+
+जो कभी मदद के लिए पुकारा…
+
+और जिसे जवाब में सिर्फ़ खामोशी मिली।
+
+
+
+यह कहानी उन लोगों की भी है…
+
+जिन्होंने सब कुछ सुना…
+
+सब कुछ देखा…
+
+लेकिन डर, समाज, या अपनी सुविधा के कारण…
+
+एक कदम आगे नहीं बढ़ाया।
+
+
+
+और यह कहानी उस एक इंसान की भी है…
+
+जिसने देर से ही सही…
+
+लेकिन हिम्मत दिखाई।
+
+
+
+इस किताब में आपको दर्द मिलेगा…
+
+पछतावा मिलेगा…
+
+और एक ऐसा सवाल मिलेगा…
+
+जो पढ़ने के बाद भी आपका पीछा नहीं छोड़ेगा।
+
+
+
+एक सवाल…
+
+जो हर उस इंसान से है…
+
+जो कभी किसी की मदद कर सकता है—
+
+
+
+“अगर उस रात आप वहाँ होते…
+
+तो क्या आप आगे बढ़ते…?”
+
+
+
+यह कहानी आपको रुलाएगी…
+
+लेकिन उससे भी ज़्यादा…
+
+यह आपको सोचने पर मजबूर करेगी।
+
+
+
+क्योंकि सच यही है—
+
+
+
+कभी-कभी…
+
+किसी की ज़िंदगी और मौत के बीच
+
+बस एक इंसान का फैसला खड़ा होता है।
+
+
+
+और उस रात…
+
+
+
+वो फैसला…
+
+बहुत देर से लिया गया।
+
+
+
+
+
+
+
+लेखक की ओर से
+
+यह पुस्तक सिर्फ़ पढ़ने के लिए नहीं है…
+
+इसे महसूस करने के लिए है।
+
+_________________________________________________
+
+
+
+अध्याय 1: खामोश रात की शुरुआत
+
+
+
+
+
+रात आज कुछ अलग थी।
+
+शहर वही था—वही ऊँची इमारतें, वही सड़कों पर बिछी पीली रोशनी, वही दूर तक फैली हुई खामोशी—लेकिन फिर भी कुछ तो था जो आज इस रात को और भारी बना रहा था। जैसे हवा भी धीमे-धीमे चल रही हो, जैसे पेड़ भी आज थक कर सो गए हों, जैसे हर दरवाज़ा अपने भीतर किसी अनकहे डर को बंद कर चुका हो।
+
+
+
+घड़ी ने रात के बारह बजाए थे।
+
+
+
+शहर सो रहा था…
+
+और सच में, गहरी नींद में था।
+
+
+
+हर घर के अंदर रोशनी बुझ चुकी थी। कहीं-कहीं टीवी की धीमी आवाज़ अब भी सुनाई दे रही थी, लेकिन वो भी धीरे-धीरे थमती जा रही थी। कुत्तों का भौंकना भी आज कम था, जैसे उन्होंने भी इस रात की खामोशी को समझ लिया हो।
+
+
+
+लेकिन उसी शहर के एक कोने में…
+
+एक छोटी सी गली में…
+
+एक टूटी हुई स्ट्रीट लाइट के नीचे…
+
+कोई जाग रहा था।
+
+
+
+वो थी — आर्या।
+
+
+
+आर्या… एक साधारण सी लड़की।
+
+न ज़्यादा अमीर, न बहुत गरीब।
+
+न बहुत अलग, न बिल्कुल आम।
+
+बस… एक इंसान, जिसके पास भी बाकी लोगों की तरह कुछ सपने थे, कुछ डर थे, और कुछ अधूरी इच्छाएँ थीं।
+
+
+
+लेकिन आज…
+
+उसके पास सिर्फ़ डर था।
+
+
+
+उसके हाथ काँप रहे थे। साँसें तेज़ थीं। आँखों में आँसू थे जो बार-बार गिरने को तैयार थे, लेकिन जैसे वो उन्हें रोकने की कोशिश कर रही हो। उसकी चाल लड़खड़ा रही थी, जैसे हर कदम उसके लिए एक जंग बन गया हो।
+
+
+
+उसके पीछे कोई था… या शायद उसका डर ही उसका पीछा कर रहा था।
+
+
+
+गली सुनसान थी।
+
+इतनी सुनसान कि उसके कदमों की आवाज़ भी उसे डराने लगी थी।
+
+
+
+“कोई है…?”
+
+उसने बहुत धीमी आवाज़ में कहा।
+
+
+
+लेकिन जवाब में सिर्फ़ सन्नाटा था।
+
+
+
+उसने चारों तरफ देखा। हर घर का दरवाज़ा बंद था। खिड़कियाँ भी बंद थीं। जैसे इस शहर ने खुद को दुनिया से काट लिया हो। जैसे हर किसी ने यह तय कर लिया हो कि आज रात वो किसी की आवाज़ नहीं सुनेगा।
+
+
+
+आर्या का दिल ज़ोर-ज़ोर से धड़क रहा था।
+
+उसने अपना फोन निकाला।
+
+
+
+स्क्रीन पर बैटरी सिर्फ़ 3% थी।
+
+
+
+उसके हाथ और काँपने लगे।
+
+
+
+उसने जल्दी से एक नंबर डायल किया — “माँ”।
+
+
+
+फोन बजा…
+
+एक बार…
+
+दो बार…
+
+तीन बार…
+
+
+
+लेकिन किसी ने नहीं उठाया।
+
+
+
+उसने फिर कोशिश की।
+
+
+
+“प्लीज़ उठाओ ना माँ…”
+
+उसकी आवाज़ अब टूटने लगी थी।
+
+
+
+लेकिन इस बार…
+
+फोन कट गया।
+
+
+
+बैटरी 1%।
+
+
+
+उसकी आँखों से अब आँसू बहने लगे थे।
+
+
+
+“कोई तो… कोई तो मदद करो…”
+
+उसने थोड़ा ज़ोर से कहा।
+
+
+
+लेकिन शहर अब भी सो रहा था।
+
+
+
+एक खिड़की के पीछे हल्की सी हलचल हुई। किसी ने पर्दा थोड़ा सा हटाया… बाहर झाँका… और फिर तुरंत पर्दा बंद कर दिया।
+
+
+
+किसी ने सुना था।
+
+लेकिन किसी ने कुछ नहीं किया।
+
+
+
+आर्या अब धीरे-धीरे गली के बीच में आ गई थी। उसके कदम अब रुक गए थे। जैसे उसके अंदर अब और चलने की ताकत नहीं बची हो।
+
+
+
+उसने आसमान की तरफ देखा।
+
+
+
+चाँद आज पूरा था… लेकिन उसकी रोशनी भी जैसे ठंडी थी। जैसे उसमें भी कोई गर्माहट नहीं थी।
+
+
+
+“भगवान… अगर आप हो… तो आज मेरी मदद कर दो…”
+
+उसने रोते हुए कहा।
+
+
+
+लेकिन जवाब में सिर्फ़ हवा की एक हल्की सी लहर आई… और फिर सब कुछ वैसा ही शांत हो गया।
+
+
+
+उसका फोन बंद हो गया।
+
+
+
+अब उसके पास कोई सहारा नहीं था।
+
+
+
+उसने खुद को संभालने की कोशिश की। अपने आँसू पोंछे। और फिर धीरे-धीरे आगे बढ़ने लगी। लेकिन हर कदम के साथ उसका डर और बढ़ रहा था।
+
+
+
+उसे लग रहा था जैसे कोई उसे देख रहा हो।
+
+जैसे कोई उसके पीछे खड़ा हो।
+
+जैसे कोई उसकी हर हरकत पर नज़र रख रहा हो।
+
+
+
+उसने अचानक पीछे मुड़कर देखा।
+
+
+
+कोई नहीं था।
+
+
+
+लेकिन उसका दिल मानने को तैयार नहीं था।
+
+
+
+उसने दौड़ना शुरू किया।
+
+
+
+उसके कदम तेज़ हो गए। साँसें और तेज़ हो गईं। आँखों के सामने सब कुछ धुंधला होने लगा।
+
+
+
+“बचाओ…!”
+
+इस बार उसकी आवाज़ ज़ोर से निकली।
+
+
+
+लेकिन फिर भी…
+
+
+
+कोई नहीं आया।
+
+
+
+एक घर के अंदर एक आदमी ने करवट बदली। उसने कुछ सुना था… लेकिन फिर उसने खुद को समझाया—
+
+“शायद कोई बिल्ली होगी…”
+
+
+
+और वो फिर से सो गया।
+
+
+
+दूसरे घर में एक औरत ने आँखें खोलीं। उसने आवाज़ सुनी… लेकिन फिर उसने अपने बच्चे को और कसकर पकड़ लिया और आँखें बंद कर लीं।
+
+
+
+“हम क्यों पड़ें किसी झमेले में…”
+
+
+
+शहर सो रहा था।
+
+और शायद… इंसानियत भी।
+
+
+
+आर्या अब सड़क के किनारे गिर पड़ी।
+
+
+
+उसके घुटनों में चोट लगी थी। हाथ छिल गए थे। लेकिन उसे दर्द महसूस ही नहीं हो रहा था। क्योंकि उसका डर… उसके दर्द से कहीं बड़ा था।
+
+
+
+उसने फिर से उठने की कोशिश की।
+
+
+
+“नहीं… मुझे हार नहीं माननी…”
+
+उसने खुद से कहा।
+
+
+
+लेकिन उसकी आवाज़ में अब ताकत नहीं थी।
+
+
+
+वो फिर से उठी… लड़खड़ाते हुए… और आगे बढ़ी।
+
+
+
+उसके सामने एक मंदिर था।
+
+
+
+दरवाज़ा बंद था।
+
+
+
+उसने दरवाज़े को ज़ोर से खटखटाया।
+
+
+
+“कोई है…? प्लीज़… दरवाज़ा खोलिए…”
+
+
+
+कोई जवाब नहीं आया।
+
+
+
+उसने और ज़ोर से दरवाज़ा पीटना शुरू किया।
+
+
+
+“प्लीज़… मुझे बचा लीजिए… प्लीज़…”
+
+
+
+लेकिन मंदिर के अंदर भी…
+
+सन्नाटा था।
+
+
+
+वो धीरे-धीरे नीचे बैठ गई।
+
+
+
+उसकी साँसें अब टूट रही थीं।
+
+उसकी आँखें अब धीरे-धीरे बंद होने लगी थीं।
+
+
+
+लेकिन उसके होंठ अब भी कुछ कह रहे थे…
+
+
+
+“माँ…”
+
+
+
+एक आखिरी आँसू उसके गाल से नीचे गिरा।
+
+
+
+और उसी पल…
+
+
+
+दूर कहीं एक कुत्ता ज़ोर से भौंका।
+
+
+
+हवा थोड़ी तेज़ हो गई।
+
+
+
+और शहर की उस खामोश रात में…
+
+एक ऐसी आवाज़ गूंज उठी… जिसे किसी ने सुना तो था…
+
+लेकिन समझा नहीं।
+
+
+
+शहर अब भी सो रहा था…
+
+लेकिन एक ज़िंदगी…
+
+धीरे-धीरे…
+
+खामोशी में खो रही थी।
+
+
+
+और ये तो बस शुरुआत थी…
+
+_______________________________________________________________
+
+
+
+
+अध्याय 2: एक अनसुनी चीख
+
+
+
+
+
+रात अब और गहरी हो चुकी थी।
+
+
+
+घड़ी ने शायद एक बजा दिया था, लेकिन उस समय का कोई गवाह नहीं था। सड़कों पर वही सन्नाटा पसरा हुआ था, जो अब डर में बदल चुका था। हवा में एक अजीब सी ठंडक घुल गई थी, जैसे हर झोंका अपने साथ कोई अनकही कहानी लेकर चल रहा हो।
+
+
+
+मंदिर की सीढ़ियों पर बैठी आर्या अब पूरी तरह टूट चुकी थी।
+
+
+
+उसकी साँसें अनियमित हो गई थीं। सीने में उठती-गिरती हर साँस मानो एक दर्द का टुकड़ा बनकर उसे भीतर से चीर रही थी। हाथ अब भी काँप रहे थे, लेकिन अब उनमें ताकत नहीं बची थी कि वो किसी दरवाज़े को खटखटा सके, किसी को पुकार सके।
+
+
+
+फिर भी…
+
+उसने हार नहीं मानी।
+
+
+
+उसने अपना सिर उठाया…
+
+और एक बार फिर पूरी ताकत से चिल्लाई—
+
+
+
+“बचाओ…! कोई तो… बचाओ मुझे…!”
+
+
+
+उसकी आवाज़ इस बार पहले से कहीं ज़्यादा तेज़ थी।
+
+उसमें दर्द था… डर था… और एक आखिरी उम्मीद भी।
+
+
+
+आवाज़ गली में गूँजी…
+
+दीवारों से टकराई…
+
+खिड़कियों से होकर गुज़री…
+
+और कई सोए हुए लोगों के कानों तक पहुँची।
+
+
+
+एक घर के अंदर, एक बुज़ुर्ग आदमी की नींद खुल गई।
+
+
+
+उन्होंने आँखें खोलीं, थोड़ा उठकर बैठ गए।
+
+कुछ पल तक उन्होंने ध्यान से सुना।
+
+
+
+“किसी लड़की की आवाज़ लग रही है…”
+
+उन्होंने खुद से कहा।
+
+
+
+उनके चेहरे पर चिंता की लकीरें उभर आईं।
+
+
+
+वो उठे… खिड़की की ओर बढ़े… और पर्दा थोड़ा सा हटाया।
+
+
+
+बाहर अंधेरा था।
+
+दूर मंदिर की सीढ़ियों पर एक परछाईं हिलती हुई दिखाई दी।
+
+
+
+“शायद… कोई मुसीबत में है…”
+
+उनके मन ने कहा।
+
+
+
+लेकिन तभी…
+
+उनके अंदर एक और आवाज़ आई—
+
+
+
+“रात के इस समय… बाहर निकलना ठीक नहीं… आजकल हालात भी अच्छे नहीं हैं…”
+
+
+
+उन्होंने कुछ पल तक खुद से लड़ाई की।
+
+
+
+उनकी आँखों में दुविधा साफ़ झलक रही थी।
+
+
+
+मदद करें… या चुप रहें?
+
+
+
+और फिर…
+
+उन्होंने धीरे से पर्दा वापस बंद कर दिया।
+
+
+
+कमरे में लौटे…
+
+और बिस्तर पर लेट गए।
+
+
+
+लेकिन इस बार…
+
+नींद उनकी आँखों से कोसों दूर थी।
+
+
+
+उधर, दूसरी तरफ…
+
+एक घर में एक युवा लड़का अपने फोन पर वीडियो देख रहा था।
+
+
+
+अचानक उसे भी वो चीख सुनाई दी।
+
+
+
+उसने वीडियो रोक दिया।
+
+
+
+“ये क्या था…?”
+
+उसने धीरे से कहा।
+
+
+
+वो उठा… बालकनी में गया… और नीचे झाँका।
+
+
+
+दूर… बहुत दूर…
+
+उसे एक लड़की दिखाई दी… जो मदद के लिए हाथ उठा रही थी।
+
+
+
+उसका दिल एक पल के लिए रुक सा गया।
+
+
+
+“यार… ये तो सीरियस लग रहा है…”
+
+
+
+उसने फोन उठाया…
+
+कुछ सोचा…
+
+
+
+लेकिन फिर उसके चेहरे पर डर आ गया।
+
+
+
+“अगर मैं गया और कुछ गड़बड़ हो गई तो…? पुलिस केस हो गया तो…? मुझ पर ही इल्ज़ाम लग गया तो…?”
+
+
+
+उसके हाथ धीरे-धीरे नीचे गिर गए।
+
+
+
+उसने एक लंबी साँस ली…
+
+और अंदर चला गया।
+
+
+
+दरवाज़ा बंद कर लिया।
+
+
+
+वीडियो फिर से चालू कर दिया।
+
+
+
+लेकिन अब वो हँस नहीं पा रहा था।
+
+
+
+उधर, आर्या की आवाज़ अब कमजोर पड़ने लगी थी।
+
+
+
+उसकी चीख अब सिसकियों में बदल रही थी।
+
+
+
+“कोई… है…?”
+
+
+
+उसने बहुत धीरे से कहा।
+
+
+
+उसकी आँखें अब आधी बंद हो चुकी थीं।
+
+हर चीज़ धुंधली लग रही थी।
+
+
+
+लेकिन तभी…
+
+उसे लगा जैसे कोई उसके पास आ रहा है।
+
+
+
+कदमों की हल्की सी आवाज़।
+
+
+
+उसका दिल एक पल के लिए तेज़ धड़कने लगा।
+
+
+
+“कोई आ रहा है… कोई मेरी मदद करेगा…”
+
+उसने मन ही मन सोचा।
+
+
+
+उसने अपनी पूरी ताकत जुटाकर सिर उठाया।
+
+
+
+लेकिन सामने…
+
+कोई इंसान नहीं था।
+
+
+
+एक कुत्ता था…
+
+जो धीरे-धीरे उसकी ओर बढ़ रहा था।
+
+
+
+कुत्ता उसके पास आया…
+
+कुछ पल उसे देखता रहा…
+
+फिर धीरे से उसके पास बैठ गया।
+
+
+
+आर्या की आँखों से आँसू बह निकले।
+
+
+
+“कम से कम… तू तो आया…”
+
+उसने बहुत धीमी आवाज़ में कहा।
+
+
+
+उसने कांपते हुए हाथ से कुत्ते के सिर को छुआ।
+
+
+
+कुत्ता चुपचाप बैठा रहा।
+
+
+
+उसकी आँखों में भी जैसे एक अजीब सी उदासी थी।
+
+
+
+वो इंसान नहीं था…
+
+लेकिन शायद इंसानियत उससे कहीं ज़्यादा थी।
+
+
+
+आर्या अब पूरी तरह थक चुकी थी।
+
+
+
+उसकी आवाज़ अब लगभग खत्म हो चुकी थी।
+
+
+
+लेकिन फिर भी…
+
+उसने आखिरी बार कोशिश की—
+
+
+
+“मदद… करो…”
+
+
+
+उसकी आवाज़ अब हवा में खो गई।
+
+
+
+कहीं दूर…
+
+एक खिड़की फिर से खुली।
+
+
+
+इस बार एक छोटी सी बच्ची थी… जो जाग गई थी।
+
+
+
+उसने बाहर देखा…
+
+और अपनी माँ को आवाज़ दी—
+
+
+
+“मम्मी… वहाँ कोई रो रहा है…”
+
+
+
+माँ ने आँखें खोलीं…
+
+और जल्दी से बच्ची को अपने पास खींच लिया।
+
+
+
+“सो जाओ… कुछ नहीं है…”
+
+
+
+“लेकिन मम्मी…”
+
+
+
+“मैंने कहा ना… कुछ नहीं है…”
+
+
+
+बच्ची चुप हो गई।
+
+
+
+लेकिन उसकी आँखें अब भी बाहर देख रही थीं।
+
+
+
+उसे साफ़ दिख रहा था—
+
+कोई था… जो मदद के लिए पुकार रहा था।
+
+
+
+लेकिन उसके पास कुछ करने की ताकत नहीं थी।
+
+
+
+और इस तरह…
+
+
+
+एक चीख…
+
+जो पूरे शहर ने सुनी…
+
+
+
+वो चीख…
+
+अनसुनी रह गई।
+
+
+
+रात और गहरी होती गई।
+
+
+
+हवा और ठंडी हो गई।
+
+
+
+और मंदिर की सीढ़ियों पर बैठी एक ज़िंदगी…
+
+धीरे-धीरे…
+
+खामोशी में बदलती जा रही थी।
+
+
+
+शहर अब भी सो रहा था…
+
+लेकिन उस रात…
+
+उसने एक आवाज़ ज़रूर सुनी थी—
+
+
+
+एक ऐसी आवाज़…
+
+जो हमेशा के लिए…
+
+उसकी दीवारों में कैद हो जाने वाली थी।
+
+_________________________________________________
+
+
+
+अध्याय 3: अंधेरे में घिरती ज़िंदगी
+
+
+
+
+
+रात अब अपने सबसे गहरे साए में उतर चुकी थी।
+
+
+
+सड़कें जैसे अब सिर्फ़ रास्ते नहीं रह गई थीं, बल्कि खामोशी के लंबे गलियारे बन गई थीं, जहाँ हर कदम की आवाज़ भी डर बनकर लौटती थी। हवा में ठंडक और बढ़ गई थी, और हर झोंका जैसे किसी अनदेखे खतरे की आहट दे रहा था।
+
+
+
+मंदिर की सीढ़ियों पर बैठी आर्या अब लगभग निढाल हो चुकी थी।
+
+
+
+उसकी पीठ ठंडी दीवार से लगी हुई थी, और सिर धीरे-धीरे एक तरफ झुकता जा रहा था। आँखें बार-बार बंद हो रही थीं, लेकिन हर बार वो खुद को जगाने की कोशिश करती। जैसे उसे डर हो कि अगर उसने आँखें पूरी तरह बंद कर लीं… तो शायद फिर कभी खोल नहीं पाएगी।
+
+
+
+उसकी साँसें अब बहुत भारी हो चुकी थीं।
+
+
+
+हर साँस लेते वक्त उसके सीने में दर्द उठता, जैसे कोई भीतर से उसे जकड़ रहा हो। हाथों की उंगलियाँ सुन्न पड़ने लगी थीं, और पैरों में अब कोई एहसास बाकी नहीं था।
+
+
+
+फिर भी…
+
+उसके भीतर कहीं एक छोटी सी उम्मीद अब भी ज़िंदा थी।
+
+
+
+“नहीं… मुझे… कुछ करना होगा…”
+
+उसने बहुत मुश्किल से खुद से कहा।
+
+
+
+उसने धीरे-धीरे अपने शरीर को संभालते हुए उठने की कोशिश की।
+
+पहली कोशिश… नाकाम।
+
+
+
+वो फिर से सीढ़ियों पर गिर पड़ी।
+
+
+
+उसकी साँस तेज़ हो गई। आँखों से आँसू फिर बह निकले।
+
+
+
+लेकिन इस बार…
+
+उसने हार नहीं मानी।
+
+
+
+उसने फिर कोशिश की।
+
+
+
+इस बार वो किसी तरह खड़ी हो गई।
+
+उसके पैर काँप रहे थे, लेकिन वो खड़ी थी।
+
+
+
+उसने एक कदम आगे बढ़ाया…
+
+फिर दूसरा…
+
+
+
+हर कदम जैसे किसी भारी बोझ को उठाने जैसा लग रहा था। लेकिन वो चल रही थी। धीरे-धीरे… लड़खड़ाते हुए… जैसे अंधेरे में रास्ता खोजने की कोशिश कर रही हो।
+
+
+
+उसके सामने अब एक लंबी सड़क थी।
+
+
+
+सड़क के दोनों ओर ऊँची इमारतें थीं, जिनकी खिड़कियाँ बंद थीं। कुछ खिड़कियों में हल्की रोशनी थी, लेकिन उनमें कोई हलचल नहीं थी। जैसे हर घर के अंदर लोग सो तो रहे थे… लेकिन उनकी नींद अब भी ज़्यादा ज़रूरी थी।
+
+
+
+आर्या ने एक बार फिर आवाज़ लगाने की कोशिश की—
+
+
+
+“कोई… है…?”
+
+
+
+लेकिन उसकी आवाज़ इतनी धीमी थी कि शायद हवा भी उसे अपने साथ ले जाने में असमर्थ थी।
+
+
+
+उसने पास के एक घर की ओर बढ़ने का फैसला किया।
+
+
+
+दरवाज़े तक पहुँचने में ही उसे कई सेकंड लग गए।
+
+
+
+उसने काँपते हुए हाथ से दरवाज़ा खटखटाया।
+
+
+
+टक… टक…
+
+
+
+आवाज़ बहुत हल्की थी।
+
+
+
+कोई जवाब नहीं आया।
+
+
+
+उसने थोड़ा ज़ोर लगाकर फिर से खटखटाया—
+
+
+
+टक… टक… टक…
+
+
+
+अंदर हल्की सी हलचल हुई।
+
+
+
+किसी के कदमों की आवाज़ आई।
+
+
+
+आर्या की आँखों में एक चमक आई।
+
+
+
+“कोई है… कोई दरवाज़ा खोलेगा…”
+
+उसने सोचा।
+
+
+
+दरवाज़े के पीछे से किसी ने पूछा—
+
+
+
+“कौन है…?”
+
+
+
+आवाज़ में डर था… और झुंझलाहट भी।
+
+
+
+“प्लीज़… मेरी मदद कर दीजिए… मैं—”
+
+
+
+वो अपनी बात पूरी भी नहीं कर पाई थी कि अंदर से जवाब आया—
+
+
+
+“रात के इस समय? जाओ यहाँ से… हमें परेशान मत करो…”
+
+
+
+और फिर…
+
+
+
+चुप्पी।
+
+
+
+कदमों की आवाज़ दूर चली गई।
+
+
+
+आर्या कुछ पल वहीं खड़ी रह गई।
+
+
+
+उसकी आँखों में अब सिर्फ़ आँसू नहीं थे…
+
+अब उनमें दर्द के साथ-साथ एक सवाल भी था—
+
+
+
+“क्या मैं सच में इतनी अजनबी हूँ…?”
+
+
+
+उसका हाथ धीरे-धीरे दरवाज़े से नीचे गिर गया।
+
+
+
+वो फिर से पीछे मुड़ी।
+
+
+
+अब उसके पास कोई दिशा नहीं थी।
+
+
+
+वो बस चल रही थी…
+
+बिना सोचे… बिना समझे… जैसे उसका शरीर खुद ही रास्ता चुन रहा हो।
+
+
+
+अंधेरा अब और घना लगने लगा था।
+
+
+
+हर कोना उसे डराने लगा था।
+
+हर छाया किसी खतरे की तरह लग रही थी।
+
+
+
+उसे लग रहा था जैसे कोई उसके पीछे-पीछे चल रहा हो।
+
+
+
+उसने अचानक पीछे मुड़कर देखा।
+
+
+
+फिर वही सन्नाटा।
+
+
+
+लेकिन उसका दिल मानने को तैयार नहीं था।
+
+
+
+उसने अपनी चाल तेज़ कर दी।
+
+
+
+अब वो लगभग दौड़ रही थी…
+
+या शायद भाग रही थी—अपने डर से… अपने हालात से… या शायद अपनी किस्मत से।
+
+
+
+उसके पैरों में ताकत नहीं थी, फिर भी वो दौड़ रही थी।
+
+
+
+और फिर…
+
+
+
+अचानक उसका पैर फिसल गया।
+
+
+
+वो ज़ोर से सड़क पर गिर पड़ी।
+
+
+
+उसके हाथ ज़मीन पर घिस गए।
+
+घुटनों से खून निकलने लगा।
+
+
+
+इस बार दर्द हुआ।
+
+
+
+बहुत ज़्यादा।
+
+
+
+लेकिन उस दर्द से भी ज़्यादा उसे उस बात का दर्द था कि वो अब और नहीं उठ पा रही थी।
+
+
+
+उसने कोशिश की…
+
+लेकिन उसका शरीर अब जवाब दे चुका था।
+
+
+
+वो वहीं पड़ी रही।
+
+
+
+आसमान की ओर देखती हुई।
+
+
+
+चाँद अब भी वहीं था…
+
+लेकिन अब उसकी रोशनी भी जैसे दूर लग रही थी।
+
+
+
+“क्या… यही अंत है…?”
+
+उसने धीरे से सोचा।
+
+
+
+उसकी आँखों के सामने अब अजीब-अजीब तस्वीरें आने लगीं।
+
+
+
+अपना घर…
+
+माँ की मुस्कान…
+
+पापा की आवाज़…
+
+बचपन की हँसी…
+
+
+
+सब कुछ जैसे एक-एक करके उसकी आँखों के सामने से गुजर रहा था।
+
+
+
+“माँ… मुझे माफ़ कर देना…”
+
+उसके होंठों से शब्द निकले।
+
+
+
+उसकी आँखों से आँसू बहते रहे।
+
+
+
+उसी समय…
+
+
+
+दूर कहीं…
+
+एक गाड़ी की हल्की सी आवाज़ सुनाई दी।
+
+
+
+हेडलाइट की रोशनी धीरे-धीरे उसकी ओर बढ़ने लगी।
+
+
+
+उसका दिल एक बार फिर तेज़ धड़कने लगा।
+
+
+
+“शायद… कोई आ रहा है…”
+
+
+
+उसने अपनी पूरी ताकत जुटाकर हाथ उठाने की कोशिश की।
+
+
+
+लेकिन उसका हाथ आधे रास्ते में ही रुक गया।
+
+
+
+गाड़ी पास आई…
+
+
+
+कुछ पल के लिए रुकी…
+
+
+
+हेडलाइट की तेज़ रोशनी सीधे उसके चेहरे पर पड़ी।
+
+
+
+उसने अपनी आँखें बंद कर लीं।
+
+
+
+गाड़ी के अंदर बैठे लोगों ने उसे देखा।
+
+
+
+कुछ सेकंड…
+
+
+
+बस कुछ सेकंड का फैसला था।
+
+
+
+मदद करें… या चले जाएँ?
+
+
+
+और फिर…
+
+
+
+गाड़ी आगे बढ़ गई।
+
+
+
+रोशनी दूर होती गई…
+
+
+
+और फिर…
+
+अंधेरा फिर से उसे घेरने लगा।
+
+
+
+उसकी आखिरी उम्मीद भी अब उसके सामने से गुजर चुकी थी।
+
+
+
+आर्या की आँखों से अब आँसू भी रुक गए थे।
+
+
+
+शायद इसलिए नहीं कि दर्द खत्म हो गया था…
+
+बल्कि इसलिए कि अब उसके पास रोने की ताकत भी नहीं बची थी।
+
+
+
+उसकी साँसें धीमी होती जा रही थीं।
+
+
+
+हर साँस… पिछली से कमजोर।
+
+
+
+और अंधेरा…
+
+
+
+अब सिर्फ़ बाहर नहीं था…
+
+बल्कि उसके भीतर भी उतर चुका था।
+
+
+
+शहर अब भी सो रहा था…
+
+और एक ज़िंदगी…
+
+धीरे-धीरे…
+
+उस अंधेरे में खोती जा रही थी…
+
+_________________________________________________
+
+
+
+अध्याय 4: यादों का बोझ
+
+
+
+
+
+रात अब इतनी गहरी हो चुकी थी कि समय भी जैसे थम गया था।
+
+
+
+सड़क पर पड़ी आर्या की देह ठंडी होती जा रही थी, लेकिन उसके भीतर कहीं एक हल्की सी गर्माहट अब भी बची हुई थी—वो गर्माहट जो यादों से आती है। जब शरीर साथ छोड़ने लगता है, तब इंसान अक्सर अपने अतीत में लौट जाता है… शायद इसलिए क्योंकि वही एक जगह होती है जहाँ दर्द कम और अपनापन ज़्यादा होता है।
+
+
+
+आर्या की आँखें आधी खुली थीं।
+
+
+
+वो आसमान को देख रही थी, लेकिन उसकी नज़रें अब वहाँ नहीं थीं। वो कहीं और चली गई थीं… बहुत दूर… अपने बीते हुए दिनों में।
+
+
+
+उसे अपना घर याद आने लगा।
+
+
+
+वो छोटा सा आँगन… जहाँ सुबह की धूप सबसे पहले उतरती थी। माँ की आवाज़… “आर्या, उठ जाओ बेटा… स्कूल के लिए देर हो जाएगी…”
+
+और वो हर रोज़ की तरह चादर में मुँह छिपाकर कहती— “पाँच मिनट और…”
+
+
+
+उसके होंठों पर एक हल्की सी मुस्कान आई…
+
+लेकिन वो मुस्कान तुरंत ही दर्द में बदल गई।
+
+
+
+“माँ…”
+
+उसने बहुत धीमी आवाज़ में कहा।
+
+
+
+उसे माँ का चेहरा साफ़ दिखाई दे रहा था—वो चिंता भरी आँखें, वो माथे पर गिरती लट, वो हाथ जो हर दर्द को सहला देते थे।
+
+
+
+“अगर आज माँ होती…”
+
+उसने सोचा…
+
+“तो मुझे यूँ अकेला नहीं छोड़ती…”
+
+
+
+उसकी आँखों से आँसू बहने लगे।
+
+
+
+उसे अपने पापा याद आए।
+
+
+
+शाम को काम से लौटते हुए… हाथ में मिठाई का डिब्बा… और दरवाज़े पर खड़ी छोटी सी आर्या, जो हर दिन उनका इंतज़ार करती थी।
+
+
+
+“पापा आए… पापा आए…!”
+
+वो खुशी से चिल्लाती थी।
+
+
+
+और पापा मुस्कुराते हुए कहते—
+
+“आज मेरी बेटी के लिए क्या लाया हूँ, पता है?”
+
+
+
+वो मासूमियत…
+
+वो बेफिक्री…
+
+
+
+सब कुछ जैसे किसी और जन्म की बात लग रही थी।
+
+
+
+“पापा… मुझे घर जाना है…”
+
+उसकी आवाज़ अब टूट चुकी थी।
+
+
+
+लेकिन घर अब बहुत दूर था।
+
+
+
+इतना दूर… कि उसकी आवाज़ वहाँ तक पहुँच भी नहीं सकती थी।
+
+
+
+उसके सामने अब एक और तस्वीर आई—
+
+उसका स्कूल।
+
+
+
+दोस्तों के साथ हँसना… क्लास में शरारतें करना… टीचर की डाँट से बचने के लिए बहाने बनाना…
+
+
+
+“तू हमेशा लेट क्यों आती है?”
+
+उसकी दोस्त हँसते हुए पूछती।
+
+
+
+“क्योंकि मेरी नींद बहुत प्यारी है…”
+
+वो मुस्कुराकर जवाब देती।
+
+
+
+आज…
+
+नींद उसकी आँखों में थी…
+
+लेकिन वो प्यारी नहीं थी…
+
+वो डरावनी थी।
+
+
+
+उसे वो दिन याद आया जब उसने पहली बार घर से बाहर कदम रखा था—अपने सपनों के लिए।
+
+
+
+“माँ, मैं कुछ बनना चाहती हूँ…”
+
+उसने कहा था।
+
+
+
+माँ ने उसके सिर पर हाथ फेरते हुए कहा—
+
+“तू जो भी बनेगी, सबसे अच्छी बनेगी…”
+
+
+
+उस दिन उसकी आँखों में जो चमक थी…
+
+आज वो कहीं खो गई थी।
+
+
+
+“क्या मैं सच में कुछ बन पाऊँगी…?”
+
+उसने खुद से पूछा।
+
+
+
+लेकिन अब उस सवाल का कोई जवाब नहीं था।
+
+
+
+उसकी साँसें अब और धीमी हो रही थीं।
+
+
+
+हर साँस जैसे एक याद को अपने साथ लेकर जा रही थी।
+
+
+
+उसे वो रात याद आई…
+
+जब उसने माँ को गले लगाकर कहा था—
+
+
+
+“मुझे डर लगता है अकेले…”
+
+
+
+माँ ने उसे अपने सीने से लगाते हुए कहा—
+
+“जब तक मैं हूँ, तुझे कभी डरने की ज़रूरत नहीं…”
+
+
+
+आज…
+
+माँ नहीं थी।
+
+
+
+और डर…
+
+उसके चारों तरफ था।
+
+
+
+उसकी आँखें अब पूरी तरह नम हो चुकी थीं।
+
+
+
+लेकिन अब उनमें आँसू नहीं थे…
+
+बस एक खालीपन था।
+
+
+
+उसे ऐसा लग रहा था जैसे वो धीरे-धीरे खुद से दूर होती जा रही हो।
+
+
+
+जैसे उसकी पहचान… उसके रिश्ते… उसकी यादें… सब उससे छूटते जा रहे हों।
+
+
+
+लेकिन फिर…
+
+
+
+एक याद ने उसे रोक लिया।
+
+
+
+वो दिन…
+
+जब उसने अपनी माँ से झगड़ा किया था।
+
+
+
+छोटी सी बात थी…
+
+लेकिन उसने गुस्से में बहुत कुछ कह दिया था।
+
+
+
+“आप मुझे समझती ही नहीं…”
+
+उसने चिल्लाकर कहा था।
+
+
+
+माँ चुप रही थी।
+
+
+
+बस उनकी आँखों में आँसू थे।
+
+
+
+उस दिन के बाद…
+
+वो कभी ठीक से माँ से माफी नहीं मांग पाई।
+
+
+
+“माँ… मुझे माफ़ कर दो…”
+
+उसने धीरे से कहा।
+
+
+
+उसकी आवाज़ अब हवा में घुल गई।
+
+
+
+उसका दिल अब बहुत भारी हो चुका था।
+
+
+
+यादों का बोझ…
+
+उसके शरीर से कहीं ज़्यादा भारी था।
+
+
+
+वो अब और नहीं सह पा रही थी।
+
+
+
+उसने अपनी आँखें बंद कर लीं।
+
+
+
+कुछ पल के लिए…
+
+सब कुछ शांत हो गया।
+
+
+
+न कोई दर्द…
+
+न कोई डर…
+
+
+
+बस एक गहरी खामोशी।
+
+
+
+लेकिन उसी खामोशी में…
+
+उसकी साँसों की आवाज़ अब भी थी।
+
+
+
+धीमी…
+
+टूटी हुई…
+
+लेकिन ज़िंदा।
+
+
+
+शायद इसलिए…
+
+क्योंकि उसकी कहानी अभी खत्म नहीं हुई थी।
+
+
+
+शायद इसलिए…
+
+क्योंकि उसकी यादें अभी पूरी तरह खत्म नहीं हुई थीं।
+
+
+
+और शायद इसलिए…
+
+क्योंकि कहीं न कहीं…
+
+अब भी एक उम्मीद बाकी थी…
+
+
+
+एक उम्मीद…
+
+कि कोई आएगा…
+
+
+
+कोई… जो इस अंधेरे को तोड़ेगा…
+
+
+
+लेकिन रात अब भी वैसी ही थी।
+
+
+
+शहर अब भी सो रहा था…
+
+
+
+और यादों के बोझ तले दबी एक ज़िंदगी…
+
+धीरे-धीरे…
+
+खुद में ही खोती जा रही थी…
+
+_________________________________________________
+
+
+
+अध्याय 5: उम्मीद की आखिरी किरण
+
+
+
+
+
+रात अब अपनी अंतिम गहराई में थी।
+
+
+
+घड़ी शायद दो के पार जा चुकी थी, लेकिन इस शहर में समय की कोई आवाज़ नहीं थी। सब कुछ जैसे थम गया था—सड़कें, हवा, लोग… और शायद इंसानियत भी।
+
+
+
+लेकिन हर अंधेरी रात में…
+
+कहीं न कहीं…
+
+एक छोटी सी रोशनी ज़रूर होती है।
+
+
+
+बस फर्क इतना होता है कि कोई उसे देखने की हिम्मत करता है…
+
+और कोई उससे मुँह मोड़ लेता है।
+
+
+
+उसी सड़क के किनारे, जहाँ आर्या बेसुध सी पड़ी थी…
+
+थोड़ी दूरी पर एक छोटा सा मकान था।
+
+
+
+उस घर में रहने वाला एक युवक—विवेक—अब तक सो नहीं पाया था।
+
+
+
+वो बार-बार करवट बदल रहा था।
+
+
+
+उसके कानों में वो आवाज़ गूँज रही थी—
+
+“बचाओ…!”
+
+
+
+पहले उसने सोचा था कि ये उसका भ्रम है।
+
+लेकिन अब… वो जानता था कि वो आवाज़ सच थी।
+
+
+
+उसने आँखें बंद कीं…
+
+लेकिन उसे फिर वही चेहरा दिखा—
+
+एक लड़की… सड़क पर… मदद के लिए हाथ बढ़ाते हुए।
+
+
+
+विवेक अचानक उठ बैठा।
+
+
+
+उसका दिल तेज़ धड़क रहा था।
+
+
+
+“अगर सच में कोई मुसीबत में है… तो?”
+
+उसने खुद से पूछा।
+
+
+
+उसके अंदर दो आवाज़ें लड़ रही थीं।
+
+
+
+एक कह रही थी—
+
+“जा… मदद कर… यही इंसानियत है…”
+
+
+
+दूसरी कह रही थी—
+
+“रात का समय है… बाहर खतरा हो सकता है… खुद को मुसीबत में क्यों डालना?”
+
+
+
+वो कुछ देर तक इसी उलझन में बैठा रहा।
+
+
+
+उसने खिड़की की तरफ देखा।
+
+
+
+पर्दे के उस पार…
+
+अंधेरा था।
+
+
+
+लेकिन उस अंधेरे के पीछे…
+
+एक सच्चाई छिपी थी…
+
+जिससे वो भाग नहीं पा रहा था।
+
+
+
+उसने धीरे-धीरे खिड़की खोली।
+
+
+
+ठंडी हवा का एक झोंका अंदर आया।
+
+
+
+उसने बाहर झाँका…
+
+
+
+दूर…
+
+बहुत दूर…
+
+
+
+उसे सड़क पर कुछ हलचल दिखाई दी।
+
+
+
+उसने ध्यान से देखा—
+
+
+
+वो आर्या थी।
+
+
+
+ज़मीन पर पड़ी हुई…
+
+हिलने की कोशिश करती हुई…
+
+
+
+उसका दिल जैसे एक पल के लिए रुक गया।
+
+
+
+“हे भगवान…”
+
+उसके मुँह से निकला।
+
+
+
+अब उसके पास दो रास्ते थे—
+
+
+
+या तो वो वापस जाकर सो जाए…
+
+और इस रात को भूल जाए…
+
+
+
+या फिर…
+
+वो बाहर जाए…
+
+और उस ज़िंदगी को बचाने की कोशिश करे।
+
+
+
+उसने एक गहरी साँस ली।
+
+
+
+उसका हाथ दरवाज़े के हैंडल पर गया।
+
+
+
+लेकिन जैसे ही उसने दरवाज़ा खोलने की कोशिश की…
+
+
+
+उसके दिमाग में अचानक कई सवाल आने लगे—
+
+
+
+“अगर ये कोई जाल हुआ तो…?”
+
+“अगर कोई मुझे फँसा दे तो…?”
+
+“अगर पुलिस केस हो गया तो…?”
+
+“अगर मैंने मदद की… और मुझ पर ही इल्ज़ाम आ गया तो…?”
+
+
+
+उसका हाथ वहीं रुक गया।
+
+
+
+उसके माथे पर पसीना आ गया।
+
+
+
+उसने दरवाज़ा छोड़ दिया।
+
+
+
+वो पीछे हट गया।
+
+
+
+“नहीं… मैं ये रिस्क नहीं ले सकता…”
+
+उसने खुद से कहा।
+
+
+
+लेकिन जैसे ही वो वापस मुड़ने लगा…
+
+
+
+फिर वही आवाज़…
+
+
+
+बहुत धीमी…
+
+बहुत टूटी हुई…
+
+
+
+“मदद… करो…”
+
+
+
+विवेक के कदम वहीं रुक गए।
+
+
+
+उसकी आँखें भर आईं।
+
+
+
+“अगर आज मैंने कुछ नहीं किया… तो मैं खुद को कभी माफ़ नहीं कर पाऊँगा…”
+
+उसने मन ही मन कहा।
+
+
+
+उसने फिर से दरवाज़े की तरफ देखा।
+
+
+
+इस बार…
+
+उसकी आँखों में डर कम था…
+
+और हिम्मत ज़्यादा।
+
+
+
+उसने दरवाज़ा खोला।
+
+
+
+ठंडी हवा ने उसका स्वागत किया।
+
+
+
+उसने एक कदम बाहर रखा।
+
+
+
+फिर दूसरा…
+
+
+
+उसका दिल अब भी तेज़ धड़क रहा था…
+
+लेकिन अब उसमें एक अजीब सी ताकत भी थी।
+
+
+
+वो धीरे-धीरे आर्या की तरफ बढ़ने लगा।
+
+
+
+हर कदम के साथ…
+
+उसका डर पीछे छूटता जा रहा था।
+
+
+
+और तभी…
+
+
+
+पीछे से एक आवाज़ आई—
+
+
+
+“विवेक…!”
+
+
+
+वो चौंक गया।
+
+
+
+उसने पीछे मुड़कर देखा।
+
+
+
+उसकी माँ दरवाज़े पर खड़ी थीं।
+
+
+
+“कहाँ जा रहे हो इस समय…?”
+
+उन्होंने चिंतित होकर पूछा।
+
+
+
+विवेक कुछ पल चुप रहा।
+
+
+
+फिर धीरे से बोला—
+
+
+
+“वहाँ… कोई है… जिसे मदद की ज़रूरत है…”
+
+
+
+उसकी माँ ने बाहर देखा।
+
+
+
+उन्हें कुछ साफ़ दिखाई नहीं दिया।
+
+
+
+लेकिन उनके चेहरे पर डर साफ़ झलक रहा था।
+
+
+
+“रात के इस समय बाहर जाना ठीक नहीं है…”
+
+उन्होंने कहा।
+
+
+
+“लेकिन माँ…”
+
+विवेक की आवाज़ भर्रा गई—
+
+“अगर वो मेरी बहन होती तो…? अगर वो आप होतीं तो…?”
+
+
+
+उसकी माँ चुप हो गईं।
+
+
+
+उनकी आँखों में आँसू आ गए।
+
+
+
+कुछ पल के लिए…
+
+घर के अंदर गहरी खामोशी छा गई।
+
+
+
+फिर उन्होंने धीरे से कहा—
+
+
+
+“सावधान रहना…”
+
+
+
+विवेक ने सिर हिलाया।
+
+
+
+और बिना कुछ कहे…
+
+वो आगे बढ़ गया।
+
+
+
+उसकी चाल अब तेज़ हो गई थी।
+
+
+
+वो दौड़ने लगा।
+
+
+
+सड़क पार करते हुए…
+
+अंधेरे को चीरते हुए…
+
+वो उस जगह पहुँच गया…
+
+
+
+जहाँ एक ज़िंदगी…
+
+मौत और उम्मीद के बीच झूल रही थी।
+
+
+
+उसने आर्या को देखा।
+
+
+
+उसकी हालत बहुत खराब थी।
+
+
+
+चेहरा पीला पड़ चुका था…
+
+साँसें बहुत धीमी थीं…
+
+
+
+“सुनो… सुन सकती हो…?”
+
+विवेक ने झुककर पूछा।
+
+
+
+आर्या ने बहुत मुश्किल से अपनी आँखें खोलीं।
+
+
+
+उसे एक चेहरा दिखाई दिया।
+
+
+
+धुंधला…
+
+लेकिन अलग।
+
+
+
+“कोई… आया है…”
+
+उसने सोचा।
+
+
+
+उसकी आँखों से एक आँसू निकल पड़ा।
+
+
+
+विवेक ने तुरंत अपना फोन निकाला।
+
+
+
+“हेलो… एम्बुलेंस… जल्दी भेजिए…”
+
+उसने घबराते हुए कहा।
+
+
+
+उसकी आवाज़ में डर था…
+
+लेकिन इस बार…
+
+वो डर इंसानियत से छोटा था।
+
+
+
+आर्या की साँस अब बहुत हल्की हो चुकी थी।
+
+
+
+लेकिन उसके होंठों पर एक हल्की सी मुस्कान थी।
+
+
+
+शायद इसलिए…
+
+क्योंकि आख़िरकार…
+
+
+
+कोई आया था।
+
+
+
+शहर अब भी सो रहा था…
+
+
+
+लेकिन उस रात…
+
+एक इंसान जाग गया था।
+
+
+
+और कभी-कभी…
+
+बस एक इंसान ही काफी होता है…
+
+अंधेरे को हराने के लिए।
+
+_________________________________________________
+
+
+
+अध्याय 6: सिस्टम की चुप्पी
+
+
+
+
+
+रात अब भी खत्म नहीं हुई थी…
+
+लेकिन उम्मीद और डर के बीच की दूरी अब बहुत कम रह गई थी।
+
+
+
+विवेक सड़क के बीचों-बीच घुटनों के बल बैठा था।
+
+उसके सामने आर्या पड़ी थी—बिल्कुल शांत, जैसे उसकी सारी ताकत अब जवाब दे चुकी हो। उसकी साँसें इतनी हल्की थीं कि हर पल ऐसा लग रहा था जैसे अगली साँस शायद आएगी ही नहीं।
+
+
+
+विवेक के हाथ काँप रहे थे।
+
+
+
+उसने फोन कान से लगाया हुआ था—
+
+
+
+“हेलो… हेलो… एम्बुलेंस जल्दी भेजिए… प्लीज़… हालत बहुत खराब है…”
+
+
+
+उधर से एक शांत, लगभग बेपरवाह सी आवाज़ आई—
+
+
+
+“लोकेशन बताइए…”
+
+
+
+विवेक ने जल्दी-जल्दी आसपास देखा, गली का नाम, मंदिर का जिक्र, जो भी उसे याद आया सब बता दिया।
+
+
+
+“ठीक है… एम्बुलेंस भेज दी जाएगी…”
+
+और कॉल कट गया।
+
+
+
+विवेक कुछ सेकंड तक फोन को देखता रह गया।
+
+
+
+“भेज दी जाएगी…?”
+
+उसने खुद से कहा।
+
+
+
+उसके अंदर बेचैनी बढ़ने लगी।
+
+
+
+उसने फिर कॉल किया।
+
+
+
+इस बार लाइन व्यस्त थी।
+
+
+
+उसका दिल तेज़ धड़कने लगा।
+
+
+
+उसने आर्या की तरफ देखा।
+
+
+
+“हिम्मत रखो… मदद आ रही है…”
+
+उसने कहा, लेकिन उसकी अपनी आवाज़ में भरोसा नहीं था।
+
+
+
+आर्या की आँखें आधी खुली थीं।
+
+
+
+वो कुछ कहना चाहती थी…
+
+लेकिन शब्द उसके होंठों तक आकर रुक जा रहे थे।
+
+
+
+उसने बहुत मुश्किल से कहा—
+
+
+
+“पानी…”
+
+
+
+विवेक तुरंत उठा।
+
+
+
+चारों तरफ देखा।
+
+
+
+सड़क पर कुछ नहीं था।
+
+
+
+पास के एक घर के गेट की ओर दौड़ा।
+
+
+
+दरवाज़ा खटखटाया—
+
+
+
+“कोई है…? प्लीज़ दरवाज़ा खोलिए… पानी चाहिए…”
+
+
+
+अंदर हलचल हुई।
+
+
+
+कुछ पल बाद एक आदमी की आवाज़ आई—
+
+
+
+“कौन है…?”
+
+
+
+“भाई… बाहर एक लड़की की हालत बहुत खराब है… प्लीज़ थोड़ा पानी दे दीजिए…”
+
+
+
+कुछ सेकंड की खामोशी…
+
+
+
+फिर जवाब आया—
+
+
+
+“हम क्यों पड़ें इस चक्कर में…? जाओ यहाँ से…”
+
+
+
+विवेक स्तब्ध रह गया।
+
+
+
+“बस थोड़ा पानी… इंसानियत के लिए…”
+
+उसने फिर कहा।
+
+
+
+लेकिन इस बार…
+
+
+
+कोई जवाब नहीं आया।
+
+
+
+विवेक धीरे-धीरे पीछे हट गया।
+
+
+
+उसकी आँखों में गुस्सा था…
+
+और उससे भी ज़्यादा दर्द।
+
+
+
+वो वापस आर्या के पास आया।
+
+
+
+“माफ़ करना… पानी नहीं मिला…”
+
+उसने धीरे से कहा।
+
+
+
+आर्या की आँखों में एक पल के लिए निराशा झलकी…
+
+लेकिन फिर वो भी धीरे-धीरे खत्म हो गई।
+
+
+
+अब उसके अंदर उम्मीद भी कम होती जा रही थी।
+
+
+
+विवेक ने फिर से फोन उठाया।
+
+
+
+इस बार उसने पुलिस का नंबर डायल किया।
+
+
+
+“हेलो… यहाँ एक लड़की की हालत बहुत खराब है… जल्दी किसी को भेजिए…”
+
+
+
+उधर से आवाज़ आई—
+
+
+
+“आप पहले नज़दीकी थाने में रिपोर्ट दर्ज कराइए…”
+
+
+
+“अरे लेकिन अभी हालत सीरियस है…!”
+
+विवेक लगभग चिल्ला पड़ा।
+
+
+
+“प्रोसीजर फॉलो करना होगा…”
+
+
+
+और कॉल कट गया।
+
+
+
+विवेक का हाथ वहीं रुक गया।
+
+
+
+उसकी आँखों में अब गुस्सा साफ़ दिख रहा था।
+
+
+
+“प्रोसीजर…?”
+
+उसने खुद से कहा।
+
+
+
+उसके सामने एक ज़िंदगी खत्म हो रही थी…
+
+और सिस्टम उसे कागज़ों में उलझा रहा था।
+
+
+
+उसने गुस्से में फोन ज़मीन पर पटकने की कोशिश की…
+
+लेकिन खुद को रोक लिया।
+
+
+
+“नहीं… मुझे शांत रहना होगा…”
+
+उसने गहरी साँस ली।
+
+
+
+उसने फिर से एम्बुलेंस को कॉल किया।
+
+
+
+इस बार किसी और ने फोन उठाया—
+
+
+
+“हाँ बताइए…”
+
+
+
+“सर… प्लीज़ जल्दी भेजिए… बहुत देर हो रही है…”
+
+
+
+“ड्राइवर रास्ते में है…”
+
+
+
+“कितनी देर…?”
+
+विवेक की आवाज़ काँप रही थी।
+
+
+
+“देखिए… ट्रैफिक है…”
+
+
+
+विवेक कुछ पल के लिए चुप हो गया।
+
+
+
+उसने चारों तरफ देखा—
+
+
+
+खाली सड़क…
+
+कोई गाड़ी नहीं…
+
+कोई इंसान नहीं…
+
+
+
+“यहाँ कोई ट्रैफिक नहीं है…”
+
+उसने धीरे से कहा।
+
+
+
+लेकिन तब तक कॉल कट चुका था।
+
+
+
+उसकी आँखों में अब बेबसी थी।
+
+
+
+वो आर्या के पास बैठ गया।
+
+
+
+“मैं हूँ यहाँ… तुम अकेली नहीं हो…”
+
+उसने धीरे से कहा।
+
+
+
+उसने अपने हाथ से आर्या का सिर उठाया…
+
+और उसे सहारा दिया।
+
+
+
+आर्या की साँस अब बहुत धीमी हो चुकी थी।
+
+
+
+उसकी आँखें बार-बार बंद हो रही थीं।
+
+
+
+“सोना मत… प्लीज़… जागती रहो…”
+
+विवेक ने कहा।
+
+
+
+लेकिन उसकी आवाज़ अब जैसे दूर जाती जा रही थी।
+
+
+
+आर्या के कानों तक वो आवाज़ पहुँच तो रही थी…
+
+लेकिन समझ नहीं आ रही थी।
+
+
+
+उसके लिए अब हर चीज़ धुंधली हो चुकी थी।
+
+
+
+विवेक ने अपनी जैकेट उतारी…
+
+और उसे आर्या के ऊपर डाल दिया।
+
+
+
+“ठंड लग रही होगी…”
+
+उसने धीरे से कहा।
+
+
+
+उसके हाथ अब भी काँप रहे थे।
+
+
+
+समय धीरे-धीरे बीत रहा था।
+
+
+
+हर सेकंड…
+
+एक बोझ बनता जा रहा था।
+
+
+
+हर पल…
+
+एक सवाल बनता जा रहा था—
+
+
+
+“क्या मदद समय पर आएगी…?”
+
+
+
+दूर कहीं…
+
+सायरन की बहुत हल्की सी आवाज़ सुनाई दी।
+
+
+
+विवेक ने तुरंत सिर उठाया।
+
+
+
+उसकी आँखों में चमक आई।
+
+
+
+“आ गई…!”
+
+उसने कहा।
+
+
+
+लेकिन आवाज़ बहुत दूर थी।
+
+
+
+और वो पास आने में…
+
+बहुत समय ले रही थी।
+
+
+
+विवेक ने फिर से आसमान की ओर देखा।
+
+
+
+“भगवान… अब और देर मत करना…”
+
+उसने मन ही मन कहा।
+
+
+
+आर्या की साँस अब बहुत ही हल्की रह गई थी।
+
+
+
+जैसे एक पतली सी डोरी…
+
+जो कभी भी टूट सकती थी।
+
+
+
+और उस रात…
+
+
+
+जहाँ एक इंसान पूरी कोशिश कर रहा था…
+
+वहीं सिस्टम अब भी अपनी धीमी चाल में था।
+
+
+
+शहर अब भी सो रहा था…
+
+लेकिन इस बार…
+
+खामोशी सिर्फ़ लोगों की नहीं थी…
+
+
+
+खामोशी उस व्यवस्था की भी थी…
+
+जो जागकर भी…
+
+सोई हुई थी।
+
+_________________________________________________
+
+
+
+अध्याय 7: टूटती साँसें
+
+
+
+
+
+रात अब अपने अंतिम पहर में थी।
+
+
+
+आसमान के एक कोने में हल्की सी सफेदी उभरने लगी थी, लेकिन वो रोशनी अभी इतनी दूर थी कि अंधेरे पर उसका कोई असर नहीं पड़ रहा था। सड़क अब भी सुनसान थी, हवा अब भी ठंडी थी… और समय अब भी निर्दयी।
+
+
+
+विवेक वहीं बैठा था।
+
+
+
+उसकी आँखें लगातार सड़क के उस मोड़ पर टिकी थीं, जहाँ से सायरन की आवाज़ आ रही थी। हर कुछ सेकंड में वो सिर उठाकर देखता, जैसे उम्मीद करता हो कि अब कोई गाड़ी दिखेगी… अब कोई आएगा… अब सब ठीक हो जाएगा।
+
+
+
+लेकिन हर बार…
+
+उसे सिर्फ़ खाली सड़क ही दिखाई देती।
+
+
+
+उसने फिर से आर्या की तरफ देखा।
+
+
+
+उसका चेहरा अब पूरी तरह पीला पड़ चुका था। होंठ सूख गए थे। आँखें लगभग बंद हो चुकी थीं।
+
+
+
+“सुनो… मेरी आवाज़ सुन सकती हो…?”
+
+विवेक ने धीरे से कहा।
+
+
+
+कोई जवाब नहीं।
+
+
+
+उसने थोड़ा ज़ोर से कहा—
+
+
+
+“आर्या… प्लीज़… आँखें खोलो…”
+
+
+
+इस बार…
+
+आर्या की पलकें बहुत हल्के से हिलीं।
+
+
+
+जैसे वो किसी गहरी खाई से बाहर आने की कोशिश कर रही हो।
+
+
+
+उसने बहुत मुश्किल से आँखें खोलीं।
+
+
+
+उसकी नज़र सीधे विवेक पर पड़ी।
+
+
+
+वो चेहरा…
+
+जो अब तक एक उम्मीद बन चुका था।
+
+
+
+उसने होंठ हिलाने की कोशिश की।
+
+
+
+“मैं… मर तो नहीं रही…?”
+
+उसकी आवाज़ इतनी धीमी थी कि जैसे हवा भी उसे सुनने के लिए रुक गई हो।
+
+
+
+विवेक के दिल पर जैसे किसी ने चोट कर दी।
+
+
+
+उसने तुरंत सिर हिलाया—
+
+
+
+“नहीं… ऐसा कुछ नहीं होगा… तुम ठीक हो जाओगी… बस थोड़ी देर और…”
+
+
+
+लेकिन उसकी आँखें…
+
+उसका डर छिपा नहीं पा रही थीं।
+
+
+
+आर्या ने उसकी आँखों में देखा।
+
+
+
+शायद उसने सच समझ लिया था।
+
+
+
+उसके होंठों पर एक हल्की सी मुस्कान आई।
+
+
+
+“झूठ… मत बोलो…”
+
+उसने बहुत धीरे से कहा।
+
+
+
+विवेक चुप हो गया।
+
+
+
+उसके पास कोई जवाब नहीं था।
+
+
+
+कुछ पल के लिए…
+
+दोनों के बीच सिर्फ़ खामोशी रह गई।
+
+
+
+फिर आर्या ने धीरे से कहा—
+
+
+
+“मुझे… डर लग रहा है…”
+
+
+
+विवेक का गला भर आया।
+
+
+
+उसने उसके हाथ को थाम लिया।
+
+
+
+“मैं हूँ ना… तुम अकेली नहीं हो…”
+
+उसने कहा।
+
+
+
+आर्या की आँखों में आँसू आ गए।
+
+
+
+“अकेली… तो मैं बहुत पहले हो गई थी…”
+
+उसने टूटी हुई आवाज़ में कहा।
+
+
+
+विवेक के पास कोई शब्द नहीं थे।
+
+
+
+उसने बस उसका हाथ और कसकर पकड़ लिया।
+
+
+
+जैसे वो उस डोरी को टूटने से रोकना चाहता हो…
+
+जो अब बहुत कमजोर हो चुकी थी।
+
+
+
+आर्या की साँस अब और भी धीमी हो गई थी।
+
+
+
+हर साँस के बीच का अंतर बढ़ता जा रहा था।
+
+
+
+जैसे हर बार वो सोच रही हो—
+
+“क्या अगली साँस लेना ज़रूरी है…?”
+
+
+
+उसने धीरे से कहा—
+
+
+
+“अगर… मैं… नहीं रही… तो…”
+
+
+
+विवेक ने तुरंत रोका—
+
+
+
+“ऐसा मत कहो… कुछ नहीं होगा…”
+
+
+
+लेकिन इस बार…
+
+आर्या ने उसकी बात नहीं मानी।
+
+
+
+“अगर… मैं… नहीं रही…”
+
+उसने फिर कहा—
+
+“तो… मेरी माँ को… बता देना… कि… मैंने… बहुत कोशिश की…”
+
+
+
+उसकी आँखों से आँसू बह निकले।
+
+
+
+विवेक अब खुद को संभाल नहीं पा रहा था।
+
+
+
+“तुम खुद बताओगी… मैं तुम्हें कुछ नहीं होने दूँगा…”
+
+उसने लगभग रोते हुए कहा।
+
+
+
+आर्या ने हल्के से सिर हिलाया।
+
+
+
+“हर कोई… यही कहता है…”
+
+उसने धीमे से कहा।
+
+
+
+उसकी आवाज़ अब बहुत कमजोर हो चुकी थी।
+
+
+
+विवेक ने उसका सिर अपने घुटनों पर रख लिया।
+
+
+
+“प्लीज़… बस थोड़ा और… एम्बुलेंस आ रही है…”
+
+उसने बार-बार कहा।
+
+
+
+दूर सायरन की आवाज़ अब थोड़ी तेज़ हो गई थी।
+
+
+
+लेकिन अब समय…
+
+उनके हाथ से निकल चुका था।
+
+
+
+आर्या की आँखें अब धीरे-धीरे बंद होने लगीं।
+
+
+
+उसने आखिरी बार आसमान की तरफ देखा।
+
+
+
+चाँद अब भी वहीं था…
+
+लेकिन अब उसकी रोशनी फीकी लग रही थी।
+
+
+
+“शहर… सच में सो रहा था…”
+
+उसने बहुत धीमी आवाज़ में कहा।
+
+
+
+विवेक ने उसकी बात सुनी…
+
+लेकिन वो कुछ कह नहीं पाया।
+
+
+
+उसकी साँस अब बहुत हल्की हो गई थी।
+
+
+
+एक…
+
+लंबा अंतर…
+
+
+
+फिर एक और साँस…
+
+
+
+फिर…
+
+
+
+कुछ नहीं।
+
+
+
+विवेक ने उसका नाम पुकारा—
+
+
+
+“आर्या…!”
+
+
+
+कोई जवाब नहीं।
+
+
+
+उसने उसके चेहरे को हल्के से थपथपाया—
+
+
+
+“आर्या… आँखें खोलो… प्लीज़…”
+
+
+
+लेकिन अब…
+
+
+
+कोई हलचल नहीं थी।
+
+
+
+उसका हाथ…
+
+जो अभी तक विवेक के हाथ में था…
+
+धीरे-धीरे ढीला पड़ गया।
+
+
+
+विवेक के दिल की धड़कन जैसे रुक गई।
+
+
+
+“नहीं… नहीं… ऐसा नहीं हो सकता…”
+
+उसने घबराकर कहा।
+
+
+
+उसने तुरंत उसके सीने पर हाथ रखा…
+
+
+
+कोई हलचल नहीं।
+
+
+
+उसने उसकी साँस महसूस करने की कोशिश की…
+
+
+
+कुछ नहीं।
+
+
+
+उसकी आँखों से आँसू बहने लगे।
+
+
+
+“तुम… मुझे छोड़कर नहीं जा सकती…”
+
+उसने रोते हुए कहा।
+
+
+
+लेकिन अब…
+
+
+
+वो जा चुकी थी।
+
+
+
+उसी पल…
+
+
+
+एम्बुलेंस की तेज़ आवाज़ पास आकर रुकी।
+
+
+
+दरवाज़ा खुला।
+
+
+
+दो लोग बाहर आए।
+
+
+
+“कहाँ है मरीज…?”
+
+उन्होंने पूछा।
+
+
+
+विवेक ने कुछ नहीं कहा।
+
+
+
+वो बस वहीं बैठा रहा…
+
+उसका सिर झुका हुआ…
+
+और उसकी आँखों से आँसू लगातार बहते हुए।
+
+
+
+उन लोगों ने आर्या को चेक किया…
+
+
+
+फिर एक-दूसरे की तरफ देखा।
+
+
+
+और बहुत धीरे से कहा—
+
+
+
+“लेट हो गए…”
+
+
+
+ये दो शब्द…
+
+
+
+उस रात के सबसे भारी शब्द थे।
+
+
+
+विवेक ने सिर उठाया।
+
+
+
+उसकी आँखों में अब आँसू नहीं थे…
+
+बस एक खालीपन था।
+
+
+
+एक सवाल…
+
+जो हमेशा उसके अंदर जिंदा रहने वाला था—
+
+
+
+“अगर… थोड़ी देर पहले कोई आ गया होता… तो क्या वो बच जाती…?”
+
+
+
+रात अब खत्म होने वाली थी।
+
+
+
+सुबह की हल्की रोशनी फैलने लगी थी।
+
+
+
+शहर अब जागने वाला था…
+
+
+
+लेकिन एक ज़िंदगी…
+
+हमेशा के लिए…
+
+सो चुकी थी।
+
+_________________________________________________
+
+
+
+अध्याय 8: एक गवाह की चुप्पी
+
+
+
+
+
+सुबह हो चुकी थी।
+
+
+
+सूरज की पहली किरणें धीरे-धीरे शहर की इमारतों पर फैलने लगी थीं। वही सड़कें, जो कुछ घंटों पहले खामोशी और डर से भरी थीं, अब सामान्य लगने लगी थीं। लोग अपने-अपने घरों से निकल रहे थे, जैसे कुछ हुआ ही न हो।
+
+
+
+लेकिन उस सड़क के एक कोने पर…
+
+वक्त अब भी ठहरा हुआ था।
+
+
+
+वहीं… जहाँ रात ने एक ज़िंदगी छीन ली थी।
+
+
+
+एम्बुलेंस जा चुकी थी।
+
+पुलिस अपनी औपचारिकताएँ पूरी कर रही थी।
+
+लोगों की भीड़ धीरे-धीरे इकट्ठा होने लगी थी।
+
+
+
+“क्या हुआ…?”
+
+“कौन थी ये…?”
+
+“कैसे हुआ ये सब…?”
+
+
+
+हर कोई सवाल पूछ रहा था।
+
+
+
+लेकिन किसी के पास जवाब नहीं था।
+
+
+
+और अगर था भी…
+
+तो वो कहने की हिम्मत नहीं कर पा रहा था।
+
+
+
+उसी भीड़ में…
+
+एक चेहरा ऐसा भी था…
+
+जो बाकी लोगों से अलग था।
+
+
+
+वो था—राहुल।
+
+
+
+राहुल उसी गली में रहता था।
+
+वही… जिसकी बालकनी से रात में आर्या साफ़ दिखाई दे रही थी।
+
+
+
+वही… जिसने सब कुछ देखा था।
+
+
+
+हर चीख…
+
+हर गिरता कदम…
+
+हर वो पल… जब आर्या मदद के लिए हाथ बढ़ा रही थी।
+
+
+
+वो सब कुछ जानता था।
+
+
+
+लेकिन…
+
+उसने कुछ नहीं किया।
+
+
+
+वो भीड़ में खड़ा था…
+
+लेकिन उसकी नज़रें ज़मीन पर थीं।
+
+
+
+उसके कानों में अब भी वही आवाज़ गूँज रही थी—
+
+
+
+“बचाओ…!”
+
+
+
+उसने अपने कानों को हल्के से दबाया…
+
+जैसे वो उस आवाज़ को बंद करना चाहता हो।
+
+
+
+लेकिन वो आवाज़…
+
+अब उसके अंदर बस चुकी थी।
+
+
+
+उसकी आँखों के सामने बार-बार वही दृश्य आ रहा था—
+
+
+
+आर्या…
+
+सड़क पर गिरती हुई…
+
+हाथ उठाकर मदद माँगती हुई…
+
+
+
+और वो…
+
+
+
+बालकनी में खड़ा…
+
+बस देखता हुआ।
+
+
+
+उसकी साँसें तेज़ हो गईं।
+
+
+
+“मैं… कुछ कर सकता था…”
+
+उसने खुद से कहा।
+
+
+
+उसके गले में कुछ अटक गया।
+
+
+
+वो याद करने लगा—
+
+
+
+उसने फोन उठाया था…
+
+सोचा था कि किसी को कॉल करे…
+
+या खुद नीचे जाए…
+
+
+
+लेकिन फिर…
+
+
+
+डर।
+
+
+
+वही डर…
+
+जो हर किसी के अंदर होता है—
+
+
+
+“अगर मैं फँस गया तो…?”
+
+“अगर मुझ पर इल्ज़ाम आ गया तो…?”
+
+“अगर ये कोई मुसीबत बन गई तो…?”
+
+
+
+और उसी डर ने…
+
+
+
+एक इंसान को चुप कर दिया।
+
+
+
+राहुल की आँखों से आँसू बहने लगे।
+
+
+
+उसने जल्दी से उन्हें पोंछ लिया।
+
+
+
+वो नहीं चाहता था कि कोई उसे रोते हुए देखे।
+
+
+
+क्योंकि यहाँ…
+
+हर कोई सिर्फ़ देखने आया था…
+
+महसूस करने नहीं।
+
+
+
+भीड़ में से एक आदमी बोला—
+
+
+
+“आजकल के लोग भी ना… कोई किसी की मदद नहीं करता…”
+
+
+
+राहुल ने सिर उठाया।
+
+
+
+उसकी आँखें उस आदमी पर टिक गईं।
+
+
+
+उसके मन में एक आवाज़ आई—
+
+
+
+“तू भी तो उन्हीं में से है…”
+
+
+
+वो कुछ बोलना चाहता था…
+
+
+
+लेकिन उसके होंठ नहीं खुले।
+
+
+
+क्योंकि सच बोलने के लिए…
+
+हिम्मत चाहिए होती है।
+
+
+
+और वो हिम्मत…
+
+उसके पास नहीं थी।
+
+
+
+पुलिस ने आसपास के लोगों से पूछताछ शुरू की—
+
+
+
+“किसी ने कुछ देखा…?”
+
+
+
+चारों तरफ खामोशी छा गई।
+
+
+
+सब एक-दूसरे का चेहरा देखने लगे।
+
+
+
+कोई आगे नहीं आया।
+
+
+
+राहुल का दिल ज़ोर-ज़ोर से धड़कने लगा।
+
+
+
+वो जानता था—
+
+
+
+“मैंने देखा है…”
+
+
+
+उसके कदम आगे बढ़ने को हुए…
+
+
+
+लेकिन फिर…
+
+
+
+वो रुक गया।
+
+
+
+“अगर मैंने बता दिया… तो…?”
+
+“अगर मुझे बार-बार बुलाया गया…?”
+
+“अगर मैं केस में फँस गया…?”
+
+
+
+उसका डर…
+
+फिर से जीत गया।
+
+
+
+उसने अपना सिर झुका लिया।
+
+
+
+“नहीं… मैंने कुछ नहीं देखा…”
+
+उसने मन ही मन कहा।
+
+
+
+पुलिस आगे बढ़ गई।
+
+
+
+और उसके साथ…
+
+सच भी आगे बढ़ गया…
+
+बिना बोले।
+
+
+
+राहुल वहीं खड़ा रहा।
+
+
+
+उसकी आँखों के सामने अब सब कुछ साफ़ था—
+
+
+
+अगर वो उस रात नीचे आ जाता…
+
+अगर वो एक कॉल कर देता…
+
+अगर वो सिर्फ़ एक कदम बढ़ा देता…
+
+
+
+तो शायद…
+
+
+
+आज ये भीड़ यहाँ नहीं होती।
+
+
+
+आज कोई रो नहीं रहा होता।
+
+
+
+आज एक ज़िंदगी…
+
+अब भी ज़िंदा होती।
+
+
+
+उसके दिल पर अब एक भारी बोझ था।
+
+
+
+पछतावे का बोझ।
+
+
+
+वो बोझ…
+
+जो शायद उम्रभर उसके साथ रहने वाला था।
+
+
+
+उसने आसमान की तरफ देखा।
+
+
+
+सूरज अब पूरी तरह निकल आया था।
+
+
+
+शहर अब जाग चुका था।
+
+
+
+लोग अपनी-अपनी ज़िंदगी में वापस लौट रहे थे।
+
+
+
+लेकिन राहुल…
+
+
+
+अब कभी पहले जैसा नहीं रह पाएगा।
+
+
+
+क्योंकि उसने सिर्फ़ एक लड़की को मरते हुए नहीं देखा था…
+
+
+
+उसने अपनी इंसानियत को…
+
+खामोश होते हुए देखा था।
+
+
+
+और वो खामोशी…
+
+
+
+अब उसकी ज़िंदगी की सबसे बड़ी आवाज़ बन चुकी थी।
+
+_________________________________________________
+
+
+ अध्याय 9: सुबह की सच्चाई
+
+
+
+
+सुबह अब पूरी तरह फैल चुकी थी।
+
+
+
+सूरज की रोशनी हर गली, हर छत, हर खिड़की तक पहुँच रही थी—जैसे वो इस शहर को एक नई शुरुआत देना चाहता हो। लोग अपने-अपने कामों में लग चुके थे। कहीं चाय बन रही थी, कहीं अख़बार पढ़ा जा रहा था, कहीं बच्चे स्कूल के लिए तैयार हो रहे थे।
+
+
+
+सब कुछ सामान्य लग रहा था।
+
+
+
+लेकिन उस एक सड़क पर…
+
+जहाँ रात ने एक कहानी खत्म की थी…
+
+वहाँ आज भी सब कुछ असामान्य था।
+
+
+
+वो जगह अब खाली थी।
+
+
+
+न आर्या थी…
+
+न वो सन्नाटा…
+
+न वो रात…
+
+
+
+बस कुछ हल्के निशान थे—
+
+सड़क पर खून के सूखे धब्बे…
+
+मिट्टी में घिसटने के निशान…
+
+और एक टूटी हुई चूड़ी का टुकड़ा…
+
+
+
+जो गवाही दे रहा था कि यहाँ कुछ हुआ था।
+
+
+
+कुछ ऐसा…
+
+जिसे भुलाना आसान नहीं होगा।
+
+
+
+धीरे-धीरे लोग उस जगह से गुजरने लगे।
+
+
+
+कुछ रुकते…
+
+देखते…
+
+और फिर आगे बढ़ जाते।
+
+
+
+“सुना है रात में कोई हादसा हुआ था…”
+
+एक आदमी ने दूसरे से कहा।
+
+
+
+“हाँ… कोई लड़की थी शायद…”
+
+दूसरे ने जवाब दिया।
+
+
+
+“बहुत बुरा हुआ…”
+
+पहले ने सिर हिलाते हुए कहा।
+
+
+
+और फिर…
+
+
+
+दोनों आगे बढ़ गए।
+
+
+
+जैसे ये सिर्फ़ एक खबर हो…
+
+कोई एहसास नहीं।
+
+
+
+पास ही चाय की दुकान पर भी वही चर्चा चल रही थी।
+
+
+
+“आजकल तो हालात बहुत खराब हैं…”
+
+एक बूढ़े आदमी ने कहा।
+
+
+
+“सही बात है… अब किसी पर भरोसा ही नहीं रहा…”
+
+दूसरे ने चाय की चुस्की लेते हुए जवाब दिया।
+
+
+
+“लेकिन किसी ने मदद क्यों नहीं की…?”
+
+तीसरे ने सवाल किया।
+
+
+
+कुछ पल के लिए…
+
+सब चुप हो गए।
+
+
+
+फिर एक ने धीरे से कहा—
+
+
+
+“कौन पड़े ऐसे चक्कर में…”
+
+
+
+और ये चार शब्द…
+
+
+
+पूरे समाज की सच्चाई बनकर सामने आ गए।
+
+
+
+उधर, विवेक अपने घर के बाहर बैठा था।
+
+
+
+उसकी आँखें सूजी हुई थीं।
+
+रातभर वो सो नहीं पाया था।
+
+
+
+उसके हाथ अब भी काँप रहे थे।
+
+
+
+बार-बार उसके दिमाग में वही पल घूम रहा था—
+
+
+
+आर्या की आखिरी साँस…
+
+उसकी आवाज़…
+
+उसका सवाल—
+
+
+
+“मैं… मर तो नहीं रही…?”
+
+
+
+विवेक ने अपनी आँखें बंद कर लीं।
+
+
+
+लेकिन वो आवाज़…
+
+अब भी उसके कानों में गूँज रही थी।
+
+
+
+उसने खुद से पूछा—
+
+
+
+“क्या मैं कुछ और कर सकता था…?”
+
+
+
+उसके अंदर एक लड़ाई चल रही थी।
+
+
+
+एक तरफ उसकी कोशिश थी—
+
+कि उसने मदद की… जितना कर सकता था उतना किया…
+
+
+
+लेकिन दूसरी तरफ…
+
+एक सवाल था—
+
+
+
+“क्या अगर मैं थोड़ा और जल्दी पहुँच जाता… तो क्या वो बच जाती…?”
+
+
+
+उसका दिल भारी हो गया।
+
+
+
+उसी समय…
+
+
+
+उसकी माँ उसके पास आईं।
+
+
+
+उन्होंने धीरे से उसके कंधे पर हाथ रखा।
+
+
+
+“तुमने जो किया… वो बहुत बड़ा काम था…”
+
+उन्होंने कहा।
+
+
+
+विवेक ने सिर झुका लिया।
+
+
+
+“लेकिन मैं उसे बचा नहीं पाया…”
+
+उसकी आवाज़ भर्रा गई।
+
+
+
+माँ ने उसे अपने पास खींच लिया।
+
+
+
+“हर चीज़ हमारे हाथ में नहीं होती…”
+
+उन्होंने धीरे से कहा।
+
+
+
+लेकिन ये बात…
+
+विवेक के दिल को सुकून नहीं दे पा रही थी।
+
+
+
+क्योंकि वो जानता था—
+
+
+
+“अगर सिस्टम थोड़ा तेज़ होता…
+
+अगर लोग थोड़ा जागते…
+
+तो शायद आज कहानी कुछ और होती…”
+
+
+
+उसी समय…
+
+
+
+गली में कुछ बच्चे खेलते हुए आए।
+
+
+
+उनमें से एक बच्चा उस जगह के पास रुक गया।
+
+
+
+“यहीं हुआ था ना…?”
+
+उसने अपने दोस्त से पूछा।
+
+
+
+“हाँ… मम्मी बता रही थीं…”
+
+दूसरे ने कहा।
+
+
+
+“डर नहीं लगता…?”
+
+पहले ने पूछा।
+
+
+
+दूसरा हँस पड़ा—
+
+
+
+“अरे अब तो सुबह हो गई है…”
+
+
+
+और दोनों फिर से खेलने लगे।
+
+
+
+वो मासूम थे…
+
+उन्हें नहीं पता था कि सुबह होने से…
+
+हर चीज़ ठीक नहीं हो जाती।
+
+
+
+कुछ कहानियाँ…
+
+रात के साथ खत्म नहीं होतीं…
+
+
+
+वो दिन में भी…
+
+जिंदा रहती हैं।
+
+
+
+उधर, पुलिस की गाड़ी फिर से उस गली में आई।
+
+
+
+कुछ लोग उतरे…
+
+नोट्स बनाए…
+
+तस्वीरें लीं…
+
+
+
+और फिर चले गए।
+
+
+
+उनके लिए ये सिर्फ़ एक केस था।
+
+
+
+एक फाइल…
+
+जो कुछ दिनों बाद बंद हो जाएगी।
+
+
+
+लेकिन उन लोगों के लिए…
+
+जिन्होंने उस रात कुछ महसूस किया था…
+
+
+
+ये एक कहानी थी…
+
+जो कभी खत्म नहीं होगी।
+
+
+
+राहुल भी दूर खड़ा सब देख रहा था।
+
+
+
+उसकी आँखें अब भी नीचे झुकी हुई थीं।
+
+
+
+वो उस जगह के पास जाना चाहता था…
+
+लेकिन उसके कदम आगे नहीं बढ़ पा रहे थे।
+
+
+
+क्योंकि वो जानता था—
+
+
+
+“ये सिर्फ़ एक जगह नहीं है…
+
+ये मेरी चुप्पी की गवाही है…”
+
+
+
+उसने धीरे से सिर उठाया…
+
+और उस जगह को देखा…
+
+
+
+जहाँ एक ज़िंदगी खत्म हुई थी…
+
+
+
+और एक समाज…
+
+नंगा हो गया था।
+
+
+
+सूरज अब आसमान में ऊपर चढ़ चुका था।
+
+
+
+शहर पूरी तरह जाग चुका था।
+
+
+
+हर कोई अपनी-अपनी ज़िंदगी में व्यस्त हो गया था।
+
+
+
+लेकिन उस सुबह…
+
+
+
+एक सच्चाई सबके सामने थी—
+
+
+
+हम सब ने…
+
+कुछ खो दिया था।
+
+
+
+शायद…
+
+अपनी इंसानियत का एक हिस्सा।
+
+
+
+और सबसे दर्दनाक बात ये थी…
+
+
+
+कि हमें इसका एहसास भी बहुत देर से हुआ।
+
+________________________________________________
+
+
+
+अध्याय 10: एक सवाल जो हमेशा ज़िंदा रहेगा
+
+
+
+
+
+समय बीत गया…
+
+
+
+दिन हफ्तों में बदल गए…
+
+और हफ्ते धीरे-धीरे महीनों में।
+
+
+
+शहर अपनी रफ्तार में वापस आ चुका था।
+
+सड़कें फिर से भीड़ से भर गई थीं।
+
+रातें फिर से रोशनी से जगमगाने लगी थीं।
+
+लोग फिर से हँसने लगे थे…
+
+
+
+सब कुछ फिर से वैसा ही हो गया था—
+
+जैसे उस रात कुछ हुआ ही न हो।
+
+
+
+लेकिन सच ये था…
+
+
+
+कुछ चीज़ें कभी वापस पहले जैसी नहीं होतीं।
+
+
+
+उस सड़क पर अब कोई निशान नहीं बचा था।
+
+न खून के धब्बे…
+
+न घिसटने के निशान…
+
+न कोई टूटी हुई चूड़ी…
+
+
+
+नगरपालिका ने सब साफ़ कर दिया था।
+
+
+
+लेकिन जो दाग दिखते नहीं…
+
+वो सबसे गहरे होते हैं।
+
+
+
+वो दाग अब लोगों के दिलों में थे।
+
+
+
+कुछ लोग भूल चुके थे…
+
+कुछ ने भूलने का नाटक कर लिया था…
+
+और कुछ… भूल ही नहीं पा रहे थे।
+
+
+
+विवेक उन्हीं में से एक था।
+
+
+
+वो अब पहले जैसा नहीं रहा था।
+
+
+
+उसकी आँखों में हमेशा एक खालीपन रहता था।
+
+जैसे वो हर वक्त किसी एक पल में अटका हुआ हो—
+
+वो पल… जब उसने पहली बार आर्या को देखा था।
+
+
+
+वो पल… जब उसने मदद के लिए फोन किया था…
+
+और वो पल… जब उसने उसकी आखिरी साँस महसूस की थी।
+
+
+
+वो हर रात सोने से पहले एक ही सवाल खुद से पूछता—
+
+
+
+“क्या मैं उसे बचा सकता था…?”
+
+
+
+और हर बार…
+
+
+
+उसे कोई जवाब नहीं मिलता।
+
+
+
+वो उस सड़क पर कई बार गया था।
+
+
+
+बस खड़ा रहता…
+
+कुछ देर तक उस जगह को देखता…
+
+और फिर चुपचाप लौट आता।
+
+
+
+जैसे वो वहाँ कुछ ढूँढ रहा हो—
+
+शायद एक जवाब…
+
+या शायद… खुद को माफ़ करने की वजह।
+
+
+
+उधर, राहुल भी बदल गया था।
+
+
+
+वो अब पहले की तरह लोगों के बीच खुलकर नहीं हँसता था।
+
+उसकी आँखों में हमेशा एक डर रहता था…
+
+और उससे भी बड़ा… पछतावा।
+
+
+
+उसने कई बार सोचा—
+
+
+
+“काश उस रात मैं नीचे चला गया होता…”
+
+
+
+“काश मैंने एक कॉल कर दिया होता…”
+
+
+
+“काश मैं डरता नहीं…”
+
+
+
+लेकिन अब…
+
+
+
+“काश” से कुछ बदलने वाला नहीं था।
+
+
+
+उसकी चुप्पी अब उसकी सजा बन चुकी थी।
+
+
+
+वो हर दिन उसी आवाज़ के साथ जी रहा था—
+
+
+
+“बचाओ…”
+
+
+
+वो आवाज़…
+
+जो अब कभी नहीं रुकेगी।
+
+
+
+और सिर्फ़ ये दो लोग ही नहीं…
+
+
+
+उस गली में रहने वाले हर इंसान के अंदर कहीं न कहीं…
+
+उस रात की एक परछाईं अब भी ज़िंदा थी।
+
+
+
+कोई उसे दबा रहा था…
+
+कोई उससे भाग रहा था…
+
+और कोई… उससे लड़ रहा था।
+
+
+
+लेकिन सच ये था—
+
+
+
+वो रात…
+
+अब इस शहर का हिस्सा बन चुकी थी।
+
+
+
+धीरे-धीरे…
+
+
+
+उस घटना की खबर भी पुरानी हो गई।
+
+
+
+अख़बारों ने लिखना बंद कर दिया…
+
+टीवी चैनलों ने नई खबरें पकड़ लीं…
+
+लोगों ने नई बातें शुरू कर दीं…
+
+
+
+लेकिन कुछ कहानियाँ…
+
+खबरों से नहीं…
+
+दिलों से जिंदा रहती हैं।
+
+
+
+और ये भी वैसी ही एक कहानी थी।
+
+
+
+एक दिन…
+
+
+
+विवेक उसी सड़क पर खड़ा था।
+
+
+
+शाम का समय था।
+
+
+
+सूरज ढल रहा था…
+
+और आसमान में हल्की नारंगी रोशनी फैल रही थी।
+
+
+
+वो चुपचाप उस जगह को देख रहा था।
+
+
+
+फिर उसने धीरे से कहा—
+
+
+
+“अगर उस रात… कोई एक इंसान और आ गया होता…”
+
+
+
+उसकी आवाज़ रुक गई।
+
+
+
+उसने गहरी साँस ली।
+
+
+
+“तो शायद… आज कहानी कुछ और होती…”
+
+
+
+उसकी आँखों से आँसू बह निकले।
+
+
+
+उसने उन्हें पोंछा नहीं।
+
+
+
+क्योंकि ये आँसू…
+
+अब उसकी आदत बन चुके थे।
+
+
+
+उसी समय…
+
+
+
+एक छोटी सी लड़की वहाँ से गुज़री।
+
+
+
+वो रुक गई।
+
+
+
+उसने विवेक की तरफ देखा।
+
+
+
+“भैया… आप यहाँ रोज़ क्यों आते हो…?”
+
+उसने मासूमियत से पूछा।
+
+
+
+विवेक कुछ पल चुप रहा।
+
+
+
+फिर उसने धीरे से कहा—
+
+
+
+“क्योंकि यहाँ… एक सवाल छूट गया है…”
+
+
+
+लड़की ने हैरानी से पूछा—
+
+
+
+“कौन सा सवाल…?”
+
+
+
+विवेक ने उसकी आँखों में देखा…
+
+
+
+और बहुत धीरे से कहा—
+
+
+
+“अगर उस रात… किसी ने मदद की होती…
+
+तो क्या वो आज ज़िंदा होती…?”
+
+
+
+लड़की कुछ समझ नहीं पाई।
+
+
+
+वो चुपचाप वहाँ से चली गई।
+
+
+
+लेकिन वो सवाल…
+
+
+
+वहीं रह गया।
+
+
+
+हवा में…
+
+दीवारों में…
+
+सड़क पर…
+
+
+
+और हर उस इंसान के दिल में…
+
+जिसने उस कहानी को सुना।
+
+
+
+शहर अब भी चल रहा था…
+
+
+
+लोग अब भी जी रहे थे…
+
+
+
+लेकिन उस रात की एक सच्चाई…
+
+हमेशा ज़िंदा रहेगी—
+
+
+
+कि कभी-कभी…
+
+एक छोटी सी हिम्मत…
+
+एक कदम आगे बढ़ाना…
+
+एक “मैं हूँ” कहना…
+
+
+
+किसी की पूरी ज़िंदगी बदल सकता है।
+
+
+
+और कभी-कभी…
+
+
+
+उस एक कदम की कमी…
+
+एक ज़िंदगी छीन लेती है।
+
+
+
+ये कहानी खत्म हो चुकी है…
+
+
+
+लेकिन उसका सवाल नहीं।
+
+
+
+क्योंकि वो सवाल…
+
+
+
+अब सिर्फ़ उस शहर का नहीं है…
+
+
+
+वो हर उस इंसान का है…
+
+जो कभी किसी की मदद कर सकता था…
+
+लेकिन नहीं कर पाया।
+
+
+
+और शायद…
+
+
+
+जब भी कहीं कोई आवाज़ गूंजेगी—
+
+
+
+“बचाओ…”
+
+
+
+तो ये सवाल…
+
+फिर से ज़िंदा हो जाएगा—
+
+
+
+“क्या इस बार… कोई आगे बढ़ेगा…?”
+
+_________________________________________________
+
+मोरल 
+
+
+
+उस रात सिर्फ़ एक लड़की नहीं मरी थी…
+
+मर गई थी वो उम्मीद, जो हर इंसान दूसरे इंसान से रखता है।
+
+
+
+सबने उसकी आवाज़ सुनी…
+
+लेकिन किसी ने उसे अपना नहीं समझा।
+
+
+
+याद रखना—
+
+किसी की आखिरी उम्मीद बनने का मौका हर किसी को नहीं मिलता,
+
+लेकिन जब मिलता है… और हम चुप रह जाते हैं,
+
+तो ज़िंदगी भर एक आवाज़ हमारा पीछा नहीं छोड़ती—
+
+
+
+“काश… उस दिन मैं रुक गया होता…”
+
+
+
+इंसान होना सिर्फ़ ज़िंदा होना नहीं है,
+
+इंसान होना है—किसी के दर्द को अपना समझना…
+
+और सही समय पर उसके लिए खड़ा हो जाना।
+
+
+
+क्योंकि कभी-कभी…
+
+हमारी एक हिम्मत… किसी की पूरी ज़िंदगी बन सकती है,
+
+और हमारी एक खामोशी… किसी की आखिरी साँस।
+
+_________________________________________
+
+यामिनी पांडे, नई दिल्ली
+
+
+
+
+
+
+
+    </script>
+
+    <!-- 1. TOP UTILITY BAR (DATE & TIME) -->
+    <div class="top-utility-bar">
+        <div class="utility-left">
+            <span class="utility-badge">100% FREE DIGITAL LIBRARY</span>
+            <span>Read & Listen Hindi & English E-Books Online Anytime</span>
+        </div>
+        <div class="top-utility-item">
+            <i class="fa-regular fa-clock"></i>
+            <span id="liveDateTime">Loading Date & Time...</span>
+        </div>
+    </div>
+
+    <!-- 2. MAIN STICKY HEADER -->
+    <header class="main-header">
+        <div class="header-inner">
+            <a href="https://www.maniebook.online/" id="headerLogoLink" class="site-logo">
+                <img id="siteLogoImg" src="" alt="Mani E-Book Logo">
+            </a>
+
+            <div class="nav-right-group">
+                <nav>
+                    <ul class="navbar-links" id="navbarLinks" aria-label="Main navigation">
+                        <li class="mobile-nav-close-row">
+                            <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close navigation">
+                                <i class="fa-solid fa-xmark"></i>
+                            </button>
+                        </li>
+                        <li><a href="https://www.maniebook.online/">Home</a></li>
+                        <li><a href="https://www.maniebook.online/#featured-book">About Us</a></li>
+                        <li><a href="https://www.maniebook.online/#videos-section">Authors</a></li>
+                        <li><a href="https://www.maniebook.online/#collections-section">Our Team</a></li>
+                        <li><a href="https://www.maniebook.online/#all-books-section">Become A Author</a></li>
+                        <li><a href="https://www.maniebook.online/">Disclaimer</a></li>
+                    </ul>
+                </nav>
+
+                <button class="saved-shelf-btn" onclick="openSavedShelf()" title="Your Saved Books">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span>My Shelf</span>
+                    <span class="saved-count-pill" id="savedCountBadge">0</span>
+                </button>
+
+                <button class="mobile-menu-toggle" onclick="toggleMobileNav()" aria-label="Toggle Menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE -->
+    <section class="full-bleed-header-banner" aria-label="Book Header Banner">
+        <img id="topHeaderBannerImg" src="" alt="Mani E-Book Header Banner">
+    </section>
+
+    <!-- 4. FULL-SCREEN BORDERED CONTENT SECTION -->
+    <main class="reader-main-wrapper">
+        <div class="reader-border-box theme-white" id="readerBorderBox">
+            <div class="reader-controls-bar">
+                <div class="ai-voice-toolbar" title="Listen Full Content in Clear AI Voice (Hindi & English)">
+                    <button type="button" class="ai-voice-btn" id="aiVoiceToggleBtn" onclick="toggleAIVoice()">
+                        <i class="fa-solid fa-volume-high" id="aiVoiceIcon"></i>
+                        <span id="aiVoiceLabel">Listen E-Book</span>
+                    </button>
+
+                    <div class="ai-audio-wave" id="aiAudioWave" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                    </div>
+
+                    <select id="aiVoiceRateSelect" class="ai-speed-select" onchange="changeAIVoiceSpeed()" title="Voice Speed">
+                        <option value="0.85">0.85x</option>
+                        <option value="1" selected>1.0x</option>
+                        <option value="1.15">1.15x</option>
+                        <option value="1.3">1.3x</option>
+                    </select>
+
+                    <button type="button" class="ai-voice-stop-btn" id="aiVoiceStopBtn" onclick="stopAIVoice(true)" title="Stop Voice">
+                        <i class="fa-solid fa-stop"></i> Stop
+                    </button>
+
+                    <span class="ai-voice-status-text" id="aiVoiceStatus">Listen Hindi &amp; English Voice</span>
+                </div>
+
+                <div class="theme-switcher-wrapper">
+                    <div class="desktop-theme-boxes" role="group" aria-label="Reading Theme">
+                        <button type="button" class="theme-box-btn box-white active-theme" id="themeBtnWhite" onclick="setReaderTheme('white')">
+                            <i class="fa-regular fa-sun"></i> White
+                        </button>
+                        <button type="button" class="theme-box-btn box-cream" id="themeBtnCream" onclick="setReaderTheme('cream')">
+                            <i class="fa-solid fa-book-open"></i> Cream
+                        </button>
+                        <button type="button" class="theme-box-btn box-dark" id="themeBtnDark" onclick="setReaderTheme('dark')">
+                            <i class="fa-solid fa-moon"></i> Dark
+                        </button>
+                    </div>
+
+                    <select id="mobileThemeDropdown" class="mobile-theme-dropdown" onchange="setReaderTheme(this.value)" aria-label="Select Reading Theme">
+                        <option value="white" selected>Theme: White</option>
+                        <option value="cream">Theme: Cream</option>
+                        <option value="dark">Theme: Dark</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- AUTO-FORMATTED LEFT-ALIGNED CONTENT AREA -->
+            <article class="story-content-area" id="storyContentArea">
+                <div class="story-book-header">
+                    <!-- Title & Views automatic BOOK_SETTINGS se load honge -->
+                    <h1 class="story-book-title" data-book-title></h1>
+                    <div class="story-book-meta">
+                        <span><i class="fa-solid fa-eye" style="color:#f17329;"></i> <span data-book-views></span> Views</span>
+                        <span><i class="fa-solid fa-language" style="color:#2563eb;"></i> Listen Hindi &amp; English Voice</span>
+                    </div>
+                </div>
+
+                <div id="formattedStoryBody"></div>
+
+                <div class="story-end-bar">
+                    <div style="font-weight:700; font-size:14px;">&copy; Mani E-Book Digital Edition</div>
+                    <button type="button" class="story-share-btn" onclick="shareThisBook()">
+                        <i class="fa-solid fa-share-nodes"></i> Share This Book
+                    </button>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- SAVED SHELF MODAL -->
+    <div class="lib-overlay" id="savedShelfOverlay" onclick="closeSavedShelf()">
+        <div class="lib-popup" onclick="event.stopPropagation()">
+            <span class="lib-close" onclick="closeSavedShelf()">&times;</span>
+            <h3 style="margin-bottom: 8px; color: #1e3a8a;"><i class="fa-solid fa-bookmark" style="color:#f17329;"></i> My Saved Reading Shelf</h3>
+            <p style="font-size:13px; color:#64748b; margin-bottom:14px;">Click below to bookmark this book anytime.</p>
+            <div id="savedShelfBody" style="padding:14px; border:1px solid #e2e8f0; border-radius:12px;"></div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Mani E-Book. All Rights Reserved.</p>
+        <p>Read Free Books Anytime, Anywhere</p>
+    </footer>
+
+    <div id="maniToast" class="mani-toast" role="status" aria-live="polite"></div>
+
+    <script>
+        /* ================= SINGLE-SOURCE SYNC FOR BOOK TITLE & VIEWS ================= */
+        function syncBookSettings() {
+            const title = (BOOK_SETTINGS.bookTitle || "").trim();
+            const views = (BOOK_SETTINGS.bookViews || "").trim();
+
+            document.querySelectorAll('[data-book-title]').forEach(el => {
+                el.textContent = title;
+            });
+
+            document.querySelectorAll('[data-book-views]').forEach(el => {
+                el.textContent = views;
+            });
+
+            const bannerEl = document.getElementById('topHeaderBannerImg');
+            if (bannerEl && BOOK_SETTINGS.headerBannerUrl) bannerEl.src = BOOK_SETTINGS.headerBannerUrl;
+
+            const logoEl = document.getElementById('siteLogoImg');
+            if (logoEl && BOOK_SETTINGS.siteLogoUrl) logoEl.src = BOOK_SETTINGS.siteLogoUrl;
+
+            document.title = title ? `${title} | Mani E-Book` : "Mani E-Book | Digital Reader";
+        }
+        syncBookSettings();
+
+        /* ================= LIVE DATE & TIME ================= */
+        function updateLiveClock() {
+            const now = new Date();
+            const clockEl = document.getElementById('liveDateTime');
+            if (clockEl) {
+                clockEl.textContent = now.toLocaleString('en-IN', {
+                    weekday: 'short',
+                    day: '2-digit',
+                    month: 'short',
+                    year: 'numeric',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                    second: '2-digit',
+                    hour12: true
+                });
+            }
+        }
+        setInterval(updateLiveClock, 1000);
+        updateLiveClock();
+
+        /* ================= MOBILE NAVIGATION ================= */
+        function toggleMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            const isOpen = nav.classList.toggle('open');
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', String(isOpen));
+        }
+
+        function closeMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            if (nav) nav.classList.remove('open');
+            document.body.style.overflow = '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', 'false');
+        }
+
+        /* ================= TOAST NOTIFICATION ================= */
+        let toastTimer = null;
+        function showManiToast(message) {
+            const toast = document.getElementById('maniToast');
+            if (!toast) return;
+            toast.innerHTML = `<i class="fa-solid fa-circle-check" style="color:#4ade80;"></i> <span>${message}</span>`;
+            toast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove('show'), 2800);
+        }
+
+        /* ================= THEME SWITCHER ================= */
+        function setReaderTheme(themeName) {
+            const box = document.getElementById('readerBorderBox');
+            if (!box) return;
+
+            box.classList.remove('theme-white', 'theme-cream', 'theme-dark');
+            if (themeName === 'cream') box.classList.add('theme-cream');
+            else if (themeName === 'dark') box.classList.add('theme-dark');
+            else {
+                themeName = 'white';
+                box.classList.add('theme-white');
+            }
+
+            const btnWhite = document.getElementById('themeBtnWhite');
+            const btnCream = document.getElementById('themeBtnCream');
+            const btnDark = document.getElementById('themeBtnDark');
+            if (btnWhite) btnWhite.classList.toggle('active-theme', themeName === 'white');
+            if (btnCream) btnCream.classList.toggle('active-theme', themeName === 'cream');
+            if (btnDark) btnDark.classList.toggle('active-theme', themeName === 'dark');
+
+            const mobileSelect = document.getElementById('mobileThemeDropdown');
+            if (mobileSelect && mobileSelect.value !== themeName) {
+                mobileSelect.value = themeName;
+            }
+        }
+
+        /* ================= MY SHELF BOOKMARK SYSTEM ================= */
+        function isCurrentBookSaved() {
+            try {
+                const list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                return list.includes(BOOK_SETTINGS.bookTitle);
+            } catch (e) {
+                return false;
+            }
+        }
+
+        function updateSavedBadge() {
+            const badge = document.getElementById('savedCountBadge');
+            if (badge) badge.textContent = isCurrentBookSaved() ? '1' : '0';
+        }
+
+        function toggleCurrentBookSave() {
+            try {
+                let list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                if (list.includes(BOOK_SETTINGS.bookTitle)) {
+                    list = list.filter(t => t !== BOOK_SETTINGS.bookTitle);
+                    showManiToast('Removed from My Shelf');
+                } else {
+                    list.push(BOOK_SETTINGS.bookTitle);
+                    showManiToast('Saved to My Shelf!');
+                }
+                localStorage.setItem('maniEbookSingleSaved', JSON.stringify(list));
+            } catch (e) {}
+            updateSavedBadge();
+            openSavedShelf();
+        }
+
+        function openSavedShelf() {
+            const body = document.getElementById('savedShelfBody');
+            const saved = isCurrentBookSaved();
+            body.innerHTML = `
+                <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; text-align:left;">
+                    <img src="${BOOK_SETTINGS.coverImageUrl}" alt="${BOOK_SETTINGS.bookTitle}" style="width:52px; height:76px; object-fit:cover; border-radius:6px;">
+                    <div style="flex:1;">
+                        <div style="font-weight:800; color:#0f172a; font-size:14px;">${BOOK_SETTINGS.bookTitle}</div>
+                        <div style="font-size:12px; color:#64748b; margin-top:2px;"><i class="fa-solid fa-eye" style="color:#f17329;"></i> ${BOOK_SETTINGS.bookViews} Views</div>
+                    </div>
+                    <button type="button" onclick="toggleCurrentBookSave()" style="padding:8px 14px; border-radius:8px; border:none; background:${saved ? '#dc2626' : '#1e3a8a'}; color:#fff; font-weight:700; font-size:12px; cursor:pointer;">
+                        ${saved ? 'Remove' : 'Save Book'}
+                    </button>
+                </div>
+            `;
+            document.getElementById('savedShelfOverlay').style.display = 'flex';
+        }
+
+        function closeSavedShelf() {
+            document.getElementById('savedShelfOverlay').style.display = 'none';
+        }
+        updateSavedBadge();
+
+        /* ================= AUTO-FORMATTER FOR RAW SIMPLE CONTENT ================= */
+        let formattedBlocks = [];
+
+        function escapeHTML(str) {
+            return str
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function buildFormattedStoryContent() {
+            const rawScript = document.getElementById('rawBookStoryText');
+            const container = document.getElementById('formattedStoryBody');
+            if (!rawScript || !container) return;
+
+            const rawText = rawScript.textContent || '';
+            const lines = rawText
+                .split(/\r?\n/)
+                .map(line => line.trim())
+                .filter(line => line.length > 0);
+
+            container.innerHTML = '';
+            formattedBlocks = [];
+
+            lines.forEach((line, index) => {
+                if (index === 0 && /^\d+[kKmM]?\s*Views$/i.test(line)) {
+                    return;
+                }
+
+                if (/^[_\-*=]{5,}$/.test(line)) {
+                    const hr = document.createElement('hr');
+                    hr.className = 'story-divider';
+                    container.appendChild(hr);
+                    return;
+                }
+
+                const isMainHeading = /^(भूमिका|प्रस्तावना|उपसंहार|अध्याय\s*\d+|chapter\s*\d+|part\s*\d+|भाग\s*\d+)/i.test(line);
+
+                const isSubHeading = !isMainHeading && (
+                    /^\d+\.\s+[^।.!?]{3,90}$/.test(line) ||
+                    (line.length <= 75 && !/[।.!?,:;"“”'’]$/.test(line) && index > 0)
+                );
+
+                let el;
+                if (isMainHeading) {
+                    el = document.createElement('h2');
+                    el.className = 'story-chapter-heading';
+                    el.innerHTML = escapeHTML(line);
+                } else if (isSubHeading) {
+                    el = document.createElement('h3');
+                    el.className = 'story-sub-heading';
+                    el.innerHTML = escapeHTML(line);
+                } else {
+                    el = document.createElement('p');
+                    el.className = 'story-paragraph';
+                    if (/^["“'‘]/.test(line)) {
+                        el.classList.add('dialogue-line');
+                    }
+                    el.innerHTML = escapeHTML(line);
+                }
+
+                const blockIndex = formattedBlocks.length;
+                el.setAttribute('data-block-index', String(blockIndex));
+                container.appendChild(el);
+
+                formattedBlocks.push({
+                    index: blockIndex,
+                    text: line,
+                    element: el
+                });
+            });
+        }
+
+        buildFormattedStoryContent();
+
+        function shareThisBook() {
+            const pageUrl = window.location.href;
+            const shareText = `पढ़ें "${BOOK_SETTINGS.bookTitle}" पूरी किताब मुफ्त में Mani E-Book पर: ${pageUrl}`;
+            if (navigator.share) {
+                navigator.share({
+                    title: BOOK_SETTINGS.bookTitle,
+                    text: shareText,
+                    url: pageUrl
+                }).catch(() => {});
+            } else if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(shareText).then(() => {
+                    showManiToast('Book link copied! Share with your friends.');
+                });
+            } else {
+                showManiToast('Share link ready: ' + pageUrl);
+            }
+        }
+
+        /* ================= ZERO-ERROR AI VOICE ENGINE ================= */
+        const voiceEngine = {
+            isPlaying: false,
+            isPaused: false,
+            sentenceQueue: [],
+            currentIndex: 0,
+            sessionToken: 0,
+            keepAliveTimer: null,
+            voices: []
+        };
+
+        function loadSystemVoices() {
+            if (!('speechSynthesis' in window)) return;
+            const list = window.speechSynthesis.getVoices();
+            if (list && list.length > 0) {
+                voiceEngine.voices = list;
+            }
+        }
+
+        if ('speechSynthesis' in window) {
+            loadSystemVoices();
+            window.speechSynthesis.onvoiceschanged = loadSystemVoices;
+        }
+
+        function detectTextLanguage(text) {
+            const hindiChars = text.match(/[\u0900-\u097F]/g) || [];
+            const englishChars = text.match(/[A-Za-z]/g) || [];
+            return hindiChars.length >= englishChars.length ? 'hi-IN' : 'en-IN';
+        }
+
+        function getBestVoiceForLang(langCode) {
+            if (!voiceEngine.voices || voiceEngine.voices.length === 0) {
+                loadSystemVoices();
+            }
+            const voices = voiceEngine.voices || [];
+            if (voices.length === 0) return null;
+
+            const isHindi = langCode.startsWith('hi');
+            const preferredNames = isHindi
+                ? ['natural', 'neural', 'swara', 'madhur', 'google हिन्दी', 'google hindi', 'hindi', 'hi-in', 'lekha', 'hemant', 'kalpana']
+                : ['natural', 'neural', 'aria', 'jenny', 'guy', 'neerja', 'prabhat', 'google uk english', 'google us english', 'samantha', 'daniel', 'en-in', 'en-us', 'en-gb'];
+
+            for (const kw of preferredNames) {
+                const match = voices.find(v => {
+                    const nameLow = (v.name || '').toLowerCase();
+                    const langLow = (v.lang || '').toLowerCase();
+                    const langOk = isHindi ? langLow.startsWith('hi') : langLow.startsWith('en');
+                    return langOk && nameLow.includes(kw);
+                });
+                if (match) return match;
+            }
+
+            const fallback = voices.find(v => (v.lang || '').toLowerCase().startsWith(isHindi ? 'hi' : 'en'));
+            return fallback || voices[0];
+        }
+
+        function buildSentenceQueue() {
+            const queue = [];
+            for (const block of formattedBlocks) {
+                const cleaned = block.text
+                    .replace(/[—–]+/g, ', ')
+                    .replace(/\s+/g, ' ')
+                    .trim();
+                if (!cleaned) continue;
+
+                const sentences = cleaned.match(/[^।.!?]+[।.!?]*|[^।.!?]+$/g) || [cleaned];
+                for (let s of sentences) {
+                    s = s.trim();
+                    if (!s) continue;
+                    if (s.length <= 155) {
+                        queue.push({ text: s, blockIndex: block.index });
+                    } else {
+                        const parts = s.split(/([,;:])/);
+                        let buf = '';
+                        for (const p of parts) {
+                            if ((buf + p).length > 155 && buf.trim().length > 0) {
+                                queue.push({ text: buf.trim(), blockIndex: block.index });
+                                buf = p;
+                            } else {
+                                buf += p;
+                            }
+                        }
+                        if (buf.trim()) {
+                            queue.push({ text: buf.trim(), blockIndex: block.index });
+                        }
+                    }
+                }
+            }
+            return queue;
+        }
+
+        function highlightCurrentBlock(blockIndex) {
+            document.querySelectorAll('.speaking-now').forEach(el => el.classList.remove('speaking-now'));
+            if (blockIndex === null || blockIndex === undefined) return;
+            const block = formattedBlocks[blockIndex];
+            if (block && block.element) {
+                block.element.classList.add('speaking-now');
+                const rect = block.element.getBoundingClientRect();
+                const inView = rect.top >= 90 && rect.bottom <= (window.innerHeight - 60);
+                if (!inView) {
+                    block.element.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+            }
+        }
+
+        function updateAIVoiceUI() {
+            const btn = document.getElementById('aiVoiceToggleBtn');
+            const icon = document.getElementById('aiVoiceIcon');
+            const label = document.getElementById('aiVoiceLabel');
+            const wave = document.getElementById('aiAudioWave');
+            const stopBtn = document.getElementById('aiVoiceStopBtn');
+            const statusText = document.getElementById('aiVoiceStatus');
+
+            if (!btn) return;
+
+            btn.classList.remove('playing', 'paused');
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                btn.classList.add('playing');
+                icon.className = 'fa-solid fa-pause';
+                label.textContent = 'Pause Voice';
+                wave.classList.add('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Reading aloud...';
+            } else if (voiceEngine.isPlaying && voiceEngine.isPaused) {
+                btn.classList.add('paused');
+                icon.className = 'fa-solid fa-play';
+                label.textContent = 'Resume Voice';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Paused (Click Resume to continue)';
+            } else {
+                icon.className = 'fa-solid fa-volume-high';
+                label.textContent = 'Listen E-Book';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'none';
+                if (statusText) statusText.textContent = 'Listen Hindi & English Voice';
+            }
+        }
+
+        function startKeepAlive() {
+            stopKeepAlive();
+            voiceEngine.keepAliveTimer = setInterval(() => {
+                if (voiceEngine.isPlaying && !voiceEngine.isPaused && 'speechSynthesis' in window) {
+                    if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+                        window.speechSynthesis.pause();
+                        window.speechSynthesis.resume();
+                    }
+                }
+            }, 8500);
+        }
+
+        function stopKeepAlive() {
+            if (voiceEngine.keepAliveTimer) {
+                clearInterval(voiceEngine.keepAliveTimer);
+                voiceEngine.keepAliveTimer = null;
+            }
+        }
+
+        function cancelSpeechSynthesis() {
+            voiceEngine.sessionToken++;
+            stopKeepAlive();
+            if ('speechSynthesis' in window) {
+                try {
+                    window.speechSynthesis.cancel();
+                } catch (e) {}
+            }
+        }
+
+        function speakFromCurrentIndex(token) {
+            if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+
+            if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                stopAIVoice(false);
+                showManiToast('Complete E-Book Audio Finished');
+                return;
+            }
+
+            const item = voiceEngine.sentenceQueue[voiceEngine.currentIndex];
+            highlightCurrentBlock(item.blockIndex);
+
+            const langCode = detectTextLanguage(item.text);
+            const utterance = new SpeechSynthesisUtterance(item.text);
+            const selectedVoice = getBestVoiceForLang(langCode);
+
+            if (selectedVoice) {
+                utterance.voice = selectedVoice;
+                utterance.lang = selectedVoice.lang || langCode;
+            } else {
+                utterance.lang = langCode;
+            }
+
+            const rateSelect = document.getElementById('aiVoiceRateSelect');
+            utterance.rate = rateSelect ? parseFloat(rateSelect.value) || 1.0 : 1.0;
+            utterance.pitch = 1.0;
+            utterance.volume = 1.0;
+
+            utterance.onend = function () {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                voiceEngine.currentIndex++;
+                speakFromCurrentIndex(token);
+            };
+
+            utterance.onerror = function (event) {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                if (event && (event.error === 'interrupted' || event.error === 'canceled')) return;
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 120);
+            };
+
+            try {
+                window.speechSynthesis.speak(utterance);
+            } catch (e) {
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 150);
+            }
+        }
+
+        function toggleAIVoice() {
+            if (!('speechSynthesis' in window)) {
+                showManiToast('आपके ब्राउज़र में AI Voice उपलब्ध नहीं है।');
+                return;
+            }
+
+            if (!voiceEngine.isPlaying) {
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    voiceEngine.sentenceQueue = buildSentenceQueue();
+                }
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    showManiToast('पढ़ने के लिए कोई कंटेंट नहीं मिला।');
+                    return;
+                }
+                if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                    voiceEngine.currentIndex = 0;
+                }
+
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                voiceEngine.isPlaying = true;
+                voiceEngine.isPaused = false;
+                updateAIVoiceUI();
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+                showManiToast('Start Reading');
+                return;
+            }
+
+            if (!voiceEngine.isPaused) {
+                voiceEngine.isPaused = true;
+                cancelSpeechSynthesis();
+                updateAIVoiceUI();
+                showManiToast('Pause Reading');
+                return;
+            }
+
+            voiceEngine.isPaused = false;
+            const token = ++voiceEngine.sessionToken;
+            updateAIVoiceUI();
+            startKeepAlive();
+            speakFromCurrentIndex(token);
+            showManiToast('Start Again Reading');
+        }
+
+        function changeAIVoiceSpeed() {
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+            }
+        }
+
+        function stopAIVoice(showMsg) {
+            cancelSpeechSynthesis();
+            voiceEngine.isPlaying = false;
+            voiceEngine.isPaused = false;
+            voiceEngine.currentIndex = 0;
+            highlightCurrentBlock(null);
+            updateAIVoiceUI();
+            if (showMsg) {
+                showManiToast('Stop Reading');
+            }
+        }
+
+        window.addEventListener('beforeunload', () => {
+            cancelSpeechSynthesis();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeMobileNav();
+                closeSavedShelf();
+            }
+        });
+
+        /* ================= STRICT SECURITY ================= */
+        (function enforceStrictSecurity() {
+            document.addEventListener('contextmenu', function (e) {
+                e.preventDefault();
+                return false;
+            }, { capture: true });
+
+            ['copy', 'cut', 'dragstart', 'drop', 'dragover', 'selectstart'].forEach(function (evt) {
+                document.addEventListener(evt, function (e) {
+                    e.preventDefault();
+                    return false;
+                }, { capture: true });
+            });
+
+            document.addEventListener('keydown', function (e) {
+                const key = (e.key || '').toLowerCase();
+                const ctrlOrMeta = e.ctrlKey || e.metaKey;
+
+                if (e.key === 'F12' || e.keyCode === 123) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && e.shiftKey && ['i', 'j', 'c', 'k', 'm'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && ['u', 's', 'p', 'c', 'x', 'a', '+', '-', '=', '_', '0'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+            }, { capture: true });
+
+            window.addEventListener('wheel', function (e) {
+                if (e.ctrlKey || e.metaKey) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+
+            ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (gEvt) {
+                document.addEventListener(gEvt, function (e) {
+                    e.preventDefault();
+                }, { passive: false, capture: true });
+            });
+
+            document.addEventListener('touchmove', function (e) {
+                if (e.touches && e.touches.length > 1) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+        })();
+    </script>
+</body>
+</html>
