@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <meta name="description" content="Mani E-Book — Read Full Digital Book Online with Interactive 3D Page Flip & AI Audio Experience.">
+    <meta name="description" content="Mani E-Book — Read Full Digital Book Online ">
     <meta name="author" content="Mani E-Book">
-    <title>Mani E-Book | Interactive 3D Flip Book Reader</title>
+    <title>Mani E-Book | Digital Reader</title>
 
     <!-- Website Favicon Icon -->
     <link rel="icon" type="image/jpeg" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
@@ -21,7 +21,7 @@
             --primary-blue: #2563eb;
             --accent-orange: #f17329;
             --accent-gold: #d97706;
-            --surface-bg: #f8fafc;
+            --surface-bg: #f1f5f9;
             --text-dark: #0f172a;
             --text-muted: #475569;
             --footer-red: #d32f2f;
@@ -204,7 +204,6 @@
         .mobile-nav-close-row { display: none; }
 
         /* ================= 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE ================= */
-        /* Exact same compact banner proportion on both Desktop and Mobile — prevents stretching on mobile */
         .full-bleed-header-banner {
             width: 100vw;
             max-width: 100%;
@@ -234,297 +233,145 @@
             }
         }
 
-        /* ================= 4. CENTERED PORTRAIT BOOK COVER SHOWCASE ================= */
-        .book-showcase-section {
+        /* ================= 4. FULL-SCREEN BORDERED CONTENT READER CONTAINER ================= */
+        .reader-main-wrapper {
             width: 100%;
-            max-width: 960px;
-            margin: 24px auto 36px auto;
-            padding: 20px 16px 34px 16px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
+            padding: 18px 18px 28px 18px;
         }
 
-        /* Adaptive Portrait Cover Frame: fits ANY image size/aspect cleanly without distortion or error */
-        .cover-stage-wrapper {
-            position: relative;
-            width: min(320px, 78vw);
-            aspect-ratio: 2 / 3;
-            margin: 0 auto;
-            perspective: 1600px;
-            cursor: pointer;
-            border-radius: 6px 14px 14px 6px;
-            background: linear-gradient(145deg, #fffdf8 0%, #f5ebd6 100%);
-            box-shadow:
-                -10px 16px 34px rgba(15, 23, 42, 0.26),
-                0 4px 12px rgba(15, 23, 42, 0.12),
-                inset 0 0 0 1px rgba(217, 119, 6, 0.25);
-            transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.38s ease;
+        .reader-border-box {
+            width: 100%;
+            background: #ffffff;
+            color: #0f172a;
+            border: 2px solid #cbd5e1;
+            border-radius: 14px;
+            box-shadow: 0 10px 32px rgba(15, 23, 42, 0.08);
             overflow: hidden;
+            transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
         }
 
-        .cover-stage-wrapper:hover {
-            transform: translateY(-6px) rotateY(-6deg);
-            box-shadow:
-                -16px 22px 42px rgba(15, 23, 42, 0.32),
-                0 8px 18px rgba(30, 58, 138, 0.18);
+        /* Theme Variants for Reader Border Box */
+        .reader-border-box.theme-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
         }
 
-        /* Realistic Book Spine Left Edge */
-        .cover-stage-wrapper::before {
-            content: "";
-            position: absolute;
-            top: 0;
-            left: 0;
-            bottom: 0;
-            width: 14px;
-            background: linear-gradient(90deg, rgba(255,255,255,0.45) 0%, rgba(0,0,0,0.28) 52%, rgba(255,255,255,0.18) 100%);
-            z-index: 4;
-            pointer-events: none;
+        .reader-border-box.theme-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
         }
 
-        /* Glossy Light Reflection Sweep */
-        .cover-stage-wrapper::after {
-            content: "";
-            position: absolute;
-            top: -30%;
-            left: -90%;
-            width: 50%;
-            height: 160%;
-            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.45), transparent);
-            transform: skewX(-24deg);
-            animation: coverGlossSweep 4s ease-in-out infinite;
-            z-index: 5;
-            pointer-events: none;
+        .reader-border-box.theme-dark {
+            background-color: #0f172a;
+            color: #f1f5f9;
+            border-color: #334155;
         }
 
-        @keyframes coverGlossSweep {
-            0%, 45% { left: -90%; opacity: 0; }
-            60% { opacity: 0.9; }
-            85%, 100% { left: 145%; opacity: 0; }
-        }
-
-        /* Any size cover image fits cleanly inside portrait frame without overflow or stretching */
-        .cover-stage-wrapper img.book-cover-img {
+        /* ================= TOP BAR ABOVE TEXT: AI VOICE + THEME BOXES / MOBILE DROPDOWN ================= */
+        .reader-controls-bar {
             width: 100%;
-            height: 100%;
-            object-fit: cover;
-            object-position: center;
-            display: block;
-            border-radius: 6px 14px 14px 6px;
-        }
-
-        /* Views Counter Badge on Top-Right of Book Cover */
-        .book-views-badge {
-            position: absolute;
-            top: 12px;
-            right: 12px;
-            z-index: 6;
-            background: rgba(15, 23, 42, 0.86);
-            backdrop-filter: blur(6px);
-            -webkit-backdrop-filter: blur(6px);
-            color: #ffffff;
-            border: 1px solid rgba(255, 255, 255, 0.22);
-            padding: 5px 12px;
-            border-radius: 999px;
-            font-size: 12px;
-            font-weight: 800;
-            letter-spacing: 0.4px;
-            display: inline-flex;
+            padding: 14px 24px;
+            background: rgba(15, 23, 42, 0.04);
+            border-bottom: 1.5px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            justify-content: space-between;
             align-items: center;
-            gap: 6px;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.32);
+            flex-wrap: wrap;
+            gap: 12px;
         }
 
-        .book-views-badge i {
-            color: #fbbf24;
-            font-size: 12px;
+        .reader-border-box.theme-cream .reader-controls-bar {
+            background: rgba(180, 145, 85, 0.12);
+            border-bottom-color: rgba(180, 145, 85, 0.35);
         }
 
-        /* Book Title Below Cover */
-        .showcase-book-title {
-            margin-top: 22px;
-            font-size: clamp(22px, 3vw, 32px);
+        .reader-border-box.theme-dark .reader-controls-bar {
+            background: #1e293b;
+            border-bottom-color: #334155;
+        }
+
+        /* Left Side: AI Voice Player Controls */
+        .ai-voice-toolbar {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .ai-voice-btn {
+            background: linear-gradient(135deg, #f17329 0%, #ea580c 100%);
+            color: #ffffff;
+            border: none;
+            padding: 9px 18px;
+            border-radius: 8px;
+            font-size: 13.5px;
             font-weight: 800;
-            color: var(--primary-navy);
-            line-height: 1.3;
-            max-width: 720px;
-        }
-
-        /* Animated Hindi Instruction Prompt Below Title */
-        .click-to-read-prompt {
-            margin-top: 10px;
+            cursor: pointer;
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            padding: 8px 18px;
-            border-radius: 999px;
-            background: linear-gradient(135deg, #fff7ed 0%, #ffedd5 100%);
-            border: 1px solid #fdba74;
-            color: #c2410c;
-            font-size: 13.5px;
-            font-weight: 700;
-            cursor: pointer;
-            box-shadow: 0 4px 14px rgba(241, 115, 41, 0.14);
-            animation: promptPulseFloat 2.1s ease-in-out infinite;
-        }
-
-        .click-to-read-prompt i {
-            color: var(--accent-orange);
-            font-size: 14px;
-        }
-
-        @keyframes promptPulseFloat {
-            0%, 100% {
-                transform: translateY(0) scale(1);
-                box-shadow: 0 4px 14px rgba(241, 115, 41, 0.14);
-            }
-            50% {
-                transform: translateY(-3px) scale(1.03);
-                box-shadow: 0 8px 20px rgba(241, 115, 41, 0.28);
-            }
-        }
-
-        /* ================= 5. FULL-SCREEN 3D PAPER FLIP BOOK READER MODAL ================= */
-        .flipbook-fullscreen-overlay {
-            display: none;
-            position: fixed;
-            inset: 0;
-            width: 100vw;
-            height: 100vh;
-            height: 100dvh;
-            background: radial-gradient(circle at center, #1e293b 0%, #090d16 100%);
-            z-index: 99999;
-            flex-direction: column;
-            justify-content: space-between;
-            overflow: hidden;
-        }
-
-        .flipbook-fullscreen-overlay.active {
-            display: flex;
-            animation: readerFadeIn 0.28s ease forwards;
-        }
-
-        @keyframes readerFadeIn {
-            from { opacity: 0; }
-            to { opacity: 1; }
-        }
-
-        /* Reader Top Control Strip */
-        .flip-reader-topbar {
-            width: 100%;
-            padding: 9px 16px;
-            background: rgba(15, 23, 42, 0.95);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 10px;
-            color: #ffffff;
-            flex-shrink: 0;
-            z-index: 15;
-            flex-wrap: wrap;
-        }
-
-        .flip-topbar-title {
-            font-size: 14px;
-            font-weight: 800;
-            color: #f8fafc;
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
-            max-width: 34vw;
-        }
-
-        .flip-topbar-actions {
-            display: flex;
-            align-items: center;
-            gap: 7px;
-            flex-wrap: wrap;
-            margin-left: auto;
-        }
-
-        /* AI Audio Player Controls inside Flip Book Topbar */
-        .ai-audio-controls-group {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            background: rgba(30, 58, 138, 0.55);
-            border: 1px solid rgba(96, 165, 250, 0.45);
-            padding: 3px 8px;
-            border-radius: 999px;
-        }
-
-        .ai-audio-btn {
-            background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
-            color: #ffffff;
-            border: none;
-            padding: 5px 12px;
-            border-radius: 999px;
-            font-size: 11.5px;
-            font-weight: 800;
-            cursor: pointer;
-            display: inline-flex;
-            align-items: center;
-            gap: 5px;
-            white-space: nowrap;
-            box-shadow: 0 2px 8px rgba(234, 88, 12, 0.4);
+            box-shadow: 0 4px 12px rgba(234, 88, 12, 0.28);
             transition: transform 0.15s ease, background 0.2s ease;
         }
 
-        .ai-audio-btn:hover {
-            transform: scale(1.03);
+        .ai-voice-btn:hover {
+            transform: translateY(-1px);
         }
 
-        .ai-audio-btn.playing {
+        .ai-voice-btn.playing {
             background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
-            box-shadow: 0 2px 10px rgba(22, 163, 74, 0.5);
+            box-shadow: 0 4px 12px rgba(22, 163, 74, 0.32);
         }
 
-        .ai-audio-btn.paused {
+        .ai-voice-btn.paused {
             background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.32);
         }
 
-        .ai-audio-stop-btn {
-            background: rgba(255, 255, 255, 0.15);
-            color: #f8fafc;
-            border: 1px solid rgba(255, 255, 255, 0.25);
-            width: 26px;
-            height: 26px;
-            border-radius: 50%;
-            font-size: 11px;
-            cursor: pointer;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            transition: background 0.2s;
-        }
-
-        .ai-audio-stop-btn:hover {
+        .ai-voice-stop-btn {
             background: #dc2626;
-            border-color: #dc2626;
+            color: #ffffff;
+            border: none;
+            padding: 9px 13px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .ai-voice-stop-btn:hover {
+            background: #b91c1c;
         }
 
         .ai-speed-select {
-            background: #0f172a;
-            color: #fde68a;
-            border: 1px solid rgba(253, 230, 138, 0.35);
-            border-radius: 999px;
-            padding: 3px 7px;
-            font-size: 11px;
+            background: #ffffff;
+            color: #0f172a;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 8px 10px;
+            font-size: 13px;
             font-weight: 700;
             cursor: pointer;
             outline: none;
         }
 
+        .reader-border-box.theme-dark .ai-speed-select {
+            background: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
         .ai-audio-wave {
             display: none;
             align-items: flex-end;
-            gap: 2px;
-            height: 12px;
-            padding: 0 2px;
+            gap: 3px;
+            height: 16px;
+            padding: 0 4px;
         }
 
         .ai-audio-wave.active {
@@ -532,9 +379,9 @@
         }
 
         .ai-audio-wave span {
-            width: 2.5px;
+            width: 3px;
             height: 100%;
-            background: #4ade80;
+            background: #16a34a;
             border-radius: 2px;
             animation: audioWaveBounce 0.7s ease-in-out infinite;
         }
@@ -543,432 +390,230 @@
         .ai-audio-wave span:nth-child(3) { animation-delay: 0.3s; }
 
         @keyframes audioWaveBounce {
-            0%, 100% { height: 3px; }
-            50% { height: 12px; }
+            0%, 100% { height: 4px; }
+            50% { height: 16px; }
         }
 
-        .flip-theme-buttons {
+        .ai-voice-status-text {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #475569;
+        }
+
+        .reader-border-box.theme-dark .ai-voice-status-text {
+            color: #cbd5e1;
+        }
+
+        /* Right Side: Desktop 3 Theme Boxes (White, Cream, Dark) & Mobile Dropdown */
+        .theme-switcher-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .desktop-theme-boxes {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .theme-box-btn {
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+            border: 2px solid transparent;
             display: inline-flex;
             align-items: center;
             gap: 6px;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
         }
 
-        .flip-theme-btn {
-            padding: 5px 9px;
-            border-radius: 6px;
-            border: 1px solid rgba(255,255,255,0.22);
-            font-size: 11px;
-            font-weight: 700;
-            cursor: pointer;
+        .theme-box-btn:hover {
+            transform: translateY(-1px);
         }
 
-        .flip-theme-cream { background: #fdf8ee; color: #1e293b; }
-        .flip-theme-white { background: #ffffff; color: #0f172a; }
-        .flip-theme-night { background: #1e293b; color: #f8fafc; }
-
-        .flip-theme-mobile-group {
-            display: none;
-            align-items: center;
-            gap: 6px;
-        }
-
-        .flip-theme-select {
-            background: #fdf8ee;
+        .theme-box-btn.box-white {
+            background-color: #ffffff;
             color: #0f172a;
-            border: 1px solid rgba(255, 255, 255, 0.35);
-            border-radius: 7px;
-            padding: 5px 8px;
-            font-size: 11.5px;
+            border-color: #cbd5e1;
+        }
+
+        .theme-box-btn.box-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .theme-box-btn.box-dark {
+            background-color: #0f172a;
+            color: #ffffff;
+            border-color: #475569;
+        }
+
+        .theme-box-btn.active-theme {
+            border-color: var(--accent-orange) !important;
+            box-shadow: 0 0 0 2px rgba(241, 115, 41, 0.28);
+        }
+
+        .mobile-theme-dropdown {
+            display: none;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 13px;
             font-weight: 800;
+            border: 1.5px solid #cbd5e1;
+            background-color: #ffffff;
+            color: #0f172a;
             cursor: pointer;
             outline: none;
         }
 
-        .flip-theme-select.theme-white {
-            background: #ffffff;
-            color: #0f172a;
-        }
-
-        .flip-theme-select.theme-night {
-            background: #1e293b;
+        .reader-border-box.theme-dark .mobile-theme-dropdown {
+            background-color: #0f172a;
             color: #f8fafc;
+            border-color: #475569;
         }
 
-        .flip-close-btn {
-            background: #dc2626;
-            color: #ffffff;
-            border: none;
-            padding: 6px 12px;
-            border-radius: 8px;
-            font-size: 12px;
-            font-weight: 800;
-            cursor: pointer;
-            display: inline-flex;
-            align-items: center;
-            gap: 5px;
-            flex-shrink: 0;
-        }
-
-        /* Main Full-Screen Book Stage */
-        .flip-book-stage {
-            flex: 1;
+        /* ================= FORMATTED STORY CONTENT AREA (LEFT ALIGNED) ================= */
+        .story-content-area {
             width: 100%;
-            height: 100%;
-            padding: 10px 14px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            perspective: 2400px;
-            overflow: hidden;
-            position: relative;
-        }
-
-        /* The Open Book Container */
-        .realistic-book-shell {
-            position: relative;
-            width: 100%;
-            max-width: 1280px;
-            height: 100%;
-            max-height: calc(100dvh - 114px);
-            display: flex;
-            border-radius: 12px;
-            box-shadow:
-                0 25px 60px rgba(0, 0, 0, 0.65),
-                0 0 0 6px #3e2723,
-                0 0 0 8px #5d4037;
-            background: #fdf8ee;
-            overflow: hidden;
-            transform-style: preserve-3d;
-        }
-
-        /* Center Spine Crease Shadow on Desktop Two-Page Spread */
-        .realistic-book-shell.two-page-mode::after {
-            content: "";
-            position: absolute;
-            top: 0;
-            bottom: 0;
-            left: 50%;
-            width: 36px;
-            transform: translateX(-50%);
-            background: linear-gradient(90deg,
-                rgba(0,0,0,0) 0%,
-                rgba(0,0,0,0.08) 38%,
-                rgba(0,0,0,0.22) 50%,
-                rgba(0,0,0,0.08) 62%,
-                rgba(0,0,0,0) 100%);
-            pointer-events: none;
-            z-index: 8;
-        }
-
-        /* Individual Book Page Sheet */
-        .book-leaf-pane {
-            flex: 1;
-            height: 100%;
-            padding: 26px 32px 20px 32px;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            position: relative;
-            overflow: hidden;
-            background: linear-gradient(180deg, #fffdf9 0%, #fcf5e5 100%);
-            color: #1e293b;
-            transition: background 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
-        }
-
-        /* Active Audio Reading Page Highlight */
-        .book-leaf-pane.audio-active-page {
-            box-shadow: inset 0 0 0 2px rgba(241, 115, 41, 0.45);
-        }
-
-        .realistic-book-shell.two-page-mode .book-leaf-pane:first-child {
-            border-right: 1px solid rgba(180, 155, 115, 0.35);
-        }
-
-        /* Paper Texture Subtle Lines */
-        .book-leaf-pane::before {
-            content: "";
-            position: absolute;
-            inset: 0;
-            background-image: radial-gradient(rgba(120, 90, 40, 0.04) 1px, transparent 0);
-            background-size: 18px 18px;
-            pointer-events: none;
-        }
-
-        /* Night Theme Overrides */
-        .realistic-book-shell.theme-night .book-leaf-pane {
-            background: linear-gradient(180deg, #162032 0%, #0f172a 100%);
-            color: #e2e8f0;
-        }
-        .realistic-book-shell.theme-white .book-leaf-pane {
-            background: #ffffff;
-            color: #0f172a;
-        }
-
-        /* Page Header & Footer inside each page */
-        .leaf-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            font-size: 11px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.8px;
-            opacity: 0.6;
-            padding-bottom: 8px;
-            border-bottom: 1px solid rgba(148, 163, 184, 0.28);
-            flex-shrink: 0;
-        }
-
-        /* Full-Height Story Body Filled Cleanly to Bottom */
-        .leaf-text-body {
-            flex: 1;
-            padding: 14px 0;
-            font-size: 19px;
-            line-height: 1.72;
-            text-align: left;
-            overflow: hidden;
-            display: flex;
-            flex-direction: column;
-            justify-content: flex-start;
-            align-items: flex-start;
+            padding: 28px 34px 36px 34px;
+            text-align: left !important;
+            font-size: 18.5px;
+            line-height: 1.85;
             word-wrap: break-word;
+            overflow-wrap: break-word;
         }
 
-        .leaf-text-body p {
-            width: 100%;
-            margin-bottom: 12px;
+        .story-book-header {
             text-align: left;
-            text-indent: 0;
+            padding-bottom: 18px;
+            margin-bottom: 24px;
+            border-bottom: 2px solid rgba(148, 163, 184, 0.35);
         }
 
-        .leaf-text-body p:last-child {
-            margin-bottom: 0;
-        }
-
-        .leaf-footer {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            font-size: 12px;
-            font-weight: 700;
-            opacity: 0.65;
-            padding-top: 8px;
-            border-top: 1px solid rgba(148, 163, 184, 0.28);
-            flex-shrink: 0;
-        }
-
-        /* ================= REALISTIC 3D PAPER PAGE TURN OVERLAY ================= */
-        .paper-turn-leaf {
-            position: absolute;
-            top: 0;
-            bottom: 0;
-            width: 50%;
-            background: linear-gradient(90deg, #f5ebd6 0%, #fffdf8 18%, #fdf6e7 100%);
-            box-shadow: -12px 0 28px rgba(0, 0, 0, 0.28);
-            z-index: 20;
-            pointer-events: none;
-            display: none;
-            backface-visibility: hidden;
-        }
-
-        .paper-turn-leaf.turn-next {
-            display: block;
-            right: 0;
-            transform-origin: left center;
-            animation: realisticPageFlipNext 0.58s cubic-bezier(0.32, 0.08, 0.24, 1) forwards;
-        }
-
-        .paper-turn-leaf.turn-prev {
-            display: block;
-            left: 0;
-            transform-origin: right center;
-            animation: realisticPageFlipPrev 0.58s cubic-bezier(0.32, 0.08, 0.24, 1) forwards;
-        }
-
-        /* Mobile single-page flip width */
-        .realistic-book-shell.single-page-mode .paper-turn-leaf {
-            width: 100%;
-        }
-
-        @keyframes realisticPageFlipNext {
-            0% {
-                transform: rotateY(0deg) skewY(0deg);
-                box-shadow: -4px 0 14px rgba(0,0,0,0.18);
-            }
-            45% {
-                transform: rotateY(-92deg) skewY(-2deg);
-                box-shadow: -24px 0 40px rgba(0,0,0,0.38);
-            }
-            100% {
-                transform: rotateY(-180deg) skewY(0deg);
-                box-shadow: 0 0 0 rgba(0,0,0,0);
-            }
-        }
-
-        @keyframes realisticPageFlipPrev {
-            0% {
-                transform: rotateY(0deg) skewY(0deg);
-                box-shadow: 4px 0 14px rgba(0,0,0,0.18);
-            }
-            45% {
-                transform: rotateY(92deg) skewY(2deg);
-                box-shadow: 24px 0 40px rgba(0,0,0,0.38);
-            }
-            100% {
-                transform: rotateY(180deg) skewY(0deg);
-                box-shadow: 0 0 0 rgba(0,0,0,0);
-            }
-        }
-
-        /* ================= LAST PAGE (BOOK CLOSING SCREEN: LOGO + TITLE + SHARE BUTTON) ================= */
-        .book-closing-screen {
-            width: 100%;
-            height: 100%;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            padding: 28px 20px;
-            background: radial-gradient(circle at top, #fffbf2 0%, #f6ead2 100%);
-            color: #0f172a;
-            position: relative;
-        }
-
-        .realistic-book-shell.theme-night .book-closing-screen {
-            background: radial-gradient(circle at top, #1e293b 0%, #0f172a 100%);
-            color: #f8fafc;
-        }
-
-        .closing-logo-box {
-            background: #ffffff;
-            padding: 12px 22px;
-            border-radius: 14px;
-            box-shadow: 0 10px 26px rgba(15, 23, 42, 0.12);
-            border: 1px solid #e2e8f0;
-            margin-bottom: 22px;
-        }
-
-        .closing-logo-box img {
-            height: 58px;
-            width: auto;
-            object-fit: contain;
-        }
-
-        .closing-end-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            background: #fef3c7;
-            color: #92400e;
-            border: 1px solid #fcd34d;
-            padding: 4px 14px;
-            border-radius: 999px;
-            font-size: 11.5px;
-            font-weight: 800;
-            letter-spacing: 0.8px;
-            margin-bottom: 12px;
-        }
-
-        .closing-book-title {
-            font-size: clamp(22px, 3vw, 34px);
+        .story-book-title {
+            font-size: clamp(24px, 3vw, 34px);
             font-weight: 800;
             color: var(--primary-navy);
-            max-width: 640px;
             line-height: 1.3;
-            margin-bottom: 24px;
+            text-align: left;
         }
 
-        .realistic-book-shell.theme-night .closing-book-title {
+        .reader-border-box.theme-dark .story-book-title {
             color: #fde68a;
         }
 
-        .closing-share-btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            padding: 14px 32px;
-            border: none;
-            border-radius: 999px;
-            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
-            color: #ffffff;
-            font-size: 16px;
-            font-weight: 800;
-            cursor: pointer;
-            box-shadow: 0 10px 26px rgba(22, 163, 74, 0.35);
-            transition: transform 0.2s ease, box-shadow 0.2s ease;
-        }
-
-        .closing-share-btn:hover {
-            transform: translateY(-3px) scale(1.03);
-            box-shadow: 0 14px 32px rgba(22, 163, 74, 0.45);
-        }
-
-        .closing-reread-btn {
-            margin-top: 14px;
-            background: transparent;
-            border: 1.5px solid #94a3b8;
-            color: inherit;
-            padding: 8px 18px;
-            border-radius: 999px;
-            font-size: 13px;
-            font-weight: 700;
-            cursor: pointer;
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-        }
-
-        /* Reader Bottom Navigation Controls */
-        .flip-reader-bottombar {
-            width: 100%;
-            padding: 10px 18px;
-            background: rgba(15, 23, 42, 0.94);
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 18px;
-            color: #ffffff;
-            flex-shrink: 0;
-            z-index: 10;
-        }
-
-        .flip-nav-btn {
-            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-navy) 100%);
-            color: #ffffff;
-            border: 1px solid rgba(255,255,255,0.2);
-            padding: 9px 20px;
-            border-radius: 999px;
+        .story-book-meta {
+            margin-top: 6px;
             font-size: 13.5px;
+            font-weight: 700;
+            opacity: 0.78;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        /* Auto-Formatted Elements Inside Story Body */
+        .story-chapter-heading {
+            font-size: clamp(20px, 2.4vw, 25px);
             font-weight: 800;
-            cursor: pointer;
+            color: #b45309;
+            margin-top: 34px;
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 1.5px solid rgba(217, 119, 6, 0.35);
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-chapter-heading {
+            color: #fbbf24;
+            border-bottom-color: rgba(251, 191, 36, 0.35);
+        }
+
+        .story-sub-heading {
+            font-size: clamp(17.5px, 2vw, 20.5px);
+            font-weight: 800;
+            color: #1e3a8a;
+            margin-top: 24px;
+            margin-bottom: 10px;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-sub-heading {
+            color: #93c5fd;
+        }
+
+        .story-divider {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(148, 163, 184, 0.6), rgba(148, 163, 184, 0.1));
+            margin: 26px 0;
+        }
+
+        .story-paragraph {
+            margin-bottom: 14px;
+            text-align: left !important;
+            padding: 3px 6px;
+            border-radius: 6px;
+            transition: background-color 0.2s ease;
+        }
+
+        .story-paragraph.dialogue-line {
+            font-weight: 600;
+        }
+
+        /* Highlight currently spoken paragraph during AI Voice playback */
+        .story-paragraph.speaking-now,
+        .story-chapter-heading.speaking-now,
+        .story-sub-heading.speaking-now {
+            background-color: rgba(241, 115, 41, 0.16);
+            box-shadow: -3px 0 0 #f17329;
+        }
+
+        .reader-border-box.theme-dark .story-paragraph.speaking-now,
+        .reader-border-box.theme-dark .story-chapter-heading.speaking-now,
+        .reader-border-box.theme-dark .story-sub-heading.speaking-now {
+            background-color: rgba(251, 191, 36, 0.18);
+            box-shadow: -3px 0 0 #fbbf24;
+        }
+
+        /* Bottom Share & End Strip Inside Reader Border Box */
+        .story-end-bar {
+            margin-top: 32px;
+            padding-top: 20px;
+            border-top: 2px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            text-align: left;
+        }
+
+        .story-share-btn {
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            transition: all 0.2s;
-        }
-
-        .flip-nav-btn:hover:not(:disabled) {
-            background: var(--accent-orange);
-            transform: translateY(-1px);
-        }
-
-        .flip-nav-btn:disabled {
-            opacity: 0.38;
-            cursor: not-allowed;
-        }
-
-        .flip-page-indicator {
-            font-size: 13.5px;
+            padding: 11px 22px;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            color: #ffffff;
+            font-size: 14px;
             font-weight: 800;
-            color: #fde68a;
-            min-width: 120px;
-            text-align: center;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(22, 163, 74, 0.28);
         }
 
-        /* ================= 6. SAVED SHELF MODAL ================= */
+        .story-share-btn:hover {
+            opacity: 0.94;
+        }
+
+        /* ================= SAVED SHELF MODAL ================= */
         .lib-overlay {
             display: none;
             position: fixed;
@@ -1001,7 +646,7 @@
             cursor: pointer;
         }
 
-        /* ================= 7. FOOTER (ONLY FOOTER AT BOTTOM) ================= */
+        /* ================= FOOTER (SAME AS ORIGINAL) ================= */
         .site-footer {
             width: 100%;
             background-color: var(--footer-red);
@@ -1082,74 +727,43 @@
                 cursor: pointer;
             }
 
-            /* Mobile Full-Screen Flip Reader Optimization */
-            .flip-reader-topbar {
-                padding: 7px 10px;
-                gap: 6px;
+            /* Mobile Full-Screen Bordered Content & Dropdown Theme Switcher */
+            .reader-main-wrapper {
+                padding: 10px 10px 20px 10px;
             }
-            .flip-topbar-title {
-                display: none;
-            }
-            .flip-topbar-actions {
-                width: 100%;
-                justify-content: space-between;
-                align-items: center;
-                flex-wrap: nowrap;
-                gap: 6px;
-            }
-            .ai-audio-controls-group {
-                padding: 3px 6px;
-                gap: 4px;
-                min-width: 0;
-            }
-            .ai-audio-btn {
-                padding: 5px 9px;
-                font-size: 11px;
-            }
-            .ai-speed-select {
-                padding: 3px 5px;
-                font-size: 10.5px;
-            }
-            .flip-theme-buttons {
-                display: none;
-            }
-            .flip-theme-mobile-group {
-                display: inline-flex;
-                align-items: center;
-                gap: 6px;
-                flex-shrink: 0;
-            }
-            .flip-theme-select {
-                padding: 5px 7px;
-                font-size: 11px;
-            }
-            .flip-close-btn {
-                padding: 5px 10px;
-                font-size: 11px;
-            }
-            .flip-book-stage {
-                padding: 6px 8px;
-            }
-            .realistic-book-shell {
-                max-height: calc(100dvh - 104px);
+
+            .reader-border-box {
                 border-radius: 10px;
-                box-shadow: 0 16px 40px rgba(0, 0, 0, 0.65), 0 0 0 3px #4e342e;
             }
-            .book-leaf-pane {
-                padding: 16px 16px 14px 16px;
+
+            .reader-controls-bar {
+                padding: 10px 12px;
+                gap: 8px;
             }
-            .leaf-text-body {
-                font-size: 16.5px;
-                line-height: 1.68;
-                padding: 10px 0;
+
+            /* Hide Desktop 3 Boxes on Mobile, Show Dropdown */
+            .desktop-theme-boxes {
+                display: none !important;
             }
-            .flip-nav-btn {
-                padding: 8px 15px;
+
+            .mobile-theme-dropdown {
+                display: inline-block !important;
+            }
+
+            .ai-voice-btn {
+                padding: 8px 12px;
                 font-size: 12.5px;
             }
-            .flip-page-indicator {
+
+            .ai-speed-select {
+                padding: 7px 8px;
                 font-size: 12px;
-                min-width: 96px;
+            }
+
+            .story-content-area {
+                padding: 18px 16px 26px 16px;
+                font-size: 16.5px;
+                line-height: 1.78;
             }
         }
     </style>
@@ -1157,31 +771,34 @@
 <body>
 
     <!-- =========================================================================
-         EASY CONFIGURATION BLOCK FOR ADMIN / OWNER (EDIT ONLY HERE)
-         Visitors will not see these values in the source — you can directly update
-         Book Title, Views Count (1, 100, 1K, 20K, 100K), Cover Image, Header Banner,
-         and Full Book Text below!
+         EASY CONFIGURATION BLOCK FOR ADMIN / OWNER (SIRF YAHAN EDIT KAREIN)
+         Aapko sirf yahan Book Title, Views, Banner aur neeche #rawBookStoryText
+         me apna simple text dalna hai — baaki sab automatic set ho jayega!
          ========================================================================= -->
     <script>
         const BOOK_CONFIG = {
-            // 1. Book Views Count (You can enter 1, 100, 1K, 20K, 100K, or any custom count)
+            // 1. Book Views Count
             bookViewsCount: "200K",
 
             // 2. Book Title
             bookTitle: "खून के आँसू और काँच का महल",
 
-            // 3. Cover Image URL (Any image size automatically fits cleanly inside the portrait frame)
+            // 3. Cover Image URL (My Shelf ke liye)
             coverImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNr5383ulUBhDpqRe_LAgxXpgpsrvOD2XsC2kS3RwwnTREI0f_fuKrWhyeuuUpcs1DSUCY5M011NMAd_NojYjN0DzSJq7OoXJ86FncYv_Y197UlPd-sku6ltVrQEbZh49DVr6gD4WkkdXnFaEcnF1muxKbi66akjcVwnh1arjkX-jJBGPs8XECLkAkkpH5/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg",
 
             // 4. Full-Width Corner-to-Corner Header Image URL
             headerBannerUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjel1RMy7ZHZZsNjxrJ30gmmGQQxaA-NE04iGx4KPj5S-Z5JSLztXVz-7vUsSzmEMP0I32bkDMGcgzRGAlOAS9fclrwTv0iiU5wvxVLNyJMajQrg4vEs2AdpM5OU14kwh-E5gXoQnLXs6jyrsY5l8iA1z2MYHAcM7HMsRslv8MQ1hFCsdQ2oktedKU4DSg4/s1600/bookcover.png",
 
-            // 5. Website Logo URL (Used in the Header and the Final Closing Page)
+            // 5. Website Logo URL
             siteLogoUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipa2JUqgSdfGTpJvsbhv3CLA1a_r4ReqpLK3Np6aKsQIePitUtvcLnunyfpVeOg5Enuu9LiVwHsuX4hWeq_bokbSE3aB5SHxcWEId95mIul4-Rn_daTv7aInRcR-PP3eKcbnjeDM3qR5OOVAnHp2hX47ZmYfr3kgPd7CEjSyf6DGUb17pVWpPy7i7JLxQ3/w400-h400/Copy%20of%20SGMC%20NEW.jpeg"
         };
     </script>
 
-    <!-- PASTE YOUR FULL BOOK TEXT DIRECTLY HERE (No formatting changes needed; the reader automatically paginates every page cleanly and reads both Hindi & English clearly in AI Voice) -->
+    <!-- =========================================================================
+         YAHAN APNA SIMPLE CONTENT PASTE KAREIN (EK HI JAGAH PAR)
+         Code khud isko headings, paragraphs aur left-aligned layout me set karega
+         aur AI Voice Hindi aur English dono me saaf-saaf bolegi!
+         ========================================================================= -->
     <script type="text/plain" id="rawBookStoryText">
 198K Views
 
@@ -6048,117 +5665,102 @@ ________________________________________________________________________________
         </div>
     </header>
 
-    <!-- 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE (EXACT SAME PROPORTION ON DESKTOP & MOBILE) -->
+    <!-- 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE -->
     <section class="full-bleed-header-banner" aria-label="Book Header Banner">
         <img id="topHeaderBannerImg"
              src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjel1RMy7ZHZZsNjxrJ30gmmGQQxaA-NE04iGx4KPj5S-Z5JSLztXVz-7vUsSzmEMP0I32bkDMGcgzRGAlOAS9fclrwTv0iiU5wvxVLNyJMajQrg4vEs2AdpM5OU14kwh-E5gXoQnLXs6jyrsY5l8iA1z2MYHAcM7HMsRslv8MQ1hFCsdQ2oktedKU4DSg4/s1600/bookcover.png"
              alt="Mani E-Book Header Banner">
     </section>
 
-    <!-- 4. CENTERED PORTRAIT BOOK COVER SHOWCASE -->
-    <main class="book-showcase-section">
-        <div class="cover-stage-wrapper" onclick="openFlipBookReader()" role="button" tabindex="0" aria-label="Click the cover image to read the full book">
-            <!-- Book Views Counter Badge -->
-            <div class="book-views-badge" title="Total Book Views">
-                <i class="fa-solid fa-eye"></i>
-                <span id="bookViewsText">200K</span>
-            </div>
-
-            <!-- Portrait Book Cover Image (Auto-scales any image size cleanly) -->
-            <img id="mainBookCoverImg"
-                 class="book-cover-img"
-                 src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNr5383ulUBhDpqRe_LAgxXpgpsrvOD2XsC2kS3RwwnTREI0f_fuKrWhyeuuUpcs1DSUCY5M011NMAd_NojYjN0DzSJq7OoXJ86FncYv_Y197UlPd-sku6ltVrQEbZh49DVr6gD4WkkdXnFaEcnF1muxKbi66akjcVwnh1arjkX-jJBGPs8XECLkAkkpH5/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg"
-                 alt="Book Cover">
-        </div>
-
-        <!-- Book Title Below Cover -->
-        <h1 class="showcase-book-title" id="showcaseBookTitle">खून के आँसू और काँच का महल</h1>
-
-        <!-- Animated Prompt Below Title -->
-        <div class="click-to-read-prompt" onclick="openFlipBookReader()" role="button" tabindex="0">
-            <i class="fa-solid fa-book-open-reader"></i>
-            <span>Read Full Book</span>
-        </div>
-    </main>
-
-    <!-- 5. FULL-SCREEN 3D PAPER FLIP BOOK READER OVERLAY WITH AI AUDIOBOOK -->
-    <div id="flipBookOverlay" class="flipbook-fullscreen-overlay" role="dialog" aria-modal="true" aria-label="Interactive Flip Book Reader">
-        <!-- Top Bar with AI Voice Audio Player -->
-        <div class="flip-reader-topbar">
-            <div class="flip-topbar-title" id="readerTopBookTitle">खून के आँसू और काँच का महल</div>
-            <div class="flip-topbar-actions">
-                <!-- AI Audio Book Controls (Auto-detects Hindi & English, Auto-flips pages till end) -->
-                <div class="ai-audio-controls-group" title="Listen Full Book in Clear AI Voice (Hindi & English)">
-                    <button type="button" class="ai-audio-btn" id="aiAudioToggleBtn" onclick="toggleBookAudio()">
-                        <i class="fa-solid fa-headphones" id="aiAudioIcon"></i>
-                        <span id="aiAudioLabel">Listen E-Book</span>
+    <!-- 4. FULL-SCREEN BORDERED CONTENT SECTION (NO BOOK COVER, AI VOICE ON TOP, 3 THEME BOXES / MOBILE DROPDOWN, LEFT-ALIGNED CONTENT) -->
+    <main class="reader-main-wrapper">
+        <div class="reader-border-box theme-white" id="readerBorderBox">
+            <!-- TOP BAR ABOVE CONTENT: AI VOICE + THEME SWITCHER -->
+            <div class="reader-controls-bar">
+                <!-- AI Voice Controls (Hindi & English Auto-Detect, Pause & Resume from exact spot) -->
+                <div class="ai-voice-toolbar" title="Listen Full Content in Clear AI Voice (Hindi & English)">
+                    <button type="button" class="ai-voice-btn" id="aiVoiceToggleBtn" onclick="toggleAIVoice()">
+                        <i class="fa-solid fa-volume-high" id="aiVoiceIcon"></i>
+                        <span id="aiVoiceLabel">Listen E-Book</span>
                     </button>
+
                     <div class="ai-audio-wave" id="aiAudioWave" aria-hidden="true">
                         <span></span><span></span><span></span>
                     </div>
-                    <select id="aiAudioRateSelect" class="ai-speed-select" onchange="changeAudioSpeed()" title="Voice Speed">
-                        <option value="0.9">0.9x</option>
+
+                    <select id="aiVoiceRateSelect" class="ai-speed-select" onchange="changeAIVoiceSpeed()" title="Voice Speed">
+                        <option value="0.85">0.85x</option>
                         <option value="1" selected>1.0x</option>
                         <option value="1.15">1.15x</option>
                         <option value="1.3">1.3x</option>
                     </select>
-                    <button type="button" class="ai-audio-stop-btn" id="aiAudioStopBtn" onclick="stopBookAudio(true)" title="Stop Audio" style="display:none;">
-                        <i class="fa-solid fa-stop"></i>
+
+                    <button type="button" class="ai-voice-stop-btn" id="aiVoiceStopBtn" onclick="stopAIVoice(true)" title="Stop Voice">
+                        <i class="fa-solid fa-stop"></i> Stop
                     </button>
+
+                    <span class="ai-voice-status-text" id="aiVoiceStatus">Listen Hindi &amp; English Voice</span>
                 </div>
 
-                <div class="flip-theme-buttons">
-                    <button type="button" class="flip-theme-btn flip-theme-cream" onclick="setFlipTheme('cream')">Cream</button>
-                    <button type="button" class="flip-theme-btn flip-theme-white" onclick="setFlipTheme('white')">White</button>
-                    <button type="button" class="flip-theme-btn flip-theme-night" onclick="setFlipTheme('night')">Night</button>
-                    <button type="button" class="flip-close-btn" onclick="closeFlipBookReader()">
-                        <i class="fa-solid fa-xmark"></i> Close
-                    </button>
-                </div>
+                <!-- Theme Controls: 3 Boxes on Desktop (White, Cream, Dark) & Dropdown on Mobile -->
+                <div class="theme-switcher-wrapper">
+                    <!-- Desktop 3 Boxes -->
+                    <div class="desktop-theme-boxes" role="group" aria-label="Reading Theme">
+                        <button type="button" class="theme-box-btn box-white active-theme" id="themeBtnWhite" onclick="setReaderTheme('white')">
+                            <i class="fa-regular fa-sun"></i> White
+                        </button>
+                        <button type="button" class="theme-box-btn box-cream" id="themeBtnCream" onclick="setReaderTheme('cream')">
+                            <i class="fa-solid fa-book-open"></i> Cream
+                        </button>
+                        <button type="button" class="theme-box-btn box-dark" id="themeBtnDark" onclick="setReaderTheme('dark')">
+                            <i class="fa-solid fa-moon"></i> Dark
+                        </button>
+                    </div>
 
-                <div class="flip-theme-mobile-group">
-                    <select id="mobileFlipThemeSelect" class="flip-theme-select theme-cream" onchange="setFlipTheme(this.value)" aria-label="Reading Theme">
-                        <option value="cream" selected>Cream</option>
-                        <option value="white">White</option>
-                        <option value="night">Night</option>
+                    <!-- Mobile Dropdown -->
+                    <select id="mobileThemeDropdown" class="mobile-theme-dropdown" onchange="setReaderTheme(this.value)" aria-label="Select Reading Theme">
+                        <option value="white" selected>Theme: White</option>
+                        <option value="cream">Theme: Cream</option>
+                        <option value="dark">Theme: Dark</option>
                     </select>
-                    <button type="button" class="flip-close-btn" onclick="closeFlipBookReader()">
-                        <i class="fa-solid fa-xmark"></i> Close
-                    </button>
                 </div>
             </div>
-        </div>
 
-        <!-- Center Full-Screen Book Container -->
-        <div class="flip-book-stage" id="flipBookStage">
-            <div class="realistic-book-shell" id="realisticBookShell">
-                <!-- Dynamic Book Pages & Closing Screen Rendered Here -->
-            </div>
-        </div>
+            <!-- AUTO-FORMATTED LEFT-ALIGNED CONTENT AREA -->
+            <article class="story-content-area" id="storyContentArea">
+                <div class="story-book-header">
+                    <h1 class="story-book-title" id="mainStoryTitle">खून के आँसू और काँच का महल</h1>
+                    <div class="story-book-meta">
+                        <span><i class="fa-solid fa-eye" style="color:#f17329;"></i> <span id="storyViewsCount">200K</span> Views</span>
+                        <span><i class="fa-solid fa-language" style="color:#2563eb;"></i> Listen Hindi &amp; English Voice</span>
+                    </div>
+                </div>
 
-        <!-- Bottom Page Navigation Bar -->
-        <div class="flip-reader-bottombar">
-            <button type="button" class="flip-nav-btn" id="prevPageBtn" onclick="flipPrevPage()">
-                <i class="fa-solid fa-chevron-left"></i> Previous
-            </button>
-            <div class="flip-page-indicator" id="flipPageIndicator">Page 1</div>
-            <button type="button" class="flip-nav-btn" id="nextPageBtn" onclick="flipNextPage()">
-                Next <i class="fa-solid fa-chevron-right"></i>
-            </button>
+                <!-- Rendered Content Container -->
+                <div id="formattedStoryBody"></div>
+
+                <!-- Bottom Share Bar -->
+                <div class="story-end-bar">
+                    <div style="font-weight:700; font-size:14px;">&copy; Mani E-Book Digital Edition</div>
+                    <button type="button" class="story-share-btn" onclick="shareThisBook()">
+                        <i class="fa-solid fa-share-nodes"></i> Share This Book
+                    </button>
+                </div>
+            </article>
         </div>
-    </div>
+    </main>
 
     <!-- SAVED SHELF MODAL -->
     <div class="lib-overlay" id="savedShelfOverlay" onclick="closeSavedShelf()">
         <div class="lib-popup" onclick="event.stopPropagation()">
             <span class="lib-close" onclick="closeSavedShelf()">&times;</span>
             <h3 style="margin-bottom: 8px; color: #1e3a8a;"><i class="fa-solid fa-bookmark" style="color:#f17329;"></i> My Saved Reading Shelf</h3>
-            <p style="font-size:13px; color:#64748b; margin-bottom:14px;">Click below to bookmark or open this book anytime.</p>
+            <p style="font-size:13px; color:#64748b; margin-bottom:14px;">Click below to bookmark this book anytime.</p>
             <div id="savedShelfBody" style="padding:14px; border:1px solid #e2e8f0; border-radius:12px;"></div>
         </div>
     </div>
 
-    <!-- 6. FOOTER (ONLY FOOTER AT THE VERY BOTTOM) -->
+    <!-- FOOTER (SAME AS ORIGINAL) -->
     <footer class="site-footer">
         <p>&copy; 2026 Mani E-Book. All Rights Reserved.</p>
         <p>Read Free Books Anytime, Anywhere</p>
@@ -6169,19 +5771,12 @@ ________________________________________________________________________________
     <script>
         /* ================= APPLY CONFIG VALUES ================= */
         (function applyBookConfig() {
-            const viewsEl = document.getElementById('bookViewsText');
-            const titleEl = document.getElementById('showcaseBookTitle');
-            const topTitleEl = document.getElementById('readerTopBookTitle');
-            const coverEl = document.getElementById('mainBookCoverImg');
+            const viewsEl = document.getElementById('storyViewsCount');
+            const titleEl = document.getElementById('mainStoryTitle');
             const bannerEl = document.getElementById('topHeaderBannerImg');
 
             if (viewsEl) viewsEl.textContent = BOOK_CONFIG.bookViewsCount;
             if (titleEl) titleEl.textContent = BOOK_CONFIG.bookTitle;
-            if (topTitleEl) topTitleEl.textContent = BOOK_CONFIG.bookTitle;
-            if (coverEl) {
-                coverEl.src = BOOK_CONFIG.coverImageUrl;
-                coverEl.alt = BOOK_CONFIG.bookTitle;
-            }
             if (bannerEl) bannerEl.src = BOOK_CONFIG.headerBannerUrl;
             document.title = BOOK_CONFIG.bookTitle + " | Mani E-Book";
         })();
@@ -6232,6 +5827,34 @@ ________________________________________________________________________________
             toast.classList.add('show');
             clearTimeout(toastTimer);
             toastTimer = setTimeout(() => toast.classList.remove('show'), 2800);
+        }
+
+        /* ================= THEME SWITCHER (DESKTOP 3 BOXES + MOBILE DROPDOWN) ================= */
+        function setReaderTheme(themeName) {
+            const box = document.getElementById('readerBorderBox');
+            if (!box) return;
+
+            box.classList.remove('theme-white', 'theme-cream', 'theme-dark');
+            if (themeName === 'cream') box.classList.add('theme-cream');
+            else if (themeName === 'dark') box.classList.add('theme-dark');
+            else {
+                themeName = 'white';
+                box.classList.add('theme-white');
+            }
+
+            // Sync Desktop 3 Boxes
+            const btnWhite = document.getElementById('themeBtnWhite');
+            const btnCream = document.getElementById('themeBtnCream');
+            const btnDark = document.getElementById('themeBtnDark');
+            if (btnWhite) btnWhite.classList.toggle('active-theme', themeName === 'white');
+            if (btnCream) btnCream.classList.toggle('active-theme', themeName === 'cream');
+            if (btnDark) btnDark.classList.toggle('active-theme', themeName === 'dark');
+
+            // Sync Mobile Dropdown
+            const mobileSelect = document.getElementById('mobileThemeDropdown');
+            if (mobileSelect && mobileSelect.value !== themeName) {
+                mobileSelect.value = themeName;
+            }
         }
 
         /* ================= MY SHELF BOOKMARK SYSTEM ================= */
@@ -6285,332 +5908,90 @@ ________________________________________________________________________________
         }
         updateSavedBadge();
 
-        /* ================= AUTO-PAGINATING REALISTIC 3D FLIP BOOK ENGINE ================= */
-        let paginatedPages = [];
-        let currentSpreadIndex = 0; // Desktop: left page index (0, 2, 4...); Mobile: current page index (0, 1, 2...)
-        let isFlipping = false;
+        /* ================= AUTO-FORMATTER FOR RAW SIMPLE CONTENT ================= */
+        let formattedBlocks = []; // Stores clean text & DOM element references for AI Voice
 
-        function isDesktopSpread() {
-            return window.innerWidth > 768;
+        function escapeHTML(str) {
+            return str
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
         }
 
-        /* Smart Dynamic Pagination: Measures exact available height & width of the screen
-           so EVERY page on BOTH Desktop & Mobile is filled cleanly right down to the bottom
-           without any text overflow or awkward empty gaps! */
-        function buildDynamicBookPages() {
+        function buildFormattedStoryContent() {
             const rawScript = document.getElementById('rawBookStoryText');
-            const rawText = rawScript ? rawScript.textContent.trim() : '';
-            if (!rawText) {
-                paginatedPages = [["No story content is available."]];
-                return;
-            }
+            const container = document.getElementById('formattedStoryBody');
+            if (!rawScript || !container) return;
 
-            const paragraphs = rawText
-                .split(/\n+/)
-                .map(p => p.trim())
-                .filter(p => p.length > 0);
+            const rawText = rawScript.textContent || '';
+            const lines = rawText
+                .split(/\r?\n/)
+                .map(line => line.trim())
+                .filter(line => line.length > 0);
 
-            const shell = document.getElementById('realisticBookShell');
-            const desktop = isDesktopSpread();
-            const shellWidth = shell.clientWidth || (desktop ? Math.min(window.innerWidth - 28, 1280) : window.innerWidth - 16);
-            const shellHeight = shell.clientHeight || (window.innerHeight - 114);
+            container.innerHTML = '';
+            formattedBlocks = [];
 
-            const paneWidth = desktop ? (shellWidth / 2) : shellWidth;
-            const horizontalPadding = desktop ? 64 : 32;
-            const verticalChrome = desktop ? 116 : 92;
+            lines.forEach((line, index) => {
+                // Skip standalone top views metadata line like "198K Views" if present at top
+                if (index === 0 && /^\d+[kKmM]?\s*Views$/i.test(line)) {
+                    return;
+                }
 
-            const usableWidth = Math.max(200, paneWidth - horizontalPadding);
-            const usableHeight = Math.max(240, shellHeight - verticalChrome);
+                // Convert horizontal separator lines (____ or ---- or ****) into clean divider
+                if (/^[_\-*=]{5,}$/.test(line)) {
+                    const hr = document.createElement('hr');
+                    hr.className = 'story-divider';
+                    container.appendChild(hr);
+                    return;
+                }
 
-            const measurer = document.createElement('div');
-            measurer.style.position = 'fixed';
-            measurer.style.visibility = 'hidden';
-            measurer.style.left = '-9999px';
-            measurer.style.top = '0';
-            measurer.style.width = usableWidth + 'px';
-            measurer.style.fontFamily = "'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Segoe UI', sans-serif";
-            measurer.style.fontSize = desktop ? '19px' : '16.5px';
-            measurer.style.lineHeight = desktop ? '1.72' : '1.68';
-            measurer.style.textAlign = 'left';
-            measurer.style.wordWrap = 'break-word';
-            document.body.appendChild(measurer);
+                // Detect Chapter / Main Headings (e.g., भूमिका, अध्याय 1..., Chapter 1...)
+                const isMainHeading = /^(भूमिका|प्रस्तावना|उपसंहार|अध्याय\s*\d+|chapter\s*\d+|part\s*\d+|भाग\s*\d+)/i.test(line);
 
-            const pages = [];
-            let currentPageParas = [];
+                // Detect Numbered Sub-headings (e.g., "1. काव्या ने सुनी वह आवाज" or short title lines without ending punctuation)
+                const isSubHeading = !isMainHeading && (
+                    /^\d+\.\s+[^।.!?]{3,90}$/.test(line) ||
+                    (line.length <= 75 && !/[।.!?,:;"“”'’]$/.test(line) && index > 0)
+                );
 
-            function fitsInPage(parasArray) {
-                measurer.innerHTML = parasArray
-                    .map((txt, idx) => `<p style="margin-bottom:${idx === parasArray.length - 1 ? 0 : 12}px; text-align:left; text-indent:0;">${txt}</p>`)
-                    .join('');
-                return measurer.offsetHeight <= usableHeight;
-            }
-
-            for (let i = 0; i < paragraphs.length; i++) {
-                let para = paragraphs[i];
-
-                if (fitsInPage([...currentPageParas, para])) {
-                    currentPageParas.push(para);
+                let el;
+                if (isMainHeading) {
+                    el = document.createElement('h2');
+                    el.className = 'story-chapter-heading';
+                    el.innerHTML = escapeHTML(line);
+                } else if (isSubHeading) {
+                    el = document.createElement('h3');
+                    el.className = 'story-sub-heading';
+                    el.innerHTML = escapeHTML(line);
                 } else {
-                    const words = para.split(/\s+/);
-                    let wordIdx = 0;
-
-                    while (wordIdx < words.length) {
-                        let low = 1;
-                        let high = words.length - wordIdx;
-                        let bestFitCount = 0;
-
-                        while (low <= high) {
-                            const mid = Math.floor((low + high) / 2);
-                            const candidateChunk = words.slice(wordIdx, wordIdx + mid).join(' ');
-                            if (fitsInPage([...currentPageParas, candidateChunk])) {
-                                bestFitCount = mid;
-                                low = mid + 1;
-                            } else {
-                                high = mid - 1;
-                            }
-                        }
-
-                        if (bestFitCount > 0) {
-                            const chunk = words.slice(wordIdx, wordIdx + bestFitCount).join(' ');
-                            currentPageParas.push(chunk);
-                            wordIdx += bestFitCount;
-
-                            if (wordIdx < words.length) {
-                                pages.push(currentPageParas);
-                                currentPageParas = [];
-                            }
-                        } else {
-                            if (currentPageParas.length > 0) {
-                                pages.push(currentPageParas);
-                                currentPageParas = [];
-                            } else {
-                                currentPageParas.push(words[wordIdx]);
-                                wordIdx++;
-                            }
-                        }
+                    el = document.createElement('p');
+                    el.className = 'story-paragraph';
+                    if (/^["“'‘]/.test(line)) {
+                        el.classList.add('dialogue-line');
                     }
-                }
-            }
-
-            if (currentPageParas.length > 0) {
-                pages.push(currentPageParas);
-            }
-
-            document.body.removeChild(measurer);
-            paginatedPages = pages;
-        }
-
-        function renderPageHTML(pageIndex, isReadingThisPage) {
-            const totalStoryPages = paginatedPages.length;
-            const paras = paginatedPages[pageIndex] || [];
-            const bodyHtml = paras.map(p => `<p>${p}</p>`).join('');
-            const activeClass = isReadingThisPage ? ' audio-active-page' : '';
-
-            return `
-                <div class="book-leaf-pane${activeClass}" id="bookLeaf_${pageIndex}">
-                    <div class="leaf-header">
-                        <span>${BOOK_CONFIG.bookTitle}</span>
-                        <span>Mani E-Book</span>
-                    </div>
-                    <div class="leaf-text-body">${bodyHtml}</div>
-                    <div class="leaf-footer">
-                        <span>Digital Edition</span>
-                        <span>Page ${pageIndex + 1} of ${totalStoryPages}</span>
-                    </div>
-                </div>
-            `;
-        }
-
-        function renderClosingScreenHTML() {
-            return `
-                <div class="book-closing-screen">
-                    <div class="closing-logo-box">
-                        <img src="${BOOK_CONFIG.siteLogoUrl}" alt="Mani E-Book Logo">
-                    </div>
-                    <div class="closing-end-badge">
-                        <i class="fa-solid fa-book-open"></i> THE END
-                    </div>
-                    <h2 class="closing-book-title">${BOOK_CONFIG.bookTitle}</h2>
-                    <button type="button" class="closing-share-btn" onclick="shareThisBook()">
-                        <i class="fa-solid fa-share-nodes"></i>
-                        <span>Share This Book</span>
-                    </button>
-                    <button type="button" class="closing-reread-btn" onclick="restartBookFromBeginning()">
-                        <i class="fa-solid fa-rotate-left"></i> Read Again from Page 1
-                    </button>
-                </div>
-            `;
-        }
-
-        function renderCurrentBookView() {
-            const shell = document.getElementById('realisticBookShell');
-            const indicator = document.getElementById('flipPageIndicator');
-            const prevBtn = document.getElementById('prevPageBtn');
-            const nextBtn = document.getElementById('nextPageBtn');
-            const desktop = isDesktopSpread();
-            const totalStoryPages = paginatedPages.length;
-
-            shell.classList.toggle('two-page-mode', desktop);
-            shell.classList.toggle('single-page-mode', !desktop);
-
-            const isAtEndScreen = currentSpreadIndex >= totalStoryPages;
-
-            if (isAtEndScreen) {
-                shell.classList.remove('two-page-mode');
-                shell.innerHTML = renderClosingScreenHTML();
-                indicator.textContent = `Book Completed`;
-                prevBtn.disabled = false;
-                nextBtn.disabled = true;
-                return;
-            }
-
-            if (desktop) {
-                const leftIdx = currentSpreadIndex;
-                const rightIdx = currentSpreadIndex + 1;
-                const leftReading = (audioState.isPlaying && audioState.readingPageIndex === leftIdx);
-                const rightReading = (audioState.isPlaying && audioState.readingPageIndex === rightIdx);
-
-                let html = renderPageHTML(leftIdx, leftReading);
-
-                if (rightIdx < totalStoryPages) {
-                    html += renderPageHTML(rightIdx, rightReading);
-                    indicator.textContent = `Pages ${leftIdx + 1}–${rightIdx + 1} / ${totalStoryPages}`;
-                } else {
-                    html += `<div class="book-leaf-pane" style="padding:0;">${renderClosingScreenHTML()}</div>`;
-                    indicator.textContent = `Page ${leftIdx + 1} / ${totalStoryPages}`;
+                    el.innerHTML = escapeHTML(line);
                 }
 
-                shell.innerHTML = html;
-                prevBtn.disabled = (leftIdx <= 0);
-                nextBtn.disabled = false;
-            } else {
-                const isReading = (audioState.isPlaying && audioState.readingPageIndex === currentSpreadIndex);
-                shell.innerHTML = renderPageHTML(currentSpreadIndex, isReading);
-                indicator.textContent = `Page ${currentSpreadIndex + 1} / ${totalStoryPages}`;
-                prevBtn.disabled = (currentSpreadIndex <= 0);
-                nextBtn.disabled = false;
-            }
-        }
+                const blockIndex = formattedBlocks.length;
+                el.setAttribute('data-block-index', String(blockIndex));
+                container.appendChild(el);
 
-        function triggerPaperTurnAnimation(direction, callback) {
-            if (isFlipping) return;
-            isFlipping = true;
-
-            const shell = document.getElementById('realisticBookShell');
-            const turnLeaf = document.createElement('div');
-            turnLeaf.className = `paper-turn-leaf ${direction === 'next' ? 'turn-next' : 'turn-prev'}`;
-            shell.appendChild(turnLeaf);
-
-            setTimeout(() => {
-                callback();
-                isFlipping = false;
-            }, 540);
-        }
-
-        function flipNextPage(fromAudioAutoFlip) {
-            const totalStoryPages = paginatedPages.length;
-            if (currentSpreadIndex >= totalStoryPages || isFlipping) return;
-            const step = isDesktopSpread() ? 2 : 1;
-
-            if (!fromAudioAutoFlip && audioState.isPlaying) {
-                cancelSpeechOnly();
-            }
-
-            triggerPaperTurnAnimation('next', () => {
-                currentSpreadIndex += step;
-                renderCurrentBookView();
-                if (!fromAudioAutoFlip && audioState.isPlaying) {
-                    if (currentSpreadIndex < paginatedPages.length) {
-                        speakFromPage(currentSpreadIndex);
-                    } else {
-                        stopBookAudio(false);
-                        showManiToast('Complete E-Book');
-                    }
-                }
+                formattedBlocks.push({
+                    index: blockIndex,
+                    text: line,
+                    element: el
+                });
             });
         }
 
-        function flipPrevPage() {
-            if (currentSpreadIndex <= 0 || isFlipping) return;
-            const step = isDesktopSpread() ? 2 : 1;
-
-            if (audioState.isPlaying) {
-                cancelSpeechOnly();
-            }
-
-            triggerPaperTurnAnimation('prev', () => {
-                currentSpreadIndex = Math.max(0, currentSpreadIndex - step);
-                renderCurrentBookView();
-                if (audioState.isPlaying) {
-                    speakFromPage(currentSpreadIndex);
-                }
-            });
-        }
-
-        function restartBookFromBeginning() {
-            currentSpreadIndex = 0;
-            renderCurrentBookView();
-            if (audioState.isPlaying) {
-                cancelSpeechOnly();
-                speakFromPage(0);
-            }
-        }
-
-        function openFlipBookReader() {
-            const overlay = document.getElementById('flipBookOverlay');
-            overlay.classList.add('active');
-            document.body.style.overflow = 'hidden';
-
-            requestAnimationFrame(() => {
-                buildDynamicBookPages();
-                if (audioState.isPlaying && audioState.isPaused && audioState.readingPageIndex < paginatedPages.length) {
-                    const desktop = isDesktopSpread();
-                    currentSpreadIndex = desktop
-                        ? (audioState.readingPageIndex % 2 === 0 ? audioState.readingPageIndex : Math.max(0, audioState.readingPageIndex - 1))
-                        : audioState.readingPageIndex;
-                } else {
-                    currentSpreadIndex = 0;
-                }
-                renderCurrentBookView();
-                updateAudioUI();
-                highlightActiveAudioPage();
-            });
-        }
-
-        function closeFlipBookReader() {
-            if (audioState.isPlaying) {
-                // Pause and preserve exact reading position so reopening resumes right where visitor left off
-                audioState.isPaused = true;
-                cancelSpeechOnly();
-                updateAudioUI();
-            }
-            const overlay = document.getElementById('flipBookOverlay');
-            overlay.classList.remove('active');
-            document.body.style.overflow = '';
-        }
-
-        function setFlipTheme(mode) {
-            const shell = document.getElementById('realisticBookShell');
-            const mobileSelect = document.getElementById('mobileFlipThemeSelect');
-            shell.classList.remove('theme-cream', 'theme-white', 'theme-night');
-            if (mode === 'white') {
-                shell.classList.add('theme-white');
-            } else if (mode === 'night') {
-                shell.classList.add('theme-night');
-            } else {
-                mode = 'cream';
-                shell.classList.add('theme-cream');
-            }
-            if (mobileSelect) {
-                mobileSelect.value = mode;
-                mobileSelect.classList.remove('theme-cream', 'theme-white', 'theme-night');
-                mobileSelect.classList.add('theme-' + mode);
-            }
-        }
+        buildFormattedStoryContent();
 
         function shareThisBook() {
             const pageUrl = window.location.href;
-            const shareText = `Read "${BOOK_CONFIG.bookTitle}" full book for free on Mani E-Book: ${pageUrl}`;
+            const shareText = `पढ़ें "${BOOK_CONFIG.bookTitle}" पूरी किताब मुफ्त में Mani E-Book पर: ${pageUrl}`;
             if (navigator.share) {
                 navigator.share({
                     title: BOOK_CONFIG.bookTitle,
@@ -6626,161 +6007,170 @@ ________________________________________________________________________________
             }
         }
 
-        /* ================= ZERO-ERROR AI VOICE AUDIOBOOK ENGINE (HINDI & ENGLISH) ================= */
-        const audioState = {
+        /* ================= ZERO-ERROR AI VOICE ENGINE (HINDI & ENGLISH, EXACT RESUME) ================= */
+        const voiceEngine = {
             isPlaying: false,
             isPaused: false,
-            readingPageIndex: 0,
-            chunkQueue: [],
-            currentChunkIdx: 0,
-            pausedChunkCharOffset: 0,
-            currentUtteranceBaseOffset: 0,
-            activeUtteranceText: '',
+            sentenceQueue: [], // Array of { text, blockIndex }
+            currentIndex: 0,   // Exact sentence index where user paused!
             sessionToken: 0,
             keepAliveTimer: null,
             voices: []
         };
 
-        // Preload & cache available AI/Neural voices cleanly across Chrome, Safari, Edge, Android, iOS
-        function loadAvailableVoices() {
+        function loadSystemVoices() {
             if (!('speechSynthesis' in window)) return;
             const list = window.speechSynthesis.getVoices();
             if (list && list.length > 0) {
-                audioState.voices = list;
+                voiceEngine.voices = list;
             }
         }
 
         if ('speechSynthesis' in window) {
-            loadAvailableVoices();
-            window.speechSynthesis.onvoiceschanged = loadAvailableVoices;
+            loadSystemVoices();
+            window.speechSynthesis.onvoiceschanged = loadSystemVoices;
         }
 
-        // Detect whether a sentence/chunk is predominantly Hindi (Devanagari) or English
-        function detectChunkLanguage(text) {
-            const devanagariMatches = text.match(/[\u0900-\u097F]/g) || [];
-            const latinMatches = text.match(/[A-Za-z]/g) || [];
-            return devanagariMatches.length >= latinMatches.length ? 'hi-IN' : 'en-IN';
+        // Detect whether sentence is Hindi (Devanagari) or English (Latin)
+        function detectTextLanguage(text) {
+            const hindiChars = text.match(/[\u0900-\u097F]/g) || [];
+            const englishChars = text.match(/[A-Za-z]/g) || [];
+            return hindiChars.length >= englishChars.length ? 'hi-IN' : 'en-IN';
         }
 
-        // Pick the cleanest, most natural AI voice for Hindi or English
-        function selectBestAIVoice(langCode) {
-            if (!audioState.voices || audioState.voices.length === 0) {
-                loadAvailableVoices();
+        // Pick clearest natural AI voice for Hindi or English
+        function getBestVoiceForLang(langCode) {
+            if (!voiceEngine.voices || voiceEngine.voices.length === 0) {
+                loadSystemVoices();
             }
-            const voices = audioState.voices || [];
+            const voices = voiceEngine.voices || [];
             if (voices.length === 0) return null;
 
             const isHindi = langCode.startsWith('hi');
-            const preferredKeywords = isHindi
+            const preferredNames = isHindi
                 ? ['natural', 'neural', 'swara', 'madhur', 'google हिन्दी', 'google hindi', 'hindi', 'hi-in', 'lekha', 'hemant', 'kalpana']
                 : ['natural', 'neural', 'aria', 'jenny', 'guy', 'neerja', 'prabhat', 'google uk english', 'google us english', 'samantha', 'daniel', 'en-in', 'en-us', 'en-gb'];
 
-            // 1. Match exact language + natural/neural voice
-            for (const kw of preferredKeywords) {
-                const found = voices.find(v => {
+            for (const kw of preferredNames) {
+                const match = voices.find(v => {
                     const nameLow = (v.name || '').toLowerCase();
                     const langLow = (v.lang || '').toLowerCase();
-                    const langMatch = isHindi ? langLow.startsWith('hi') : langLow.startsWith('en');
-                    return langMatch && nameLow.includes(kw);
+                    const langOk = isHindi ? langLow.startsWith('hi') : langLow.startsWith('en');
+                    return langOk && nameLow.includes(kw);
                 });
-                if (found) return found;
+                if (match) return match;
             }
 
-            // 2. Fallback to any voice matching language prefix
-            const langFallback = voices.find(v => (v.lang || '').toLowerCase().startsWith(isHindi ? 'hi' : 'en'));
-            if (langFallback) return langFallback;
-
-            return voices[0];
+            const fallback = voices.find(v => (v.lang || '').toLowerCase().startsWith(isHindi ? 'hi' : 'en'));
+            return fallback || voices[0];
         }
 
-        // Split page text into natural, error-free sentence chunks (prevents browser 15-second TTS cutoff bug!)
-        function splitTextIntoSafeSpeechChunks(text) {
-            const cleaned = text
-                .replace(/[—–]+/g, ', ')
-                .replace(/\s+/g, ' ')
-                .trim();
-            if (!cleaned) return [];
+        // Break text into short, clean sentences so pause/resume resumes from exact spot and never hangs
+        function buildSentenceQueue() {
+            const queue = [];
+            for (const block of formattedBlocks) {
+                const cleaned = block.text
+                    .replace(/[—–]+/g, ', ')
+                    .replace(/\s+/g, ' ')
+                    .trim();
+                if (!cleaned) continue;
 
-            // Split by Hindi purna viram (।), full stop (.), exclamation (!), question mark (?)
-            const rawSentences = cleaned.match(/[^।.!?]+[।.!?]*|[^।.!?]+$/g) || [cleaned];
-            const safeChunks = [];
-
-            for (let s of rawSentences) {
-                s = s.trim();
-                if (!s) continue;
-                if (s.length <= 165) {
-                    safeChunks.push(s);
-                } else {
-                    // Further break very long sentences on commas or spaces so speech never stalls
-                    const parts = s.split(/([,;:])/);
-                    let buffer = '';
-                    for (const part of parts) {
-                        if ((buffer + part).length > 165 && buffer.trim().length > 0) {
-                            safeChunks.push(buffer.trim());
-                            buffer = part;
-                        } else {
-                            buffer += part;
+                const sentences = cleaned.match(/[^।.!?]+[।.!?]*|[^।.!?]+$/g) || [cleaned];
+                for (let s of sentences) {
+                    s = s.trim();
+                    if (!s) continue;
+                    if (s.length <= 155) {
+                        queue.push({ text: s, blockIndex: block.index });
+                    } else {
+                        const parts = s.split(/([,;:])/);
+                        let buf = '';
+                        for (const p of parts) {
+                            if ((buf + p).length > 155 && buf.trim().length > 0) {
+                                queue.push({ text: buf.trim(), blockIndex: block.index });
+                                buf = p;
+                            } else {
+                                buf += p;
+                            }
+                        }
+                        if (buf.trim()) {
+                            queue.push({ text: buf.trim(), blockIndex: block.index });
                         }
                     }
-                    if (buffer.trim()) safeChunks.push(buffer.trim());
                 }
             }
-            return safeChunks;
+            return queue;
         }
 
-        function updateAudioUI() {
-            const btn = document.getElementById('aiAudioToggleBtn');
-            const icon = document.getElementById('aiAudioIcon');
-            const label = document.getElementById('aiAudioLabel');
+        function highlightCurrentBlock(blockIndex) {
+            document.querySelectorAll('.speaking-now').forEach(el => el.classList.remove('speaking-now'));
+            if (blockIndex === null || blockIndex === undefined) return;
+            const block = formattedBlocks[blockIndex];
+            if (block && block.element) {
+                block.element.classList.add('speaking-now');
+                const rect = block.element.getBoundingClientRect();
+                const inView = rect.top >= 90 && rect.bottom <= (window.innerHeight - 60);
+                if (!inView) {
+                    block.element.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+            }
+        }
+
+        function updateAIVoiceUI() {
+            const btn = document.getElementById('aiVoiceToggleBtn');
+            const icon = document.getElementById('aiVoiceIcon');
+            const label = document.getElementById('aiVoiceLabel');
             const wave = document.getElementById('aiAudioWave');
-            const stopBtn = document.getElementById('aiAudioStopBtn');
+            const stopBtn = document.getElementById('aiVoiceStopBtn');
+            const statusText = document.getElementById('aiVoiceStatus');
 
             if (!btn) return;
 
             btn.classList.remove('playing', 'paused');
-            if (audioState.isPlaying && !audioState.isPaused) {
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
                 btn.classList.add('playing');
                 icon.className = 'fa-solid fa-pause';
-                label.textContent = 'Pause E-Book';
+                label.textContent = 'Pause Voice';
                 wave.classList.add('active');
                 stopBtn.style.display = 'inline-flex';
-            } else if (audioState.isPlaying && audioState.isPaused) {
+                if (statusText) statusText.textContent = 'Reading aloud...';
+            } else if (voiceEngine.isPlaying && voiceEngine.isPaused) {
                 btn.classList.add('paused');
                 icon.className = 'fa-solid fa-play';
-                label.textContent = 'Resume Reading';
+                label.textContent = 'Resume Voice';
                 wave.classList.remove('active');
                 stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Paused (Click Resume to continue)';
             } else {
-                icon.className = 'fa-solid fa-headphones';
-                label.textContent = 'Listen E-Book';
+                icon.className = 'fa-solid fa-volume-high';
+                label.textContent = 'AI Voice Listen';
                 wave.classList.remove('active');
                 stopBtn.style.display = 'none';
+                if (statusText) statusText.textContent = 'Hindi & English AI Voice';
             }
         }
 
-        // Chrome/Android Web Speech keep-alive fix so long books never freeze mid-way
-        function startSpeechKeepAlive() {
-            stopSpeechKeepAlive();
-            audioState.keepAliveTimer = setInterval(() => {
-                if (audioState.isPlaying && !audioState.isPaused && 'speechSynthesis' in window) {
+        function startKeepAlive() {
+            stopKeepAlive();
+            voiceEngine.keepAliveTimer = setInterval(() => {
+                if (voiceEngine.isPlaying && !voiceEngine.isPaused && 'speechSynthesis' in window) {
                     if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
                         window.speechSynthesis.pause();
                         window.speechSynthesis.resume();
                     }
                 }
-            }, 9000);
+            }, 8500);
         }
 
-        function stopSpeechKeepAlive() {
-            if (audioState.keepAliveTimer) {
-                clearInterval(audioState.keepAliveTimer);
-                audioState.keepAliveTimer = null;
+        function stopKeepAlive() {
+            if (voiceEngine.keepAliveTimer) {
+                clearInterval(voiceEngine.keepAliveTimer);
+                voiceEngine.keepAliveTimer = null;
             }
         }
 
-        function cancelSpeechOnly() {
-            audioState.sessionToken++;
-            stopSpeechKeepAlive();
+        function cancelSpeechSynthesis() {
+            voiceEngine.sessionToken++;
+            stopKeepAlive();
             if ('speechSynthesis' in window) {
                 try {
                     window.speechSynthesis.cancel();
@@ -6788,67 +6178,21 @@ ________________________________________________________________________________
             }
         }
 
-        function highlightActiveAudioPage() {
-            document.querySelectorAll('.book-leaf-pane').forEach(el => el.classList.remove('audio-active-page'));
-            if (audioState.isPlaying) {
-                const activeLeaf = document.getElementById(`bookLeaf_${audioState.readingPageIndex}`);
-                if (activeLeaf) activeLeaf.classList.add('audio-active-page');
-            }
-        }
+        function speakFromCurrentIndex(token) {
+            if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
 
-        function speakNextChunkInQueue(token) {
-            if (token !== audioState.sessionToken || !audioState.isPlaying) return;
-
-            // Finished all chunks on current page -> move to next page automatically!
-            if (audioState.currentChunkIdx >= audioState.chunkQueue.length) {
-                const nextPageIdx = audioState.readingPageIndex + 1;
-
-                if (nextPageIdx >= paginatedPages.length) {
-                    // Reached the final closing page of the book
-                    if (currentSpreadIndex < paginatedPages.length) {
-                        flipNextPage(true);
-                    }
-                    stopBookAudio(false);
-                    showManiToast('Complete E-Book');
-                    return;
-                }
-
-                // Check if nextPageIdx is already visible on Desktop right side or needs a page flip
-                const desktop = isDesktopSpread();
-                const isAlreadyVisibleOnRight = desktop && (nextPageIdx === currentSpreadIndex + 1);
-
-                if (isAlreadyVisibleOnRight) {
-                    speakFromPage(nextPageIdx);
-                } else {
-                    // Flip to next spread/page and continue reading smoothly
-                    const step = desktop ? 2 : 1;
-                    triggerPaperTurnAnimation('next', () => {
-                        if (token !== audioState.sessionToken || !audioState.isPlaying) return;
-                        currentSpreadIndex = Math.min(paginatedPages.length, currentSpreadIndex + step);
-                        renderCurrentBookView();
-                        speakFromPage(nextPageIdx);
-                    });
-                }
+            if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                stopAIVoice(false);
+                showManiToast('Complete E-Book Audio Finished');
                 return;
             }
 
-            const fullChunk = audioState.chunkQueue[audioState.currentChunkIdx] || '';
-            const startOffset = Math.min(audioState.pausedChunkCharOffset || 0, fullChunk.length);
-            const textChunk = fullChunk.slice(startOffset).trim();
+            const item = voiceEngine.sentenceQueue[voiceEngine.currentIndex];
+            highlightCurrentBlock(item.blockIndex);
 
-            if (!textChunk) {
-                audioState.pausedChunkCharOffset = 0;
-                audioState.currentChunkIdx++;
-                speakNextChunkInQueue(token);
-                return;
-            }
-
-            audioState.currentUtteranceBaseOffset = startOffset;
-            audioState.activeUtteranceText = textChunk;
-
-            const langCode = detectChunkLanguage(textChunk);
-            const utterance = new SpeechSynthesisUtterance(textChunk);
-            const selectedVoice = selectBestAIVoice(langCode);
+            const langCode = detectTextLanguage(item.text);
+            const utterance = new SpeechSynthesisUtterance(item.text);
+            const selectedVoice = getBestVoiceForLang(langCode);
 
             if (selectedVoice) {
                 utterance.voice = selectedVoice;
@@ -6857,224 +6201,113 @@ ________________________________________________________________________________
                 utterance.lang = langCode;
             }
 
-            const rateSelect = document.getElementById('aiAudioRateSelect');
+            const rateSelect = document.getElementById('aiVoiceRateSelect');
             utterance.rate = rateSelect ? parseFloat(rateSelect.value) || 1.0 : 1.0;
-            utterance.pitch = 1.02;
+            utterance.pitch = 1.0;
             utterance.volume = 1.0;
 
-            utterance.onboundary = function (event) {
-                if (token !== audioState.sessionToken || !audioState.isPlaying || audioState.isPaused) return;
-                if (event && typeof event.charIndex === 'number' && event.charIndex >= 0) {
-                    audioState.pausedChunkCharOffset = audioState.currentUtteranceBaseOffset + event.charIndex;
-                }
-            };
-
             utterance.onend = function () {
-                if (token !== audioState.sessionToken || !audioState.isPlaying || audioState.isPaused) return;
-                audioState.pausedChunkCharOffset = 0;
-                audioState.currentChunkIdx++;
-                speakNextChunkInQueue(token);
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                voiceEngine.currentIndex++;
+                speakFromCurrentIndex(token);
             };
 
             utterance.onerror = function (event) {
-                if (token !== audioState.sessionToken || !audioState.isPlaying || audioState.isPaused) return;
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
                 if (event && (event.error === 'interrupted' || event.error === 'canceled')) return;
-                // Gracefully skip any problematic symbol and continue reading without crashing
-                audioState.pausedChunkCharOffset = 0;
-                audioState.currentChunkIdx++;
-                setTimeout(() => speakNextChunkInQueue(token), 120);
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 120);
             };
 
             try {
                 window.speechSynthesis.speak(utterance);
             } catch (e) {
-                audioState.pausedChunkCharOffset = 0;
-                audioState.currentChunkIdx++;
-                setTimeout(() => speakNextChunkInQueue(token), 150);
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 150);
             }
         }
 
-        function speakFromPage(pageIndex, resumeChunkIdx, resumeCharOffset) {
+        function toggleAIVoice() {
             if (!('speechSynthesis' in window)) {
-                showManiToast('AI Audio is not supported in your browser.');
+                showManiToast('आपके ब्राउज़र में AI Voice उपलब्ध नहीं है।');
                 return;
             }
 
-            if (pageIndex >= paginatedPages.length) {
-                currentSpreadIndex = 0;
-                renderCurrentBookView();
-                pageIndex = 0;
-            }
-
-            cancelSpeechOnly();
-            const token = audioState.sessionToken;
-
-            audioState.isPlaying = true;
-            audioState.isPaused = false;
-            audioState.readingPageIndex = pageIndex;
-
-            const pageParas = paginatedPages[pageIndex] || [];
-            const fullPageText = pageParas.join(' ');
-            audioState.chunkQueue = splitTextIntoSafeSpeechChunks(fullPageText);
-            audioState.currentChunkIdx = (typeof resumeChunkIdx === 'number' && resumeChunkIdx >= 0 && resumeChunkIdx < audioState.chunkQueue.length)
-                ? resumeChunkIdx
-                : 0;
-            audioState.pausedChunkCharOffset = (typeof resumeCharOffset === 'number' && resumeCharOffset >= 0)
-                ? resumeCharOffset
-                : 0;
-
-            updateAudioUI();
-            highlightActiveAudioPage();
-            startSpeechKeepAlive();
-
-            speakNextChunkInQueue(token);
-        }
-
-        function ensureReaderShowsReadingPage(targetPageIdx) {
-            const desktop = isDesktopSpread();
-            if (desktop) {
-                const desiredSpread = (targetPageIdx % 2 === 0) ? targetPageIdx : Math.max(0, targetPageIdx - 1);
-                if (currentSpreadIndex !== desiredSpread) {
-                    currentSpreadIndex = desiredSpread;
-                    renderCurrentBookView();
+            // 1. Start fresh if not currently playing
+            if (!voiceEngine.isPlaying) {
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    voiceEngine.sentenceQueue = buildSentenceQueue();
                 }
-            } else if (currentSpreadIndex !== targetPageIdx) {
-                currentSpreadIndex = targetPageIdx;
-                renderCurrentBookView();
-            }
-        }
-
-        function toggleBookAudio() {
-            if (!('speechSynthesis' in window)) {
-                showManiToast('AI Voice is not supported in your browser.');
-                return;
-            }
-
-            if (!audioState.isPlaying) {
-                // If visitor previously paused and closed/reopened, resume from exact saved position if valid
-                if (audioState.chunkQueue.length > 0 && audioState.readingPageIndex < paginatedPages.length && audioState.currentChunkIdx < audioState.chunkQueue.length) {
-                    ensureReaderShowsReadingPage(audioState.readingPageIndex);
-                    audioState.isPlaying = true;
-                    audioState.isPaused = false;
-                    updateAudioUI();
-                    highlightActiveAudioPage();
-                    startSpeechKeepAlive();
-                    const token = ++audioState.sessionToken;
-                    speakNextChunkInQueue(token);
-                    showManiToast('Resuming AI Voice from where you paused');
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    showManiToast('पढ़ने के लिए कोई कंटेंट नहीं मिला।');
                     return;
                 }
-
-                const startIdx = (currentSpreadIndex >= paginatedPages.length) ? 0 : currentSpreadIndex;
-                if (currentSpreadIndex >= paginatedPages.length) {
-                    currentSpreadIndex = 0;
-                    renderCurrentBookView();
+                if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                    voiceEngine.currentIndex = 0;
                 }
-                speakFromPage(startIdx, 0, 0);
-                showManiToast('AI Voice audio started');
-            } else if (!audioState.isPaused) {
-                // Pause reliably across all browsers (Desktop & Mobile) by cancelling active utterance while preserving exact page, sentence & word offset
-                audioState.isPaused = true;
-                cancelSpeechOnly();
-                updateAudioUI();
-                highlightActiveAudioPage();
-            } else {
-                // Resume from exact page, sentence, and character offset where visitor paused
-                ensureReaderShowsReadingPage(audioState.readingPageIndex);
-                audioState.isPaused = false;
-                updateAudioUI();
-                highlightActiveAudioPage();
-                startSpeechKeepAlive();
-                const token = ++audioState.sessionToken;
-                speakNextChunkInQueue(token);
+
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                voiceEngine.isPlaying = true;
+                voiceEngine.isPaused = false;
+                updateAIVoiceUI();
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+                showManiToast('Start Reading');
+                return;
+            }
+
+            // 2. Pause cleanly and remember exact currentIndex
+            if (!voiceEngine.isPaused) {
+                voiceEngine.isPaused = true;
+                // Cancel active speech synthesis at currentIndex so browser never loses position
+                cancelSpeechSynthesis();
+                updateAIVoiceUI();
+                showManiToast('Pause Reading');
+                return;
+            }
+
+            // 3. Resume from the EXACT sentence index where it was paused!
+            voiceEngine.isPaused = false;
+            const token = ++voiceEngine.sessionToken;
+            updateAIVoiceUI();
+            startKeepAlive();
+            speakFromCurrentIndex(token);
+            showManiToast('Start Again Reading');
+        }
+
+        function changeAIVoiceSpeed() {
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                startKeepAlive();
+                speakFromCurrentIndex(token);
             }
         }
 
-        function changeAudioSpeed() {
-            if (audioState.isPlaying && !audioState.isPaused) {
-                cancelSpeechOnly();
-                const token = audioState.sessionToken;
-                startSpeechKeepAlive();
-                speakNextChunkInQueue(token);
-            }
-        }
-
-        function stopBookAudio(showToastMsg) {
-            cancelSpeechOnly();
-            audioState.isPlaying = false;
-            audioState.isPaused = false;
-            audioState.chunkQueue = [];
-            audioState.currentChunkIdx = 0;
-            audioState.pausedChunkCharOffset = 0;
-            audioState.currentUtteranceBaseOffset = 0;
-            audioState.activeUtteranceText = '';
-            updateAudioUI();
-            highlightActiveAudioPage();
-            if (showToastMsg) {
+        function stopAIVoice(showMsg) {
+            cancelSpeechSynthesis();
+            voiceEngine.isPlaying = false;
+            voiceEngine.isPaused = false;
+            voiceEngine.currentIndex = 0;
+            highlightCurrentBlock(null);
+            updateAIVoiceUI();
+            if (showMsg) {
                 showManiToast('Stop Reading');
             }
         }
 
-        // Recalculate pages cleanly on orientation change or window resize while reader is open
-        let resizeDebounce = null;
-        window.addEventListener('resize', () => {
-            clearTimeout(resizeDebounce);
-            resizeDebounce = setTimeout(() => {
-                const overlay = document.getElementById('flipBookOverlay');
-                if (overlay && overlay.classList.contains('active')) {
-                    const wasPlaying = audioState.isPlaying;
-                    if (wasPlaying) cancelSpeechOnly();
-
-                    const prevRatio = paginatedPages.length > 0 ? (currentSpreadIndex / paginatedPages.length) : 0;
-                    buildDynamicBookPages();
-                    let newIdx = Math.floor(prevRatio * paginatedPages.length);
-                    if (isDesktopSpread() && newIdx % 2 !== 0) newIdx = Math.max(0, newIdx - 1);
-                    currentSpreadIndex = Math.min(newIdx, paginatedPages.length);
-                    renderCurrentBookView();
-
-                    if (wasPlaying && currentSpreadIndex < paginatedPages.length) {
-                        speakFromPage(currentSpreadIndex);
-                    }
-                }
-            }, 220);
+        // Stop speech cleanly if user closes/reloads tab
+        window.addEventListener('beforeunload', () => {
+            cancelSpeechSynthesis();
         });
 
-        // Keyboard Arrow Support for Flipping Pages & Escape to Close
         document.addEventListener('keydown', (e) => {
-            const overlay = document.getElementById('flipBookOverlay');
-            if (overlay && overlay.classList.contains('active')) {
-                if (e.key === 'ArrowRight') flipNextPage(false);
-                else if (e.key === 'ArrowLeft') flipPrevPage();
-                else if (e.key === 'Escape') closeFlipBookReader();
-            } else if (e.key === 'Escape') {
+            if (e.key === 'Escape') {
                 closeMobileNav();
+                closeSavedShelf();
             }
         });
-
-        // Touch Swipe Support on Mobile & Tablet for Natural Paper Flipping
-        (function enableTouchSwipeFlip() {
-            const stage = document.getElementById('flipBookStage');
-            let touchStartX = 0;
-            let touchStartY = 0;
-
-            stage.addEventListener('touchstart', (e) => {
-                if (e.touches.length === 1) {
-                    touchStartX = e.touches[0].clientX;
-                    touchStartY = e.touches[0].clientY;
-                }
-            }, { passive: true });
-
-            stage.addEventListener('touchend', (e) => {
-                if (e.changedTouches.length === 1) {
-                    const dx = e.changedTouches[0].clientX - touchStartX;
-                    const dy = e.changedTouches[0].clientY - touchStartY;
-                    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) {
-                        if (dx < 0) flipNextPage(false);
-                        else flipPrevPage();
-                    }
-                }
-            }, { passive: true });
-        })();
 
         /* ================= STRICT SECURITY: NEVER ZOOM, NEVER COPY, NEVER OPEN SOURCE CODE ================= */
         (function enforceStrictSecurity() {
