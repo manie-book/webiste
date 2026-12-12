@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Page Title -->
+  <title>Mani E-Book</title>
+  
+  <!-- Favicon (Apne icon ka link href="" me daalein) -->
+  <link rel="icon" type="image/png" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/s1800/Copy%20of%20SGMC%20NEW.jpegtext=M">
+  <link rel="apple-touch-icon" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/s1800/Copy%20of%20SGMC%20NEW.jpegtext=M">
+
+  <!-- Font Awesome Icon Link -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  
+  <style>
+    /* Basic Reset & Content Protection */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+      -webkit-touch-callout: none;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.7;
+      color: #333;
+      background-color: #f9f9f9;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    img {
+      pointer-events: none;
+      -webkit-user-drag: none;
+      user-drag: none;
+    }
+
+    /* Header Section */
+    .header-bar {
+      background-color: #ffffff;
+      padding: 15px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    /* Logo Container (Rectangular & Responsive) */
+    .logo-link {
+      display: inline-block;
+      width: 180px;
+      height: 55px;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .logo-link img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: left center;
+      display: block;
+    }
+
+    /* Back to Homepage Button */
+    .home-btn {
+      text-decoration: none;
+      color: #d32f2f;
+      font-weight: 600;
+      font-size: 16px;
+      padding: 8px 15px;
+      border: 1.5px solid #d32f2f;
+      border-radius: 5px;
+      transition: all 0.3s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+    }
+
+    .home-btn:hover {
+      background-color: #d32f2f;
+      color: #ffffff;
+    }
+
+    /* Main Content Container */
+    .container {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 30px;
+      background: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      flex: 1;
+    }
+
+    .page-title {
+      font-family: "Times New Roman", Times, serif;
+      font-size: 28px;
+      font-weight: bold;
+      font-style: italic;
+      color: #111;
+      margin-bottom: 24px;
+      border-bottom: 2px solid #d32f2f;
+      padding-bottom: 10px;
+    }
+
+    .content-text {
+      font-family: "Times New Roman", Times, serif;
+      font-size: 20px;
+      font-style: italic;
+      color: #222;
+      text-align: left;
+      margin-bottom: 20px;
+    }
+
+    .content-text:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Red Footer */
+    .footer {
+      background-color: #d32f2f;
+      color: #ffffff;
+      text-align: center;
+      padding: 20px 15px;
+      margin-top: auto;
+      font-size: 15px;
+    }
+
+    /* Mobile View Adjustments */
+    @media (max-width: 768px) {
+      .header-bar {
+        padding: 12px 15px;
+      }
+
+      .logo-link {
+        width: 130px;
+        height: 45px;
+      }
+
+      .home-btn {
+        font-size: 14px;
+        padding: 6px 10px;
+      }
+
+      .container {
+        margin: 15px;
+        padding: 18px;
+      }
+
+      .page-title {
+        font-size: 24px;
+      }
+
+      .content-text {
+        font-size: 18px;
+      }
+    }
+  </style>
+</head>
+<body oncontextmenu="return false;" onselectstart="return false;" ondragstart="return false;">
+
+  <!-- Header Section -->
+  <header class="header-bar">
+    <!-- Left Side Rectangular Logo Hyperlink -->
+    <a href="https://www.manie-book.online/" class="logo-link">
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipa2JUqgSdfGTpJvsbhv3CLA1a_r4ReqpLK3Np6aKsQIePitUtvcLnunyfpVeOg5Enuu9LiVwHsuX4hWeq_bokbSE3aB5SHxcWEId95mIul4-Rn_daTv7aInRcR-PP3eKcbnjeDM3qR5OOVAnHp2hX47ZmYfr3kgPd7CEjSyf6DGUb17pVWpPy7i7JLxQ3/s1600/Add%20a%20heading.pngtext=MANI+E-BOOK" alt="Mani E-Book Logo">
+    </a>
+
+    <!-- Right Side Back to Homepage with Home Icon -->
+    <a href="https://www.manie-book.online/" class="home-btn">
+      <i class="fa fa-home"></i> Back to Homepage
+    </a>
+  </header>
+
+  <!-- Main Content Section (Text Only) -->
+  <main class="container">
+    <h1 class="page-title">Submit Your Book</h1>
+
+    <p class="content-text">
+       
+
+Upload Your Book Here
+
+
+
+You can easily upload your book on this platform. Mani E-Book provides authors with a space where their work reaches serious, thoughtful, and genuine readers. The readers here do not just read books—they understand and appreciate them.
+
+
+
+However, the success of any book also depends greatly on marketing and visibility. To reach a wider audience, we encourage you to promote your book within your friend circle, on social media platforms, and through your personal network. This helps your book gain early readers and build strong recognition.
+
+
+
+If your goal is to reach young, active, and quality readers, Mani E-Book is a reliable and effective platform. Along with our support, you are always welcome to market your book independently to maximize its reach and impact.
+
+
+
+
+
+How to Submit Your Book
+
+Click on the button below to send us your written book in either
+
+Text (.txt) format or MS Word (.doc / .docx) format.
+
+Please ensure that the file is complete, clearly formatted, and error-free.
+
+Start sharing your story and ideas with readers today.
+
+
+
+    </p>
+    
+    
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    .btn-3d-animated {
+      position: relative;
+      display: inline-block;
+      padding: 16px 34px;
+      font-family: Arial, sans-serif;
+      font-size: 17px;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+      color: #ffffff;
+      text-decoration: none;
+      text-transform: uppercase;
+      /* Vibrant gradient for realistic top lighting */
+      background: linear-gradient(145deg, #0088ff, #0066cc);
+      border: none;
+      border-radius: 12px;
+      overflow: hidden;
+      /* Multi-layered 3D thickness + ambient floor shadow */
+      box-shadow: 
+        0 2px 0 #005bb5,
+        0 4px 0 #004c99,
+        0 6px 0 #003d7a,
+        0 8px 0 #002e5c,
+        0 14px 22px rgba(0, 0, 0, 0.35);
+      /* Gentle floating animation */
+      animation: float3d 2.5s ease-in-out infinite;
+      transition: transform 0.15s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.15s ease;
+      cursor: pointer;
+    }
+
+    /* Glossy shine sweep across the button */
+    .btn-3d-animated::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 60%;
+      height: 100%;
+      background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(255, 255, 255, 0.45),
+        transparent
+      );
+      transform: skewX(-25deg);
+      animation: shineSweep 3s infinite;
+    }
+
+    /* Hover state: lifts higher and pauses floating */
+    .btn-3d-animated:hover {
+      animation-play-state: paused;
+      background: linear-gradient(145deg, #1a94ff, #0073e6);
+      transform: translateY(-4px) scale(1.03);
+      box-shadow: 
+        0 3px 0 #005bb5,
+        0 6px 0 #004c99,
+        0 9px 0 #003d7a,
+        0 11px 0 #002e5c,
+        0 20px 28px rgba(0, 0, 0, 0.4);
+    }
+
+    /* Active (click) state: compresses completely into the shadow */
+    .btn-3d-animated:active {
+      transform: translateY(7px) scale(0.98);
+      box-shadow: 
+        0 1px 0 #003d7a,
+        0 3px 8px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Up-and-down floating keyframes */
+    @keyframes float3d {
+      0%, 100% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-5px);
+      }
+    }
+
+    /* Light reflection sweep keyframes */
+    @keyframes shineSweep {
+      0% { left: -100%; }
+      40% { left: 150%; }
+      100% { left: 150%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Replace the href link with your website URL -->
+  <a href="https://docs.google.com/forms/d/e/1FAIpQLSc67Qao1Pv2_irohuhwXUsRT84HRQCR-9-YCzgP0VQsgE2dvw/viewform" class="btn-3d-animated">Visit Official Website</a>
+
+</body>
+</html>
+
+    
+  </main>
+
+  <!-- Red Footer with White Text -->
+  <footer class="footer">
+    <p>&copy; 2026 Mani E-Book. All Rights Reserved.</p>
+        <p>Read Free Books Anytime, Anywhere</p>
+  </footer>
+
+  <!-- Keyboard Shortcuts Block Script -->
+  <script>
+    document.addEventListener('contextmenu', function(e) {
+      e.preventDefault();
+    });
+
+    document.addEventListener('keydown', function(e) {
+      if (
+        e.key === 'F12' || 
+        (e.ctrlKey && (e.key === 'c' || e.key === 'C' || e.key === 's' || e.key === 'S' || e.key === 'u' || e.key === 'U' || e.key === 'p' || e.key === 'P')) ||
+        (e.ctrlKey && e.shiftKey && (e.key === 'I' || e.key === 'i' || e.key === 'J' || e.key === 'j' || e.key === 'C' || e.key === 'c'))
+      ) {
+        e.preventDefault();
+        return false;
+      }
+    });
+  </script>
+
+</body>
+</html>
