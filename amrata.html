@@ -1,0 +1,2036 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Mani E-Book — Read Full Digital Book Online">
+    <meta name="author" content="Mani E-Book">
+    <title>Mani E-Book</title>
+
+    <!-- Website Favicon Icon -->
+    <link rel="icon" type="image/jpeg" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+    <link rel="apple-touch-icon" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- =========================================================================
+         YAHAN SE EK HI JAGAH PAR BOOK TITLE AUR VIEWS BADLEIN (SIRF YAHI EDIT KAREIN)
+         ========================================================================= -->
+    <script>
+        const BOOK_SETTINGS = {
+            bookTitle: "अमरता की कीमत",   // <-- Book Title yahan badlein
+            bookViews: "73K",                        // <-- Views yahan badlein (jaise "250K" ya "1.2M")
+            coverImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNr5383ulUBhDpqRe_LAgxXpgpsrvOD2XsC2kS3RwwnTREI0f_fuKrWhyeuuUpcs1DSUCY5M011NMAd_NojYjN0DzSJq7OoXJ86FncYv_Y197UlPd-sku6ltVrQEbZh49DVr6gD4WkkdXnFaEcnF1muxKbi66akjcVwnh1arjkX-jJBGPs8XECLkAkkpH5/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg",
+            headerBannerUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0abkHZK3GUaez6mw3pOI7LBx62_3ygUasiWWg0lxcjqzSXCwqlXwflBcPvo30bzIJTX5slboY2LFtcqW-0b6vrvIDlBSsFSlT8nuTpf11u7GK_uFqx1KYzcAEK0aFC9FxOb95j6EwrfuAvOkFyep_OWRGWJLyCjosEfK89LzK9_wuZvbx1t00-aeXtiRm/s1600/start.jpg",
+            siteLogoUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipa2JUqgSdfGTpJvsbhv3CLA1a_r4ReqpLK3Np6aKsQIePitUtvcLnunyfpVeOg5Enuu9LiVwHsuX4hWeq_bokbSE3aB5SHxcWEId95mIul4-Rn_daTv7aInRcR-PP3eKcbnjeDM3qR5OOVAnHp2hX47ZmYfr3kgPd7CEjSyf6DGUb17pVWpPy7i7JLxQ3/s1600/Add%20a%20heading.png"
+        };
+    </script>
+
+    <style>
+        /* ================= GLOBAL RESET & STRICT SECURITY LOCK ================= */
+        :root {
+            --primary-navy: #1e3a8a;
+            --primary-blue: #2563eb;
+            --accent-orange: #f17329;
+            --accent-gold: #d97706;
+            --surface-bg: #f1f5f9;
+            --text-dark: #0f172a;
+            --text-muted: #475569;
+            --footer-red: #d32f2f;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Segoe UI', sans-serif;
+            background-color: var(--surface-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+            touch-action: pan-x pan-y !important;
+            -ms-touch-action: pan-x pan-y !important;
+            -webkit-text-size-adjust: 100% !important;
+            -webkit-user-select: none !important;
+            -moz-user-select: none !important;
+            -ms-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+        }
+
+        img, svg {
+            max-width: 100%;
+            display: block;
+            -webkit-user-drag: none !important;
+            user-drag: none !important;
+            -webkit-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+            pointer-events: none !important;
+        }
+
+        /* ================= 1. TOP UTILITY BAR (DATE & TIME) ================= */
+        .top-utility-bar {
+            width: 100%;
+            background: linear-gradient(90deg, #0f172a 0%, #1e3a8a 100%);
+            color: #ffffff;
+            padding: 8px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12.5px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .utility-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #e2e8f0;
+        }
+
+        .utility-badge {
+            background: rgba(241, 115, 41, 0.22);
+            border: 1px solid rgba(241, 115, 41, 0.55);
+            color: #fdba74;
+            padding: 2px 10px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 11px;
+        }
+
+        .top-utility-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 600;
+        }
+
+        /* ================= 2. MAIN STICKY HEADER ================= */
+        .main-header {
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+            position: sticky;
+            top: 0;
+            z-index: 9990;
+        }
+
+        .header-inner {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 8px 22px;
+            min-height: 64px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .site-logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .site-logo img {
+            height: 46px;
+            width: auto;
+            border-radius: 6px;
+            object-fit: contain;
+        }
+
+        .nav-right-group {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-left: auto;
+        }
+
+        .navbar-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            list-style: none;
+        }
+
+        .navbar-links a {
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 600;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+
+        .navbar-links a:hover {
+            color: var(--accent-orange);
+        }
+
+        .saved-shelf-btn {
+            background: #eff6ff;
+            color: var(--primary-navy);
+            border: 1px solid #bfdbfe;
+            padding: 8px 13px;
+            border-radius: 999px;
+            font-size: 12.5px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            white-space: nowrap;
+            transition: all 0.2s;
+        }
+
+        .saved-shelf-btn:hover {
+            background: var(--primary-navy);
+            color: #ffffff;
+        }
+
+        .saved-count-pill {
+            background: var(--accent-orange);
+            color: #fff;
+            font-size: 11px;
+            padding: 1px 7px;
+            border-radius: 999px;
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 23px;
+            color: #1e293b;
+            cursor: pointer;
+        }
+
+        .mobile-nav-close-row { display: none; }
+
+        /* ================= 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE ================= */
+        .full-bleed-header-banner {
+            width: 100vw;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: linear-gradient(90deg, #1b100a 0%, #2d1a10 50%, #1b100a 100%);
+            line-height: 0;
+            position: relative;
+        }
+
+        .full-bleed-header-banner img {
+            width: 100%;
+            height: clamp(82px, 21vw, 300px);
+            max-height: 300px;
+            object-fit: fill;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .full-bleed-header-banner img {
+                width: 100%;
+                height: clamp(78px, 21vw, 155px);
+                max-height: 155px;
+                object-fit: fill;
+                display: block;
+            }
+        }
+
+        /* ================= 4. FULL-SCREEN BORDERED CONTENT READER CONTAINER ================= */
+        .reader-main-wrapper {
+            width: 100%;
+            padding: 18px 18px 28px 18px;
+        }
+
+        .reader-border-box {
+            width: 100%;
+            background: #ffffff;
+            color: #0f172a;
+            border: 2px solid #cbd5e1;
+            border-radius: 14px;
+            box-shadow: 0 10px 32px rgba(15, 23, 42, 0.08);
+            overflow: hidden;
+            transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+        }
+
+        .reader-border-box.theme-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .reader-border-box.theme-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .reader-border-box.theme-dark {
+            background-color: #0f172a;
+            color: #f1f5f9;
+            border-color: #334155;
+        }
+
+        /* ================= TOP BAR ABOVE TEXT: AI VOICE + THEME BOXES ================= */
+        .reader-controls-bar {
+            width: 100%;
+            padding: 14px 24px;
+            background: rgba(15, 23, 42, 0.04);
+            border-bottom: 1.5px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .reader-border-box.theme-cream .reader-controls-bar {
+            background: rgba(180, 145, 85, 0.12);
+            border-bottom-color: rgba(180, 145, 85, 0.35);
+        }
+
+        .reader-border-box.theme-dark .reader-controls-bar {
+            background: #1e293b;
+            border-bottom-color: #334155;
+        }
+
+        .ai-voice-toolbar {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .ai-voice-btn {
+            background: linear-gradient(135deg, #f17329 0%, #ea580c 100%);
+            color: #ffffff;
+            border: none;
+            padding: 9px 18px;
+            border-radius: 8px;
+            font-size: 13.5px;
+            font-weight: 800;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(234, 88, 12, 0.28);
+            transition: transform 0.15s ease, background 0.2s ease;
+        }
+
+        .ai-voice-btn:hover { transform: translateY(-1px); }
+
+        .ai-voice-btn.playing {
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            box-shadow: 0 4px 12px rgba(22, 163, 74, 0.32);
+        }
+
+        .ai-voice-btn.paused {
+            background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.32);
+        }
+
+        .ai-voice-stop-btn {
+            background: #dc2626;
+            color: #ffffff;
+            border: none;
+            padding: 9px 13px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .ai-voice-stop-btn:hover { background: #b91c1c; }
+
+        .ai-speed-select {
+            background: #ffffff;
+            color: #0f172a;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .ai-speed-select {
+            background: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        .ai-audio-wave {
+            display: none;
+            align-items: flex-end;
+            gap: 3px;
+            height: 16px;
+            padding: 0 4px;
+        }
+
+        .ai-audio-wave.active { display: inline-flex; }
+
+        .ai-audio-wave span {
+            width: 3px;
+            height: 100%;
+            background: #16a34a;
+            border-radius: 2px;
+            animation: audioWaveBounce 0.7s ease-in-out infinite;
+        }
+
+        .ai-audio-wave span:nth-child(2) { animation-delay: 0.15s; }
+        .ai-audio-wave span:nth-child(3) { animation-delay: 0.3s; }
+
+        @keyframes audioWaveBounce {
+            0%, 100% { height: 4px; }
+            50% { height: 16px; }
+        }
+
+        .ai-voice-status-text {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #475569;
+        }
+
+        .reader-border-box.theme-dark .ai-voice-status-text { color: #cbd5e1; }
+
+        .theme-switcher-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .desktop-theme-boxes {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .theme-box-btn {
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+            border: 2px solid transparent;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+        }
+
+        .theme-box-btn:hover { transform: translateY(-1px); }
+
+        .theme-box-btn.box-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .theme-box-btn.box-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .theme-box-btn.box-dark {
+            background-color: #0f172a;
+            color: #ffffff;
+            border-color: #475569;
+        }
+
+        .theme-box-btn.active-theme {
+            border-color: var(--accent-orange) !important;
+            box-shadow: 0 0 0 2px rgba(241, 115, 41, 0.28);
+        }
+
+        .mobile-theme-dropdown {
+            display: none;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            border: 1.5px solid #cbd5e1;
+            background-color: #ffffff;
+            color: #0f172a;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .mobile-theme-dropdown {
+            background-color: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        /* ================= FORMATTED STORY CONTENT AREA ================= */
+        .story-content-area {
+            width: 100%;
+            padding: 28px 34px 36px 34px;
+            text-align: left !important;
+            font-size: 18.5px;
+            line-height: 1.85;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        .story-book-header {
+            text-align: left;
+            padding-bottom: 18px;
+            margin-bottom: 24px;
+            border-bottom: 2px solid rgba(148, 163, 184, 0.35);
+        }
+
+        .story-book-title {
+            font-size: clamp(24px, 3vw, 34px);
+            font-weight: 800;
+            color: var(--primary-navy);
+            line-height: 1.3;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-book-title { color: #fde68a; }
+
+        .story-book-meta {
+            margin-top: 6px;
+            font-size: 13.5px;
+            font-weight: 700;
+            opacity: 0.78;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .story-chapter-heading {
+            font-size: clamp(20px, 2.4vw, 25px);
+            font-weight: 800;
+            color: #b45309;
+            margin-top: 34px;
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 1.5px solid rgba(217, 119, 6, 0.35);
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-chapter-heading {
+            color: #fbbf24;
+            border-bottom-color: rgba(251, 191, 36, 0.35);
+        }
+
+        .story-sub-heading {
+            font-size: clamp(17.5px, 2vw, 20.5px);
+            font-weight: 800;
+            color: #1e3a8a;
+            margin-top: 24px;
+            margin-bottom: 10px;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-sub-heading { color: #93c5fd; }
+
+        .story-divider {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(148, 163, 184, 0.6), rgba(148, 163, 184, 0.1));
+            margin: 26px 0;
+        }
+
+        .story-paragraph {
+            margin-bottom: 14px;
+            text-align: left !important;
+            font-weight: 400;
+            padding: 3px 6px;
+            border-radius: 6px;
+            transition: background-color 0.2s ease;
+        }
+
+        .story-paragraph.dialogue-line { font-weight: 400; }
+
+        .story-paragraph.speaking-now,
+        .story-chapter-heading.speaking-now,
+        .story-sub-heading.speaking-now {
+            background-color: rgba(241, 115, 41, 0.16);
+            box-shadow: -3px 0 0 #f17329;
+        }
+
+        .reader-border-box.theme-dark .story-paragraph.speaking-now,
+        .reader-border-box.theme-dark .story-chapter-heading.speaking-now,
+        .reader-border-box.theme-dark .story-sub-heading.speaking-now {
+            background-color: rgba(251, 191, 36, 0.18);
+            box-shadow: -3px 0 0 #fbbf24;
+        }
+
+        .story-end-bar {
+            margin-top: 32px;
+            padding-top: 20px;
+            border-top: 2px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            text-align: left;
+        }
+
+        .story-share-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 11px 22px;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(22, 163, 74, 0.28);
+        }
+
+        .story-share-btn:hover { opacity: 0.94; }
+
+        /* ================= SAVED SHELF MODAL ================= */
+        .lib-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.82);
+            backdrop-filter: blur(6px);
+            z-index: 99995;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+        }
+
+        .lib-popup {
+            background: #ffffff;
+            width: 95%;
+            max-width: 520px;
+            padding: 24px;
+            border-radius: 16px;
+            position: relative;
+            text-align: center;
+            max-height: 82vh;
+            overflow-y: auto;
+        }
+
+        .lib-close {
+            position: absolute;
+            top: 10px;
+            right: 16px;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* ================= FOOTER ================= */
+        .site-footer {
+            width: 100%;
+            background-color: var(--footer-red);
+            color: #ffffff;
+            text-align: center;
+            padding: 26px 16px;
+            margin-top: 20px;
+            font-size: 14.5px;
+            font-weight: 600;
+        }
+
+        .site-footer p {
+            margin: 4px 0;
+            color: #ffffff;
+        }
+
+        .mani-toast {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%) translateY(90px);
+            background: #0f172a;
+            color: #ffffff;
+            padding: 11px 20px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 700;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+            z-index: 999999;
+            opacity: 0;
+            transition: transform 0.35s ease, opacity 0.35s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .mani-toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+
+        @media (max-width: 768px) {
+            .utility-left { display: none; }
+            .top-utility-bar { justify-content: center; padding: 7px 12px; }
+            .header-inner { padding: 7px 12px; min-height: 56px; }
+            .site-logo img { height: 38px; }
+            .mobile-menu-toggle { display: inline-flex; position: relative; z-index: 10051; }
+
+            .navbar-links {
+                display: none;
+                position: fixed !important;
+                inset: 0 !important;
+                width: 100vw !important;
+                height: 100dvh !important;
+                background: rgba(5, 8, 15, 0.96) !important;
+                backdrop-filter: blur(14px);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 22px;
+                z-index: 10050 !important;
+            }
+            .navbar-links.open { display: flex !important; }
+            .navbar-links li a { color: #ffffff !important; font-size: 22px !important; font-weight: 800; }
+            .mobile-nav-close-row {
+                display: block !important;
+                position: absolute;
+                top: 16px;
+                right: 20px;
+            }
+            .mobile-nav-close {
+                background: none;
+                border: none;
+                color: #ffffff;
+                font-size: 34px;
+                cursor: pointer;
+            }
+
+            .reader-main-wrapper { padding: 10px 10px 20px 10px; }
+            .reader-border-box { border-radius: 10px; }
+            .reader-controls-bar { padding: 10px 12px; gap: 8px; }
+            .desktop-theme-boxes { display: none !important; }
+            .mobile-theme-dropdown { display: inline-block !important; }
+            .ai-voice-btn { padding: 8px 12px; font-size: 12.5px; }
+            .ai-speed-select { padding: 7px 8px; font-size: 12px; }
+            .story-content-area { padding: 18px 16px 26px 16px; font-size: 16.5px; line-height: 1.78; }
+        }
+    </style>
+</head>
+<body>
+
+    <script type="text/plain" id="rawBookStoryText">
+
+
+
+
+
+
+
+
+परिचय
+
+यह किताब इंसान की सबसे पुरानी और सबसे गहरी इच्छा—अमरता—की खोज और उसकी जटिलताओं पर केंद्रित है। विज्ञान ने अब वह दवा बना दी है जो जीवन की लंबाई बढ़ा सकती है, लेकिन इसके साथ ही समाज, नैतिकता और मानव संबंधों पर इसका गहरा प्रभाव भी दिखाई देता है।
+
+
+
+किताब में यह बताया गया है कि अमरता केवल शारीरिक जीवन का विस्तार नहीं है; यह लालसा, भय, शक्ति, परिवार, विरासत और समाज की असमानता का भी दर्पण है। अमीर इसे अपनी शक्ति और परिवार के संरक्षण के लिए खरीदते हैं, जबकि गरीब इसे पाने के लिए संघर्ष और जोखिम उठाते हैं।
+
+
+
+यह कहानी दिखाती है कि अमरता के साथ क्या लाभ और क्या नुकसान जुड़ा हुआ है। यह केवल एक वैज्ञानिक खोज नहीं, बल्कि मनुष्य के लालच, भय और नैतिक मूल्य की परीक्षा भी है।
+
+
+
+इस किताब के दस अध्यायों में आप देखेंगे कि अमरता का प्रभाव व्यक्तिगत जीवन, परिवार, समाज, रिश्तों और मानव मूल्य तक कैसे फैलता है। यह पाठक को सोचने पर मजबूर करता है कि जीवन का असली मूल्य केवल लंबाई में नहीं, बल्कि संतुलन, प्रेम, नैतिकता और अनुभव में निहित है।
+
+
+
+अंततः, यह किताब एक सवाल छोड़ती है—क्या अमरता सच में वरदान है, या यह केवल लालच और संघर्ष का प्रतीक है? इसका उत्तर हर पाठक को अपने अनुभव और सोच के अनुसार मिलेगा।
+
+_______________________________________
+
+लेखक के बारे में
+
+विजेंदर सिंह ने मानव जीवन, लालसा और समाज की गहरी जटिलताओं पर कई वर्षों तक अध्ययन और अनुभव किया है। उन्हें विज्ञान, दर्शन और समाजशास्त्र में विशेष रुचि है। उनके लेखन का उद्देश्य केवल कहानी सुनाना नहीं, बल्कि पाठक को सोचने, महसूस करने और अपने जीवन के मूल्य पर प्रश्न करने के लिए प्रेरित करना है।
+
+
+
+लेखक मानते हैं कि इंसान की सबसे बड़ी खोज केवल तकनीकी या वैज्ञानिक सफलता नहीं है, बल्कि मानव स्वभाव, रिश्तों, नैतिकता और सामाजिक संतुलन को समझना है। उनकी यह किताब इसी दृष्टिकोण का परिणाम है—एक ऐसा मार्गदर्शन जो अमरता के सपने, लालसा और वास्तविक जीवन के प्रभाव को दर्शाता है।
+
+
+
+विजेंदर सिंह ने पहले भी कई लेख और सामाजिक विचार प्रकाशित किए हैं, और उनका उद्देश्य हमेशा यही रहा है कि पाठक केवल कहानी न पढ़ें, बल्कि उसमें छिपे जीवन के मूल्य और संदेश को भी समझें।
+
+_______________________________________
+
+अध्याय 1
+
+मृत्यु का डर और अमर होने की चाह
+
+मनुष्य ने जब से होश संभाला है, तब से वह दो सच्चाइयों के बीच जीता आया है—जीवन और मृत्यु। जीवन उसे मिला हुआ उपहार है और मृत्यु एक निश्चित अंत। लेकिन इन दोनों के बीच जो सबसे गहरी भावना काम करती है, वह है मृत्यु का भय। यह भय केवल शरीर के नष्ट होने का नहीं होता, बल्कि अस्तित्व के मिट जाने का होता है—उस पहचान के समाप्त हो जाने का, जिसे मनुष्य पूरी उम्र गढ़ता है।
+
+
+
+मृत्यु का डर हर इंसान में समान रूप से मौजूद है, लेकिन उसका स्वरूप अलग-अलग होता है। कोई मृत्यु से इसलिए डरता है क्योंकि उसके सपने अधूरे रह जाएंगे, कोई इसलिए क्योंकि उसका परिवार असहाय हो जाएगा, और कोई इसलिए क्योंकि उसके पास सब कुछ है और वह उसे खोना नहीं चाहता। यही डर धीरे-धीरे अमर होने की चाह में बदल जाता है।
+
+
+
+मनुष्य जानता है कि मृत्यु अटल है, फिर भी वह उससे भागने के रास्ते खोजता है। प्राचीन काल से ही राजा-महाराजा अमरता की खोज में लगे रहे। कहीं अमृत की कथाएँ रची गईं, कहीं संजीवनी बूटी की कहानियाँ बनीं, तो कहीं देवताओं और राक्षसों के बीच अमरता के लिए युद्ध दिखाया गया। ये सभी कथाएँ केवल कल्पनाएँ नहीं थीं, बल्कि मनुष्य के भीतर छिपी उस बेचैनी का प्रतिबिंब थीं, जो मृत्यु को स्वीकार नहीं कर पाती।
+
+
+
+जैसे-जैसे सभ्यता आगे बढ़ी, अमरता की खोज ने धर्म और कथा से निकलकर विज्ञान का हाथ पकड़ लिया। पहले मनुष्य प्रार्थना करता था कि उसे लंबी उम्र मिले, अब वह प्रयोगशालाओं में यह साबित करने की कोशिश करता है कि मृत्यु को टाला जा सकता है। जीवन प्रत्याशा बढ़ी, बीमारियों पर काबू पाया गया, अंग प्रत्यारोपण संभव हुआ, और अब सवाल यह नहीं रहा कि इंसान कितने साल जिएगा—सवाल यह बन गया कि क्या वह कभी मरेगा ही नहीं।
+
+
+
+मृत्यु का भय आज पहले से कहीं अधिक गहरा है। आधुनिक समाज में मनुष्य ने सुविधाएँ तो बढ़ा लीं, लेकिन संतोष खो दिया। आज इंसान के पास मकान है, लेकिन घर नहीं; रिश्ते हैं, लेकिन अपनापन नहीं; सफलता है, लेकिन शांति नहीं। ऐसे में मृत्यु उसे सबसे बड़ा अन्याय लगती है। वह सोचता है—इतनी मेहनत, इतना संघर्ष, और अंत में सब खत्म? यही सोच उसे अमर होने की ओर धकेलती है।
+
+
+
+अमीर और गरीब—दोनों मृत्यु से डरते हैं, लेकिन उनके डर की भाषा अलग होती है। गरीब मृत्यु से इसलिए डरता है क्योंकि उसने अभी ठीक से जिया ही नहीं। उसकी इच्छाएँ अधूरी हैं, सपने अधूरे हैं, और संघर्ष अभी खत्म नहीं हुआ। उसे लगता है कि अगर थोड़ी और उम्र मिल जाए, तो शायद वह अपने बच्चों को बेहतर जीवन दे सके, शायद वह खुद थोड़ी राहत की सांस ले सके।
+
+
+
+वहीं अमीर मृत्यु से इसलिए डरता है क्योंकि उसके पास खोने के लिए बहुत कुछ है। धन, प्रतिष्ठा, सत्ता, पहचान—सब कुछ। उसने अपनी पूरी ज़िंदगी यह सब इकट्ठा करने में लगा दी और अब वह इसे किसी भी कीमत पर छोड़ना नहीं चाहता। उसके लिए मृत्यु एक अंत नहीं, बल्कि एक छीन लेना है—वह सब छीन लेना, जिसे उसने पैसे, समय और चालाकी से बनाया है।
+
+
+
+यही कारण है कि जब भी अमरता की कोई संभावना सामने आती है, सबसे पहले अमीर वर्ग उसकी ओर आकर्षित होता है। उनके लिए अमर होना केवल जीवित रहने का सवाल नहीं होता, बल्कि अपनी सत्ता और प्रभाव को हमेशा के लिए सुरक्षित रखने का तरीका होता है। वे चाहते हैं कि उनका नाम, उनका साम्राज्य और उनका परिवार समय से ऊपर उठ जाए।
+
+
+
+मृत्यु का भय केवल व्यक्तिगत नहीं होता, यह सामाजिक भी होता है। समाज में मृत्यु को एक असफलता की तरह देखा जाने लगा है। कोई जल्दी मर जाए तो कहा जाता है—“अभी तो उसकी उम्र ही क्या थी।” कोई बूढ़ा मर जाए तो कहा जाता है—“काश कुछ साल और जी लेते।” जैसे जीना ही एक उपलब्धि हो और मरना एक हार। इस सोच ने मनुष्य को मृत्यु से और दूर कर दिया है।
+
+
+
+आज की दुनिया में हर चीज़ का इलाज है—तनाव का, अकेलेपन का, उदासी का। ऐसे में मनुष्य यह मानने लगा है कि मृत्यु का भी इलाज होना चाहिए। वह भूल जाता है कि मृत्यु कोई बीमारी नहीं, बल्कि जीवन की पूर्णता है। लेकिन डर तर्क नहीं समझता, और जब डर हावी होता है, तो इंसान असंभव को भी संभव मानने लगता है।
+
+
+
+अमर होने की चाह केवल शरीर को बचाने की चाह नहीं है, यह अर्थहीनता से बचने की कोशिश भी है। मनुष्य भीतर से डरता है कि अगर वह मर गया, तो क्या उसके जीवन का कोई अर्थ था? क्या वह सच में महत्वपूर्ण था? अमरता उसे यह भ्रम देती है कि उसका अस्तित्व हमेशा मायने रखेगा।
+
+
+
+लेकिन यह चाह अपने साथ एक खतरनाक सवाल भी लेकर आती है—अगर मृत्यु नहीं होगी, तो जीवन का मूल्य क्या रहेगा? आज जीवन की हर सांस की कीमत इसलिए है क्योंकि वह सीमित है। अगर सीमा हटा दी जाए, तो क्या जीवन वही रहेगा, या वह केवल एक लंबा, थका देने वाला सिलसिला बन जाएगा?
+
+
+
+मृत्यु का डर इंसान को बेहतर भी बनाता है। वही डर उसे समय की कद्र सिखाता है, रिश्तों को महत्व देना सिखाता है, और यह समझ देता है कि हर दिन आख़िरी भी हो सकता है। लेकिन जब यही डर हद से बढ़ जाता है, तो वह इंसान को लालची, स्वार्थी और अमानवीय बना देता है।
+
+
+
+अमरता की चाह के पीछे एक और सच्चाई छिपी है—नियंत्रण की भूख। मनुष्य केवल प्रकृति पर नहीं, समय पर भी अधिकार चाहता है। वह यह स्वीकार नहीं कर पाता कि कोई ऐसी शक्ति है, जिसे वह नियंत्रित नहीं कर सकता। अमरता उसे यह एहसास देती है कि वह अब नियति से ऊपर है।
+
+
+
+यह अध्याय केवल मृत्यु और अमरता की बात नहीं करता, बल्कि उस मानसिकता को उजागर करता है, जिसमें मनुष्य जी रहा है। यह बताता है कि अमर होने की चाह कोई अचानक पैदा हुई इच्छा नहीं है, बल्कि सदियों से पलता आया एक डर है—मिट जाने का डर।
+
+
+
+यहीं से इस कहानी की नींव रखी जाती है। एक ऐसी दुनिया की नींव, जहाँ मृत्यु से भागने की कोशिश जीवन से भी बड़ी हो जाती है। जहाँ अमरता सपना नहीं, सौदा बन जाती है। और जहाँ यह सवाल उठता है—क्या मृत्यु से डरकर अमर होना सच में जीवन को बचाना है, या जीवन के अर्थ को मार देना?
+
+
+
+यही प्रश्न आगे के अध्यायों का रास्ता तय करता है।______________________________________
+
+अध्याय 2
+
+
+एक वैज्ञानिक खोज जो दुनिया बदल देती है
+
+
+
+अमरता की चाह इंसान की सबसे पुरानी और सबसे गहरी लालसा रही है। अध्याय 1 में हमने देखा कि मृत्यु का डर हर व्यक्ति के भीतर कैसे गहराई से बसा है। अब सवाल यह उठता है कि क्या विज्ञान इस लालसा को सच में पूरा कर सकता है। और इसी अध्याय में हम प्रवेश करते हैं उस खोज की ओर जिसने दुनिया के नियम बदलने की क्षमता रखी—एक ऐसी खोज जो अमरता को केवल कल्पना से हकीकत में बदल सकती थी।
+
+
+
+विज्ञान हमेशा से मानव जाति की सेवा में रहा है। बीमारियों का इलाज, आयु बढ़ाना, तकनीकी आविष्कार—ये सब उस जिज्ञासा और साहस का परिणाम हैं जो मनुष्य को अज्ञात के सामने खड़ा करता है। लेकिन जब बात आती है सत्य में मृत्यु को टालने या जीवन को अनंत बनाने की, तो यह विज्ञान अपनी सबसे बड़ी चुनौती का सामना करता है।
+
+
+
+इस खोज की शुरुआत हुई थी एक छोटे, परन्तु महत्वाकांक्षी शोध केंद्र में। वैज्ञानिक, जिनके जीवन का उद्देश्य मानव जीवन की सीमाओं को परखना था, उन्होंने सबसे पहले सेलुलर डीग्रेडेशन पर ध्यान दिया। उन्होंने जाना कि इंसान की मृत्यु का सबसे बड़ा कारण केवल रोग या दुर्घटना नहीं है, बल्कि सेल्स का धीरे-धीरे क्षय होना और पुनर्जीवन की क्षमता का घट जाना है।
+
+
+
+शोध टीम ने अनगिनत प्रयोग किए। उन्होंने जीनोमिक संपादन (Gene Editing), सेलुलर रीजनरेशन, और मोलिक्यूलर इंजीनियरिंग का उपयोग किया। पहली बार एक ऐसी दवाई तैयार हुई, जो कोशिकाओं की उम्र को नियंत्रित कर सकती थी। यह दवा केवल रोगों का इलाज नहीं करती थी, बल्कि यह सेल्स की क्षय प्रक्रिया को रिवर्स करने और जीवन चक्र को अनिश्चित बनाने का दावा करती थी।
+
+
+
+जब पहली बार यह सफलता मिली, तो प्रयोगशाला में मौन छा गया। वैज्ञानिकों ने महसूस किया कि उन्होंने केवल जीवन की लंबाई नहीं बढ़ाई थी, बल्कि इंसान के अस्तित्व का नियंत्रण अपने हाथ में ले लिया था। यह खोज केवल चिकित्सा का आविष्कार नहीं, बल्कि मानव इतिहास का सबसे बड़ा मोड़ थी।
+
+
+
+खबर फैलते ही दुनिया में उत्सुकता और भय का मिश्रण फैल गया। अमीर और शक्तिशाली वर्ग तुरंत इस खोज की ओर खिंचे चले आए। उन्हें यह एहसास हो गया कि यदि यह दवाई बाजार में आएगी, तो धन और सत्ता के नियम हमेशा के लिए बदल जाएंगे।
+
+
+
+लेकिन इस खोज के साथ कई नैतिक और सामाजिक सवाल भी उठ खड़े हुए। अगर अमरता केवल कुछ चुनिंदा लोगों के हाथ लगे, तो समाज में असमानता और तनाव कैसे कम होगा? क्या यह दवाई हर किसी के लिए उपलब्ध हो पाएगी, या केवल धनवान और प्रभावशाली वर्ग के लिए? और सबसे महत्वपूर्ण—क्या मनुष्य, जो हमेशा मृत्यु के डर से भागता आया है, वास्तव में इस अनंत जीवन को सह पाएगा?
+
+
+
+वैज्ञानिकों ने इन सवालों को नजरअंदाज कर दिया। उनके लिए यह खोज केवल एक वैज्ञानिक विजय थी। उन्होंने दवा के उत्पादन और सुरक्षा पर ध्यान केंद्रित किया। उन्होंने इसे ऐसे तरीके से तैयार किया कि इसकी खुराक और प्रभाव पूरी तरह नियंत्रित रह सके। लेकिन जैसे-जैसे इसकी खबर बाहर आई, दुनिया में हड़कंप मच गया।
+
+
+
+अमरता की दवा का पहला टेस्ट इंसानी शरीर पर किया गया। परिणाम अविश्वसनीय थे। रोगी की उम्र रुक गई, ऊर्जा और शारीरिक क्षमता बढ़ी, और कोशिकाएं पहले से अधिक सक्रिय हो गईं। यह केवल दवा नहीं थी, यह एक संपूर्ण जीवन का नया प्रारूप बन गई थी।
+
+
+
+दूसरी ओर, यह खोज केवल सकारात्मक परिणाम नहीं ला रही थी। डर और लालच ने समाज में पहले से गहरी दरारों को और बढ़ा दिया। लोग यह सोचने लगे कि अगर अमरता केवल कुछ ही लोगों के पास होगी, तो दुनिया का संतुलन कैसे रहेगा। अपराध, चोरी, और धांधली के मामले बढ़ गए। अमीर वर्ग ने अपनी सुरक्षा बढ़ा दी, गार्ड और सुरक्षा तंत्र हर जगह तैनात कर दिए।
+
+
+
+इस अध्याय में हम देखते हैं कि एक वैज्ञानिक खोज केवल विज्ञान नहीं होती, बल्कि यह समाज, नीति, और नैतिकता को भी चुनौती देती है। यह खोज दिखाती है कि कैसे एक नई तकनीक मानव जाति को बदल सकती है—कभी लाभ देती है, कभी भय पैदा करती है।
+
+
+
+अंततः, यह अध्याय यह सवाल छोड़कर आगे बढ़ता है—क्या मानव जीवन की सीमाओं को बढ़ाना वास्तव में मनुष्य के लिए वरदान है, या यह केवल लालच और संघर्ष की नई दुनिया की शुरुआत है?
+
+
+
+इस अध्याय का सार यही है कि विज्ञान के हाथों में अमरता की चाबी है, लेकिन उसके प्रभाव और परिणाम केवल हमारे डर, लालच और महत्वाकांक्षा पर निर्भर करते हैं। अगले अध्याय में हम देखेंगे कि अमरता की दवाई की कीमत और उसकी पहुंच किसे मिलती है, और दुनिया की ताकतवर हस्तियाँ इस खोज के सामने कैसे खड़ी होती हैं।
+
+_______________________________________
+
+अध्याय 3
+
+अमरता की दवाई और उसकी असली कीमत
+
+
+जब वैज्ञानिकों ने पहली बार यह दवा बनाई, तो यह केवल एक औषधि नहीं थी। यह इंसानी जीवन की सबसे बड़ी संपत्ति बन गई—वह संपत्ति जो कभी खरीदी नहीं जा सकती थी, जिसे कोई भी इंसान प्राकृतिक रूप से हासिल नहीं कर सकता। लेकिन साथ ही, जैसे ही इसका अस्तित्व दुनिया के सामने आया, इसकी असली कीमत भी स्पष्ट हो गई—न केवल आर्थिक मूल्य, बल्कि मानसिक, सामाजिक और नैतिक मूल्य भी।
+
+
+
+दवा का सबसे पहला परीक्षण सफल रहा। जो लोग इसे लेने में सफल हुए, उनकी उम्र रुक गई, शरीर की ऊर्जा और क्षमता पहले से कहीं अधिक बढ़ गई, और रोगों का खतरा लगभग समाप्त हो गया। लेकिन जैसे ही इसका अनुभव बाहर आने लगा, दवा केवल एक स्वास्थ्य लाभ नहीं रही। यह सामाजिक स्थिति और शक्ति का प्रतीक बन गई।
+
+
+
+सबसे पहले इस दवा को खरीदने और सुरक्षित रखने की दौड़ में अमीर और प्रभावशाली लोग आगे बढ़े। सेलिब्रिटी, उद्योगपति, नेता—सबने अपनी जेब खोल दी। कोई सौ लाख का भुगतान करने को तैयार था, तो कोई करोड़ों। उनके लिए यह पैसा केवल खर्च नहीं था; यह सुरक्षा और स्थायित्व का प्रमाण बन गया। अमरता अब केवल जीवन नहीं रही, बल्कि शक्ति का नया पैमाना बन गई।
+
+
+
+गरीब और मध्यम वर्ग के लोग इस खोज से केवल सपने देखने लगे। उनके लिए यह दवा उपलब्ध नहीं थी। लेकिन फिर भी, डर और लालसा ने उन्हें कोई भी रास्ता अपनाने को मजबूर किया। कुछ ने अपने जीवन भर की कमाई जुटाई, कुछ ने उधार लिया, और कुछ ने अवैध साधनों की ओर कदम बढ़ाया। चोरी, धांधली, और बाजार में काला कारोबार तेजी से बढ़ने लगा।
+
+
+
+दवा के मूल्य ने दुनिया में नई सामाजिक दरारें पैदा कर दीं। अमीर और गरीब के बीच दूरी पहले से अधिक स्पष्ट हो गई। अमीर वर्ग ने दवा को सुरक्षित रखने के लिए अत्याधुनिक सुरक्षा प्रणाली बनाई। वह अपने घरों, निजी क्लीनिक और सुरक्षित बायो-लैब में इसे रख रहे थे। इसके साथ ही उन्होंने अपने परिवार के लिए भी स्टॉक तैयार किया। उनकी सोच यही थी कि पैसा ही अमरता का टिकट है।
+
+
+
+लेकिन केवल पैसा ही नहीं, दवा की असली कीमत मानसिक और नैतिक भी थी। अमर बनने की लालसा ने मनुष्य के भीतर लालच, स्वार्थ और भय को जन्म दिया। अमीर लोग इस हद तक आगे बढ़ गए कि उन्होंने नियम, कानून और नैतिकता की सीमाओं को नज़रअंदाज़ करना शुरू कर दिया। उनके लिए अब जीवन का मूल्य केवल उनकी और उनके परिवार की सुरक्षा और सुख-शांति में निहित था।
+
+
+
+साथ ही, वैज्ञानिकों ने चेतावनी भी दी थी। दवा केवल शारीरिक अमरता देती थी, लेकिन मानसिक संतुलन और भावनात्मक स्थिरता पर इसका कोई गारंटी नहीं थी। कई लोगों ने दवा ली, लेकिन उनके व्यक्तित्व और संबंध बदल गए। रिश्ते टूटने लगे, प्यार और दोस्ती में दूरी बढ़ी। अमर जीवन ने उन्हें अकेला और भयभीत कर दिया।
+
+
+
+दवा का बाजार इतना बड़ा और आकर्षक बन गया कि दुनिया भर के राजनेता और उद्योगपति इसका नियंत्रण पाने के लिए रणनीति बनाने लगे। सरकारें, जो पहले स्वास्थ्य सेवाओं में बराबर की पहुँच सुनिश्चित करती थीं, अब अमरता के व्यापार में पीछे रह गईं। नीति-निर्माता केवल उन लोगों के लिए रास्ते खोल रहे थे जो पैसे और शक्ति में सबसे ऊपर थे।
+
+
+
+दवा की असली कीमत केवल पैसा और लालच में नहीं थी। यह मानव स्वभाव की कमजोरियों, नैतिक दुविधाओं और समाज के असंतुलन में छिपी हुई थी। जब एक व्यक्ति अमर हो जाता है, तो उसका जीवन समाज पर दबाव बन जाता है। वह सोचता है कि क्यों कोई और अमर नहीं हो सकता, क्यों समाज की व्यवस्था इसे रोकती है। यही विचार धीरे-धीरे अपराध और अनैतिक कार्यों को जन्म देते हैं।
+
+
+
+इस अध्याय में हम यह भी देखते हैं कि अमरता केवल व्यक्तिगत लाभ नहीं देती, बल्कि यह समाज की संरचना, परिवार की गतिशीलता और रिश्तों की स्थिरता को चुनौती देती है। अमीर अपने परिवार को अमर बनाने के लिए सभी साधनों का प्रयोग करते हैं, लेकिन इसके लिए गरीब और मध्यम वर्ग को पीछे हटना पड़ता है। दवा ने न केवल जीवन को अनंत किया, बल्कि यह धन और शक्ति की दौड़ को भी अमर कर दिया।
+
+
+
+दवा के प्रभाव ने दुनिया को दो हिस्सों में बाँट दिया—एक हिस्सा जो अमर बनने के लिए सीमाएँ पार कर सकता था, और दूसरा हिस्सा जो केवल ख्वाब देख सकता था। इसके साथ ही समाज में भय और लालच का नया युग शुरू हुआ। अमरता अब केवल जीवन की लंबाई नहीं रही; यह सत्ता, प्रभाव और नियंत्रण का प्रतीक बन गई।
+
+
+
+अंततः, यह अध्याय यह स्पष्ट करता है कि अमरता की दवाई की असली कीमत केवल उसकी आर्थिक मूल्य में नहीं, बल्कि मानव स्वभाव, नैतिकता और समाज पर पड़ने वाले प्रभाव में छिपी हुई है। जो लोग इसे हासिल कर पाए, उन्हें जीवन की नई दुनिया मिली; जो पीछे रह गए, वे केवल हारे हुए ख्वाबों और बढ़ती इच्छाओं के बोझ के साथ रह गए।
+
+
+
+इस अध्याय का अंतिम संदेश यही है कि अमरता केवल जीवन को लंबा नहीं करती, बल्कि यह जीवन की जटिलताओं, लालच और सामाजिक संघर्ष को भी अमर बना देती है।
+
+_______________________________________
+
+अध्याय 4
+
+अमीरों की पहली कतार
+
+
+अमरता की दवाई जब सार्वजनिक चर्चा में आई, तो इसके प्रभाव ने पूरी दुनिया की सामाजिक और आर्थिक संरचना को हिला कर रख दिया। लेकिन जैसे ही इसकी वास्तविकता सामने आई, सबसे पहले जो प्रतिक्रिया देखने को मिली, वह थी—अमीरों और सत्ता के धनी लोगों की पहली कतार।
+
+
+
+अमीरों के लिए यह दवा केवल जीवन को लंबा करने का साधन नहीं थी; यह सत्ता, प्रतिष्ठा और भविष्य का बंधन थी। उनका मानना था कि जीवन की लंबाई केवल उनके धन और अधिकारों को सुरक्षित रख सकती है। यदि उनके पास अमरता है, तो वे अपने साम्राज्य, अपने परिवार और अपने नाम को हमेशा के लिए स्थिर रख सकते हैं।
+
+
+
+दवा की कीमत चाहे कितनी भी ऊँची हो—दस लाख, पचास लाख या एक करोड़—उनके लिए यह मामूली निवेश मात्र थी। उनके लिए यह केवल सुरक्षा का टिकट था। अमीरों की पहली कतार में शामिल लोग केवल खुद के लिए नहीं, बल्कि अपने परिवार के लिए भी यह दवा हासिल करना चाहते थे। वे जानते थे कि यदि परिवार का कोई सदस्य इस अमरता का हिस्सा न बन पाया, तो उनके लिए जीवन का संतुलन अधूरा रह जाएगा।
+
+
+
+इस कतार में शामिल लोग केवल व्यक्तिगत लाभ की सोच में नहीं थे। उनका दृष्टिकोण था—धन जितना, चाहत उतनी। उन्होंने अपनी जेबें खोलीं, वित्तीय संपत्ति, शेयर, बैंकों के अकाउंट, और यहां तक कि निजी उद्योग के हिस्से भी बेच दिए। उनका मानना था कि अमरता की कीमत जितनी भी हो, यदि यह उनके और उनके परिवार के जीवन को बदल सकती है, तो वह खर्च हर हाल में वाजिब है।
+
+
+
+लेकिन यह कतार केवल धन के लिए नहीं थी; यह शक्ति और सामाजिक स्थिति के लिए भी एक प्रतीक बन गई। अमीर लोग यह दिखाना चाहते थे कि उनके पास केवल पैसा नहीं, बल्कि जीवन का नियंत्रण भी है। उनके लिए यह कतार एक सामाजिक प्रदर्शन बन गई थी—यह दिखाने के लिए कि अमरता केवल उनके लिए ही संभव है।
+
+
+
+साथ ही, इस कतार में सुरक्षा और गोपनीयता का मुद्दा भी प्रमुख था। अमीर लोगों ने अपने स्टाफ, सुरक्षा एजेंट और निजी असिस्टेंट को तैनात किया। उन्होंने दवा को केवल अपने लिए सुरक्षित रखने के लिए अत्याधुनिक सुरक्षा उपाय अपनाए। किसी ने भी इसे सार्वजनिक नहीं किया, क्योंकि इसका रहस्य खो जाने पर उसकी कीमत और महत्व घट सकता था।
+
+
+
+गरीब और मध्यम वर्ग के लोग इस कतार को देख रहे थे। उनके लिए यह अधिकारहीनता और असमानता का प्रतीक बन गया। हालांकि उन्होंने अमरता के लिए प्रयास करने की कोशिश की, लेकिन उनके पास संसाधनों की कमी थी। इसने दुनिया में अमीर और गरीब के बीच की खाई और गहरी कर दी।
+
+
+
+अमीरों की पहली कतार में शामिल लोग केवल खुद के लिए ही नहीं, बल्कि भविष्य की पीढ़ियों के लिए भी दवा का स्टॉक तैयार कर रहे थे। उन्होंने अपने बच्चों, पोत-पोतियों और परिवार के अन्य सदस्यों के लिए खुराक सुरक्षित की। उनके लिए यह केवल जीवन की लंबाई नहीं, बल्कि वंश और विरासत की सुरक्षा थी।
+
+
+
+इस कतार का प्रभाव समाज पर गहरा पड़ा। लोग यह देखने लगे कि अमरता केवल पैसा और शक्ति वालों के लिए उपलब्ध है। इसके साथ ही लालच, ईर्ष्या और हिंसा की संभावनाएँ बढ़ गईं। कुछ लोग अमीरों की सुरक्षा प्रणालियों को तोड़ने, चोरी करने और अपने हिस्से की दवा पाने के लिए योजना बनाने लगे।
+
+
+
+अमीरों की पहली कतार ने दुनिया को यह संदेश दे दिया—अमरता केवल उनके लिए है जिनके पास धन और शक्ति है। उन्होंने यह स्पष्ट कर दिया कि जीवन की लंबाई अब समान रूप से सभी के लिए नहीं है। यह केवल एक सुरक्षा, अधिकार और सामाजिक स्थिति का प्रतीक बन गई।
+
+
+
+इस अध्याय में यह भी देखा गया कि अमीरों की लालसा केवल व्यक्तिगत लाभ तक सीमित नहीं थी। यह उनके सामाजिक प्रभाव, नेटवर्क और शक्ति संतुलन तक फैल गई थी। उनका उद्देश्य यह सुनिश्चित करना था कि उनके प्रतियोगी, सहकर्मी या विरोधी उनके स्तर तक न पहुँच पाए। अमरता ने केवल जीवन की लंबाई बढ़ाई ही नहीं, बल्कि सत्ता की नई दौड़ भी शुरू कर दी।
+
+
+
+अंततः, इस अध्याय का सार यही है कि अमीरों की पहली कतार ने यह सिद्ध कर दिया कि जहाँ पैसा है, वहाँ चाहत और लालच भी साथ चलता है। अमरता केवल जीवन की लंबाई नहीं, बल्कि सामाजिक प्रतिष्ठा और शक्ति का सबसे बड़ा हथियार बन गई। और जैसे-जैसे कहानी आगे बढ़ती है, यह कतार केवल अमीरों तक सीमित नहीं रह पाएगी—दूसरे वर्ग और संघर्ष भी अपने रास्ते खोजेंगे।
+
+_______________________________________
+
+अध्याय 5
+
+
+गरीब आदमी का सपना और उसकी मजबूरी
+
+
+
+अमरता की दवाई के अस्तित्व ने समाज को दो हिस्सों में बाँट दिया था—एक वह वर्ग जो इसे खरीद सकता था, और दूसरा वह वर्ग जो केवल ख्वाब ही देख सकता था। अध्याय 4 में हमने देखा कि अमीरों की पहली कतार कैसे इस दवा की मांग और सुरक्षा में सबसे आगे थी। अब इसी कहानी में हम उस हिस्से पर नजर डालते हैं जो जीवन की सीमाओं और असमानताओं का सामना करता है—गरीब आदमी।
+
+
+
+गरीब आदमी के लिए यह दवा केवल एक सपना थी, लेकिन सपना ही ऐसा जिसे पाने के लिए वह अपनी सारी सीमाएँ पार करने को तैयार था। उसके पास धन की कमी थी, लेकिन उसकी जीवन की लालसा और मृत्यु का डर उतना ही गहरा था जितना अमीरों में। उसके लिए यह केवल जीवन बढ़ाने का सवाल नहीं था—यह संघर्ष, अस्तित्व और परिवार की सुरक्षा का सवाल था।
+
+
+
+उसके जीवन में रोज़मर्रा की कठिनाइयाँ मौजूद थीं। घर चलाना, बच्चों की पढ़ाई, रोज़मर्रा का भोजन—ये उसकी प्राथमिकताएँ थीं। फिर भी, जब उसने सुना कि अमरता की दवाई बाजार में उपलब्ध है, तो यह उसके लिए एक अनमोल अवसर और एक कठिन चुनौती दोनों बन गई। उसने महसूस किया कि यदि वह थोड़े समय और प्रयास में यह दवा पा सके, तो केवल अपनी जीवन-सीमा नहीं बढ़ाएगा, बल्कि अपने परिवार के भविष्य को भी सुरक्षित करेगा।
+
+
+
+गरीब आदमी के लिए रास्ता सरल नहीं था। वह जानता था कि दवा का मूल्य उसके लिए पूरी तरह असंभव है। दस लाख, पचास लाख, या एक करोड़—यह उसकी कल्पना से भी बाहर की रकम थी। लेकिन यही डर और लालसा उसे असामान्य प्रयास करने पर मजबूर कर देती थी। उसने उधार लेना शुरू किया, दोस्त और रिश्तेदारों से मदद मांगी, और कई बार अपने जीवन की मूलभूत जरूरतों में कटौती कर दी।
+
+
+
+इस प्रक्रिया में उसने यह भी देखा कि दुनिया उसके लिए कितनी जटिल और क्रूर हो सकती है। अमीरों की कतार, सुरक्षा उपाय, और सामाजिक असमानता उसे लगातार याद दिलाती थी कि जीवन का यह नया अवसर केवल उनके लिए है, जिन्होंने धन, शक्ति और पहुँच बनाई है। लेकिन गरीब आदमी की लालसा इतनी प्रबल थी कि वह पीछे नहीं हटता। वह जानता था कि उसकी मौत केवल उसके लिए नहीं, बल्कि उसके परिवार और सपनों के लिए भी खतरा है।
+
+
+
+इस संघर्ष में कई लोग अनुचित और अवैध रास्तों की ओर बढ़ गए। उन्होंने चोरी, काला कारोबार और धांधली में हिस्सा लिया। कुछ ने अमीरों के सुरक्षा नेटवर्क को भेदने की कोशिश की। कुछ ने जोखिम उठाकर कर्ज लिया, कुछ ने अपने जीवन का बड़ा हिस्सा खतरे में डाल दिया। यह लालसा और मजबूरी ने गरीब आदमी को साहसी, चालाक और कभी-कभी अनैतिक बना दिया।
+
+
+
+लेकिन केवल लालच ही नहीं, यह कहानी दिखाती है कि गरीबी में भी मानव भावना की गहराई और साहस कितनी शक्तिशाली होती है। गरीब आदमी की पहली कतार में शामिल लोग न केवल दवाई की तलाश में हैं, बल्कि अपने जीवन और परिवार की रक्षा के लिए खड़े हैं। उनका डर और प्रयास इस बात का प्रमाण हैं कि अमरता का मूल्य केवल पैसा नहीं, बल्कि इच्छा, हिम्मत और संघर्ष में भी छिपा है।
+
+
+
+साथ ही, गरीब आदमी अक्सर यह महसूस करता है कि उसके लिए मृत्यु की असली चुनौती केवल शरीर की नहीं, बल्कि सामाजिक और आर्थिक बाधाओं की भी है। अमीरों के पास शक्ति और संसाधन हैं, लेकिन गरीब के पास केवल साहस और लालसा है। यही लालसा उसे अमरता की खोज में आगे बढ़ाती है, चाहे रास्ता कितना भी कठिन क्यों न हो।
+
+
+
+इस अध्याय में यह भी देखा गया कि गरीब आदमी के प्रयास कई बार विफल होते हैं। पैसा नहीं होने के कारण वह बार-बार पीछे हटता है, कभी निराश होता है, लेकिन फिर भी वह पुनः कोशिश करता है। यही संघर्ष और धैर्य उसे अमरता की खोज में मानवता का प्रतीक बनाते हैं।
+
+
+
+गरीब आदमी की कहानी यह स्पष्ट करती है कि अमरता केवल अमीरों का हक नहीं है। यह मनुष्य की लालसा, साहस और संघर्ष का परिणाम भी हो सकती है। जहां अमीर अपने धन और शक्ति से इसे हासिल करते हैं, वहीं गरीब अपनी इच्छाशक्ति और मेहनत से इसे पाने का प्रयास करता है।
+
+
+
+अंततः, यह अध्याय यह संदेश देता है कि अमरता का मूल्य केवल पैसे में नहीं, बल्कि मनुष्य की इच्छाओं, संघर्ष और आत्म-बलिदान में भी निहित है। गरीब आदमी का सपना और उसकी मजबूरी दुनिया को यह सिखाती है कि मृत्यु का डर केवल अमीरों का नहीं, बल्कि हर मानव का है। और यही डर और लालसा अगली लड़ाई, अगली कतार और अगली कहानी का बीज बनते हैं।
+
+_______________________________________
+
+अध्याय 6
+
+दवाई के पीछे की चोरी, साज़िश और अपराध
+
+
+
+अमरता की दवाई का रहस्य और मूल्य जैसे ही दुनिया के सामने आया, समाज में केवल लालच और लालसा नहीं फैली, बल्कि साज़िश, धोखाधड़ी और अपराध का नया युग भी शुरू हो गया। अध्याय 5 में हमने देखा कि गरीब आदमी अपनी सीमाओं और मजबूरी के बावजूद अमरता की तलाश में है। वहीं, अमीर और शक्तिशाली वर्ग ने इसे अपने लिए सुरक्षित किया। लेकिन बीच में वह स्थान है, जहाँ अपराध और धोखाधड़ी का खेल शुरू होता है।
+
+
+
+दवा की कीमत इतनी ऊँची थी कि उसके लिए कोई भी सीमा पार करने को तैयार था। अमीरों ने इसे सुरक्षित रखने के लिए अत्याधुनिक सुरक्षा प्रणालियाँ तैयार की—सुपर सिक्योर क्लीनिक, गार्ड्स, डिजिटल लॉग, और बॉडीगार्ड्स। लेकिन जैसे ही कोई वस्तु अत्यधिक मूल्यवान हो, उसके आसपास अवैध गतिविधियों और चोरी की संभावना बढ़ जाती है।
+
+
+
+सबसे पहले अपराध की दुनिया ने दवा की खबर सुनी और उसे अपना लक्ष्य बना लिया। माफ़िया, हैकर्स, चोरी करने वाले गिरोह और अपराधी नेटवर्क इस दवा के पीछे लगे। उन्होंने सुरक्षा प्रणालियों की कमजोरियाँ तलाशनी शुरू कीं। कुछ ने हाई-टेक तरीके अपनाए—ड्रोन, डिजिटल हैकिंग, और साइबर हमले। कुछ ने पारंपरिक तरीके—भाड़े के चोर, जालसाज़ी और इनसाइडर ट्रिक्स—का उपयोग किया।
+
+
+
+साथ ही, दवा की लोकप्रियता ने राजनीतिक साज़िशों को भी जन्म दिया। सरकार और उद्योगपति वर्ग के बीच टकराव बढ़ गया। कुछ नेताओं ने अपने वफादारों के लिए स्टॉक सुरक्षित करने के लिए गुप्त रास्ते खोजे। कुछ ने इसे नियंत्रित करने और राष्ट्रीय सुरक्षा के नाम पर लोगों से छुपाने का प्रयास किया। इस बीच आम जनता केवल खड़ी रह गई और खबरों, अफवाहों और डर के बीच घबराती रही।
+
+
+
+अपराध की घटनाएँ तेजी से बढ़ीं। अमीरों के सुरक्षा नेटवर्क तोड़ दिए गए, और कुछ मामलों में दवा चोरी हो गई। लेकिन चोरी केवल दवा का नहीं थी; इसके पीछे राजनीतिक, सामाजिक और आर्थिक लाभ की उम्मीद भी थी। कुछ लोग दवा को अपने प्रभाव और शक्ति बढ़ाने के लिए बेचने लगे। बाजार में काले सौदे और जाली खुराकें तेजी से फैलने लगीं।
+
+
+
+गरीब और मध्यम वर्ग के लोग भी इस अपराधी वातावरण में फंसे। कुछ ने चोरी की कोशिश की, कुछ ने कर्ज लेकर अवैध रास्तों की ओर रुख किया। इस प्रक्रिया में कई जीवन खतरे में पड़े। कई लोग पकड़े गए, कई घायल हुए, और कई ने अपनी नैतिकता खो दी। लेकिन भय और लालसा ने उन्हें रोक नहीं पाया।
+
+
+
+साज़िश और धोखाधड़ी का सबसे बड़ा पक्ष यह था कि विश्वास और रिश्तों को भी खतरा हुआ। जो लोग अमरता की दवाई में भागीदारी करते थे, उनके बीच विश्वास कमजोर पड़ गया। परिवार, दोस्त और साथी अब केवल उनके व्यक्तिगत लाभ के लिए जुड़े दिखने लगे। रिश्तों का महत्व और मानवीयता धीरे-धीरे पीछे हटने लगी।
+
+
+
+साथ ही, अपराध ने यह भी दिखाया कि मनुष्य का लालच सीमा नहीं जानता। अमीर लोग, जो पहले दवा की सुरक्षा में लगे थे, अब दूसरों को नुकसान पहुँचाने से भी नहीं चूक रहे थे। उन्होंने चोरी करने वालों को पकड़ने के लिए निजी जासूस रखे, प्रतिद्वंदियों को नीचा दिखाया, और कभी-कभी अपने ही हाथों न्याय करने की हिम्मत दिखाई।
+
+
+
+इस अध्याय में यह स्पष्ट होता है कि अमरता की दवा केवल जीवन बढ़ाने का साधन नहीं है; यह लालच, साज़िश और अपराध का प्रेरक भी है। यह दिखाता है कि जब कोई वस्तु अत्यधिक मूल्यवान हो और सीमित मात्रा में हो, तो समाज के नियम कमजोर पड़ जाते हैं। नैतिकता और कानून केवल विकल्प बन जाते हैं, और जो भी इसे हासिल करने के लिए सबसे चालाक और साहसी होता है, वही विजेता बनता है।
+
+
+
+अंततः, यह अध्याय यह संदेश देता है कि अमरता की खोज केवल विज्ञान या लालच की कहानी नहीं है; यह मानव स्वभाव, समाज और शक्ति संरचना की गहरी परीक्षा भी है। दवा ने मानवता को यह दिखा दिया कि जब जीवन की सबसे बड़ी लालसा पैसों और शक्ति से जुड़ जाती है, तो साज़िश और अपराध अनिवार्य रूप से जन्म लेते हैं।
+
+
+
+अगले अध्याय में हम देखेंगे कि अमीर और गरीब, दोनों के प्रयास और संघर्ष, परिवार और विरासत की रक्षा की लालसा कैसे अमरता की दौड़ में उन्हें आगे पीछे करते हैं।
+
+_______________________________________
+
+अध्याय 7
+
+परिवार, विरासत और अमर होने की भूख
+
+
+
+अमरता की दवाई केवल व्यक्तिगत लालसा की वस्तु नहीं रही; यह अब परिवार, विरासत और भविष्य की सुरक्षा का प्रतीक बन गई थी। अध्याय 6 में हमने देखा कि दवा के पीछे साज़िश, चोरी और अपराध की एक नई दुनिया पनप रही थी। इस अध्याय में हम उस पहलू को समझेंगे, जो मानव लालसा और मोह को सबसे गहराई से दर्शाता है—अपने परिवार को अमर बनाने की भूख।
+
+
+
+अमीर लोग पहले से ही दवा की पहली कतार में शामिल थे। उनका उद्देश्य केवल खुद के जीवन को लंबा करना नहीं था; वे चाहते थे कि उनका पूरा परिवार अमर रहे। बच्चों, पोत-पोतियों, जीवनसाथी—सभी को दवा की खुराक उपलब्ध कराना उनके लिए जीवन और सत्ता का सर्वोच्च लक्ष्य बन गया। इसके लिए उन्होंने अपने घरों में विशेष सुरक्षित क्लीनिक बनाए, निजी लैब में दवा के स्टॉक रखे, और गुप्त सुरक्षा तंत्र तैयार किया।
+
+
+
+परिवार को अमर बनाने की चाह केवल अमीरों तक सीमित नहीं थी। मध्यम और गरीब वर्ग के लोग भी अपने परिवार के लिए यह सपना देखते थे। गरीब आदमी, जिसके पास संसाधन कम थे, वह जानता था कि उसकी मृत्यु केवल उसका ही नहीं, बल्कि उसके परिवार की सुरक्षा और भविष्य की संभावनाओं पर भी असर डालेगी। यही भय उसे हर संभव प्रयास करने के लिए प्रेरित करता था—चाहे यह प्रयास कितने भी कठिन, जोखिम भरे या असामान्य क्यों न हों।
+
+
+
+विरासत की सोच ने इस लालसा को और गहरा कर दिया। अमीर वर्ग में यह मान्यता बन गई कि धन, सत्ता और प्रतिष्ठा अमरता के साथ स्थिर रह सकती हैं। उन्होंने अपनी संपत्ति, उद्योग और सामाजिक प्रभाव को केवल जीवन की लंबाई बढ़ाने के लिए ही नहीं, बल्कि इसे पीढ़ियों तक सुरक्षित रखने के लिए संरक्षित किया। अमर जीवन उनके लिए केवल निजी लाभ नहीं, बल्कि वंश की सुरक्षा और नाम की स्थायित्व का उपाय बन गया।
+
+
+
+इसी बीच, दवा के प्रभाव ने परिवार और रिश्तों की संरचना को बदल दिया। अमर बनने की लालसा ने कुछ लोगों को अत्यधिक सावधान और नियंत्रित बना दिया। वे अब केवल अपने परिवार के लिए जी रहे थे, और इसके लिए दूसरों से दूरी बना रहे थे। रिश्तों में प्रेम और अपनापन अक्सर लालच और भय की छाया में धुंधला गया। परिवार के भीतर निर्णय केवल सुरक्षा और दवा की उपलब्धता के आधार पर लिए जाने लगे।
+
+
+
+गरीब और मध्यम वर्ग में भी यही संघर्ष दिखाई दिया। परिवार के लिए अमरता की कोशिश ने कई बार उन्हें जोखिम और संकट में डाल दिया। कुछ ने कर्ज लिया, कुछ ने जीवन की मूलभूत आवश्यकताओं को त्याग दिया, और कुछ ने अपने नैतिक सिद्धांतों की कीमत चुकाई। लेकिन उनकी लालसा भी उतनी ही प्रबल थी जितनी अमीरों की—परिवार को मृत्यु से बचाने की लालसा।
+
+
+
+इस अध्याय में यह भी देखा गया कि अमरता केवल जीवन की लंबाई बढ़ाने का माध्यम नहीं, बल्कि परिवार और सामाजिक संरचना की सुरक्षा का हथियार बन गई। अमीर और गरीब, दोनों ही वर्ग अपने परिवार को सुरक्षित और स्थिर रखने के लिए अपनी सीमाओं को चुनौती दे रहे थे। इस लालसा ने समाज में सत्ता, संपत्ति और विरासत के लिए नई दौड़ शुरू कर दी।
+
+
+
+इसके साथ ही, अमरता की भूख ने यह प्रश्न भी जन्म दिया—क्या परिवार को अमर बनाने का प्रयास वास्तव में जीवन को सार्थक बनाता है, या यह केवल लालच और भय की प्रक्रिया है? कई अमीर परिवारों में देखा गया कि अमर जीवन ने रिश्तों को स्थिर रखने के बजाय उन्हें अलग और नियंत्रित कर दिया। वहीं गरीब परिवारों में यह प्रयास प्यार, संघर्ष और बलिदान का प्रतीक बन गया।
+
+
+
+अंततः, यह अध्याय यह स्पष्ट करता है कि अमरता केवल व्यक्तिगत लालसा का परिणाम नहीं है। यह परिवार की सुरक्षा, विरासत की स्थायित्व और समाज में शक्ति का नया पैमाना भी बन गई है। अमर बनने की भूख ने इंसान को अपने स्वार्थ, लालच और डर के साथ जोड़ दिया। यह दिखाता है कि जीवन की सबसे बड़ी खोज केवल खुद के लिए नहीं होती, बल्कि हमारे प्रियजनों और हमारे नाम के लिए भी होती है।
+
+
+
+इस अध्याय का अंतिम संदेश यही है कि अमरता की दवा ने परिवार और विरासत की संरचना को ही बदल दिया। अब जीवन की लंबाई केवल व्यक्तिगत लाभ नहीं, बल्कि वंश और परिवार की सुरक्षा का प्रतीक बन गई। और जैसे-जैसे कहानी आगे बढ़ती है, यह लालसा और भूख सामाजिक संघर्ष, अपराध और नैतिक दुविधाओं को जन्म देती है।
+
+_______________________________________
+
+अध्याय 8
+
+क्या अमरता सच में वरदान है?
+
+
+
+अमरता की दवाई अब दुनिया भर में चर्चा का केंद्र बन चुकी थी। अमीरों की कतारें, गरीबों के संघर्ष, चोरी, साज़िश और परिवार की सुरक्षा—सब कुछ इस खोज के इर्द-गिर्द घूम रहा था। लेकिन इस अध्याय में हम उस सबसे जटिल और गंभीर सवाल पर ध्यान देंगे—क्या अमरता सच में वरदान है, या यह केवल एक भ्रम और चुनौती का कारण है?
+
+
+
+शुरुआत में अमरता का विचार आकर्षक लगता है। कोई बीमार नहीं होगा, उम्र का बोझ नहीं होगा, और जीवन की लंबाई अनिश्चित होगी। कई लोगों के लिए यह केवल जीवन का विस्तार नहीं, बल्कि एक नई आज़ादी और शक्ति का प्रतीक बन जाता है। अमीरों ने इसे अपने परिवार और वंश के लिए अपनाया, और गरीब भी इसे पाने के लिए जोखिम उठाने को तैयार थे।
+
+
+
+लेकिन जैसे-जैसे लोग अमरता के साथ जीने लगे, इसके असली प्रभाव सामने आने लगे। सबसे पहले, मानसिक और भावनात्मक प्रभाव दिखने लगे। अमरता ने लोगों को अकेला और भयभीत कर दिया। जिनके पास अमरता थी, उन्होंने देखा कि उनके पुराने मित्र, साथी और समाज धीरे-धीरे उनके जीवन से दूर हो रहे हैं। मृत्यु का भय न केवल उनके लिए समाप्त हुआ, बल्कि उनके आसपास के लोगों के लिए भी एक अलग तरह का संकट बन गया।
+
+
+
+अमरता ने रिश्तों को बदल दिया। प्यार, दोस्ती और अपनापन अब केवल सीमित और नियंत्रित रूप में रह गए। लोग यह सोचने लगे कि यदि उनके साथी अमर नहीं हैं, तो उनके साथ समय बिताना केवल दुख और चिंता लाएगा। कई परिवारों में देखा गया कि अमर सदस्य अपने बच्चों और परिवार के साथ भी भावनात्मक दूरी बनाते गए। जीवन लंबा होने पर रिश्तों की गहराई और संवेदनशीलता धीरे-धीरे घटने लगी।
+
+
+
+दूसरा प्रभाव था—असली अर्थ और उद्देश्य की कमी। मृत्यु, जितनी भयावह हो, जीवन को मूल्यवान बनाती है। सीमित समय की वजह से इंसान अपने संबंध, अपने काम और अपने सपनों को महत्व देता है। लेकिन जब जीवन अनंत हो जाता है, तो समय की सीमाएँ खत्म हो जाती हैं। लोग महसूस करने लगे कि यदि अंत ही नहीं है, तो जीवन की हर उपलब्धि, हर खुशी, और हर संघर्ष का महत्व घट जाता है। अमरता ने जीवन को लंबा किया, लेकिन उसमें सार्थकता की कमी पैदा कर दी।
+
+
+
+तीसरा प्रभाव था—सामाजिक असमानता और लालच का फैलाव। अमरता की दवाई सीमित संख्या में उपलब्ध थी। अमीरों ने इसे नियंत्रित किया और सुरक्षित रखा, जबकि गरीब और मध्यम वर्ग केवल ख्वाब देखते रहे। यह असमानता समाज में ईर्ष्या, भय और अपराध की स्थिति पैदा कर गई। अमरता ने केवल व्यक्तिगत जीवन नहीं बदला, बल्कि समाज की संरचना और मानवता के मूल्यों को चुनौती दी।
+
+
+
+चौथा प्रभाव था—स्वास्थ्य और शरीर की सीमाओं का भ्रम। भले ही दवा शरीर को क्षय से बचा रही थी, लेकिन लोग यह भूल गए कि मानसिक थकावट, भावनात्मक तनाव और अकेलापन अब उनके जीवन का हिस्सा बन गए थे। अमर जीवन ने शरीर को स्थिर रखा, लेकिन मन और आत्मा पर भारी बोझ डाल दिया। कई लोग अनंत जीवन में खुद को असहाय और खाली महसूस करने लगे।
+
+
+
+फिर यह सवाल उठता है—क्या अमरता वास्तव में वरदान है, या यह केवल लालच, भय और अकेलेपन का स्रोत है? शुरुआत में यह जादुई समाधान लगता था, लेकिन धीरे-धीरे यह स्पष्ट हो गया कि जीवन की लंबाई केवल शारीरिक अस्तित्व देती है, लेकिन संतोष, प्रेम, अनुभव और खुशी जैसी आवश्यकताएँ इसे पूरा नहीं करती।
+
+
+
+अमरता ने यह भी दिखाया कि इंसान की सबसे बड़ी चुनौती केवल मृत्यु नहीं, बल्कि अमर जीवन के साथ जीने का तरीका है। जब समय की कोई सीमा नहीं होती, तो जीवन की हर गतिविधि, हर रिश्ता और हर अनुभव अलग मायने रखने लगता है। अमर जीवन ने लोगों को स्थायी निर्णय लेने की स्वतंत्रता दी, लेकिन साथ ही उसे भावनात्मक और नैतिक संकट में भी डाल दिया।
+
+
+
+अंततः, इस अध्याय का संदेश यह है कि अमरता केवल वरदान नहीं है। यह सशक्त भी बनाती है, भयभीत भी करती है; स्वतंत्र भी बनाती है, अकेला भी करती है; जीवन लंबा करती है, लेकिन अर्थहीन भी बना सकती है। अमरता केवल जीवन की लंबाई है, लेकिन जीवन का सार और खुशियाँ केवल सीमित और मूल्यवान समय में ही अनुभव की जाती हैं।
+
+
+
+इस अध्याय ने यह प्रश्न उठाया कि अमरता केवल विज्ञान का उपहार नहीं, बल्कि मानव लालसा, भय और नैतिकता का परीक्षण भी है। अगला अध्याय इस प्रश्न को आगे बढ़ाएगा और दिखाएगा कि जब जीवन का मूल्य केवल पैसा और शक्ति बन जाए, तब मानव समाज और व्यक्तिगत रिश्तों की क्या दशा होती है।
+
+_______________________________________
+
+अध्याय 9
+
+जब ज़िंदगी का मूल्य पैसों से आँका जाने लगे
+
+
+
+अमरता की दवाई ने दुनिया को केवल लंबा जीवन नहीं दिया; इसने जीवन का मूल्य तय करने का तरीका ही बदल दिया। अध्याय 8 में हमने देखा कि अमरता केवल वरदान नहीं, बल्कि मानव लालसा, भय और अकेलेपन का परीक्षण भी है। अब हम उस समाज की गहरी वास्तविकता पर ध्यान देंगे, जहाँ ज़िंदगी का मूल्य केवल पैसों और शक्ति से मापा जाने लगा।
+
+
+
+दवा का मूल्य लाखों या करोड़ों में तय किया गया। अमीर लोग इसे आसानी से खरीद लेते थे, जबकि गरीब वर्ग के लोग केवल ख्वाब देखने को मजबूर थे। इस असमानता ने समाज को दो हिस्सों में बाँट दिया—जिनके पास पैसा है, उनके लिए जीवन अनंत; जिनके पास पैसा नहीं, उनके लिए मृत्यु अपरिहार्य। यही असमानता धीरे-धीरे मानवता, नैतिकता और सामाजिक संबंधों को चुनौती देने लगी।
+
+
+
+अमीरों ने अपने जीवन और परिवार के लिए दवा का स्टॉक किया। उनके लिए पैसा अब केवल आराम और विलासिता का साधन नहीं रहा; यह अमरता और शक्ति का प्रतीक बन गया। उनके लिए जीवन की कोई सीमा नहीं रही, क्योंकि उनके पास इसे सुरक्षित रखने की क्षमता थी। उन्होंने निजी क्लीनिक, गुप्त लैब और अत्याधुनिक सुरक्षा तंत्र बनाए, ताकि कोई उन्हें चुनौती न दे सके।
+
+
+
+लेकिन गरीब और मध्यम वर्ग के लोग इस खेल में पीछे रह गए। उनका जीवन अब केवल मृत्यु और लालसा के बीच झूलता दिखा। उन्होंने कर्ज लिया, जोखिम उठाए, और कभी-कभी नैतिक सीमाएँ भी पार कर दीं। उनका संघर्ष यह दिखाता है कि जब जीवन का मूल्य पैसों से आँका जाता है, तो केवल धन ही जीवन और मृत्यु का निर्णय करता है।
+
+
+
+साथ ही, इस स्थिति ने अपराध और साज़िशों को जन्म दिया। अमीरों ने चोरी, धोखाधड़ी और प्रतिद्वंदियों को नियंत्रित करने के लिए निजी नेटवर्क बनाए। गरीब और मध्यम वर्ग ने चोरियां, काला बाजार और जोखिम भरे रास्ते अपनाए। समाज अब केवल एक लालच और भय का मैदान बन गया, जहाँ जीवन की कीमत पैसों और शक्ति के अनुसार तय होती थी।
+
+
+
+इस नए समाज में नैतिकता और न्याय केवल विकल्प बन गए। कानून और नियम अमीरों के लिए समर्थन का साधन बने, जबकि गरीब और कमजोर वर्ग उनके द्वारा बनाए गए नियमों के अधीन रहे। अमरता का यह असमान वितरण समाज की मूलभूत संरचना को हिला रहा था।
+
+
+
+इसके अलावा, अमरता ने मानव संबंधों और व्यक्तिगत मूल्यों को भी प्रभावित किया। रिश्ते अब केवल लाभ और सुरक्षा के आधार पर बनाए जाने लगे। दोस्त, साथी और परिवार केवल उन लोगों के साथ जुड़े, जिनके पास अमरता की सुरक्षा और पैसा था। प्रेम, अपनापन और विश्वास धीरे-धीरे पीछे हटने लगे। मानव जीवन का मूल्य अब केवल आर्थिक क्षमता और सामाजिक स्थिति में निहित था।
+
+
+
+इस अध्याय में यह भी देखा गया कि अमरता की कीमत केवल व्यक्तिगत जीवन में ही नहीं, बल्कि सामाजिक और वैश्विक स्तर पर दिखाई देती है। देश, उद्योग, और राजनीतिक ताकतें इस दवा के नियंत्रण के लिए संघर्ष करने लगीं। अमरता अब केवल जीवन का विस्तार नहीं, बल्कि सत्ता, प्रभाव और नियंत्रण का साधन बन गई।
+
+
+
+अंततः, यह अध्याय यह स्पष्ट करता है कि जब जीवन का मूल्य केवल पैसों और शक्ति से आँका जाने लगे, तो समाज की नींव हिल जाती है। अमरता केवल शरीर को लंबा करती है, लेकिन समानता, नैतिकता और मानवता को कमजोर कर देती है। जीवन अब केवल आर्थिक और सामाजिक खेल बन जाता है, और मृत्यु केवल उनके लिए है जिनके पास पैसा नहीं।
+
+
+
+इस अध्याय ने यह संदेश दिया कि अमरता का असली मूल्य केवल जीवन की लंबाई में नहीं है; यह मानव स्वभाव, लालच और सामाजिक संरचना को भी चुनौती देती है। और जैसे ही कहानी अपने अंतिम अध्याय की ओर बढ़ती है, यह दिखाया जाएगा कि अमरता का असली परिणाम केवल जीवन के विस्तार में नहीं, बल्कि इंसान की सीमाओं, भय और लालसा में निहित है।
+
+_______________________________________
+
+अध्याय 10
+
+
+अमरता—सपना, लालच या सच?
+
+अब कहानी अपने अंतिम और निर्णायक अध्याय में पहुँच चुकी है। पहले नौ अध्यायों में हमने देखा—अमरता की खोज कैसे हुई, अमीरों और गरीबों की कतारें, परिवार की लालसा, साज़िशें, चोरी और अपराध, और समाज पर इसके प्रभाव। अब सवाल यह है—अमरता वास्तव में वरदान है, या केवल लालच, भय और संघर्ष का प्रतीक?
+
+
+
+
+
+अमरता का सपना इंसान के मन में हमेशा रहा। यह जीवन की सबसे पुरानी और सबसे गहरी इच्छा है। लेकिन जैसे ही विज्ञान ने इसे वास्तविक रूप दिया, हमने देखा कि यह केवल जीवन की लंबाई नहीं है, बल्कि मानव स्वभाव, लालसा और सामाजिक संरचना की परीक्षा भी है।
+
+
+
+सबसे पहले, व्यक्तिगत अनुभव को देखें। जिन्होंने दवा ली, उनका शरीर और स्वास्थ्य स्थिर हो गया, लेकिन मन और आत्मा का संतुलन हमेशा प्रभावित रहा। उन्होंने देखा कि जीवन लंबा तो हुआ, लेकिन अकेलापन, भय और नैतिक उलझनें उनकी रोज़मर्रा की ज़िंदगी में बढ़ गईं। कई अमीर और शक्तिशाली लोग महसूस करने लगे कि अमरता ने उनके रिश्तों को बदल दिया। बच्चों और परिवार के बीच दूरी बढ़ी, मित्रता और विश्वास की गहराई घट गई।
+
+
+
+दूसरे, अमरता ने समाज की असमानता को और गहरा किया। अमीरों के पास जीवन और शक्ति का नियंत्रण था, जबकि गरीब केवल प्रयास और संघर्ष कर सकता था। चोरी, धोखाधड़ी, काला बाजार और साज़िशों की दुनिया ने यह साबित किया कि जब जीवन का मूल्य केवल पैसा और शक्ति से आँका जाए, तो नैतिकता और मानवता कमजोर पड़ जाती है।
+
+
+
+तीसरे, अमरता ने मानव लालसा और भय को उजागर किया। अमीरों ने अपने परिवार और वंश के लिए यह दवा सुरक्षित रखी। गरीब आदमी ने अपने परिवार के लिए कर्ज, जोखिम और बलिदान उठाए। यहाँ स्पष्ट है कि लालसा केवल जीवन की लंबाई नहीं, बल्कि सुरक्षा, प्रतिष्ठा और विरासत के लिए भी होती है। अमरता ने इंसान की वास्तविक इच्छाओं और भय को सामने ला दिया।
+
+
+
+चौथे, अमरता ने जीवन के अर्थ और मूल्य पर सवाल खड़े किए। सीमित समय ही जीवन को मूल्यवान बनाता है। जब जीवन अनंत हो जाता है, तो अनुभव, खुशी और सफलता का मूल्य धीरे-धीरे घट जाता है। अमरता ने यह दिखाया कि जीवन केवल लंबा होना पर्याप्त नहीं है; उसे सार्थक और मूल्यवान बनाना भी जरूरी है।
+
+
+
+अंततः, अमरता केवल एक वैज्ञानिक सफलता नहीं थी, बल्कि यह इंसान की सबसे बड़ी परीक्षा बन गई। यह दिखाती है कि जीवन की लंबाई के साथ-साथ मूल्य, नैतिकता, संबंध और सामाजिक जिम्मेदारी भी महत्वपूर्ण हैं। अमरता ने वरदान की तरह प्रतीत होते हुए, इंसान को लालच, भय, अकेलेपन और सामाजिक संघर्ष में भी डाल दिया।
+
+
+
+इस कहानी का अंतिम संदेश यही है—अमरता कोई केवल शरीर या जीवन की लंबाई नहीं है; यह इंसान की इच्छाओं, लालसा, भय और नैतिक सीमाओं का दर्पण है। यह वरदान बन सकती है, लेकिन केवल तब जब व्यक्ति अपनी लालसा, भय और रिश्तों को संतुलित करने की कला जानता हो। अन्यथा यह केवल संघर्ष, अकेलापन और असमानता का प्रतीक बनकर रह जाती है।
+
+
+
+अमरता सच है, लालच है, सपना है—पर सबसे बड़ी सीख यह है कि इसका सही उपयोग और मूल्य वही जानता है जो जीवन की लंबाई के साथ, जीवन की गहराई भी समझता है।
+
+_______________________________________
+
+
+
+विजेंदर सिंह,गुरुग्राम हरियाणा
+
+
+
+
+
+
+    </script>
+
+    <!-- 1. TOP UTILITY BAR (DATE & TIME) -->
+    <div class="top-utility-bar">
+        <div class="utility-left">
+            <span class="utility-badge">100% FREE DIGITAL LIBRARY</span>
+            <span>Read & Listen Hindi & English E-Books Online Anytime</span>
+        </div>
+        <div class="top-utility-item">
+            <i class="fa-regular fa-clock"></i>
+            <span id="liveDateTime">Loading Date & Time...</span>
+        </div>
+    </div>
+
+    <!-- 2. MAIN STICKY HEADER -->
+    <header class="main-header">
+        <div class="header-inner">
+            <a href="https://www.manie-book.online/" id="headerLogoLink" class="site-logo">
+                <img id="siteLogoImg" src="" alt="Mani E-Book Logo">
+            </a>
+
+            <div class="nav-right-group">
+                <nav>
+                    <ul class="navbar-links" id="navbarLinks" aria-label="Main navigation">
+                        <li class="mobile-nav-close-row">
+                            <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close navigation">
+                                <i class="fa-solid fa-xmark"></i>
+                            </button>
+                        </li>
+                        <li><a href="https://www.manie-book.online/">Home</a></li>
+                        <li><a href="https://www.manie-book.online/about.html">About Us</a></li>
+                        <li><a href="https://www.manie-book.online/authors.html">Authors</a></li>
+                        <li><a href="https://www.manie-book.online/team.html">Our Team</a></li>
+                        <li><a href="https://www.manie-book.online/upload.html">Become A Author</a></li>
+                        <li><a href="https://www.manie-book.online/disclaimer.html">Disclaimer</a></li>
+                    </ul>
+                </nav>
+
+                <button class="saved-shelf-btn" onclick="openSavedShelf()" title="Your Saved Books">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span>My Shelf</span>
+                    <span class="saved-count-pill" id="savedCountBadge">0</span>
+                </button>
+
+                <button class="mobile-menu-toggle" onclick="toggleMobileNav()" aria-label="Toggle Menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE -->
+    <section class="full-bleed-header-banner" aria-label="Book Header Banner">
+        <img id="topHeaderBannerImg" src="" alt="Mani E-Book Header Banner">
+    </section>
+
+    <!-- 4. FULL-SCREEN BORDERED CONTENT SECTION -->
+    <main class="reader-main-wrapper">
+        <div class="reader-border-box theme-white" id="readerBorderBox">
+            <div class="reader-controls-bar">
+                <div class="ai-voice-toolbar" title="Listen Full Content in Clear AI Voice (Hindi & English)">
+                    <button type="button" class="ai-voice-btn" id="aiVoiceToggleBtn" onclick="toggleAIVoice()">
+                        <i class="fa-solid fa-volume-high" id="aiVoiceIcon"></i>
+                        <span id="aiVoiceLabel">Listen E-Book</span>
+                    </button>
+
+                    <div class="ai-audio-wave" id="aiAudioWave" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                    </div>
+
+                    <select id="aiVoiceRateSelect" class="ai-speed-select" onchange="changeAIVoiceSpeed()" title="Voice Speed">
+                        <option value="0.85">0.85x</option>
+                        <option value="1" selected>1.0x</option>
+                        <option value="1.15">1.15x</option>
+                        <option value="1.3">1.3x</option>
+                    </select>
+
+                    <button type="button" class="ai-voice-stop-btn" id="aiVoiceStopBtn" onclick="stopAIVoice(true)" title="Stop Voice">
+                        <i class="fa-solid fa-stop"></i> Stop
+                    </button>
+
+                    <span class="ai-voice-status-text" id="aiVoiceStatus">Listen Hindi &amp; English Voice</span>
+                </div>
+
+                <div class="theme-switcher-wrapper">
+                    <div class="desktop-theme-boxes" role="group" aria-label="Reading Theme">
+                        <button type="button" class="theme-box-btn box-white active-theme" id="themeBtnWhite" onclick="setReaderTheme('white')">
+                            <i class="fa-regular fa-sun"></i> White
+                        </button>
+                        <button type="button" class="theme-box-btn box-cream" id="themeBtnCream" onclick="setReaderTheme('cream')">
+                            <i class="fa-solid fa-book-open"></i> Cream
+                        </button>
+                        <button type="button" class="theme-box-btn box-dark" id="themeBtnDark" onclick="setReaderTheme('dark')">
+                            <i class="fa-solid fa-moon"></i> Dark
+                        </button>
+                    </div>
+
+                    <select id="mobileThemeDropdown" class="mobile-theme-dropdown" onchange="setReaderTheme(this.value)" aria-label="Select Reading Theme">
+                        <option value="white" selected>Theme: White</option>
+                        <option value="cream">Theme: Cream</option>
+                        <option value="dark">Theme: Dark</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- AUTO-FORMATTED LEFT-ALIGNED CONTENT AREA -->
+            <article class="story-content-area" id="storyContentArea">
+                <div class="story-book-header">
+                    <!-- Title & Views automatic BOOK_SETTINGS se load honge -->
+                    <h1 class="story-book-title" data-book-title></h1>
+                    <div class="story-book-meta">
+                        <span><i class="fa-solid fa-eye" style="color:#f17329;"></i> <span data-book-views></span> Views</span>
+                        <span><i class="fa-solid fa-language" style="color:#2563eb;"></i> Listen Hindi &amp; English Voice</span>
+                    </div>
+                </div>
+
+                <div id="formattedStoryBody"></div>
+
+                <div class="story-end-bar">
+                    <div style="font-weight:700; font-size:14px;">&copy; Mani E-Book Digital Edition</div>
+                    <button type="button" class="story-share-btn" onclick="shareThisBook()">
+                        <i class="fa-solid fa-share-nodes"></i> Share This Book
+                    </button>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- SAVED SHELF MODAL -->
+    <div class="lib-overlay" id="savedShelfOverlay" onclick="closeSavedShelf()">
+        <div class="lib-popup" onclick="event.stopPropagation()">
+            <span class="lib-close" onclick="closeSavedShelf()">&times;</span>
+            <h3 style="margin-bottom: 8px; color: #1e3a8a;"><i class="fa-solid fa-bookmark" style="color:#f17329;"></i> My Saved Reading Shelf</h3>
+            <p style="font-size:13px; color:#64748b; margin-bottom:14px;">Click below to bookmark this book anytime.</p>
+            <div id="savedShelfBody" style="padding:14px; border:1px solid #e2e8f0; border-radius:12px;"></div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Mani E-Book. All Rights Reserved.</p>
+        <p>Read Free Books Anytime, Anywhere</p>
+    </footer>
+
+    <div id="maniToast" class="mani-toast" role="status" aria-live="polite"></div>
+
+    <script>
+        /* ================= SINGLE-SOURCE SYNC FOR BOOK TITLE & VIEWS ================= */
+        function syncBookSettings() {
+            const title = (BOOK_SETTINGS.bookTitle || "").trim();
+            const views = (BOOK_SETTINGS.bookViews || "").trim();
+
+            document.querySelectorAll('[data-book-title]').forEach(el => {
+                el.textContent = title;
+            });
+
+            document.querySelectorAll('[data-book-views]').forEach(el => {
+                el.textContent = views;
+            });
+
+            const bannerEl = document.getElementById('topHeaderBannerImg');
+            if (bannerEl && BOOK_SETTINGS.headerBannerUrl) bannerEl.src = BOOK_SETTINGS.headerBannerUrl;
+
+            const logoEl = document.getElementById('siteLogoImg');
+            if (logoEl && BOOK_SETTINGS.siteLogoUrl) logoEl.src = BOOK_SETTINGS.siteLogoUrl;
+
+            document.title = title ? `${title} | Mani E-Book` : "Mani E-Book | Digital Reader";
+        }
+        syncBookSettings();
+
+        /* ================= LIVE DATE & TIME ================= */
+        function updateLiveClock() {
+            const now = new Date();
+            const clockEl = document.getElementById('liveDateTime');
+            if (clockEl) {
+                clockEl.textContent = now.toLocaleString('en-IN', {
+                    weekday: 'short',
+                    day: '2-digit',
+                    month: 'short',
+                    year: 'numeric',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                    second: '2-digit',
+                    hour12: true
+                });
+            }
+        }
+        setInterval(updateLiveClock, 1000);
+        updateLiveClock();
+
+        /* ================= MOBILE NAVIGATION ================= */
+        function toggleMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            const isOpen = nav.classList.toggle('open');
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', String(isOpen));
+        }
+
+        function closeMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            if (nav) nav.classList.remove('open');
+            document.body.style.overflow = '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', 'false');
+        }
+
+        /* ================= TOAST NOTIFICATION ================= */
+        let toastTimer = null;
+        function showManiToast(message) {
+            const toast = document.getElementById('maniToast');
+            if (!toast) return;
+            toast.innerHTML = `<i class="fa-solid fa-circle-check" style="color:#4ade80;"></i> <span>${message}</span>`;
+            toast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove('show'), 2800);
+        }
+
+        /* ================= THEME SWITCHER ================= */
+        function setReaderTheme(themeName) {
+            const box = document.getElementById('readerBorderBox');
+            if (!box) return;
+
+            box.classList.remove('theme-white', 'theme-cream', 'theme-dark');
+            if (themeName === 'cream') box.classList.add('theme-cream');
+            else if (themeName === 'dark') box.classList.add('theme-dark');
+            else {
+                themeName = 'white';
+                box.classList.add('theme-white');
+            }
+
+            const btnWhite = document.getElementById('themeBtnWhite');
+            const btnCream = document.getElementById('themeBtnCream');
+            const btnDark = document.getElementById('themeBtnDark');
+            if (btnWhite) btnWhite.classList.toggle('active-theme', themeName === 'white');
+            if (btnCream) btnCream.classList.toggle('active-theme', themeName === 'cream');
+            if (btnDark) btnDark.classList.toggle('active-theme', themeName === 'dark');
+
+            const mobileSelect = document.getElementById('mobileThemeDropdown');
+            if (mobileSelect && mobileSelect.value !== themeName) {
+                mobileSelect.value = themeName;
+            }
+        }
+
+        /* ================= MY SHELF BOOKMARK SYSTEM ================= */
+        function isCurrentBookSaved() {
+            try {
+                const list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                return list.includes(BOOK_SETTINGS.bookTitle);
+            } catch (e) {
+                return false;
+            }
+        }
+
+        function updateSavedBadge() {
+            const badge = document.getElementById('savedCountBadge');
+            if (badge) badge.textContent = isCurrentBookSaved() ? '1' : '0';
+        }
+
+        function toggleCurrentBookSave() {
+            try {
+                let list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                if (list.includes(BOOK_SETTINGS.bookTitle)) {
+                    list = list.filter(t => t !== BOOK_SETTINGS.bookTitle);
+                    showManiToast('Removed from My Shelf');
+                } else {
+                    list.push(BOOK_SETTINGS.bookTitle);
+                    showManiToast('Saved to My Shelf!');
+                }
+                localStorage.setItem('maniEbookSingleSaved', JSON.stringify(list));
+            } catch (e) {}
+            updateSavedBadge();
+            openSavedShelf();
+        }
+
+        function openSavedShelf() {
+            const body = document.getElementById('savedShelfBody');
+            const saved = isCurrentBookSaved();
+            body.innerHTML = `
+                <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; text-align:left;">
+                    <img src="${BOOK_SETTINGS.coverImageUrl}" alt="${BOOK_SETTINGS.bookTitle}" style="width:52px; height:76px; object-fit:cover; border-radius:6px;">
+                    <div style="flex:1;">
+                        <div style="font-weight:800; color:#0f172a; font-size:14px;">${BOOK_SETTINGS.bookTitle}</div>
+                        <div style="font-size:12px; color:#64748b; margin-top:2px;"><i class="fa-solid fa-eye" style="color:#f17329;"></i> ${BOOK_SETTINGS.bookViews} Views</div>
+                    </div>
+                    <button type="button" onclick="toggleCurrentBookSave()" style="padding:8px 14px; border-radius:8px; border:none; background:${saved ? '#dc2626' : '#1e3a8a'}; color:#fff; font-weight:700; font-size:12px; cursor:pointer;">
+                        ${saved ? 'Remove' : 'Save Book'}
+                    </button>
+                </div>
+            `;
+            document.getElementById('savedShelfOverlay').style.display = 'flex';
+        }
+
+        function closeSavedShelf() {
+            document.getElementById('savedShelfOverlay').style.display = 'none';
+        }
+        updateSavedBadge();
+
+        /* ================= AUTO-FORMATTER FOR RAW SIMPLE CONTENT ================= */
+        let formattedBlocks = [];
+
+        function escapeHTML(str) {
+            return str
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function buildFormattedStoryContent() {
+            const rawScript = document.getElementById('rawBookStoryText');
+            const container = document.getElementById('formattedStoryBody');
+            if (!rawScript || !container) return;
+
+            const rawText = rawScript.textContent || '';
+            const lines = rawText
+                .split(/\r?\n/)
+                .map(line => line.trim())
+                .filter(line => line.length > 0);
+
+            container.innerHTML = '';
+            formattedBlocks = [];
+
+            lines.forEach((line, index) => {
+                if (index === 0 && /^\d+[kKmM]?\s*Views$/i.test(line)) {
+                    return;
+                }
+
+                if (/^[_\-*=]{5,}$/.test(line)) {
+                    const hr = document.createElement('hr');
+                    hr.className = 'story-divider';
+                    container.appendChild(hr);
+                    return;
+                }
+
+                const isChapterHeading = /^(अध्याय\s*[-–—:.\d]*|chapter\s*[-–—:.\d]*)/i.test(line);
+
+                let el;
+                if (isChapterHeading) {
+                    el = document.createElement('h2');
+                    el.className = 'story-chapter-heading';
+                    el.innerHTML = escapeHTML(line);
+                } else {
+                    el = document.createElement('p');
+                    el.className = 'story-paragraph';
+                    el.innerHTML = escapeHTML(line);
+                }
+
+                const blockIndex = formattedBlocks.length;
+                el.setAttribute('data-block-index', String(blockIndex));
+                container.appendChild(el);
+
+                formattedBlocks.push({
+                    index: blockIndex,
+                    text: line,
+                    element: el
+                });
+            });
+        }
+
+        buildFormattedStoryContent();
+
+        function shareThisBook() {
+            const pageUrl = window.location.href;
+            const shareText = `पढ़ें "${BOOK_SETTINGS.bookTitle}" पूरी किताब मुफ्त में Mani E-Book पर: ${pageUrl}`;
+            if (navigator.share) {
+                navigator.share({
+                    title: BOOK_SETTINGS.bookTitle,
+                    text: shareText,
+                    url: pageUrl
+                }).catch(() => {});
+            } else if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(shareText).then(() => {
+                    showManiToast('Book link copied! Share with your friends.');
+                });
+            } else {
+                showManiToast('Share link ready: ' + pageUrl);
+            }
+        }
+
+        /* ================= ZERO-ERROR AI VOICE ENGINE ================= */
+        const voiceEngine = {
+            isPlaying: false,
+            isPaused: false,
+            sentenceQueue: [],
+            currentIndex: 0,
+            sessionToken: 0,
+            keepAliveTimer: null,
+            voices: []
+        };
+
+        function loadSystemVoices() {
+            if (!('speechSynthesis' in window)) return;
+            const list = window.speechSynthesis.getVoices();
+            if (list && list.length > 0) {
+                voiceEngine.voices = list;
+            }
+        }
+
+        if ('speechSynthesis' in window) {
+            loadSystemVoices();
+            window.speechSynthesis.onvoiceschanged = loadSystemVoices;
+        }
+
+        function detectTextLanguage(text) {
+            const hindiChars = text.match(/[\u0900-\u097F]/g) || [];
+            const englishChars = text.match(/[A-Za-z]/g) || [];
+            return hindiChars.length >= englishChars.length ? 'hi-IN' : 'en-IN';
+        }
+
+        function getBestVoiceForLang(langCode) {
+            if (!voiceEngine.voices || voiceEngine.voices.length === 0) {
+                loadSystemVoices();
+            }
+            const voices = voiceEngine.voices || [];
+            if (voices.length === 0) return null;
+
+            const isHindi = langCode.startsWith('hi');
+            const preferredNames = isHindi
+                ? ['natural', 'neural', 'swara', 'madhur', 'google हिन्दी', 'google hindi', 'hindi', 'hi-in', 'lekha', 'hemant', 'kalpana']
+                : ['natural', 'neural', 'aria', 'jenny', 'guy', 'neerja', 'prabhat', 'google uk english', 'google us english', 'samantha', 'daniel', 'en-in', 'en-us', 'en-gb'];
+
+            for (const kw of preferredNames) {
+                const match = voices.find(v => {
+                    const nameLow = (v.name || '').toLowerCase();
+                    const langLow = (v.lang || '').toLowerCase();
+                    const langOk = isHindi ? langLow.startsWith('hi') : langLow.startsWith('en');
+                    return langOk && nameLow.includes(kw);
+                });
+                if (match) return match;
+            }
+
+            const fallback = voices.find(v => (v.lang || '').toLowerCase().startsWith(isHindi ? 'hi' : 'en'));
+            return fallback || voices[0];
+        }
+
+        function buildSentenceQueue() {
+            const queue = [];
+            for (const block of formattedBlocks) {
+                const cleaned = block.text
+                    .replace(/[—–]+/g, ', ')
+                    .replace(/\s+/g, ' ')
+                    .trim();
+                if (!cleaned) continue;
+
+                const sentences = cleaned.match(/[^।.!?]+[।.!?]*|[^।.!?]+$/g) || [cleaned];
+                for (let s of sentences) {
+                    s = s.trim();
+                    if (!s) continue;
+                    if (s.length <= 155) {
+                        queue.push({ text: s, blockIndex: block.index });
+                    } else {
+                        const parts = s.split(/([,;:])/);
+                        let buf = '';
+                        for (const p of parts) {
+                            if ((buf + p).length > 155 && buf.trim().length > 0) {
+                                queue.push({ text: buf.trim(), blockIndex: block.index });
+                                buf = p;
+                            } else {
+                                buf += p;
+                            }
+                        }
+                        if (buf.trim()) {
+                            queue.push({ text: buf.trim(), blockIndex: block.index });
+                        }
+                    }
+                }
+            }
+            return queue;
+        }
+
+        function highlightCurrentBlock(blockIndex) {
+            document.querySelectorAll('.speaking-now').forEach(el => el.classList.remove('speaking-now'));
+            if (blockIndex === null || blockIndex === undefined) return;
+            const block = formattedBlocks[blockIndex];
+            if (block && block.element) {
+                block.element.classList.add('speaking-now');
+                const rect = block.element.getBoundingClientRect();
+                const inView = rect.top >= 90 && rect.bottom <= (window.innerHeight - 60);
+                if (!inView) {
+                    block.element.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+            }
+        }
+
+        function updateAIVoiceUI() {
+            const btn = document.getElementById('aiVoiceToggleBtn');
+            const icon = document.getElementById('aiVoiceIcon');
+            const label = document.getElementById('aiVoiceLabel');
+            const wave = document.getElementById('aiAudioWave');
+            const stopBtn = document.getElementById('aiVoiceStopBtn');
+            const statusText = document.getElementById('aiVoiceStatus');
+
+            if (!btn) return;
+
+            btn.classList.remove('playing', 'paused');
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                btn.classList.add('playing');
+                icon.className = 'fa-solid fa-pause';
+                label.textContent = 'Pause Voice';
+                wave.classList.add('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Reading aloud...';
+            } else if (voiceEngine.isPlaying && voiceEngine.isPaused) {
+                btn.classList.add('paused');
+                icon.className = 'fa-solid fa-play';
+                label.textContent = 'Resume Voice';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Paused (Click Resume to continue)';
+            } else {
+                icon.className = 'fa-solid fa-volume-high';
+                label.textContent = 'Listen E-Book';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'none';
+                if (statusText) statusText.textContent = 'Listen Hindi & English Voice';
+            }
+        }
+
+        function startKeepAlive() {
+            stopKeepAlive();
+            voiceEngine.keepAliveTimer = setInterval(() => {
+                if (voiceEngine.isPlaying && !voiceEngine.isPaused && 'speechSynthesis' in window) {
+                    if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+                        window.speechSynthesis.pause();
+                        window.speechSynthesis.resume();
+                    }
+                }
+            }, 8500);
+        }
+
+        function stopKeepAlive() {
+            if (voiceEngine.keepAliveTimer) {
+                clearInterval(voiceEngine.keepAliveTimer);
+                voiceEngine.keepAliveTimer = null;
+            }
+        }
+
+        function cancelSpeechSynthesis() {
+            voiceEngine.sessionToken++;
+            stopKeepAlive();
+            if ('speechSynthesis' in window) {
+                try {
+                    window.speechSynthesis.cancel();
+                } catch (e) {}
+            }
+        }
+
+        function speakFromCurrentIndex(token) {
+            if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+
+            if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                stopAIVoice(false);
+                showManiToast('Complete E-Book Audio Finished');
+                return;
+            }
+
+            const item = voiceEngine.sentenceQueue[voiceEngine.currentIndex];
+            highlightCurrentBlock(item.blockIndex);
+
+            const langCode = detectTextLanguage(item.text);
+            const utterance = new SpeechSynthesisUtterance(item.text);
+            const selectedVoice = getBestVoiceForLang(langCode);
+
+            if (selectedVoice) {
+                utterance.voice = selectedVoice;
+                utterance.lang = selectedVoice.lang || langCode;
+            } else {
+                utterance.lang = langCode;
+            }
+
+            const rateSelect = document.getElementById('aiVoiceRateSelect');
+            utterance.rate = rateSelect ? parseFloat(rateSelect.value) || 1.0 : 1.0;
+            utterance.pitch = 1.0;
+            utterance.volume = 1.0;
+
+            utterance.onend = function () {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                voiceEngine.currentIndex++;
+                speakFromCurrentIndex(token);
+            };
+
+            utterance.onerror = function (event) {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                if (event && (event.error === 'interrupted' || event.error === 'canceled')) return;
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 120);
+            };
+
+            try {
+                window.speechSynthesis.speak(utterance);
+            } catch (e) {
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 150);
+            }
+        }
+
+        function toggleAIVoice() {
+            if (!('speechSynthesis' in window)) {
+                showManiToast('आपके ब्राउज़र में AI Voice उपलब्ध नहीं है।');
+                return;
+            }
+
+            if (!voiceEngine.isPlaying) {
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    voiceEngine.sentenceQueue = buildSentenceQueue();
+                }
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    showManiToast('पढ़ने के लिए कोई कंटेंट नहीं मिला।');
+                    return;
+                }
+                if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                    voiceEngine.currentIndex = 0;
+                }
+
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                voiceEngine.isPlaying = true;
+                voiceEngine.isPaused = false;
+                updateAIVoiceUI();
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+                showManiToast('Start Reading');
+                return;
+            }
+
+            if (!voiceEngine.isPaused) {
+                voiceEngine.isPaused = true;
+                cancelSpeechSynthesis();
+                updateAIVoiceUI();
+                showManiToast('Pause Reading');
+                return;
+            }
+
+            voiceEngine.isPaused = false;
+            const token = ++voiceEngine.sessionToken;
+            updateAIVoiceUI();
+            startKeepAlive();
+            speakFromCurrentIndex(token);
+            showManiToast('Start Again Reading');
+        }
+
+        function changeAIVoiceSpeed() {
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+            }
+        }
+
+        function stopAIVoice(showMsg) {
+            cancelSpeechSynthesis();
+            voiceEngine.isPlaying = false;
+            voiceEngine.isPaused = false;
+            voiceEngine.currentIndex = 0;
+            highlightCurrentBlock(null);
+            updateAIVoiceUI();
+            if (showMsg) {
+                showManiToast('Stop Reading');
+            }
+        }
+
+        window.addEventListener('beforeunload', () => {
+            cancelSpeechSynthesis();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeMobileNav();
+                closeSavedShelf();
+            }
+        });
+
+        /* ================= STRICT SECURITY ================= */
+        (function enforceStrictSecurity() {
+            document.addEventListener('contextmenu', function (e) {
+                e.preventDefault();
+                return false;
+            }, { capture: true });
+
+            ['copy', 'cut', 'dragstart', 'drop', 'dragover', 'selectstart'].forEach(function (evt) {
+                document.addEventListener(evt, function (e) {
+                    e.preventDefault();
+                    return false;
+                }, { capture: true });
+            });
+
+            document.addEventListener('keydown', function (e) {
+                const key = (e.key || '').toLowerCase();
+                const ctrlOrMeta = e.ctrlKey || e.metaKey;
+
+                if (e.key === 'F12' || e.keyCode === 123) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && e.shiftKey && ['i', 'j', 'c', 'k', 'm'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && ['u', 's', 'p', 'c', 'x', 'a', '+', '-', '=', '_', '0'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+            }, { capture: true });
+
+            window.addEventListener('wheel', function (e) {
+                if (e.ctrlKey || e.metaKey) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+
+            ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (gEvt) {
+                document.addEventListener(gEvt, function (e) {
+                    e.preventDefault();
+                }, { passive: false, capture: true });
+            });
+
+            document.addEventListener('touchmove', function (e) {
+                if (e.touches && e.touches.length > 1) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+        })();
+    </script>
+</body>
+</html>
