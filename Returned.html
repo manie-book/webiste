@@ -1,0 +1,4598 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Mani E-Book — Read Full Digital Book Online">
+    <meta name="author" content="Mani E-Book">
+    <title>Mani E-Book</title>
+
+    <!-- Website Favicon Icon -->
+    <link rel="icon" type="image/jpeg" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+    <link rel="apple-touch-icon" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- =========================================================================
+         YAHAN SE EK HI JAGAH PAR BOOK TITLE AUR VIEWS BADLEIN (SIRF YAHI EDIT KAREIN)
+         ========================================================================= -->
+    <script>
+        const BOOK_SETTINGS = {
+            bookTitle: "She Has Returned…",   // <-- Book Title yahan badlein
+            bookViews: "76K",                        // <-- Views yahan badlein (jaise "250K" ya "1.2M")
+            coverImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNr5383ulUBhDpqRe_LAgxXpgpsrvOD2XsC2kS3RwwnTREI0f_fuKrWhyeuuUpcs1DSUCY5M011NMAd_NojYjN0DzSJq7OoXJ86FncYv_Y197UlPd-sku6ltVrQEbZh49DVr6gD4WkkdXnFaEcnF1muxKbi66akjcVwnh1arjkX-jJBGPs8XECLkAkkpH5/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg",
+            headerBannerUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0abkHZK3GUaez6mw3pOI7LBx62_3ygUasiWWg0lxcjqzSXCwqlXwflBcPvo30bzIJTX5slboY2LFtcqW-0b6vrvIDlBSsFSlT8nuTpf11u7GK_uFqx1KYzcAEK0aFC9FxOb95j6EwrfuAvOkFyep_OWRGWJLyCjosEfK89LzK9_wuZvbx1t00-aeXtiRm/s1600/start.jpg",
+            siteLogoUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipa2JUqgSdfGTpJvsbhv3CLA1a_r4ReqpLK3Np6aKsQIePitUtvcLnunyfpVeOg5Enuu9LiVwHsuX4hWeq_bokbSE3aB5SHxcWEId95mIul4-Rn_daTv7aInRcR-PP3eKcbnjeDM3qR5OOVAnHp2hX47ZmYfr3kgPd7CEjSyf6DGUb17pVWpPy7i7JLxQ3/s1600/Add%20a%20heading.png"
+        };
+    </script>
+
+    <style>
+        /* ================= GLOBAL RESET & STRICT SECURITY LOCK ================= */
+        :root {
+            --primary-navy: #1e3a8a;
+            --primary-blue: #2563eb;
+            --accent-orange: #f17329;
+            --accent-gold: #d97706;
+            --surface-bg: #f1f5f9;
+            --text-dark: #0f172a;
+            --text-muted: #475569;
+            --footer-red: #d32f2f;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Segoe UI', sans-serif;
+            background-color: var(--surface-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+            touch-action: pan-x pan-y !important;
+            -ms-touch-action: pan-x pan-y !important;
+            -webkit-text-size-adjust: 100% !important;
+            -webkit-user-select: none !important;
+            -moz-user-select: none !important;
+            -ms-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+        }
+
+        img, svg {
+            max-width: 100%;
+            display: block;
+            -webkit-user-drag: none !important;
+            user-drag: none !important;
+            -webkit-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+            pointer-events: none !important;
+        }
+
+        /* ================= 1. TOP UTILITY BAR (DATE & TIME) ================= */
+        .top-utility-bar {
+            width: 100%;
+            background: linear-gradient(90deg, #0f172a 0%, #1e3a8a 100%);
+            color: #ffffff;
+            padding: 8px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12.5px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .utility-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #e2e8f0;
+        }
+
+        .utility-badge {
+            background: rgba(241, 115, 41, 0.22);
+            border: 1px solid rgba(241, 115, 41, 0.55);
+            color: #fdba74;
+            padding: 2px 10px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 11px;
+        }
+
+        .top-utility-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 600;
+        }
+
+        /* ================= 2. MAIN STICKY HEADER ================= */
+        .main-header {
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+            position: sticky;
+            top: 0;
+            z-index: 9990;
+        }
+
+        .header-inner {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 8px 22px;
+            min-height: 64px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .site-logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .site-logo img {
+            height: 46px;
+            width: auto;
+            border-radius: 6px;
+            object-fit: contain;
+        }
+
+        .nav-right-group {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-left: auto;
+        }
+
+        .navbar-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            list-style: none;
+        }
+
+        .navbar-links a {
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 600;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+
+        .navbar-links a:hover {
+            color: var(--accent-orange);
+        }
+
+        .saved-shelf-btn {
+            background: #eff6ff;
+            color: var(--primary-navy);
+            border: 1px solid #bfdbfe;
+            padding: 8px 13px;
+            border-radius: 999px;
+            font-size: 12.5px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            white-space: nowrap;
+            transition: all 0.2s;
+        }
+
+        .saved-shelf-btn:hover {
+            background: var(--primary-navy);
+            color: #ffffff;
+        }
+
+        .saved-count-pill {
+            background: var(--accent-orange);
+            color: #fff;
+            font-size: 11px;
+            padding: 1px 7px;
+            border-radius: 999px;
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 23px;
+            color: #1e293b;
+            cursor: pointer;
+        }
+
+        .mobile-nav-close-row { display: none; }
+
+        /* ================= 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE ================= */
+        .full-bleed-header-banner {
+            width: 100vw;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: linear-gradient(90deg, #1b100a 0%, #2d1a10 50%, #1b100a 100%);
+            line-height: 0;
+            position: relative;
+        }
+
+        .full-bleed-header-banner img {
+            width: 100%;
+            height: clamp(82px, 21vw, 300px);
+            max-height: 300px;
+            object-fit: fill;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .full-bleed-header-banner img {
+                width: 100%;
+                height: clamp(78px, 21vw, 155px);
+                max-height: 155px;
+                object-fit: fill;
+                display: block;
+            }
+        }
+
+        /* ================= 4. FULL-SCREEN BORDERED CONTENT READER CONTAINER ================= */
+        .reader-main-wrapper {
+            width: 100%;
+            padding: 18px 18px 28px 18px;
+        }
+
+        .reader-border-box {
+            width: 100%;
+            background: #ffffff;
+            color: #0f172a;
+            border: 2px solid #cbd5e1;
+            border-radius: 14px;
+            box-shadow: 0 10px 32px rgba(15, 23, 42, 0.08);
+            overflow: hidden;
+            transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+        }
+
+        .reader-border-box.theme-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .reader-border-box.theme-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .reader-border-box.theme-dark {
+            background-color: #0f172a;
+            color: #f1f5f9;
+            border-color: #334155;
+        }
+
+        /* ================= TOP BAR ABOVE TEXT: AI VOICE + THEME BOXES ================= */
+        .reader-controls-bar {
+            width: 100%;
+            padding: 14px 24px;
+            background: rgba(15, 23, 42, 0.04);
+            border-bottom: 1.5px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .reader-border-box.theme-cream .reader-controls-bar {
+            background: rgba(180, 145, 85, 0.12);
+            border-bottom-color: rgba(180, 145, 85, 0.35);
+        }
+
+        .reader-border-box.theme-dark .reader-controls-bar {
+            background: #1e293b;
+            border-bottom-color: #334155;
+        }
+
+        .ai-voice-toolbar {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .ai-voice-btn {
+            background: linear-gradient(135deg, #f17329 0%, #ea580c 100%);
+            color: #ffffff;
+            border: none;
+            padding: 9px 18px;
+            border-radius: 8px;
+            font-size: 13.5px;
+            font-weight: 800;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(234, 88, 12, 0.28);
+            transition: transform 0.15s ease, background 0.2s ease;
+        }
+
+        .ai-voice-btn:hover { transform: translateY(-1px); }
+
+        .ai-voice-btn.playing {
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            box-shadow: 0 4px 12px rgba(22, 163, 74, 0.32);
+        }
+
+        .ai-voice-btn.paused {
+            background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.32);
+        }
+
+        .ai-voice-stop-btn {
+            background: #dc2626;
+            color: #ffffff;
+            border: none;
+            padding: 9px 13px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .ai-voice-stop-btn:hover { background: #b91c1c; }
+
+        .ai-speed-select {
+            background: #ffffff;
+            color: #0f172a;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .ai-speed-select {
+            background: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        .ai-audio-wave {
+            display: none;
+            align-items: flex-end;
+            gap: 3px;
+            height: 16px;
+            padding: 0 4px;
+        }
+
+        .ai-audio-wave.active { display: inline-flex; }
+
+        .ai-audio-wave span {
+            width: 3px;
+            height: 100%;
+            background: #16a34a;
+            border-radius: 2px;
+            animation: audioWaveBounce 0.7s ease-in-out infinite;
+        }
+
+        .ai-audio-wave span:nth-child(2) { animation-delay: 0.15s; }
+        .ai-audio-wave span:nth-child(3) { animation-delay: 0.3s; }
+
+        @keyframes audioWaveBounce {
+            0%, 100% { height: 4px; }
+            50% { height: 16px; }
+        }
+
+        .ai-voice-status-text {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #475569;
+        }
+
+        .reader-border-box.theme-dark .ai-voice-status-text { color: #cbd5e1; }
+
+        .theme-switcher-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .desktop-theme-boxes {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .theme-box-btn {
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+            border: 2px solid transparent;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+        }
+
+        .theme-box-btn:hover { transform: translateY(-1px); }
+
+        .theme-box-btn.box-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .theme-box-btn.box-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .theme-box-btn.box-dark {
+            background-color: #0f172a;
+            color: #ffffff;
+            border-color: #475569;
+        }
+
+        .theme-box-btn.active-theme {
+            border-color: var(--accent-orange) !important;
+            box-shadow: 0 0 0 2px rgba(241, 115, 41, 0.28);
+        }
+
+        .mobile-theme-dropdown {
+            display: none;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            border: 1.5px solid #cbd5e1;
+            background-color: #ffffff;
+            color: #0f172a;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .mobile-theme-dropdown {
+            background-color: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        /* ================= FORMATTED STORY CONTENT AREA ================= */
+        .story-content-area {
+            width: 100%;
+            padding: 28px 34px 36px 34px;
+            text-align: left !important;
+            font-size: 18.5px;
+            line-height: 1.85;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        .story-book-header {
+            text-align: left;
+            padding-bottom: 18px;
+            margin-bottom: 24px;
+            border-bottom: 2px solid rgba(148, 163, 184, 0.35);
+        }
+
+        .story-book-title {
+            font-size: clamp(24px, 3vw, 34px);
+            font-weight: 800;
+            color: var(--primary-navy);
+            line-height: 1.3;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-book-title { color: #fde68a; }
+
+        .story-book-meta {
+            margin-top: 6px;
+            font-size: 13.5px;
+            font-weight: 700;
+            opacity: 0.78;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .story-chapter-heading {
+            font-size: clamp(20px, 2.4vw, 25px);
+            font-weight: 800;
+            color: #b45309;
+            margin-top: 34px;
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 1.5px solid rgba(217, 119, 6, 0.35);
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-chapter-heading {
+            color: #fbbf24;
+            border-bottom-color: rgba(251, 191, 36, 0.35);
+        }
+
+        .story-sub-heading {
+            font-size: clamp(17.5px, 2vw, 20.5px);
+            font-weight: 800;
+            color: #1e3a8a;
+            margin-top: 24px;
+            margin-bottom: 10px;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-sub-heading { color: #93c5fd; }
+
+        .story-divider {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(148, 163, 184, 0.6), rgba(148, 163, 184, 0.1));
+            margin: 26px 0;
+        }
+
+        .story-paragraph {
+            margin-bottom: 14px;
+            text-align: left !important;
+            font-weight: 400;
+            padding: 3px 6px;
+            border-radius: 6px;
+            transition: background-color 0.2s ease;
+        }
+
+        .story-paragraph.dialogue-line { font-weight: 400; }
+
+        .story-paragraph.speaking-now,
+        .story-chapter-heading.speaking-now,
+        .story-sub-heading.speaking-now {
+            background-color: rgba(241, 115, 41, 0.16);
+            box-shadow: -3px 0 0 #f17329;
+        }
+
+        .reader-border-box.theme-dark .story-paragraph.speaking-now,
+        .reader-border-box.theme-dark .story-chapter-heading.speaking-now,
+        .reader-border-box.theme-dark .story-sub-heading.speaking-now {
+            background-color: rgba(251, 191, 36, 0.18);
+            box-shadow: -3px 0 0 #fbbf24;
+        }
+
+        .story-end-bar {
+            margin-top: 32px;
+            padding-top: 20px;
+            border-top: 2px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            text-align: left;
+        }
+
+        .story-share-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 11px 22px;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(22, 163, 74, 0.28);
+        }
+
+        .story-share-btn:hover { opacity: 0.94; }
+
+        /* ================= SAVED SHELF MODAL ================= */
+        .lib-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.82);
+            backdrop-filter: blur(6px);
+            z-index: 99995;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+        }
+
+        .lib-popup {
+            background: #ffffff;
+            width: 95%;
+            max-width: 520px;
+            padding: 24px;
+            border-radius: 16px;
+            position: relative;
+            text-align: center;
+            max-height: 82vh;
+            overflow-y: auto;
+        }
+
+        .lib-close {
+            position: absolute;
+            top: 10px;
+            right: 16px;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* ================= FOOTER ================= */
+        .site-footer {
+            width: 100%;
+            background-color: var(--footer-red);
+            color: #ffffff;
+            text-align: center;
+            padding: 26px 16px;
+            margin-top: 20px;
+            font-size: 14.5px;
+            font-weight: 600;
+        }
+
+        .site-footer p {
+            margin: 4px 0;
+            color: #ffffff;
+        }
+
+        .mani-toast {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%) translateY(90px);
+            background: #0f172a;
+            color: #ffffff;
+            padding: 11px 20px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 700;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+            z-index: 999999;
+            opacity: 0;
+            transition: transform 0.35s ease, opacity 0.35s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .mani-toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+
+        @media (max-width: 768px) {
+            .utility-left { display: none; }
+            .top-utility-bar { justify-content: center; padding: 7px 12px; }
+            .header-inner { padding: 7px 12px; min-height: 56px; }
+            .site-logo img { height: 38px; }
+            .mobile-menu-toggle { display: inline-flex; position: relative; z-index: 10051; }
+
+            .navbar-links {
+                display: none;
+                position: fixed !important;
+                inset: 0 !important;
+                width: 100vw !important;
+                height: 100dvh !important;
+                background: rgba(5, 8, 15, 0.96) !important;
+                backdrop-filter: blur(14px);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 22px;
+                z-index: 10050 !important;
+            }
+            .navbar-links.open { display: flex !important; }
+            .navbar-links li a { color: #ffffff !important; font-size: 22px !important; font-weight: 800; }
+            .mobile-nav-close-row {
+                display: block !important;
+                position: absolute;
+                top: 16px;
+                right: 20px;
+            }
+            .mobile-nav-close {
+                background: none;
+                border: none;
+                color: #ffffff;
+                font-size: 34px;
+                cursor: pointer;
+            }
+
+            .reader-main-wrapper { padding: 10px 10px 20px 10px; }
+            .reader-border-box { border-radius: 10px; }
+            .reader-controls-bar { padding: 10px 12px; gap: 8px; }
+            .desktop-theme-boxes { display: none !important; }
+            .mobile-theme-dropdown { display: inline-block !important; }
+            .ai-voice-btn { padding: 8px 12px; font-size: 12.5px; }
+            .ai-speed-select { padding: 7px 8px; font-size: 12px; }
+            .story-content-area { padding: 18px 16px 26px 16px; font-size: 16.5px; line-height: 1.78; }
+        }
+    </style>
+</head>
+<body>
+
+    <script type="text/plain" id="rawBookStoryText">
+
+
+
+
+
+
+
+
+
+
+
+Introduction
+
+Some stories are born from darkness.
+
+Others are born from silence.
+
+This is not a tale about a ghost that returned to haunt a town.
+
+It is the story of a town that learned how to forget—and the cost of that forgetting.
+
+
+
+Chanderi appears ordinary by daylight: narrow lanes, old houses, doors that close softly at night. But beneath its routine lived a long, disciplined silence—one practiced so well that it began to take shape. What people refused to name, refused to see, refused to speak of, slowly learned how to speak for itself.
+
+
+
+The horror in these pages does not arrive screaming.
+
+It knocks.
+
+It waits.
+
+It learns voices, memories, and fear.
+
+
+
+At the center of this story is not a monster, but a truth buried too deeply—about a woman erased, a child taught silence, and a town that confused safety with denial. What follows is an exploration of how guilt transforms into legend, how injustice survives through quiet obedience, and how remembering becomes an act of defiance.
+
+
+
+This is a story of horror, suspense, and reckoning—but also of responsibility.
+
+
+
+Because some doors are not meant to be locked.
+
+Some names are not meant to be forgotten.
+
+And some silences, once broken, can never be undone.
+
+
+
+Welcome to She Has Returned…
+
+Not as a warning—
+
+but as a question.
+
+
+
+What happens when silence chooses a voice?
+
+_________________________________________
+
+About the Author
+
+
+
+The author writes at the intersection of horror, memory, and truth—where fear is not born from the supernatural alone, but from what people choose not to see, not to say, and not to remember.
+
+
+
+Rather than relying on shock or spectacle, the author’s storytelling explores silence as a force: how it shapes communities, distorts justice, and turns unresolved guilt into something that lingers. The horror in these stories is slow, psychological, and deeply human—rooted in lived emotions rather than monsters.
+
+
+
+She Has Returned… is written with the belief that fear is most powerful when it feels familiar. Doors, voices, names, and pauses become symbols of collective responsibility. The author does not offer easy resolutions, only questions that stay with the reader long after the final page.
+
+
+
+Through themes of accountability, remembrance, and voice, the author aims to challenge a simple idea:
+
+
+
+That horror does not begin when something arrives—
+
+it begins when something is ignored.
+
+
+
+This work is not just meant to be read.
+
+It is meant to be listened to.
+
+_________________________________________________
+
+
+
+Chapter 1: The Night She Returned
+
+
+The night did not arrive suddenly. It crept in, slow and deliberate, like a living thing testing the ground before stepping forward. By the time the last line of sunlight slipped behind the broken skyline of Chanderi, the air had already changed. It felt heavier, as though the town itself was holding its breath.
+
+
+
+Arjun felt it before he understood it.
+
+
+
+He stood on the balcony of his ancestral house, fingers curled around the rusted iron railing, watching the street below dissolve into shadow. The old neem tree across the road swayed without wind. Its leaves whispered against one another, a dry, nervous sound. Somewhere far away, a dog began to howl and then abruptly stopped, as if silenced by an unseen hand.
+
+
+
+Chanderi had always been like this at night—quiet, cautious—but tonight was different. Tonight, the silence had weight.
+
+
+
+Arjun checked his phone again. No signal. It had been that way since sunset.
+
+
+
+“Great,” he muttered, slipping the device back into his pocket.
+
+
+
+He had returned to Chanderi after twelve years, summoned by a letter written in his father’s familiar, disciplined handwriting. The letter had been brief, almost formal.
+
+
+
+Come home. Something unfinished has begun again.
+
+
+
+No explanation. No emotion. Just those words.
+
+
+
+Arjun had wanted to laugh when he read it. His father, a retired school principal, was not a man given to drama. If he wrote something like that, it meant either he was ill—or something was deeply wrong.
+
+
+
+Now, standing in the same house where he had grown up, Arjun felt the old unease he thought he had left behind. The walls were unchanged: thick, lime-washed, smelling faintly of age and dust. The corridors still swallowed sound. The doors still creaked in the same places.
+
+
+
+And yet, the house felt… alert.
+
+
+
+As if it knew he was here.
+
+
+
+“Arjun!”
+
+
+
+His father’s voice echoed from inside. Arjun turned and stepped back into the room, sliding the balcony door shut. The latch clicked louder than it should have.
+
+
+
+His father, Raghav Sharma, sat at the wooden dining table, spectacles perched low on his nose, a lantern casting sharp shadows across his face. He looked thinner. Older. His eyes, once calm and analytical, now flicked repeatedly toward the windows.
+
+
+
+“You shouldn’t stand outside after dark,” Raghav said. “Not anymore.”
+
+
+
+Arjun pulled out a chair and sat. “You wrote to me like the world was ending. I came as fast as I could. Now tell me what’s going on.”
+
+
+
+Raghav removed his glasses and rubbed his eyes. “Did you hear anything while you were outside?”
+
+
+
+“Hear what?”
+
+
+
+“Exactly,” Raghav said softly.
+
+
+
+Arjun frowned. “That doesn’t make sense.”
+
+
+
+“It will,” his father replied. “Soon.”
+
+
+
+The lantern flame trembled, though there was no breeze.
+
+
+
+Raghav leaned forward, lowering his voice. “She’s back.”
+
+
+
+The words landed between them, heavy and final.
+
+
+
+Arjun stared at him. “Who?”
+
+
+
+Raghav did not answer immediately. Instead, he reached into the drawer of the table and pulled out a small notebook. Its cover was cracked, the pages yellowed. Arjun recognized it instantly.
+
+
+
+“You still have that?” he asked.
+
+
+
+Raghav nodded. “I never stopped adding to it.”
+
+
+
+Arjun swallowed. As a child, he had been forbidden to touch that notebook. It contained records—names, dates, observations—things his father said were important for the town’s history. But Arjun remembered the nights his father would sit awake, writing furiously, stopping now and then to listen.
+
+
+
+“To what?” Arjun had once asked.
+
+
+
+“Footsteps,” his father had replied. “If you ever hear them, don’t answer.”
+
+
+
+Raghav opened the notebook now. “Do you remember the warnings, Arjun?”
+
+
+
+Arjun shifted uncomfortably. “Everyone remembers them. ‘Don’t call her name. Don’t look back. Lock your doors.’ It was superstition.”
+
+
+
+Raghav’s gaze hardened. “People disappeared.”
+
+
+
+“They said they ran away.”
+
+
+
+“They said many things,” Raghav replied. “But bodies were found. Some without faces. Some without voices.”
+
+
+
+A chill crawled up Arjun’s spine.
+
+
+
+Raghav flipped to the last page. A fresh entry stared back at them.
+
+
+
+She has returned.
+
+
+
+“Returned from where?” Arjun asked.
+
+
+
+Raghav closed the notebook. “From wherever she was waiting.”
+
+
+
+A sudden knock echoed through the house.
+
+
+
+Both men froze.
+
+
+
+The knock came again. Slow. Deliberate. Three times.
+
+
+
+Raghav’s face drained of color. “Don’t open it.”
+
+
+
+Arjun stood instinctively. “It could be someone who needs help.”
+
+
+
+Raghav grabbed his wrist with surprising strength. “No one knocks like that anymore.”
+
+
+
+The knocking stopped.
+
+
+
+Silence flooded back in, thicker than before.
+
+
+
+Arjun gently pulled his hand free. “I’ll just check through the peephole.”
+
+
+
+He walked toward the front door, every step echoing in his ears. The house seemed to resist him, the floorboards groaning louder with each movement.
+
+
+
+He leaned toward the peephole.
+
+
+
+Nothing.
+
+
+
+Just darkness.
+
+
+
+As he straightened, a whisper brushed against his ear.
+
+
+
+“Arjun…”
+
+
+
+His blood turned to ice.
+
+
+
+He spun around. “Dad?”
+
+
+
+Raghav was still at the table, rigid, eyes wide.
+
+
+
+“You heard it,” Raghav said. It was not a question.
+
+
+
+Arjun nodded slowly. “It knew my name.”
+
+
+
+Raghav’s voice trembled. “She always does.”
+
+
+
+The lantern flickered violently, then steadied. Outside, the neem tree stopped moving entirely.
+
+
+
+Raghav rose from his chair. “Listen to me carefully. Tonight, whatever you hear, whatever you feel—do not respond. Not with your voice. Not with your eyes.”
+
+
+
+Arjun’s mouth felt dry. “You’re talking as if—”
+
+
+
+“As if she’s standing right outside,” Raghav finished.
+
+
+
+Another whisper drifted through the room, this time closer.
+
+
+
+“So many years,” it murmured. “And you still don’t open the door.”
+
+
+
+The sound was neither fully human nor entirely inhuman. It carried grief, anger, and something colder beneath it.
+
+
+
+Arjun’s heart pounded. “This is impossible.”
+
+
+
+Raghav moved toward the cupboard and pulled out a small box wrapped in red cloth. “Nothing about her ever was.”
+
+
+
+He placed the box on the table and unwrapped it. Inside lay an old iron bangle, cracked down the middle.
+
+
+
+“This was found near the first disappearance,” Raghav said. “Years ago. We thought destroying it would end everything.”
+
+
+
+Arjun stared at it. A memory surfaced—women whispering, men avoiding eye contact, doors marked with strange symbols.
+
+
+
+“And now?” Arjun asked.
+
+
+
+Raghav closed his eyes. “Now the markings are appearing again.”
+
+
+
+As if summoned by his words, a scraping sound came from outside. Long, slow, deliberate—fingernails against wood.
+
+
+
+Arjun backed away from the door.
+
+
+
+“She knows you’re here,” Raghav whispered. “She has been waiting for you.”
+
+
+
+“For me?” Arjun’s voice cracked. “I was a child.”
+
+
+
+“She doesn’t forget,” Raghav said. “And she doesn’t forgive.”
+
+
+
+The scraping stopped.
+
+
+
+Then footsteps began.
+
+
+
+They circled the house, unhurried, patient, as though whoever walked knew there was no escape.
+
+
+
+Arjun felt a terrible realization dawn on him.
+
+
+
+This was not a return.
+
+
+
+This was a continuation.
+
+
+
+The footsteps halted right outside the bedroom window—the one Arjun had slept in as a boy.
+
+
+
+A soft knock followed. Gentle. Almost polite.
+
+
+
+“Arjun,” the voice said again. “Come home.”
+
+
+
+Raghav extinguished the lantern.
+
+
+
+Darkness swallowed the room.
+
+
+
+And somewhere in that darkness, the smile of something long buried widened, knowing the first night had only just begun.
+
+_________________________________________________
+
+
+
+Chapter 2: Footsteps Without Shadow
+
+
+Darkness did not bring relief. It sharpened everything.
+
+
+
+Arjun stood frozen, every muscle locked, as his father’s hand found his arm in the black. The lantern was out, but the house was not blind. Pale moonlight leaked through the cracks in the windows, sketching thin silver lines across the floor. The walls seemed closer now, pressing inward, as if the house itself were afraid.
+
+
+
+Outside, the footsteps remained.
+
+
+
+Slow. Measured. Certain.
+
+
+
+They moved along the outer wall of the house, stopping, starting again, as though whoever walked was tracing memory rather than searching for a door.
+
+
+
+“She won’t enter,” Raghav whispered, lips close to Arjun’s ear. “Not unless invited.”
+
+
+
+Arjun barely breathed. “Then why is she here?”
+
+
+
+“To remind us,” Raghav said. “And to choose.”
+
+
+
+A faint sound drifted in through the window—fabric brushing stone, followed by a low, almost affectionate sigh.
+
+
+
+Arjun felt his skin prickle. “That doesn’t sound like someone waiting.”
+
+
+
+Raghav tightened his grip. “That’s because she isn’t.”
+
+
+
+The footsteps stopped directly outside the bedroom window. The glass creaked softly, reacting to a presence that leaned close but never touched it.
+
+
+
+“Do you remember this room?” the voice asked from the other side.
+
+
+
+It was clearer now. Softer. Almost kind.
+
+
+
+Arjun’s mind rebelled. Voices don’t sound like that, he told himself. They don’t carry warmth and threat in the same breath.
+
+
+
+“I remember you,” the voice continued. “You used to hide under the bed. You thought I couldn’t see.”
+
+
+
+Raghav silently shook his head, warning Arjun not to react.
+
+
+
+But the memory struck him without mercy.
+
+
+
+A childhood night. Power cut. His mother pulling him close. The sound of something moving outside. And then—scratching beneath the window, slow and playful, like a cat teasing prey.
+
+
+
+Arjun swallowed hard.
+
+
+
+“You left,” the voice said. “Everyone leaves. But they always come back.”
+
+
+
+The footsteps resumed, retreating from the window, moving toward the front of the house again.
+
+
+
+Only then did Raghav exhale.
+
+
+
+“She’s testing,” he said. “She does that on the first night.”
+
+
+
+Arjun found his voice at last. “Testing what?”
+
+
+
+“Who listens,” Raghav replied. “And who remembers.”
+
+
+
+Raghav guided him away from the door and into the inner room. He struck a match and relit the lantern, shielding the flame with his palm until it steadied. The room returned in fragments—old furniture, familiar cracks, a lifetime of dust and history.
+
+
+
+Arjun ran a hand through his hair. “You said people disappeared.”
+
+
+
+Raghav nodded. “Not all at once. One by one. Over weeks.”
+
+
+
+“Why didn’t anyone stop it?”
+
+
+
+Raghav gave a humorless smile. “We tried.”
+
+
+
+He pulled the notebook closer and flipped several pages back. Names filled the paper. Dates. Short descriptions.
+
+
+
+Male, 32. Voice heard near well. Door unlocked.
+
+
+
+Female, 19. Responded to whisper.
+
+
+
+Male, 47. Looked back.
+
+
+
+Arjun’s stomach churned. “Looked back?”
+
+
+
+Raghav met his eyes. “That’s how she claims them. She calls. If you answer, she learns your voice. If you look, she learns your face.”
+
+
+
+“And then?”
+
+
+
+“She learns how to be you.”
+
+
+
+A sharp knock echoed from somewhere else in the town. Then another. Then another. Doors opening. Doors slamming shut.
+
+
+
+The town was waking—but not in the way Arjun understood waking.
+
+
+
+Raghav closed the notebook. “Come.”
+
+
+
+“Where?”
+
+
+
+“To show you why you were called back.”
+
+
+
+They moved through the house quickly, staying away from windows. Outside, the air hummed with tension. Not silence—anticipation.
+
+
+
+From the balcony, Arjun saw faint lights flicker on in neighboring houses. Curtains twitched. Someone cried out and was immediately silenced.
+
+
+
+“People can hear her,” Arjun said.
+
+
+
+“Yes,” Raghav replied. “But not everyone hears the same thing.”
+
+
+
+A sudden scream tore through the night—short, sharp, and abruptly cut off.
+
+
+
+Arjun stepped forward instinctively. “Someone needs help.”
+
+
+
+Raghav blocked him. “That’s how she lures the brave ones.”
+
+
+
+The scream echoed once more, farther away now, distorted, as though dragged through a long corridor.
+
+
+
+Then it stopped.
+
+
+
+The town fell into a stunned quiet.
+
+
+
+Arjun felt something settle in his chest—a grim certainty. “She’s already taken someone.”
+
+
+
+Raghav nodded slowly. “The first of this cycle.”
+
+
+
+They descended the stairs and exited through the back door, moving into the narrow lane that led toward the old records office. The moon hung low, its light strangely dull, as though filtered through smoke.
+
+
+
+As they walked, Arjun noticed something deeply wrong.
+
+
+
+There were no shadows.
+
+
+
+The houses cast none. The trees none. Even they themselves walked without silhouettes.
+
+
+
+“Dad,” Arjun whispered. “The light—”
+
+
+
+“I know,” Raghav said. “She bends it.”
+
+
+
+They reached the records office, a squat stone building abandoned years ago. Raghav unlocked the door with a key Arjun had never seen before.
+
+
+
+Inside, the air smelled of mold and iron.
+
+
+
+Maps covered the walls—hand-drawn, layered over one another. Symbols marked certain houses. Red lines connected points like veins.
+
+
+
+“This is where it began,” Raghav said. “And where it will end.”
+
+
+
+Arjun studied the markings. At the center was one symbol, darker than the rest.
+
+
+
+“What’s that?”
+
+
+
+Raghav hesitated. “The place where she died.”
+
+
+
+Before Arjun could ask more, a familiar voice echoed from outside the building.
+
+
+
+Gentle. Patient.
+
+
+
+“Raghav.”
+
+
+
+Raghav stiffened.
+
+
+
+“She never used my name before,” he whispered.
+
+
+
+The voice continued, closer now. “You kept such good records. You remembered me so carefully.”
+
+
+
+The door rattled—not from force, but from fingers testing its shape.
+
+
+
+Arjun’s heart raced. “You said she can’t enter unless invited.”
+
+
+
+Raghav’s eyes filled with something like regret. “I also said she learns.”
+
+
+
+The handle slowly turned.
+
+
+
+And in that moment, Arjun understood the true horror:
+
+
+
+This was not a creature seeking entry.
+
+
+
+This was a presence waiting for permission—
+
+and someone, somewhere in Chanderi, was about to give it.
+
+_________________________________________________
+
+
+
+Chapter 3: The First Invitation
+
+
+
+The door did not open.
+
+It simply stopped resisting.
+
+Raghav’s hand hovered inches from the handle, trembling—not with fear alone, but with recognition. The metal felt warm now, as though something on the other side shared its heat through it.
+
+
+
+“Step back,” Raghav whispered.
+
+
+
+Arjun didn’t need to be told twice. He retreated until his back pressed against the wall lined with maps and red markings. His eyes never left the door.
+
+
+
+Outside, the voice waited.
+
+
+
+Patient. Certain.
+
+
+
+“I know you’re listening,” it said softly. “You always listened, Raghav. That’s why you survived.”
+
+
+
+The handle turned fully, slow and smooth.
+
+
+
+Click.
+
+
+
+The door swung inward by a fraction, revealing nothing but darkness beyond—darkness thicker than night, darker than shadow.
+
+
+
+Raghav slammed it shut with all his strength and drove the iron bolt home. The impact shook dust from the ceiling.
+
+
+
+Silence followed.
+
+
+
+Not relief—anticipation again.
+
+
+
+“She’s changing,” Raghav said hoarsely. “She never tried this before.”
+
+
+
+Arjun forced his breath to steady. “You said she needs an invitation.”
+
+
+
+“She does,” Raghav replied. “But she’s learning new ways to get one.”
+
+
+
+A faint sound drifted through the stone walls—voices. Many of them. Familiar. Distorted.
+
+
+
+Arjun recognized one instantly.
+
+
+
+His mother’s.
+
+
+
+“Arjun beta,” it called gently. “Open the door. It’s cold.”
+
+
+
+His chest tightened. “She died ten years ago.”
+
+
+
+Raghav nodded. “She uses what weakens you fastest.”
+
+
+
+The voices multiplied—neighbors, friends, teachers, all speaking at once, overlapping, pleading, arguing.
+
+
+
+Then, abruptly, they stopped.
+
+
+
+One voice remained.
+
+
+
+A child’s voice.
+
+
+
+“Papa?”
+
+
+
+Raghav flinched as if struck.
+
+
+
+Arjun’s blood ran cold. “That was… me.”
+
+
+
+Raghav closed his eyes. “She’s closer than ever.”
+
+
+
+A sudden crash echoed outside—wood splintering, followed by a scream that cut off mid-breath.
+
+
+
+Raghav’s eyes snapped open. “Someone opened a door.”
+
+
+
+They rushed to the narrow window at the back. From there, they could see a nearby lane illuminated by a single flickering bulb. A house stood with its door wide open.
+
+
+
+No one stood at the threshold.
+
+
+
+Something moved inside—not stepping out, but entering deeper, as though pulling the darkness inward.
+
+
+
+The bulb burst.
+
+
+
+Darkness swallowed the lane.
+
+
+
+Arjun felt sick. “That’s it? That’s how it happens?”
+
+
+
+Raghav’s voice was grim. “That’s how it begins.”
+
+
+
+They did not linger. Raghav grabbed a cloth-wrapped bundle from beneath the table and motioned for Arjun to follow. They slipped out through a side exit of the records office and into the maze of alleys leading toward the old temple ruins.
+
+
+
+As they moved, Arjun noticed the town itself reacting.
+
+
+
+Windows sealed shut. Symbols drawn hastily in chalk and ash. Red threads tied across door handles. Some houses glowed faintly from inside, lamps kept burning though dawn was hours away.
+
+
+
+And some houses—
+
+
+
+Dark.
+
+
+
+Too dark.
+
+
+
+“What happens to those taken?” Arjun asked quietly.
+
+
+
+Raghav did not answer immediately. When he did, his voice was low. “They don’t disappear. They remain.”
+
+
+
+Arjun stopped walking. “Remain how?”
+
+
+
+Raghav turned to face him. “As doors.”
+
+
+
+The words struck harder than any scream.
+
+
+
+“She doesn’t just hunt people,” Raghav continued. “She turns them into invitations. Once claimed, their voices, their faces—everything becomes a passage for her.”
+
+
+
+Arjun’s mind raced. “Then the more she takes—”
+
+
+
+“The easier it becomes,” Raghav finished.
+
+
+
+They reached the temple ruins—ancient stone half-swallowed by vines and neglect. The idol inside had long ago lost its face, worn smooth by time and fear.
+
+
+
+Raghav knelt and unwrapped the bundle. Inside lay objects Arjun had never seen together: iron nails blackened with age, strips of red cloth inscribed with symbols, and a small, cracked mirror.
+
+
+
+“What is all this?” Arjun asked.
+
+
+
+“Failures,” Raghav replied. “And one last chance.”
+
+
+
+He held up the mirror. Its surface reflected nothing clearly, only warped fragments of the world.
+
+
+
+“She can’t see herself,” Raghav said. “That’s the rule she’s bound by.”
+
+
+
+Arjun frowned. “Then why not use it before?”
+
+
+
+“Because rules change,” Raghav said. “And so do prices.”
+
+
+
+A sound rose from the far end of the ruins—footsteps again. Closer. Heavier.
+
+
+
+“She followed us,” Arjun whispered.
+
+
+
+Raghav shook his head slowly. “No. She didn’t need to.”
+
+
+
+A figure emerged from the darkness between the broken pillars.
+
+
+
+It looked like a man from a distance—familiar height, familiar walk.
+
+
+
+As it stepped into the dim light, Arjun recognized him.
+
+
+
+Mahesh. Their neighbor.
+
+
+
+Or what remained of him.
+
+
+
+His eyes were open but empty, reflecting nothing. His mouth moved slightly, as if rehearsing words.
+
+
+
+Then he spoke.
+
+
+
+In Arjun’s voice.
+
+
+
+“Papa,” it said. “She wants to meet you.”
+
+
+
+Raghav staggered back.
+
+
+
+The figure smiled—too wide, too knowing.
+
+
+
+From behind it, the air itself seemed to bend, as though something vast and unseen leaned forward, listening.
+
+
+
+Arjun understood then, with terrifying clarity:
+
+
+
+The invitation had already been accepted.
+
+
+
+And Chapter One of her return was complete.
+
+_________________________________________________
+
+Chapter 4: The Shape of Her Hunger
+
+
+
+Raghav did not run.
+
+Arjun realized this only when his father stepped forward instead of back, placing himself between Arjun and the thing wearing Mahesh’s face. The old man’s shoulders were squared, his spine straight, as if years of waiting had hardened him for this exact moment.
+
+
+
+“Don’t answer it,” Raghav said quietly. “No matter what it says.”
+
+
+
+The thing smiled wider.
+
+
+
+The skin around Mahesh’s mouth stretched unnaturally, as though it had forgotten how to hold a human expression. His eyes remained empty, but his gaze locked onto Arjun with intimate precision.
+
+
+
+“She misses you,” it said—in Arjun’s voice again. Perfect. Flawless. “She waited so long.”
+
+
+
+Arjun’s throat burned. Hearing his own voice used like that felt like something being peeled away from inside him.
+
+
+
+“You were always her favorite,” the thing continued. “You listened. You remembered.”
+
+
+
+Raghav raised the cracked mirror, angling it toward the figure.
+
+
+
+For the first time, the thing hesitated.
+
+
+
+Its smile faltered—not disappearing, but trembling, like an image struggling to stay in place.
+
+
+
+“That’s close enough,” Raghav said. “You can’t cross this line.”
+
+
+
+The thing tilted its head slowly. When it spoke again, the voice had changed.
+
+
+
+It was no longer Arjun’s.
+
+
+
+It was hers.
+
+
+
+“You taught them well,” she said, the sound slipping through the ruins like smoke. “Rules. Symbols. Fear.”
+
+
+
+The air thickened. The vines along the stone pillars curled inward, leaves drying and cracking as though drained of something essential.
+
+
+
+“But you never taught them why,” she continued. “You never told them what was taken from me.”
+
+
+
+Arjun’s pulse thundered. “Who are you?” he demanded.
+
+
+
+The figure’s eyes shifted, finally focusing—not on Arjun, but on the mirror.
+
+
+
+For a heartbeat, the world bent.
+
+
+
+The reflection twisted violently, showing not Mahesh, not Arjun—but a woman’s outline, fragmented and incomplete. Long hair falling like a curtain. A neck bent at an impossible angle. A mouth open in a scream that had never ended.
+
+
+
+Then the image shattered.
+
+
+
+The mirror cracked further, a thin line crawling across its surface like a living vein.
+
+
+
+Raghav hissed and lowered it. “Don’t look at her directly!”
+
+
+
+Too late.
+
+
+
+Arjun had seen enough.
+
+
+
+She was not whole.
+
+
+
+Whatever she had become, it was built from absence—missing pieces filled with hunger and memory. She was not hunting to kill.
+
+
+
+She was hunting to complete herself.
+
+
+
+The figure took one step forward. The ground beneath its feet darkened, stone discoloring as if bruised.
+
+
+
+“You hid the truth,” she said to Raghav. “You buried it with me.”
+
+
+
+Raghav’s voice shook, but he did not look away. “You were dead.”
+
+
+
+“No,” she replied softly. “I was erased.”
+
+
+
+The word echoed, heavy with centuries of fury.
+
+
+
+The ruins trembled. Dust rained down from the broken temple roof. Somewhere nearby, bells rang—dull, distant, and wrong.
+
+
+
+Arjun felt pressure building behind his eyes, like memories trying to surface that did not belong to him.
+
+
+
+Images flooded his mind:
+
+
+
+A woman running through narrow lanes. Hands pulling at her hair. A crowd watching in silence. A door slammed shut—not to protect, but to trap.
+
+
+
+And above all, a voice crying for help—
+
+
+
+Ignored.
+
+
+
+Arjun staggered. “She wasn’t a monster,” he whispered.
+
+
+
+Raghav closed his eyes. “No.”
+
+
+
+The thing wearing Mahesh’s body laughed, the sound splitting into two tones—one human, one something far older.
+
+
+
+“They called me a warning,” she said. “They wrote my name to keep me out. But they never asked why I was knocking.”
+
+
+
+The figure raised its hand.
+
+
+
+Behind it, shadows began to peel away from the ruins—long, thin shapes that twitched and stretched, half-formed, breathing without lungs.
+
+
+
+Arjun realized with horror that they were people.
+
+
+
+Or what had once been people.
+
+
+
+Doors.
+
+
+
+Living invitations.
+
+
+
+“Each one listened,” she said. “Each one opened something inside themselves.”
+
+
+
+Raghav’s strength finally faltered. “What do you want?”
+
+
+
+The question hung in the air.
+
+
+
+Her voice softened.
+
+
+
+“You brought him back,” she said. “That was your choice.”
+
+
+
+The thing turned its empty gaze fully on Arjun.
+
+
+
+“I want what was taken,” she continued. “And he remembers more than he knows.”
+
+
+
+Arjun felt something stir deep within him—an old memory, sealed away.
+
+
+
+A night. A scream. A door he had locked.
+
+
+
+His breath hitched. “Dad… what did I do?”
+
+
+
+Raghav’s silence was answer enough.
+
+
+
+The shadows surged forward.
+
+
+
+Raghav shoved Arjun backward. “Run! Do not look back—no matter what you hear!”
+
+
+
+Arjun stumbled away as the ruins erupted into chaos. Stone cracked. Shadows screamed. The figure lunged, its borrowed body tearing apart at the seams as something vast tried to step through it.
+
+
+
+Behind him, he heard his father cry out—not in fear, but in apology.
+
+
+
+“Forgive me,” Raghav shouted.
+
+
+
+Arjun ran.
+
+
+
+And as he did, her final words followed him, sinking deep into his bones:
+
+
+
+“You already opened the door once, Arjun.”
+
+
+
+“This time—
+
+you will finish what you began.”
+
+_________________________________________________
+
+
+
+Chapter 5: What the Door Remembered
+
+
+
+Arjun did not know how long he ran.
+
+
+
+The ruins dissolved behind him, replaced by narrow lanes that twisted like wounded veins through Chanderi. His lungs burned, his legs screamed, but fear drove him forward with brutal clarity. Behind him, nothing chased him—
+
+
+
+which was worse.
+
+
+
+Because she never hurried.
+
+
+
+He stopped only when his foot struck something solid and he fell hard onto the stone road. Pain flared through his shoulder, sharp and grounding. For a moment, he lay there, gasping, listening.
+
+
+
+Silence.
+
+
+
+Not the ordinary silence of night—but the kind that waits.
+
+
+
+Arjun pushed himself up and realized where he was.
+
+
+
+His old house.
+
+
+
+The one he had not seen in twelve years.
+
+
+
+The one his family had abandoned after his mother’s death.
+
+
+
+Its gate stood open.
+
+
+
+He was certain—absolutely certain—that it had been locked.
+
+
+
+“No,” he whispered.
+
+
+
+The house loomed before him, dark and hollow-eyed, windows like open wounds. Yet something inside pulled at him with quiet insistence. Not force. Not threat.
+
+
+
+Memory.
+
+
+
+As he stepped inside, the air shifted. The smell hit him first—dust, damp wood, and something faintly metallic. Blood, long dried.
+
+
+
+The door closed behind him.
+
+
+
+Not slammed.
+
+
+
+Remembered.
+
+
+
+Arjun spun around, grabbing the handle. It did not move.
+
+
+
+“Don’t,” a voice said gently from inside the house.
+
+
+
+His body went rigid.
+
+
+
+The voice was not hers.
+
+
+
+It was his own.
+
+
+
+From somewhere deep within the house, a light flickered on.
+
+
+
+Arjun followed it despite every instinct screaming at him to stop. Each step felt rehearsed, as though the house already knew where he would place his feet.
+
+
+
+He reached the living room.
+
+
+
+The furniture was covered in white sheets, but they stirred slightly, rising and falling as if breathing. The light came from a single oil lamp on the floor.
+
+
+
+Beside it—
+
+
+
+a door.
+
+
+
+Small.
+
+
+
+Low.
+
+
+
+Built into the wall beneath the staircase.
+
+
+
+Arjun’s heart stuttered.
+
+
+
+The memory broke free.
+
+
+
+He was eight years old again.
+
+
+
+His mother’s hands on his shoulders. Her voice shaking.
+
+“Whatever happens, don’t come out. Don’t make a sound.”
+
+
+
+He remembered the knocking.
+
+
+
+Not loud. Not violent.
+
+
+
+Patient.
+
+
+
+A woman’s voice calling his father’s name.
+
+
+
+And his father—
+
+
+
+not at home.
+
+
+
+Arjun stepped closer to the small door.
+
+
+
+“No,” he said, though his hand was already reaching for the latch.
+
+
+
+The voice returned, no longer pretending.
+
+
+
+“Do you remember now?” she asked.
+
+
+
+The walls darkened. The sheets slipped off the furniture, pooling like shed skin. Shadows gathered in the corners, stretching toward him.
+
+
+
+“She was hiding,” the voice continued. “Just like you.”
+
+
+
+Arjun’s chest tightened. “Stop.”
+
+
+
+“You heard her,” she said. “You heard me.”
+
+
+
+The latch was cold under his fingers.
+
+
+
+“You stayed silent,” she whispered. “A good boy.”
+
+
+
+The door creaked open.
+
+
+
+The space behind it was impossibly dark, deeper than the house should allow. And from within came the soft sound of breathing.
+
+
+
+A woman’s.
+
+
+
+Broken.
+
+
+
+Arjun staggered back. “I didn’t know. I was a child.”
+
+
+
+“Yes,” she agreed. “And so was I, once.”
+
+
+
+The darkness inside the door shifted, shaping itself into memory.
+
+
+
+A woman crouched there—not a monster, not a spirit—just terrified. Her mouth open to scream. Her eyes begging for help that never came.
+
+
+
+“They chased me,” she said. “They said my shadow was wrong. That my voice followed men home.”
+
+
+
+Arjun’s vision blurred with tears. “My mother—”
+
+
+
+“She tried,” the voice said. “She hid me.”
+
+
+
+The breathing stopped.
+
+
+
+The darkness rose.
+
+
+
+“And your father sealed the door.”
+
+
+
+The house groaned.
+
+
+
+Arjun fell to his knees.
+
+
+
+Raghav’s apology echoed in his head.
+
+
+
+Forgive me.
+
+
+
+“She died here,” Arjun whispered.
+
+
+
+“Yes,” she replied. “But I was born again somewhere else.”
+
+
+
+The shadows pulled away from the walls and gathered behind Arjun, pressing close but not touching.
+
+
+
+“You were my first door,” she said softly. “Not by choice. By silence.”
+
+
+
+The small door slammed shut.
+
+
+
+The oil lamp went out.
+
+
+
+Darkness swallowed the house.
+
+
+
+And in that darkness, Arjun felt it—
+
+
+
+the terrible truth settling into place:
+
+
+
+She did not return for revenge alone.
+
+
+
+She returned because the one who sealed her fate had finally come home.
+
+
+
+And this time, the door would not be closed so easily.
+
+_________________________________________________
+
+
+
+Chapter 6: The Weight of Silence
+
+
+
+Darkness did not end when Arjun closed his eyes.
+
+
+
+It deepened.
+
+
+
+The house no longer felt abandoned. It felt occupied—by memory, by breath, by something that had waited patiently inside its walls for years. The silence pressed against Arjun’s ears until it rang like a distant scream trapped underwater.
+
+
+
+He remained on his knees, unable to stand, unable to look back at the small door beneath the staircase.
+
+
+
+Because he knew now.
+
+
+
+That door was not meant to keep something out.
+
+
+
+It was meant to keep guilt buried.
+
+
+
+“You never screamed,” her voice said, not from one direction, but from the house itself. “Not when they dragged me. Not when I begged. Not when the door closed.”
+
+
+
+Arjun’s hands curled into fists. His nails cut into his palms, grounding him in pain. “I was eight,” he whispered. “I didn’t understand.”
+
+
+
+The shadows shifted.
+
+
+
+Understanding, he realized, was not what she wanted.
+
+
+
+“Silence,” she replied, calm and absolute. “That is what made me what I am.”
+
+
+
+The floorboards creaked as if someone were walking slowly behind him. Arjun did not turn. He remembered the rule too well.
+
+
+
+Do not look back.
+
+
+
+Something knelt beside him.
+
+
+
+He felt the pressure in the air change, colder now, heavier, like grief given shape. A faint scent reached him—wet earth and old iron.
+
+
+
+“Your town fed me,” she said. “Your fear shaped me. But you—”
+
+
+
+Her presence leaned closer.
+
+
+
+“You gave me time.”
+
+
+
+Arjun’s breath hitched. “What do you want from me?”
+
+
+
+A pause.
+
+
+
+Then, honesty.
+
+
+
+“I want you to listen,” she said. “The way you didn’t before.”
+
+
+
+The house changed.
+
+
+
+Walls stretched, corridors elongating into impossible angles. The living room dissolved, replaced by a narrow passage lit by flickering oil lamps—dozens of doors lining both sides.
+
+
+
+Each door bore a name.
+
+
+
+Some he recognized.
+
+
+
+Some he didn’t.
+
+
+
+All of them whispered.
+
+
+
+Arjun rose slowly, his legs unsteady. “What is this place?”
+
+
+
+“My memory,” she replied. “And now—yours.”
+
+
+
+One door trembled violently. From behind it came muffled sobbing.
+
+
+
+Another door was silent, too silent, its wood warped inward as though something had pressed against it for a very long time.
+
+
+
+“These are the ones who opened,” she said. “And the ones who were opened for me.”
+
+
+
+Arjun felt nausea rise. “You turned them into this.”
+
+
+
+“No,” she corrected. “They chose not to close.”
+
+
+
+He moved forward despite himself, drawn to a door near the end of the corridor. Unlike the others, it bore no name.
+
+
+
+Just a symbol.
+
+
+
+A child’s handprint.
+
+
+
+His handprint.
+
+
+
+His knees weakened. “That’s not—”
+
+
+
+“You left it there,” she said gently. “The night they sealed me in.”
+
+
+
+The memory slammed into him with brutal clarity.
+
+
+
+His father’s hand guiding his. Pressing his palm into wet paint. Marking the door so they would remember where not to look.
+
+
+
+So they would never open it again.
+
+
+
+“You were taught to forget,” she continued. “But forgetting is a kind of invitation.”
+
+
+
+The unnamed door began to open.
+
+
+
+Arjun staggered back. “Stop. Please.”
+
+
+
+“For years,” she said, her voice tightening for the first time, “I was nothing but sound and shadow. I learned to walk through fear. To wear voices. To borrow faces.”
+
+
+
+The door opened wider.
+
+
+
+Behind it was not darkness.
+
+
+
+It was the town.
+
+
+
+Chanderi—twisted, hollowed, reflected as if in broken glass. Houses stood without doors. Streets looped endlessly. People walked without faces, their mouths opening and closing in silent conversation.
+
+
+
+“She doesn’t take them,” Arjun realized aloud. “She empties them.”
+
+
+
+“Yes,” she said. “Because no one ever filled me.”
+
+
+
+The corridor shook violently. Doors rattled. Some burst open, releasing cold wind and fragments of whispers that tore through the space like knives.
+
+
+
+“You cannot destroy me,” she said. “Not anymore.”
+
+
+
+Arjun steadied himself. “Then why bring me here?”
+
+
+
+Silence fell—true silence, heavy and complete.
+
+
+
+Then:
+
+
+
+“Because you are the only one who can close the first door.”
+
+
+
+Arjun stared at the handprint. “How?”
+
+
+
+“You must speak,” she replied. “Not to banish me. Not to fight.”
+
+
+
+“To remember.”
+
+
+
+The pressure in the air intensified. The corridor began to collapse inward, doors folding like paper, whispers rising to a deafening roar.
+
+
+
+“If you fail,” she said, “I will finish what your silence began.”
+
+
+
+The unnamed door pulsed, the handprint glowing faintly.
+
+
+
+Arjun stepped forward, heart hammering.
+
+
+
+For the first time since his return, he understood the true cost of that night.
+
+
+
+Not blood.
+
+
+
+Not death.
+
+
+
+But the long, patient violence of silence.
+
+
+
+And as he placed his trembling hand over the mark he had made as a child, the house inhaled—
+
+
+
+waiting to hear what he would finally say.
+
+_________________________________________________
+
+
+
+Chapter 7: The Name That Was Never Spoken
+
+
+
+Arjun’s hand hovered over the glowing imprint.
+
+
+
+The corridor held its breath.
+
+
+
+The doors on either side no longer whispered. They listened.
+
+
+
+His fingers trembled—not from fear alone, but from the crushing weight of being seen. Not hunted. Not threatened.
+
+
+
+Seen.
+
+
+
+“You don’t need to be brave,” her voice said, closer now, stripped of its vastness. “You only need to be honest.”
+
+
+
+Arjun swallowed. His throat felt raw, as if it had been waiting years for this moment.
+
+
+
+“I don’t know your name,” he said.
+
+
+
+The corridor darkened.
+
+
+
+“That,” she replied quietly, “is the wound.”
+
+
+
+Images rippled across the walls like shadows on water.
+
+
+
+A younger woman. Barefoot. Bangles broken at her wrists. Her hair loose, her face bruised but defiant. She stood in the village square, surrounded by men who would not meet her eyes.
+
+
+
+Someone shouted.
+
+
+
+Someone accused.
+
+
+
+No one defended.
+
+
+
+“They erased me first,” she said. “My name. My story. My right to exist.”
+
+
+
+The memory shifted.
+
+
+
+A door.
+
+A staircase.
+
+His mother’s shaking hands.
+
+
+
+“I remember hiding,” Arjun said, voice breaking. “I remember your breathing. I remember being afraid.”
+
+
+
+The unnamed door pulsed brighter.
+
+
+
+“I am sorry,” he whispered. “I should have screamed.”
+
+
+
+The corridor shook violently. Several doors burst open, releasing gusts of cold air filled with sobs, gasps, and broken words.
+
+
+
+“You were a child,” she said. “And yet—you listened.”
+
+
+
+Arjun pressed his palm fully against the handprint.
+
+
+
+“I am not silent anymore,” he said, louder now. “You were not a warning. You were a woman.”
+
+
+
+The world fractured.
+
+
+
+The walls cracked, peeling away to reveal the house beneath—the real house—its walls soaked with memory and regret. The small door beneath the staircase appeared before him again, real and solid.
+
+
+
+And standing beside it—
+
+
+
+her.
+
+
+
+Not a shadow.
+
+Not a monster.
+
+
+
+A woman, translucent but whole. Her eyes held pain, yes—but also something Arjun had never seen in her presence before.
+
+
+
+Stillness.
+
+
+
+“Say it,” she said.
+
+
+
+Arjun’s heart thundered. “I don’t know your name.”
+
+
+
+She stepped closer. The air warmed.
+
+
+
+“Then give me one,” she said. “Not the one they took. One that remembers me.”
+
+
+
+Arjun closed his eyes.
+
+
+
+A name surfaced—not from history, not from record—but from instinct. From the gentleness in her voice when she spoke of listening.
+
+
+
+“Ananya,” he said.
+
+
+
+The name rang through the house like a bell struck after years of silence.
+
+
+
+The shadows recoiled.
+
+
+
+The doors screamed—then fell quiet.
+
+
+
+She inhaled sharply, as though taking her first true breath.
+
+
+
+“My name,” she repeated, tasting it. “I remember it now.”
+
+
+
+Light spilled from the cracks in the walls, soft and steady. The pressure in Arjun’s chest eased, though the grief remained—lighter now, bearable.
+
+
+
+“I don’t want blood,” Ananya said. “I want truth.”
+
+
+
+The small door beneath the staircase creaked open.
+
+
+
+Inside was no darkness.
+
+
+
+Only emptiness.
+
+
+
+A space finally allowed to be empty.
+
+
+
+“You must tell them,” she said. “The town. Your father. Everyone who learned to lock doors instead of opening their eyes.”
+
+
+
+Arjun nodded. “I will.”
+
+
+
+A sound echoed then—from outside the house.
+
+
+
+Footsteps.
+
+
+
+Human.
+
+
+
+Raghav’s voice called out, hoarse and desperate. “Arjun!”
+
+
+
+Ananya turned toward the sound. Her form flickered, the edges of her shape blurring.
+
+
+
+“I cannot stay,” she said. “Not like this.”
+
+
+
+“Will you come back?” Arjun asked.
+
+
+
+Her gaze held both promise and warning. “That depends on whether silence returns.”
+
+
+
+The front door burst open. Light flooded in.
+
+
+
+Raghav stood there, breathless, tears streaking his face.
+
+
+
+He froze when he saw her.
+
+
+
+Not in terror.
+
+
+
+In recognition.
+
+
+
+“I am sorry,” he whispered.
+
+
+
+Ananya looked at him—truly looked—and nodded once.
+
+
+
+“I know,” she said.
+
+
+
+And then she was gone.
+
+
+
+The house exhaled.
+
+
+
+The doors were just doors again.
+
+
+
+The silence that remained was no longer hungry.
+
+
+
+But as Arjun stepped forward, knowing dawn was close, he understood one final truth:
+
+
+
+Names have power.
+
+
+
+And forgetting them creates monsters.
+
+
+
+The town of Chanderi had one last chance—
+
+
+
+to listen.
+
+_________________________________________________
+
+
+
+Chapter 8: The Town That Woke at Dawn
+
+
+
+Dawn came reluctantly.
+
+It did not sweep the night away—it peeled it back, layer by layer, revealing what had been hiding underneath. Chanderi emerged bruised and exhausted, like a body after prolonged illness. Doors stood half-open. Lamps burned out in windows where no one remembered lighting them. Red threads lay snapped on the ground, useless now.
+
+
+
+Arjun stood in the courtyard of the house with his father. Neither spoke.
+
+
+
+The silence between them was different from the one that had ruled the night. This silence waited to be filled.
+
+
+
+“She let you go,” Raghav said finally. His voice was unsteady, stripped of authority, of age. “She never did that before.”
+
+
+
+Arjun looked at the staircase, at the small door now standing open, empty and harmless. “She didn’t come to take,” he said. “She came to be seen.”
+
+
+
+Raghav lowered his head. “And we refused to look.”
+
+
+
+They stepped out into the street.
+
+
+
+People were emerging from their houses—slowly, cautiously, as if afraid the town might punish them for surviving. Eyes met, then dropped. Some faces were streaked with tears. Others were blank with shock.
+
+
+
+A woman sat on her doorstep, rocking back and forth, whispering her husband’s name.
+
+
+
+He did not answer.
+
+
+
+At the end of the lane, the house whose door had opened in the night stood unnaturally quiet. Its entrance was sealed now—not by thread or symbol, but by absence. Whatever had lived there was gone.
+
+
+
+“She took no one else,” Arjun said softly.
+
+
+
+Raghav nodded. “Because the first door closed.”
+
+
+
+They reached the square.
+
+
+
+The neem tree stood still, its leaves no longer whispering. Birds returned hesitantly, their calls sharp and unsure, like stitches closing a wound.
+
+
+
+Someone broke the silence.
+
+
+
+“What happened last night?”
+
+
+
+Another voice followed. “Why did the knocking stop?”
+
+
+
+A third, trembling but clear: “Why do I remember her face?”
+
+
+
+All eyes turned to Arjun.
+
+
+
+Fear flickered there—but also something else.
+
+
+
+Recognition.
+
+
+
+Arjun felt the weight of Chapter 7 settle into his bones. This was the price Ananya had spoken of.
+
+
+
+Truth.
+
+
+
+He stepped forward.
+
+
+
+“She was never a warning,” he said, his voice carrying farther than he expected. “She was a woman we erased. We locked her away and taught ourselves to call it safety.”
+
+
+
+Murmurs rippled through the crowd. Some shook their heads. Some cried.
+
+
+
+Raghav stepped beside him, his voice breaking. “I helped them forget. I told myself it was for order. For peace.”
+
+
+
+He looked up, eyes red. “I was wrong.”
+
+
+
+A long silence followed.
+
+
+
+Then an old man spoke. “What was her name?”
+
+
+
+The air tightened.
+
+
+
+Arjun did not hesitate.
+
+
+
+“Ananya.”
+
+
+
+The name moved through the square like breath returning to lungs. People repeated it softly, carefully, as if afraid it might vanish again.
+
+
+
+A woman covered her mouth. “I remember her,” she whispered. “She used to sing.”
+
+
+
+Another voice followed. “They said she brought shame.”
+
+
+
+“They said many things,” Arjun replied. “None of them were truth.”
+
+
+
+The town did not erupt. There was no absolution. No forgiveness yet.
+
+
+
+But something shifted.
+
+
+
+For the first time, the people of Chanderi did not look at their doors.
+
+
+
+They looked at each other.
+
+
+
+As the sun climbed higher, the last traces of the night withdrew—not defeated, but acknowledged. The shadows returned to their rightful places. Voices sounded normal again.
+
+
+
+Raghav placed a hand on Arjun’s shoulder. “This is only the beginning.”
+
+
+
+Arjun nodded. “It always was.”
+
+
+
+Far from the square, in the quiet space where memory no longer needed to scream, a presence receded—not destroyed, not erased.
+
+
+
+At rest.
+
+
+
+For now.
+
+
+
+And in Chanderi, a town that had survived by silence began the far more dangerous task—
+
+
+
+learning how to speak.
+
+_________________________________________________
+
+
+
+Chapter 9: The Silence That Still Listened
+
+
+
+By the third night, Chanderi looked almost normal.
+
+
+
+That was what frightened Arjun most.
+
+
+
+Shops reopened. Children returned to the lanes. The temple bells rang on time, their sound steady and confident, as if nothing had ever bent them out of tune. People spoke louder now, deliberately louder—filling every pause with words, laughter, noise.
+
+
+
+As if sound alone could keep memory away.
+
+
+
+Arjun noticed the way conversations stopped when he walked past. Not out of hostility, but unease. He had spoken the name aloud. He had broken the pattern that had protected them for years.
+
+
+
+Truth, he was learning, made people nervous.
+
+
+
+“They think it’s over,” Arjun said that evening, standing with his father on the terrace.
+
+
+
+Raghav watched the street below. “They want it to be.”
+
+
+
+“That doesn’t mean it is.”
+
+
+
+Raghav nodded slowly. “No. It never ends that cleanly.”
+
+
+
+Below them, a group of men repainted a wall where symbols had once been scrawled. They worked carefully, almost reverently, covering every trace of warning, every mark of fear.
+
+
+
+Erasing evidence.
+
+
+
+Arjun felt a familiar chill. “They’re doing it again.”
+
+
+
+Raghav exhaled. “Not the same way. But yes—the instinct is the same.”
+
+
+
+That night, Arjun could not sleep.
+
+
+
+Not because of whispers.
+
+
+
+Because of dreams.
+
+
+
+He stood in the town square, alone, the neem tree towering above him. Its leaves were gone. In their place hung doors—hundreds of them—swaying gently. Each bore a name.
+
+
+
+Some were crossed out.
+
+
+
+Some were blank.
+
+
+
+One door opened.
+
+
+
+Inside was not darkness, but a mirror.
+
+
+
+And in it, Arjun saw the town smiling.
+
+
+
+He woke with a start.
+
+
+
+The room was quiet. Normal.
+
+
+
+Then he heard it.
+
+
+
+Not a voice.
+
+
+
+A pause.
+
+
+
+The kind that waited for someone to speak.
+
+
+
+Arjun sat up, heart pounding. He remembered what Ananya had said.
+
+
+
+That depends on whether silence returns.
+
+
+
+He moved through the house, barefoot, careful. The small door beneath the staircase remained open, empty, harmless.
+
+
+
+But the air near it felt… attentive.
+
+
+
+Arjun stepped outside.
+
+
+
+The street was empty, washed in moonlight. At the far end of the lane, a woman stood alone.
+
+
+
+She was not Ananya.
+
+
+
+This woman was solid. Human. Young.
+
+
+
+She stared at a closed door across from her house, her hand raised, trembling inches from the handle.
+
+
+
+Arjun approached slowly. “Don’t,” he said gently.
+
+
+
+The woman startled. “I—someone’s calling my name.”
+
+
+
+Arjun followed her gaze.
+
+
+
+Nothing stood there.
+
+
+
+And yet the pause lingered.
+
+
+
+“What’s your name?” Arjun asked.
+
+
+
+“Meera,” she replied, confused. “Why?”
+
+
+
+Arjun chose his words carefully. “Because names matter. And because if someone calls you from behind a closed door—you don’t answer.”
+
+
+
+Meera’s breathing slowed. “But it sounds like my mother.”
+
+
+
+Arjun’s chest tightened. “That’s how silence learns to speak again.”
+
+
+
+The pause broke.
+
+
+
+The air relaxed, disappointed.
+
+
+
+Meera stepped back from the door. “What is happening to me?”
+
+
+
+Arjun looked at the quiet street, at the doors pretending to be ordinary.
+
+
+
+“It’s not her,” he said softly. “Not yet.”
+
+
+
+He watched Meera return inside, locking her door—not in fear, but in understanding.
+
+
+
+When Arjun turned, he felt it then.
+
+
+
+Not a presence.
+
+
+
+A pattern.
+
+
+
+Ananya had been the first wound.
+
+
+
+But she was not the last.
+
+
+
+What the town had created was larger than one ghost. Larger than one injustice.
+
+
+
+Silence itself had learned how to wait.
+
+
+
+Arjun returned home and sat at the table where his father once kept records.
+
+
+
+He opened a fresh notebook.
+
+
+
+On the first page, he wrote:
+
+
+
+Names.
+
+
+
+Below it, he added the first entry—not hers.
+
+
+
+But everyone else’s.
+
+
+
+Because monsters were not born from darkness alone.
+
+
+
+They were born when no one spoke soon enough.
+
+
+
+And somewhere, in the quiet spaces between words, something listened—
+
+
+
+patiently.
+
+_________________________________________________
+
+
+
+Chapter 10: When Silence Chose a Voice
+
+
+
+The notebook filled faster than Arjun expected.
+
+Not with horror—but with hesitation.
+
+
+
+People came quietly, usually at dusk, when the town felt unsure of itself again. They stood at the threshold of his house the way one stands before confession—uncertain, ashamed, relieved to have found a place where words were allowed.
+
+
+
+Arjun listened.
+
+
+
+A woman spoke of a sister no one searched for.
+
+A man admitted he had locked a door and never asked who was outside.
+
+A mother whispered a name she had trained herself to forget.
+
+
+
+Arjun wrote them all down.
+
+
+
+Names.
+
+Moments.
+
+Silences.
+
+
+
+Raghav watched from a distance, saying little. The notebook that once catalogued fear had been replaced by one that demanded accountability.
+
+
+
+“This won’t protect them,” Raghav said one night.
+
+
+
+“No,” Arjun replied. “But it will stop pretending.”
+
+
+
+That same night, the town gathered—not because of knocking, not because of screams—but because someone had finally spoken too loudly to ignore.
+
+
+
+It happened near the well.
+
+
+
+A boy—no more than ten—stood crying, pointing at the water.
+
+
+
+“She’s calling,” he sobbed. “She says I dropped something.”
+
+
+
+The crowd froze.
+
+
+
+Old instincts surged—step back, lock doors, look away.
+
+
+
+Arjun pushed through them.
+
+
+
+He knelt beside the boy. “What’s your name?”
+
+
+
+“Ayaan.”
+
+
+
+Arjun nodded. “Ayaan, look at me.”
+
+
+
+The boy hesitated, then obeyed.
+
+
+
+“What is she saying?”
+
+
+
+Ayaan sniffed. “She says I forgot her name.”
+
+
+
+The air tightened.
+
+
+
+People shifted uneasily.
+
+
+
+Arjun stood and spoke clearly, not shouting, not whispering.
+
+
+
+“Then we will say it together,” he said.
+
+
+
+The crowd stared at him.
+
+
+
+“Names don’t belong to fear,” Arjun continued. “They belong to memory.”
+
+
+
+He turned to the people. “If you hear a voice—don’t answer it alone.”
+
+
+
+Raghav stepped forward, voice trembling but firm. “Say it where everyone can hear.”
+
+
+
+Silence stretched.
+
+
+
+Then an old woman spoke. “Ananya.”
+
+
+
+Another followed. “Ananya.”
+
+
+
+Soon the name moved through the crowd—not as warning, not as terror—but as acknowledgment.
+
+
+
+The well went still.
+
+
+
+The boy’s crying faded into confused silence.
+
+
+
+Nothing rose.
+
+
+
+Nothing followed.
+
+
+
+The pause broke.
+
+
+
+Arjun felt it then—not relief, not victory—but balance.
+
+
+
+Later that night, alone on the terrace, Arjun sensed her presence again.
+
+
+
+Not looming.
+
+Not demanding.
+
+
+
+Standing beside him.
+
+
+
+“You changed the pattern,” Ananya said.
+
+
+
+Arjun did not turn. “I only spoke.”
+
+
+
+She smiled—a real smile this time, fragile but human. “That is always how it begins.”
+
+
+
+“Will it ever end?” Arjun asked.
+
+
+
+She looked out over the sleeping town. “No. But it will no longer belong to the dark.”
+
+
+
+Her form thinned, not fading in pain, but in release.
+
+
+
+“I am not the warning anymore,” she said softly. “You are.”
+
+
+
+Arjun nodded, understanding.
+
+
+
+When dawn came, Chanderi woke to a different kind of quiet.
+
+
+
+Not the silence that hid.
+
+
+
+The silence that waited for truth.
+
+
+
+And in a house where a door once sealed a scream, a notebook lay open—
+
+not to record fear—
+
+
+
+but to make sure it was never alone again.
+
+_________________________________________________
+
+Pankaj Kumar, Mumbai Maharashtra 
+
+
+
+
+    </script>
+
+    <!-- 1. TOP UTILITY BAR (DATE & TIME) -->
+    <div class="top-utility-bar">
+        <div class="utility-left">
+            <span class="utility-badge">100% FREE DIGITAL LIBRARY</span>
+            <span>Read & Listen Hindi & English E-Books Online Anytime</span>
+        </div>
+        <div class="top-utility-item">
+            <i class="fa-regular fa-clock"></i>
+            <span id="liveDateTime">Loading Date & Time...</span>
+        </div>
+    </div>
+
+    <!-- 2. MAIN STICKY HEADER -->
+    <header class="main-header">
+        <div class="header-inner">
+            <a href="https://www.manie-book.online/" id="headerLogoLink" class="site-logo">
+                <img id="siteLogoImg" src="" alt="Mani E-Book Logo">
+            </a>
+
+            <div class="nav-right-group">
+                <nav>
+                    <ul class="navbar-links" id="navbarLinks" aria-label="Main navigation">
+                        <li class="mobile-nav-close-row">
+                            <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close navigation">
+                                <i class="fa-solid fa-xmark"></i>
+                            </button>
+                        </li>
+                        <li><a href="https://www.manie-book.online/">Home</a></li>
+                        <li><a href="https://www.manie-book.online/about.html">About Us</a></li>
+                        <li><a href="https://www.manie-book.online/authors.html">Authors</a></li>
+                        <li><a href="https://www.manie-book.online/team.html">Our Team</a></li>
+                        <li><a href="https://www.manie-book.online/upload.html">Become A Author</a></li>
+                        <li><a href="https://www.manie-book.online/disclaimer.html">Disclaimer</a></li>
+                    </ul>
+                </nav>
+
+                <button class="saved-shelf-btn" onclick="openSavedShelf()" title="Your Saved Books">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span>My Shelf</span>
+                    <span class="saved-count-pill" id="savedCountBadge">0</span>
+                </button>
+
+                <button class="mobile-menu-toggle" onclick="toggleMobileNav()" aria-label="Toggle Menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE -->
+    <section class="full-bleed-header-banner" aria-label="Book Header Banner">
+        <img id="topHeaderBannerImg" src="" alt="Mani E-Book Header Banner">
+    </section>
+
+    <!-- 4. FULL-SCREEN BORDERED CONTENT SECTION -->
+    <main class="reader-main-wrapper">
+        <div class="reader-border-box theme-white" id="readerBorderBox">
+            <div class="reader-controls-bar">
+                <div class="ai-voice-toolbar" title="Listen Full Content in Clear AI Voice (Hindi & English)">
+                    <button type="button" class="ai-voice-btn" id="aiVoiceToggleBtn" onclick="toggleAIVoice()">
+                        <i class="fa-solid fa-volume-high" id="aiVoiceIcon"></i>
+                        <span id="aiVoiceLabel">Listen E-Book</span>
+                    </button>
+
+                    <div class="ai-audio-wave" id="aiAudioWave" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                    </div>
+
+                    <select id="aiVoiceRateSelect" class="ai-speed-select" onchange="changeAIVoiceSpeed()" title="Voice Speed">
+                        <option value="0.85">0.85x</option>
+                        <option value="1" selected>1.0x</option>
+                        <option value="1.15">1.15x</option>
+                        <option value="1.3">1.3x</option>
+                    </select>
+
+                    <button type="button" class="ai-voice-stop-btn" id="aiVoiceStopBtn" onclick="stopAIVoice(true)" title="Stop Voice">
+                        <i class="fa-solid fa-stop"></i> Stop
+                    </button>
+
+                    <span class="ai-voice-status-text" id="aiVoiceStatus">Listen Hindi &amp; English Voice</span>
+                </div>
+
+                <div class="theme-switcher-wrapper">
+                    <div class="desktop-theme-boxes" role="group" aria-label="Reading Theme">
+                        <button type="button" class="theme-box-btn box-white active-theme" id="themeBtnWhite" onclick="setReaderTheme('white')">
+                            <i class="fa-regular fa-sun"></i> White
+                        </button>
+                        <button type="button" class="theme-box-btn box-cream" id="themeBtnCream" onclick="setReaderTheme('cream')">
+                            <i class="fa-solid fa-book-open"></i> Cream
+                        </button>
+                        <button type="button" class="theme-box-btn box-dark" id="themeBtnDark" onclick="setReaderTheme('dark')">
+                            <i class="fa-solid fa-moon"></i> Dark
+                        </button>
+                    </div>
+
+                    <select id="mobileThemeDropdown" class="mobile-theme-dropdown" onchange="setReaderTheme(this.value)" aria-label="Select Reading Theme">
+                        <option value="white" selected>Theme: White</option>
+                        <option value="cream">Theme: Cream</option>
+                        <option value="dark">Theme: Dark</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- AUTO-FORMATTED LEFT-ALIGNED CONTENT AREA -->
+            <article class="story-content-area" id="storyContentArea">
+                <div class="story-book-header">
+                    <!-- Title & Views automatic BOOK_SETTINGS se load honge -->
+                    <h1 class="story-book-title" data-book-title></h1>
+                    <div class="story-book-meta">
+                        <span><i class="fa-solid fa-eye" style="color:#f17329;"></i> <span data-book-views></span> Views</span>
+                        <span><i class="fa-solid fa-language" style="color:#2563eb;"></i> Listen Hindi &amp; English Voice</span>
+                    </div>
+                </div>
+
+                <div id="formattedStoryBody"></div>
+
+                <div class="story-end-bar">
+                    <div style="font-weight:700; font-size:14px;">&copy; Mani E-Book Digital Edition</div>
+                    <button type="button" class="story-share-btn" onclick="shareThisBook()">
+                        <i class="fa-solid fa-share-nodes"></i> Share This Book
+                    </button>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- SAVED SHELF MODAL -->
+    <div class="lib-overlay" id="savedShelfOverlay" onclick="closeSavedShelf()">
+        <div class="lib-popup" onclick="event.stopPropagation()">
+            <span class="lib-close" onclick="closeSavedShelf()">&times;</span>
+            <h3 style="margin-bottom: 8px; color: #1e3a8a;"><i class="fa-solid fa-bookmark" style="color:#f17329;"></i> My Saved Reading Shelf</h3>
+            <p style="font-size:13px; color:#64748b; margin-bottom:14px;">Click below to bookmark this book anytime.</p>
+            <div id="savedShelfBody" style="padding:14px; border:1px solid #e2e8f0; border-radius:12px;"></div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Mani E-Book. All Rights Reserved.</p>
+        <p>Read Free Books Anytime, Anywhere</p>
+    </footer>
+
+    <div id="maniToast" class="mani-toast" role="status" aria-live="polite"></div>
+
+    <script>
+        /* ================= SINGLE-SOURCE SYNC FOR BOOK TITLE & VIEWS ================= */
+        function syncBookSettings() {
+            const title = (BOOK_SETTINGS.bookTitle || "").trim();
+            const views = (BOOK_SETTINGS.bookViews || "").trim();
+
+            document.querySelectorAll('[data-book-title]').forEach(el => {
+                el.textContent = title;
+            });
+
+            document.querySelectorAll('[data-book-views]').forEach(el => {
+                el.textContent = views;
+            });
+
+            const bannerEl = document.getElementById('topHeaderBannerImg');
+            if (bannerEl && BOOK_SETTINGS.headerBannerUrl) bannerEl.src = BOOK_SETTINGS.headerBannerUrl;
+
+            const logoEl = document.getElementById('siteLogoImg');
+            if (logoEl && BOOK_SETTINGS.siteLogoUrl) logoEl.src = BOOK_SETTINGS.siteLogoUrl;
+
+            document.title = title ? `${title} | Mani E-Book` : "Mani E-Book | Digital Reader";
+        }
+        syncBookSettings();
+
+        /* ================= LIVE DATE & TIME ================= */
+        function updateLiveClock() {
+            const now = new Date();
+            const clockEl = document.getElementById('liveDateTime');
+            if (clockEl) {
+                clockEl.textContent = now.toLocaleString('en-IN', {
+                    weekday: 'short',
+                    day: '2-digit',
+                    month: 'short',
+                    year: 'numeric',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                    second: '2-digit',
+                    hour12: true
+                });
+            }
+        }
+        setInterval(updateLiveClock, 1000);
+        updateLiveClock();
+
+        /* ================= MOBILE NAVIGATION ================= */
+        function toggleMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            const isOpen = nav.classList.toggle('open');
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', String(isOpen));
+        }
+
+        function closeMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            if (nav) nav.classList.remove('open');
+            document.body.style.overflow = '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', 'false');
+        }
+
+        /* ================= TOAST NOTIFICATION ================= */
+        let toastTimer = null;
+        function showManiToast(message) {
+            const toast = document.getElementById('maniToast');
+            if (!toast) return;
+            toast.innerHTML = `<i class="fa-solid fa-circle-check" style="color:#4ade80;"></i> <span>${message}</span>`;
+            toast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove('show'), 2800);
+        }
+
+        /* ================= THEME SWITCHER ================= */
+        function setReaderTheme(themeName) {
+            const box = document.getElementById('readerBorderBox');
+            if (!box) return;
+
+            box.classList.remove('theme-white', 'theme-cream', 'theme-dark');
+            if (themeName === 'cream') box.classList.add('theme-cream');
+            else if (themeName === 'dark') box.classList.add('theme-dark');
+            else {
+                themeName = 'white';
+                box.classList.add('theme-white');
+            }
+
+            const btnWhite = document.getElementById('themeBtnWhite');
+            const btnCream = document.getElementById('themeBtnCream');
+            const btnDark = document.getElementById('themeBtnDark');
+            if (btnWhite) btnWhite.classList.toggle('active-theme', themeName === 'white');
+            if (btnCream) btnCream.classList.toggle('active-theme', themeName === 'cream');
+            if (btnDark) btnDark.classList.toggle('active-theme', themeName === 'dark');
+
+            const mobileSelect = document.getElementById('mobileThemeDropdown');
+            if (mobileSelect && mobileSelect.value !== themeName) {
+                mobileSelect.value = themeName;
+            }
+        }
+
+        /* ================= MY SHELF BOOKMARK SYSTEM ================= */
+        function isCurrentBookSaved() {
+            try {
+                const list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                return list.includes(BOOK_SETTINGS.bookTitle);
+            } catch (e) {
+                return false;
+            }
+        }
+
+        function updateSavedBadge() {
+            const badge = document.getElementById('savedCountBadge');
+            if (badge) badge.textContent = isCurrentBookSaved() ? '1' : '0';
+        }
+
+        function toggleCurrentBookSave() {
+            try {
+                let list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                if (list.includes(BOOK_SETTINGS.bookTitle)) {
+                    list = list.filter(t => t !== BOOK_SETTINGS.bookTitle);
+                    showManiToast('Removed from My Shelf');
+                } else {
+                    list.push(BOOK_SETTINGS.bookTitle);
+                    showManiToast('Saved to My Shelf!');
+                }
+                localStorage.setItem('maniEbookSingleSaved', JSON.stringify(list));
+            } catch (e) {}
+            updateSavedBadge();
+            openSavedShelf();
+        }
+
+        function openSavedShelf() {
+            const body = document.getElementById('savedShelfBody');
+            const saved = isCurrentBookSaved();
+            body.innerHTML = `
+                <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; text-align:left;">
+                    <img src="${BOOK_SETTINGS.coverImageUrl}" alt="${BOOK_SETTINGS.bookTitle}" style="width:52px; height:76px; object-fit:cover; border-radius:6px;">
+                    <div style="flex:1;">
+                        <div style="font-weight:800; color:#0f172a; font-size:14px;">${BOOK_SETTINGS.bookTitle}</div>
+                        <div style="font-size:12px; color:#64748b; margin-top:2px;"><i class="fa-solid fa-eye" style="color:#f17329;"></i> ${BOOK_SETTINGS.bookViews} Views</div>
+                    </div>
+                    <button type="button" onclick="toggleCurrentBookSave()" style="padding:8px 14px; border-radius:8px; border:none; background:${saved ? '#dc2626' : '#1e3a8a'}; color:#fff; font-weight:700; font-size:12px; cursor:pointer;">
+                        ${saved ? 'Remove' : 'Save Book'}
+                    </button>
+                </div>
+            `;
+            document.getElementById('savedShelfOverlay').style.display = 'flex';
+        }
+
+        function closeSavedShelf() {
+            document.getElementById('savedShelfOverlay').style.display = 'none';
+        }
+        updateSavedBadge();
+
+        /* ================= AUTO-FORMATTER FOR RAW SIMPLE CONTENT ================= */
+        let formattedBlocks = [];
+
+        function escapeHTML(str) {
+            return str
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function buildFormattedStoryContent() {
+            const rawScript = document.getElementById('rawBookStoryText');
+            const container = document.getElementById('formattedStoryBody');
+            if (!rawScript || !container) return;
+
+            const rawText = rawScript.textContent || '';
+            const lines = rawText
+                .split(/\r?\n/)
+                .map(line => line.trim())
+                .filter(line => line.length > 0);
+
+            container.innerHTML = '';
+            formattedBlocks = [];
+
+            lines.forEach((line, index) => {
+                if (index === 0 && /^\d+[kKmM]?\s*Views$/i.test(line)) {
+                    return;
+                }
+
+                if (/^[_\-*=]{5,}$/.test(line)) {
+                    const hr = document.createElement('hr');
+                    hr.className = 'story-divider';
+                    container.appendChild(hr);
+                    return;
+                }
+
+                const isChapterHeading = /^(अध्याय\s*[-–—:.\d]*|chapter\s*[-–—:.\d]*)/i.test(line);
+
+                let el;
+                if (isChapterHeading) {
+                    el = document.createElement('h2');
+                    el.className = 'story-chapter-heading';
+                    el.innerHTML = escapeHTML(line);
+                } else {
+                    el = document.createElement('p');
+                    el.className = 'story-paragraph';
+                    el.innerHTML = escapeHTML(line);
+                }
+
+                const blockIndex = formattedBlocks.length;
+                el.setAttribute('data-block-index', String(blockIndex));
+                container.appendChild(el);
+
+                formattedBlocks.push({
+                    index: blockIndex,
+                    text: line,
+                    element: el
+                });
+            });
+        }
+
+        buildFormattedStoryContent();
+
+        function shareThisBook() {
+            const pageUrl = window.location.href;
+            const shareText = `पढ़ें "${BOOK_SETTINGS.bookTitle}" पूरी किताब मुफ्त में Mani E-Book पर: ${pageUrl}`;
+            if (navigator.share) {
+                navigator.share({
+                    title: BOOK_SETTINGS.bookTitle,
+                    text: shareText,
+                    url: pageUrl
+                }).catch(() => {});
+            } else if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(shareText).then(() => {
+                    showManiToast('Book link copied! Share with your friends.');
+                });
+            } else {
+                showManiToast('Share link ready: ' + pageUrl);
+            }
+        }
+
+        /* ================= ZERO-ERROR AI VOICE ENGINE ================= */
+        const voiceEngine = {
+            isPlaying: false,
+            isPaused: false,
+            sentenceQueue: [],
+            currentIndex: 0,
+            sessionToken: 0,
+            keepAliveTimer: null,
+            voices: []
+        };
+
+        function loadSystemVoices() {
+            if (!('speechSynthesis' in window)) return;
+            const list = window.speechSynthesis.getVoices();
+            if (list && list.length > 0) {
+                voiceEngine.voices = list;
+            }
+        }
+
+        if ('speechSynthesis' in window) {
+            loadSystemVoices();
+            window.speechSynthesis.onvoiceschanged = loadSystemVoices;
+        }
+
+        function detectTextLanguage(text) {
+            const hindiChars = text.match(/[\u0900-\u097F]/g) || [];
+            const englishChars = text.match(/[A-Za-z]/g) || [];
+            return hindiChars.length >= englishChars.length ? 'hi-IN' : 'en-IN';
+        }
+
+        function getBestVoiceForLang(langCode) {
+            if (!voiceEngine.voices || voiceEngine.voices.length === 0) {
+                loadSystemVoices();
+            }
+            const voices = voiceEngine.voices || [];
+            if (voices.length === 0) return null;
+
+            const isHindi = langCode.startsWith('hi');
+            const preferredNames = isHindi
+                ? ['natural', 'neural', 'swara', 'madhur', 'google हिन्दी', 'google hindi', 'hindi', 'hi-in', 'lekha', 'hemant', 'kalpana']
+                : ['natural', 'neural', 'aria', 'jenny', 'guy', 'neerja', 'prabhat', 'google uk english', 'google us english', 'samantha', 'daniel', 'en-in', 'en-us', 'en-gb'];
+
+            for (const kw of preferredNames) {
+                const match = voices.find(v => {
+                    const nameLow = (v.name || '').toLowerCase();
+                    const langLow = (v.lang || '').toLowerCase();
+                    const langOk = isHindi ? langLow.startsWith('hi') : langLow.startsWith('en');
+                    return langOk && nameLow.includes(kw);
+                });
+                if (match) return match;
+            }
+
+            const fallback = voices.find(v => (v.lang || '').toLowerCase().startsWith(isHindi ? 'hi' : 'en'));
+            return fallback || voices[0];
+        }
+
+        function buildSentenceQueue() {
+            const queue = [];
+            for (const block of formattedBlocks) {
+                const cleaned = block.text
+                    .replace(/[—–]+/g, ', ')
+                    .replace(/\s+/g, ' ')
+                    .trim();
+                if (!cleaned) continue;
+
+                const sentences = cleaned.match(/[^।.!?]+[।.!?]*|[^।.!?]+$/g) || [cleaned];
+                for (let s of sentences) {
+                    s = s.trim();
+                    if (!s) continue;
+                    if (s.length <= 155) {
+                        queue.push({ text: s, blockIndex: block.index });
+                    } else {
+                        const parts = s.split(/([,;:])/);
+                        let buf = '';
+                        for (const p of parts) {
+                            if ((buf + p).length > 155 && buf.trim().length > 0) {
+                                queue.push({ text: buf.trim(), blockIndex: block.index });
+                                buf = p;
+                            } else {
+                                buf += p;
+                            }
+                        }
+                        if (buf.trim()) {
+                            queue.push({ text: buf.trim(), blockIndex: block.index });
+                        }
+                    }
+                }
+            }
+            return queue;
+        }
+
+        function highlightCurrentBlock(blockIndex) {
+            document.querySelectorAll('.speaking-now').forEach(el => el.classList.remove('speaking-now'));
+            if (blockIndex === null || blockIndex === undefined) return;
+            const block = formattedBlocks[blockIndex];
+            if (block && block.element) {
+                block.element.classList.add('speaking-now');
+                const rect = block.element.getBoundingClientRect();
+                const inView = rect.top >= 90 && rect.bottom <= (window.innerHeight - 60);
+                if (!inView) {
+                    block.element.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+            }
+        }
+
+        function updateAIVoiceUI() {
+            const btn = document.getElementById('aiVoiceToggleBtn');
+            const icon = document.getElementById('aiVoiceIcon');
+            const label = document.getElementById('aiVoiceLabel');
+            const wave = document.getElementById('aiAudioWave');
+            const stopBtn = document.getElementById('aiVoiceStopBtn');
+            const statusText = document.getElementById('aiVoiceStatus');
+
+            if (!btn) return;
+
+            btn.classList.remove('playing', 'paused');
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                btn.classList.add('playing');
+                icon.className = 'fa-solid fa-pause';
+                label.textContent = 'Pause Voice';
+                wave.classList.add('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Reading aloud...';
+            } else if (voiceEngine.isPlaying && voiceEngine.isPaused) {
+                btn.classList.add('paused');
+                icon.className = 'fa-solid fa-play';
+                label.textContent = 'Resume Voice';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Paused (Click Resume to continue)';
+            } else {
+                icon.className = 'fa-solid fa-volume-high';
+                label.textContent = 'Listen E-Book';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'none';
+                if (statusText) statusText.textContent = 'Listen Hindi & English Voice';
+            }
+        }
+
+        function startKeepAlive() {
+            stopKeepAlive();
+            voiceEngine.keepAliveTimer = setInterval(() => {
+                if (voiceEngine.isPlaying && !voiceEngine.isPaused && 'speechSynthesis' in window) {
+                    if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+                        window.speechSynthesis.pause();
+                        window.speechSynthesis.resume();
+                    }
+                }
+            }, 8500);
+        }
+
+        function stopKeepAlive() {
+            if (voiceEngine.keepAliveTimer) {
+                clearInterval(voiceEngine.keepAliveTimer);
+                voiceEngine.keepAliveTimer = null;
+            }
+        }
+
+        function cancelSpeechSynthesis() {
+            voiceEngine.sessionToken++;
+            stopKeepAlive();
+            if ('speechSynthesis' in window) {
+                try {
+                    window.speechSynthesis.cancel();
+                } catch (e) {}
+            }
+        }
+
+        function speakFromCurrentIndex(token) {
+            if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+
+            if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                stopAIVoice(false);
+                showManiToast('Complete E-Book Audio Finished');
+                return;
+            }
+
+            const item = voiceEngine.sentenceQueue[voiceEngine.currentIndex];
+            highlightCurrentBlock(item.blockIndex);
+
+            const langCode = detectTextLanguage(item.text);
+            const utterance = new SpeechSynthesisUtterance(item.text);
+            const selectedVoice = getBestVoiceForLang(langCode);
+
+            if (selectedVoice) {
+                utterance.voice = selectedVoice;
+                utterance.lang = selectedVoice.lang || langCode;
+            } else {
+                utterance.lang = langCode;
+            }
+
+            const rateSelect = document.getElementById('aiVoiceRateSelect');
+            utterance.rate = rateSelect ? parseFloat(rateSelect.value) || 1.0 : 1.0;
+            utterance.pitch = 1.0;
+            utterance.volume = 1.0;
+
+            utterance.onend = function () {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                voiceEngine.currentIndex++;
+                speakFromCurrentIndex(token);
+            };
+
+            utterance.onerror = function (event) {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                if (event && (event.error === 'interrupted' || event.error === 'canceled')) return;
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 120);
+            };
+
+            try {
+                window.speechSynthesis.speak(utterance);
+            } catch (e) {
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 150);
+            }
+        }
+
+        function toggleAIVoice() {
+            if (!('speechSynthesis' in window)) {
+                showManiToast('आपके ब्राउज़र में AI Voice उपलब्ध नहीं है।');
+                return;
+            }
+
+            if (!voiceEngine.isPlaying) {
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    voiceEngine.sentenceQueue = buildSentenceQueue();
+                }
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    showManiToast('पढ़ने के लिए कोई कंटेंट नहीं मिला।');
+                    return;
+                }
+                if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                    voiceEngine.currentIndex = 0;
+                }
+
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                voiceEngine.isPlaying = true;
+                voiceEngine.isPaused = false;
+                updateAIVoiceUI();
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+                showManiToast('Start Reading');
+                return;
+            }
+
+            if (!voiceEngine.isPaused) {
+                voiceEngine.isPaused = true;
+                cancelSpeechSynthesis();
+                updateAIVoiceUI();
+                showManiToast('Pause Reading');
+                return;
+            }
+
+            voiceEngine.isPaused = false;
+            const token = ++voiceEngine.sessionToken;
+            updateAIVoiceUI();
+            startKeepAlive();
+            speakFromCurrentIndex(token);
+            showManiToast('Start Again Reading');
+        }
+
+        function changeAIVoiceSpeed() {
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+            }
+        }
+
+        function stopAIVoice(showMsg) {
+            cancelSpeechSynthesis();
+            voiceEngine.isPlaying = false;
+            voiceEngine.isPaused = false;
+            voiceEngine.currentIndex = 0;
+            highlightCurrentBlock(null);
+            updateAIVoiceUI();
+            if (showMsg) {
+                showManiToast('Stop Reading');
+            }
+        }
+
+        window.addEventListener('beforeunload', () => {
+            cancelSpeechSynthesis();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeMobileNav();
+                closeSavedShelf();
+            }
+        });
+
+        /* ================= STRICT SECURITY ================= */
+        (function enforceStrictSecurity() {
+            document.addEventListener('contextmenu', function (e) {
+                e.preventDefault();
+                return false;
+            }, { capture: true });
+
+            ['copy', 'cut', 'dragstart', 'drop', 'dragover', 'selectstart'].forEach(function (evt) {
+                document.addEventListener(evt, function (e) {
+                    e.preventDefault();
+                    return false;
+                }, { capture: true });
+            });
+
+            document.addEventListener('keydown', function (e) {
+                const key = (e.key || '').toLowerCase();
+                const ctrlOrMeta = e.ctrlKey || e.metaKey;
+
+                if (e.key === 'F12' || e.keyCode === 123) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && e.shiftKey && ['i', 'j', 'c', 'k', 'm'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && ['u', 's', 'p', 'c', 'x', 'a', '+', '-', '=', '_', '0'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+            }, { capture: true });
+
+            window.addEventListener('wheel', function (e) {
+                if (e.ctrlKey || e.metaKey) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+
+            ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (gEvt) {
+                document.addEventListener(gEvt, function (e) {
+                    e.preventDefault();
+                }, { passive: false, capture: true });
+            });
+
+            document.addEventListener('touchmove', function (e) {
+                if (e.touches && e.touches.length > 1) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+        })();
+    </script>
+</body>
+</html>
