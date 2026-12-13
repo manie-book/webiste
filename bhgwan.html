@@ -1,0 +1,5607 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Mani E-Book — Read Full Digital Book Online">
+    <meta name="author" content="Mani E-Book">
+    <title>Mani E-Book</title>
+
+    <!-- Website Favicon Icon -->
+    <link rel="icon" type="image/jpeg" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+    <link rel="apple-touch-icon" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- =========================================================================
+         YAHAN SE EK HI JAGAH PAR BOOK TITLE AUR VIEWS BADLEIN (SIRF YAHI EDIT KAREIN)
+         ========================================================================= -->
+    <script>
+        const BOOK_SETTINGS = {
+            bookTitle: "भगवान और मनुष्य",   // <-- Book Title yahan badlein
+            bookViews: "49K",                        // <-- Views yahan badlein (jaise "250K" ya "1.2M")
+            coverImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNr5383ulUBhDpqRe_LAgxXpgpsrvOD2XsC2kS3RwwnTREI0f_fuKrWhyeuuUpcs1DSUCY5M011NMAd_NojYjN0DzSJq7OoXJ86FncYv_Y197UlPd-sku6ltVrQEbZh49DVr6gD4WkkdXnFaEcnF1muxKbi66akjcVwnh1arjkX-jJBGPs8XECLkAkkpH5/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg",
+            headerBannerUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0abkHZK3GUaez6mw3pOI7LBx62_3ygUasiWWg0lxcjqzSXCwqlXwflBcPvo30bzIJTX5slboY2LFtcqW-0b6vrvIDlBSsFSlT8nuTpf11u7GK_uFqx1KYzcAEK0aFC9FxOb95j6EwrfuAvOkFyep_OWRGWJLyCjosEfK89LzK9_wuZvbx1t00-aeXtiRm/s1600/start.jpg",
+            siteLogoUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipa2JUqgSdfGTpJvsbhv3CLA1a_r4ReqpLK3Np6aKsQIePitUtvcLnunyfpVeOg5Enuu9LiVwHsuX4hWeq_bokbSE3aB5SHxcWEId95mIul4-Rn_daTv7aInRcR-PP3eKcbnjeDM3qR5OOVAnHp2hX47ZmYfr3kgPd7CEjSyf6DGUb17pVWpPy7i7JLxQ3/s1600/Add%20a%20heading.png"
+        };
+    </script>
+
+    <style>
+        /* ================= GLOBAL RESET & STRICT SECURITY LOCK ================= */
+        :root {
+            --primary-navy: #1e3a8a;
+            --primary-blue: #2563eb;
+            --accent-orange: #f17329;
+            --accent-gold: #d97706;
+            --surface-bg: #f1f5f9;
+            --text-dark: #0f172a;
+            --text-muted: #475569;
+            --footer-red: #d32f2f;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Segoe UI', sans-serif;
+            background-color: var(--surface-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+            touch-action: pan-x pan-y !important;
+            -ms-touch-action: pan-x pan-y !important;
+            -webkit-text-size-adjust: 100% !important;
+            -webkit-user-select: none !important;
+            -moz-user-select: none !important;
+            -ms-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+        }
+
+        img, svg {
+            max-width: 100%;
+            display: block;
+            -webkit-user-drag: none !important;
+            user-drag: none !important;
+            -webkit-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+            pointer-events: none !important;
+        }
+
+        /* ================= 1. TOP UTILITY BAR (DATE & TIME) ================= */
+        .top-utility-bar {
+            width: 100%;
+            background: linear-gradient(90deg, #0f172a 0%, #1e3a8a 100%);
+            color: #ffffff;
+            padding: 8px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12.5px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .utility-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #e2e8f0;
+        }
+
+        .utility-badge {
+            background: rgba(241, 115, 41, 0.22);
+            border: 1px solid rgba(241, 115, 41, 0.55);
+            color: #fdba74;
+            padding: 2px 10px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 11px;
+        }
+
+        .top-utility-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 600;
+        }
+
+        /* ================= 2. MAIN STICKY HEADER ================= */
+        .main-header {
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+            position: sticky;
+            top: 0;
+            z-index: 9990;
+        }
+
+        .header-inner {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 8px 22px;
+            min-height: 64px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .site-logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .site-logo img {
+            height: 46px;
+            width: auto;
+            border-radius: 6px;
+            object-fit: contain;
+        }
+
+        .nav-right-group {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-left: auto;
+        }
+
+        .navbar-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            list-style: none;
+        }
+
+        .navbar-links a {
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 600;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+
+        .navbar-links a:hover {
+            color: var(--accent-orange);
+        }
+
+        .saved-shelf-btn {
+            background: #eff6ff;
+            color: var(--primary-navy);
+            border: 1px solid #bfdbfe;
+            padding: 8px 13px;
+            border-radius: 999px;
+            font-size: 12.5px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            white-space: nowrap;
+            transition: all 0.2s;
+        }
+
+        .saved-shelf-btn:hover {
+            background: var(--primary-navy);
+            color: #ffffff;
+        }
+
+        .saved-count-pill {
+            background: var(--accent-orange);
+            color: #fff;
+            font-size: 11px;
+            padding: 1px 7px;
+            border-radius: 999px;
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 23px;
+            color: #1e293b;
+            cursor: pointer;
+        }
+
+        .mobile-nav-close-row { display: none; }
+
+        /* ================= 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE ================= */
+        .full-bleed-header-banner {
+            width: 100vw;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: linear-gradient(90deg, #1b100a 0%, #2d1a10 50%, #1b100a 100%);
+            line-height: 0;
+            position: relative;
+        }
+
+        .full-bleed-header-banner img {
+            width: 100%;
+            height: clamp(82px, 21vw, 300px);
+            max-height: 300px;
+            object-fit: fill;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .full-bleed-header-banner img {
+                width: 100%;
+                height: clamp(78px, 21vw, 155px);
+                max-height: 155px;
+                object-fit: fill;
+                display: block;
+            }
+        }
+
+        /* ================= 4. FULL-SCREEN BORDERED CONTENT READER CONTAINER ================= */
+        .reader-main-wrapper {
+            width: 100%;
+            padding: 18px 18px 28px 18px;
+        }
+
+        .reader-border-box {
+            width: 100%;
+            background: #ffffff;
+            color: #0f172a;
+            border: 2px solid #cbd5e1;
+            border-radius: 14px;
+            box-shadow: 0 10px 32px rgba(15, 23, 42, 0.08);
+            overflow: hidden;
+            transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+        }
+
+        .reader-border-box.theme-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .reader-border-box.theme-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .reader-border-box.theme-dark {
+            background-color: #0f172a;
+            color: #f1f5f9;
+            border-color: #334155;
+        }
+
+        /* ================= TOP BAR ABOVE TEXT: AI VOICE + THEME BOXES ================= */
+        .reader-controls-bar {
+            width: 100%;
+            padding: 14px 24px;
+            background: rgba(15, 23, 42, 0.04);
+            border-bottom: 1.5px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .reader-border-box.theme-cream .reader-controls-bar {
+            background: rgba(180, 145, 85, 0.12);
+            border-bottom-color: rgba(180, 145, 85, 0.35);
+        }
+
+        .reader-border-box.theme-dark .reader-controls-bar {
+            background: #1e293b;
+            border-bottom-color: #334155;
+        }
+
+        .ai-voice-toolbar {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .ai-voice-btn {
+            background: linear-gradient(135deg, #f17329 0%, #ea580c 100%);
+            color: #ffffff;
+            border: none;
+            padding: 9px 18px;
+            border-radius: 8px;
+            font-size: 13.5px;
+            font-weight: 800;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(234, 88, 12, 0.28);
+            transition: transform 0.15s ease, background 0.2s ease;
+        }
+
+        .ai-voice-btn:hover { transform: translateY(-1px); }
+
+        .ai-voice-btn.playing {
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            box-shadow: 0 4px 12px rgba(22, 163, 74, 0.32);
+        }
+
+        .ai-voice-btn.paused {
+            background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.32);
+        }
+
+        .ai-voice-stop-btn {
+            background: #dc2626;
+            color: #ffffff;
+            border: none;
+            padding: 9px 13px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .ai-voice-stop-btn:hover { background: #b91c1c; }
+
+        .ai-speed-select {
+            background: #ffffff;
+            color: #0f172a;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .ai-speed-select {
+            background: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        .ai-audio-wave {
+            display: none;
+            align-items: flex-end;
+            gap: 3px;
+            height: 16px;
+            padding: 0 4px;
+        }
+
+        .ai-audio-wave.active { display: inline-flex; }
+
+        .ai-audio-wave span {
+            width: 3px;
+            height: 100%;
+            background: #16a34a;
+            border-radius: 2px;
+            animation: audioWaveBounce 0.7s ease-in-out infinite;
+        }
+
+        .ai-audio-wave span:nth-child(2) { animation-delay: 0.15s; }
+        .ai-audio-wave span:nth-child(3) { animation-delay: 0.3s; }
+
+        @keyframes audioWaveBounce {
+            0%, 100% { height: 4px; }
+            50% { height: 16px; }
+        }
+
+        .ai-voice-status-text {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #475569;
+        }
+
+        .reader-border-box.theme-dark .ai-voice-status-text { color: #cbd5e1; }
+
+        .theme-switcher-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .desktop-theme-boxes {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .theme-box-btn {
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+            border: 2px solid transparent;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+        }
+
+        .theme-box-btn:hover { transform: translateY(-1px); }
+
+        .theme-box-btn.box-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .theme-box-btn.box-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .theme-box-btn.box-dark {
+            background-color: #0f172a;
+            color: #ffffff;
+            border-color: #475569;
+        }
+
+        .theme-box-btn.active-theme {
+            border-color: var(--accent-orange) !important;
+            box-shadow: 0 0 0 2px rgba(241, 115, 41, 0.28);
+        }
+
+        .mobile-theme-dropdown {
+            display: none;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            border: 1.5px solid #cbd5e1;
+            background-color: #ffffff;
+            color: #0f172a;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .mobile-theme-dropdown {
+            background-color: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        /* ================= FORMATTED STORY CONTENT AREA ================= */
+        .story-content-area {
+            width: 100%;
+            padding: 28px 34px 36px 34px;
+            text-align: left !important;
+            font-size: 18.5px;
+            line-height: 1.85;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        .story-book-header {
+            text-align: left;
+            padding-bottom: 18px;
+            margin-bottom: 24px;
+            border-bottom: 2px solid rgba(148, 163, 184, 0.35);
+        }
+
+        .story-book-title {
+            font-size: clamp(24px, 3vw, 34px);
+            font-weight: 800;
+            color: var(--primary-navy);
+            line-height: 1.3;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-book-title { color: #fde68a; }
+
+        .story-book-meta {
+            margin-top: 6px;
+            font-size: 13.5px;
+            font-weight: 700;
+            opacity: 0.78;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .story-chapter-heading {
+            font-size: clamp(20px, 2.4vw, 25px);
+            font-weight: 800;
+            color: #b45309;
+            margin-top: 34px;
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 1.5px solid rgba(217, 119, 6, 0.35);
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-chapter-heading {
+            color: #fbbf24;
+            border-bottom-color: rgba(251, 191, 36, 0.35);
+        }
+
+        .story-sub-heading {
+            font-size: clamp(17.5px, 2vw, 20.5px);
+            font-weight: 800;
+            color: #1e3a8a;
+            margin-top: 24px;
+            margin-bottom: 10px;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-sub-heading { color: #93c5fd; }
+
+        .story-divider {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(148, 163, 184, 0.6), rgba(148, 163, 184, 0.1));
+            margin: 26px 0;
+        }
+
+        .story-paragraph {
+            margin-bottom: 14px;
+            text-align: left !important;
+            font-weight: 400;
+            padding: 3px 6px;
+            border-radius: 6px;
+            transition: background-color 0.2s ease;
+        }
+
+        .story-paragraph.dialogue-line { font-weight: 400; }
+
+        .story-paragraph.speaking-now,
+        .story-chapter-heading.speaking-now,
+        .story-sub-heading.speaking-now {
+            background-color: rgba(241, 115, 41, 0.16);
+            box-shadow: -3px 0 0 #f17329;
+        }
+
+        .reader-border-box.theme-dark .story-paragraph.speaking-now,
+        .reader-border-box.theme-dark .story-chapter-heading.speaking-now,
+        .reader-border-box.theme-dark .story-sub-heading.speaking-now {
+            background-color: rgba(251, 191, 36, 0.18);
+            box-shadow: -3px 0 0 #fbbf24;
+        }
+
+        .story-end-bar {
+            margin-top: 32px;
+            padding-top: 20px;
+            border-top: 2px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            text-align: left;
+        }
+
+        .story-share-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 11px 22px;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(22, 163, 74, 0.28);
+        }
+
+        .story-share-btn:hover { opacity: 0.94; }
+
+        /* ================= SAVED SHELF MODAL ================= */
+        .lib-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.82);
+            backdrop-filter: blur(6px);
+            z-index: 99995;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+        }
+
+        .lib-popup {
+            background: #ffffff;
+            width: 95%;
+            max-width: 520px;
+            padding: 24px;
+            border-radius: 16px;
+            position: relative;
+            text-align: center;
+            max-height: 82vh;
+            overflow-y: auto;
+        }
+
+        .lib-close {
+            position: absolute;
+            top: 10px;
+            right: 16px;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* ================= FOOTER ================= */
+        .site-footer {
+            width: 100%;
+            background-color: var(--footer-red);
+            color: #ffffff;
+            text-align: center;
+            padding: 26px 16px;
+            margin-top: 20px;
+            font-size: 14.5px;
+            font-weight: 600;
+        }
+
+        .site-footer p {
+            margin: 4px 0;
+            color: #ffffff;
+        }
+
+        .mani-toast {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%) translateY(90px);
+            background: #0f172a;
+            color: #ffffff;
+            padding: 11px 20px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 700;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+            z-index: 999999;
+            opacity: 0;
+            transition: transform 0.35s ease, opacity 0.35s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .mani-toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+
+        @media (max-width: 768px) {
+            .utility-left { display: none; }
+            .top-utility-bar { justify-content: center; padding: 7px 12px; }
+            .header-inner { padding: 7px 12px; min-height: 56px; }
+            .site-logo img { height: 38px; }
+            .mobile-menu-toggle { display: inline-flex; position: relative; z-index: 10051; }
+
+            .navbar-links {
+                display: none;
+                position: fixed !important;
+                inset: 0 !important;
+                width: 100vw !important;
+                height: 100dvh !important;
+                background: rgba(5, 8, 15, 0.96) !important;
+                backdrop-filter: blur(14px);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 22px;
+                z-index: 10050 !important;
+            }
+            .navbar-links.open { display: flex !important; }
+            .navbar-links li a { color: #ffffff !important; font-size: 22px !important; font-weight: 800; }
+            .mobile-nav-close-row {
+                display: block !important;
+                position: absolute;
+                top: 16px;
+                right: 20px;
+            }
+            .mobile-nav-close {
+                background: none;
+                border: none;
+                color: #ffffff;
+                font-size: 34px;
+                cursor: pointer;
+            }
+
+            .reader-main-wrapper { padding: 10px 10px 20px 10px; }
+            .reader-border-box { border-radius: 10px; }
+            .reader-controls-bar { padding: 10px 12px; gap: 8px; }
+            .desktop-theme-boxes { display: none !important; }
+            .mobile-theme-dropdown { display: inline-block !important; }
+            .ai-voice-btn { padding: 8px 12px; font-size: 12.5px; }
+            .ai-speed-select { padding: 7px 8px; font-size: 12px; }
+            .story-content-area { padding: 18px 16px 26px 16px; font-size: 16.5px; line-height: 1.78; }
+        }
+    </style>
+</head>
+<body>
+
+    <script type="text/plain" id="rawBookStoryText">
+
+
+
+
+
+
+
+
+ परिचय
+मनुष्य—यह शब्द जितना साधारण लगता है, उतना ही गहरा अर्थ रखता है।
+
+
+इस दुनिया में हर व्यक्ति अपनी यात्रा में अकेला है, अपने अनुभवों और संघर्षों के साथ। हर दिन नई चुनौतियाँ, अनकहे सवाल और छुपी हुई पीड़ा लेकर आता है।
+
+
+
+इस पुस्तक में हम उसी यात्रा का अनुसरण करते हैं—एक ऐसी यात्रा जहाँ ईश्वर स्वयं मनुष्य का रूप धारण करके उसकी वास्तविकताओं, संघर्षों, दुखों और संवेदनाओं को अनुभव करते हैं। यह केवल एक कहानी नहीं है; यह एक गहन अनुभव है, एक दर्पण है, जो हमें हमारे अपने जीवन, हमारी संवेदनाओं और हमारे अंदर की असहायता को देखने का अवसर देता है।
+
+
+
+यह पुस्तक हमें यह समझाती है कि मनुष्य केवल अपनी ताकत और उपलब्धियों से नहीं, बल्कि अपनी संवेदनाओं, अपने संघर्ष और अपनी करुणा से परखा जाता है। और सबसे महत्वपूर्ण बात—किसी के दुख को समझना ही सबसे बड़ी ताकत है।
+
+
+
+इस यात्रा के माध्यम से पाठक न केवल मनुष्य के दुख और संघर्ष को महसूस करेंगे, बल्कि यह भी जानेंगे कि करुणा, संवेदना और समझ ही असली शक्ति हैं।
+
+
+
+यह कहानी हमें याद दिलाती है कि कभी-कभी सबसे बड़ा चमत्कार केवल साथ बैठने, सुनने और समझने में ही होता है।
+
+_______________________________________
+
+लेखक
+
+योगेश सारस्वत एक संवेदनशील कथाकार और विचारशील लेखक हैं, जो जीवन के अदृश्य पहलुओं को शब्दों में जीवंत करते हैं। उनका लेखन मनुष्य के भाव, उसकी संवेदनाएँ, संघर्ष और करुणा को केंद्र में रखता है।
+
+
+
+
+वे मानते हैं कि कहानियाँ केवल मनोरंजन का साधन नहीं होतीं; वे हमें हमारे भीतर झाँकने, हमारी भावनाओं को समझने और दूसरों के दृष्टिकोण को महसूस करने का अवसर देती हैं। उनकी रचनाएँ पाठकों को न केवल सोचने पर मजबूर करती हैं, बल्कि उनके हृदय को छू जाती हैं।
+
+
+
+योगेश की लेखनी में सरलता और गहराई का अद्भुत मिश्रण है। वे रोज़मर्रा के जीवन की साधारण घटनाओं में भी असाधारण भावनाओं को खोज निकालते हैं और उन्हें पाठक के सामने ऐसे प्रस्तुत करते हैं कि हर व्यक्ति अपनी कहानी में खुद को पहचान सके।
+
+
+
+इस पुस्तक के माध्यम से योगेश सारस्वत पाठकों को यह संदेश देना चाहते हैं कि मनुष्य की संवेदनाएँ, उसके संघर्ष और करुणा ही उसकी असली ताकत हैं।
+
+_______________________________________
+
+
+
+अध्याय 1 : स्वर्ग में उठा एक प्रश्न
+
+स्वर्ग उस दिन भी उतना ही शांत था, जितना सृष्टि के आरंभ से रहा था।
+
+
+न कोई शोर, न कोई व्याकुलता, न किसी प्रकार की कमी। प्रकाश वहाँ बोला नहीं करता था, बस रहता था। हवा बहती नहीं थी, केवल अनुभूति बनकर स्पर्श करती थी। समय भी वहाँ चलता नहीं था—वह बस ठहरा रहता था, जैसे किसी ने उसे साँस रोकने को कह दिया हो।
+
+
+
+और उसी शांति के बीच, पहली बार…
+
+एक प्रश्न उठा।
+
+
+
+यह प्रश्न किसी वाद-विवाद से नहीं जन्मा था, न किसी असंतोष से। यह प्रश्न करुणा की कोख से पैदा हुआ था।
+
+
+
+भगवान—जो सब जानते थे—उस क्षण कुछ समझना चाहते थे।
+
+
+
+स्वर्ग की ऊँचाइयों से वे पृथ्वी को देख रहे थे। यह कोई नया दृश्य नहीं था। सदियों से मनुष्य जन्म लेता रहा, जीता रहा, संघर्ष करता रहा, और अंत में लौट आता रहा। सब कुछ ईश्वर की दृष्टि में था—हर जन्म, हर मृत्यु, हर प्रार्थना, हर चुप्पी।
+
+
+
+लेकिन हाल के समय में, एक स्वर बार-बार उनके भीतर गूँज रहा था।
+
+
+
+“मैं बहुत दुखी हूँ।”
+
+
+
+यह स्वर किसी एक व्यक्ति का नहीं था। यह एक शहर से उठता, दूसरे गाँव में गूँजता, किसी माँ की आँखों से टपकता, किसी पिता की चुप्पी में दब जाता। कोई इसे ज़ोर से कहता था, कोई मन ही मन दोहराता था।
+
+
+
+ईश्वर ने देखा—
+
+मनुष्य रोटी खा रहा है, फिर भी दुखी है।
+
+घर में रह रहा है, फिर भी दुखी है।
+
+भीड़ में खड़ा है, फिर भी अकेला है।
+
+प्रार्थना करता है, फिर भी शिकायत से भरा है।
+
+
+
+भगवान ठहर गए।
+
+
+
+वे जानते थे कि दुख क्या होता है।
+
+उन्होंने दुख बनाया था—पर एक सीमा तक।
+
+उन्होंने पीड़ा दी थी—पर सीख के लिए।
+
+उन्होंने आँसू दिए थे—पर शुद्धि के लिए।
+
+
+
+तो फिर यह असीम दुख कहाँ से आ रहा था?
+
+
+
+स्वर्ग में देवदूत मौन थे। वे आदेश की प्रतीक्षा नहीं कर रहे थे, क्योंकि कोई आदेश नहीं था। यह एक आंतरिक क्षण था—जहाँ सृष्टिकर्ता स्वयं सृष्टि को समझने का प्रयास कर रहा था।
+
+
+
+भगवान ने पृथ्वी की ओर देखा।
+
+
+
+एक छोटा सा दृश्य उनकी दृष्टि में ठहर गया।
+
+
+
+एक आदमी—लगभग चालीस वर्ष का—सड़क किनारे बैठा था। उसके पास सब कुछ था जो जीवन को “सामान्य” कहा जाता है। नौकरी थी, परिवार था, छत थी। फिर भी उसकी आँखें कहीं और देख रही थीं—खाली।
+
+
+
+वह बुदबुदाया,
+
+“पता नहीं क्यों… सब होते हुए भी मन नहीं भरता।”
+
+
+
+भगवान के भीतर कुछ हिला।
+
+
+
+वे जानते थे कि मनुष्य कभी संतुष्ट नहीं रहता।
+
+पर यह असंतोष नहीं था।
+
+यह थकान थी।
+
+अदृश्य थकान।
+
+
+
+भगवान ने स्वयं से पूछा—
+
+“क्या मनुष्य सच में इतना परेशान है?”
+
+“या फिर उसने दुख को आदत बना लिया है?”
+
+“या क्या वह दुख को ढाल बनाकर जीवन से बच रहा है?”
+
+
+
+यह प्रश्न साधारण नहीं था।
+
+यह सृष्टि के केंद्र से उठता प्रश्न था।
+
+
+
+स्वर्ग में कोई उत्तर नहीं मिला।
+
+
+
+देवताओं ने ग्रंथ खोले, पर वहाँ केवल नियम थे—अनुभव नहीं।
+
+ऋषियों की चेतना में झाँका गया, पर वे तो समाधि में थे—जीवन की कड़वाहट से दूर।
+
+
+
+भगवान ने पहली बार स्वीकार किया—
+
+“मैं देख रहा हूँ, पर महसूस नहीं कर पा रहा।”
+
+
+
+और यही स्वीकार, इस कथा की शुरुआत था।
+
+
+
+उन्होंने पृथ्वी को फिर देखा।
+
+
+
+एक माँ अपने बच्चे को सुला रही थी। बच्चा रो रहा था, माँ थकी थी, पर मुस्कुरा रही थी। उस मुस्कान के पीछे दबा हुआ दर्द भगवान ने देखा—लेकिन वह दर्द शब्दों में नहीं था।
+
+
+
+एक छात्र किताबों के बीच बैठा था। भविष्य का डर उसकी साँसों में घुला हुआ था। वह सफल होना चाहता था, पर खुद से हारता जा रहा था।
+
+
+
+एक बुज़ुर्ग खिड़की से बाहर देख रहा था। किसी के आने की प्रतीक्षा नहीं थी, फिर भी प्रतीक्षा थी।
+
+
+
+भगवान ने सोचा—
+
+“मनुष्य के दुख का कोई एक कारण नहीं है।”
+
+“यह तो परतों में बसा है।”
+
+“इसे ऊपर से देखकर नहीं समझा जा सकता।”
+
+
+
+यही वह क्षण था, जब स्वर्ग की निश्चलता टूटी।
+
+
+
+भगवान ने निर्णय नहीं लिया—
+
+उन्होंने अनुभव की इच्छा की।
+
+
+
+यह कोई अवतार की घोषणा नहीं थी।
+
+यह कोई धर्म की स्थापना नहीं थी।
+
+यह किसी युद्ध की भूमिका नहीं थी।
+
+
+
+यह सिर्फ़ एक प्रश्न का उत्तर खोजने की यात्रा थी।
+
+
+
+भगवान ने कहा—
+
+“यदि मनुष्य दुखी है, तो मैं उसे ऊपर से देखकर नहीं समझ सकता।”
+
+“मुझे उसके भीतर उतरना होगा।”
+
+“उसके जैसा बनना होगा।”
+
+
+
+स्वर्ग में पहली बार सन्नाटा गहरा हुआ।
+
+
+
+देवदूत चकित थे।
+
+क्योंकि यह पहली बार था जब ईश्वर समझने जा रहे थे—शासन करने नहीं।
+
+
+
+भगवान जानते थे—
+
+मनुष्य होना आसान नहीं है।
+
+मनुष्य होना मतलब सीमित होना।
+
+भूख लगना।
+
+डर लगना।
+
+अकेला पड़ जाना।
+
+और फिर भी जीते रहना।
+
+
+
+उन्होंने स्वयं से पूछा—
+
+“क्या मैं यह सब सह पाऊँगा?”
+
+
+
+और फिर एक और प्रश्न उठा—
+
+“क्या मनुष्य यह सब सहते हुए भी जी रहा है, या सिर्फ़ निभा रहा है?”
+
+
+
+स्वर्ग की रोशनी मंद हुई।
+
+यह कोई अशुभ संकेत नहीं था।
+
+यह गहराई का संकेत था।
+
+
+
+भगवान ने पृथ्वी को आख़िरी बार उस रूप में देखा, जिसमें वे उसे सदैव देखते आए थे—पूर्ण दृष्टि से।
+
+
+
+अब वे उसे आँखों से नहीं, जीवन से देखने जा रहे थे।
+
+
+
+और इसी विचार के साथ,
+
+स्वर्ग में उठा वह प्रश्न
+
+धीरे-धीरे
+
+एक मौन संकल्प में बदल गया।
+
+
+
+मनुष्य को समझने के लिए,
+
+ईश्वर को मनुष्य बनना होगा।
+
+
+
+_________________________________________
+
+अध्याय 2 : मनुष्य के दुःख की पुकार
+
+
+
+पृथ्वी पर दुख कभी एक साथ नहीं आता।
+
+वह टुकड़ों में आता है—
+
+कभी सुबह की थकान बनकर,
+
+कभी रात की चुप्पी में सवाल बनकर,
+
+और कभी बिना कारण आँखों से बहकर।
+
+
+
+भगवान ने स्वर्ग से जो देखा था, वह दृश्य था।
+
+पर अब जो सुनाई दे रहा था, वह पुकार थी।
+
+
+
+यह कोई एक आवाज़ नहीं थी।
+
+यह हज़ारों दिलों की एक साथ धड़कती हुई पीड़ा थी—
+
+अलग-अलग शब्दों में,
+
+पर एक ही भाव में।
+
+
+
+किसी ने कहा,
+
+“मैंने सब सही किया, फिर भी मेरा जीवन गलत क्यों लग रहा है?”
+
+
+
+किसी ने चुपचाप पूछा,
+
+“क्या मेरा होना किसी के लिए मायने रखता है?”
+
+
+
+और कोई ऐसा भी था,
+
+जो कुछ नहीं बोला—
+
+पर उसका मौन ही उसकी सबसे ऊँची चीख़ था।
+
+
+
+भगवान ने महसूस किया कि मनुष्य का दुख शोर में नहीं,
+
+खामोशी में रहता है।
+
+
+
+शोर तो वह करता है जो सुना जाना चाहता है,
+
+पर दुख तो वह है
+
+जो सुने जाने की उम्मीद भी छोड़ चुका होता है।
+
+
+
+एक दृश्य उनके भीतर गहराई से उतर गया।
+
+
+
+एक युवा लड़की, भीड़ भरी बस में खड़ी थी।
+
+कंधे पर बैग था, हाथ में फोन,
+
+और आँखों में…
+
+थोड़ी सी थकान, थोड़ी सी उदासी,
+
+और बहुत सारा दबा हुआ डर।
+
+
+
+वह सोच रही थी—
+
+“अगर मैं आज असफल हो गई, तो क्या मैं फिर भी क़ाबिल रहूँगी?”
+
+“अगर मैं टूट गई, तो क्या कोई मुझे समेटेगा?”
+
+
+
+भगवान ने देखा—
+
+वह लड़की हँस रही थी।
+
+पर वह हँसी, उसकी आत्मा तक नहीं पहुँची थी।
+
+
+
+यही मनुष्य का दुख था—
+
+बाहर की मुस्कान और भीतर का सूना कमरा।
+
+
+
+एक और आवाज़ उठी।
+
+
+
+एक पिता देर रात तक जाग रहा था।
+
+कमरे में सब सो रहे थे।
+
+वह अकेला बैठा था—
+
+हाथ में पुरानी रसीदें,
+
+और मन में आने वाले कल का बोझ।
+
+
+
+वह भगवान से नाराज़ नहीं था।
+
+वह किसी से शिकायत नहीं कर रहा था।
+
+वह बस सोच रहा था—
+
+“मैं थक गया हूँ,
+
+पर मुझे थकने की इजाज़त नहीं है।”
+
+
+
+भगवान ने समझा—
+
+मनुष्य का दुख हमेशा रोता नहीं है।
+
+कभी-कभी वह
+
+जिम्मेदारी बनकर चुपचाप बैठ जाता है।
+
+
+
+फिर एक बुज़ुर्ग महिला की पुकार सुनाई दी।
+
+
+
+वह रोज़ मंदिर जाती थी।
+
+दीपक जलाती थी।
+
+प्रार्थना करती थी।
+
+
+
+पर उस दिन उसने कुछ अलग कहा—
+
+“भगवान, मुझे कुछ मत दो…
+
+बस कोई ऐसा दे दो
+
+जो मेरी बात सुन ले।”
+
+
+
+यह पुकार सबसे भारी थी।
+
+
+
+क्योंकि यह दुख किसी चीज़ की कमी का नहीं था,
+
+यह साथ की कमी का दुख था।
+
+
+
+भगवान ठहर गए।
+
+
+
+उन्होंने देखा—
+
+मनुष्य दुखी इसलिए नहीं है कि उसके पास कुछ नहीं है,
+
+बल्कि इसलिए है
+
+क्योंकि जो है,
+
+उसके साथ उसे बाँटने वाला कोई नहीं है।
+
+
+
+यह पुकार हर जगह थी।
+
+
+
+एक छात्र की असफलता में,
+
+एक माँ की चिंता में,
+
+एक प्रेमी की चुप्पी में,
+
+एक मित्र की दूरी में।
+
+
+
+मनुष्य हर जगह बोल रहा था—
+
+पर कोई सुन नहीं रहा था।
+
+
+
+और जो सुन रहे थे,
+
+वे समझ नहीं पा रहे थे।
+
+
+
+भगवान ने सोचा—
+
+“मैंने मनुष्य को शब्द दिए,
+
+पर उसे सुना जाना नहीं सिखाया।”
+
+
+
+मनुष्य एक-दूसरे से बातें करता है,
+
+पर दिल से नहीं।
+
+
+
+वह जवाब देता है,
+
+पर महसूस नहीं करता।
+
+
+
+यही कारण था कि दुख बढ़ता जा रहा था।
+
+
+
+भगवान को पहली बार यह स्पष्ट हुआ—
+
+मनुष्य का दुख किसी एक घटना से पैदा नहीं होता,
+
+वह धीरे-धीरे
+
+अनसुने रहने से पैदा होता है।
+
+
+
+एक दृश्य ने उन्हें भीतर तक हिला दिया।
+
+
+
+एक आदमी नदी के किनारे बैठा था।
+
+न कोई आँसू,
+
+न कोई गुस्सा।
+
+
+
+वह बस पानी को देख रहा था।
+
+
+
+उसके मन में कोई नाटकीय विचार नहीं था।
+
+वह बस थक चुका था—
+
+लगातार समझाते रहने से,
+
+खुद को मजबूत दिखाने से,
+
+और यह साबित करते रहने से
+
+कि वह ठीक है।
+
+
+
+भगवान ने सुना—
+
+उसने मन ही मन कहा,
+
+“काश कोई पूछे—
+
+और सच में जानना चाहे।”
+
+
+
+यही मनुष्य की सबसे गहरी पुकार थी।
+
+
+
+उसे समाधान नहीं चाहिए था,
+
+उसे उपदेश नहीं चाहिए था,
+
+उसे बस
+
+सच्चा साथ चाहिए था।
+
+
+
+भगवान ने महसूस किया—
+
+स्वर्ग में रहकर
+
+इस पुकार का उत्तर नहीं दिया जा सकता।
+
+
+
+क्योंकि स्वर्ग में दुख नहीं होता,
+
+और जहाँ दुख नहीं होता,
+
+वहाँ दुख की भाषा भी नहीं समझी जाती।
+
+
+
+मनुष्य की पुकार
+
+कोई औपचारिक प्रार्थना नहीं थी।
+
+यह कोई मंत्र नहीं था।
+
+यह तो जीवन के बोझ तले
+
+दबी हुई एक साँस थी।
+
+
+
+और उस साँस को सुनने के लिए
+
+ईश्वर को
+
+मनुष्य की तरह
+
+साँस लेनी होगी।
+
+
+
+भगवान ने पहली बार
+
+दुख को सिर्फ़ देखा नहीं—
+
+सुना।
+
+
+
+और यह सुनना
+
+उन्हें बदल रहा था।
+
+यह पुकार
+
+उन्हें पृथ्वी की ओर
+
+और क़रीब खींच रही थी।
+
+
+
+अब प्रश्न केवल यह नहीं था
+
+कि मनुष्य दुखी क्यों है,
+
+बल्कि यह था—
+
+
+
+क्या कोई उसके दुख के साथ
+
+कुछ देर बैठने को तैयार है?
+
+
+
+और इसी प्रश्न के साथ,
+
+अगले अध्याय की नींव
+
+
+धीरे-धीरे रखी जाने लगी।
+
+_________________________________________________
+
+अध्याय 3 : ईश्वर का निर्णय
+
+कुछ प्रश्न ऐसे होते हैं
+
+जो उत्तर मिलने पर समाप्त नहीं होते,
+
+बल्कि उत्तर माँगने वाले को ही बदल देते हैं।
+
+
+
+मनुष्य की पुकार सुनने के बाद
+
+भगवान अब वैसे नहीं रह गए थे
+
+जैसे पहले थे।
+
+
+
+स्वर्ग अभी भी शांत था,
+
+पर वह शांति अब स्थिर नहीं थी—
+
+उसमें एक हलचल थी,
+
+जैसे किसी गहरे जल में
+
+किसी ने पत्थर डाल दिया हो।
+
+
+
+भगवान जानते थे
+
+कि वे सब देख सकते हैं,
+
+सब सुन सकते हैं,
+
+पर सब समझ नहीं सकते।
+
+
+
+समझने के लिए
+
+दूरी नहीं,
+
+निकटता चाहिए।
+
+
+
+यही विचार
+
+उनके भीतर
+
+धीरे-धीरे
+
+एक निर्णय बन रहा था।
+
+
+
+यह कोई अचानक लिया गया फ़ैसला नहीं था।
+
+यह करुणा की लंबी प्रक्रिया का परिणाम था।
+
+
+
+स्वर्ग में पहली बार
+
+ईश्वर मौन नहीं थे—
+
+वे विचार कर रहे थे।
+
+
+
+उन्होंने सृष्टि की ओर देखा—
+
+पहाड़ वैसे ही खड़े थे,
+
+नदियाँ वैसे ही बह रही थीं,
+
+सूरज वैसे ही उग रहा था।
+
+
+
+प्रकृति अपना काम कर रही थी,
+
+बिना शिकायत के,
+
+बिना अपेक्षा के।
+
+
+
+फिर उन्होंने मनुष्य को देखा।
+
+
+
+मनुष्य हर दिन
+
+थोड़ा-थोड़ा टूट रहा था,
+
+पर हर दिन
+
+खुद को जोड़कर
+
+फिर चल पड़ता था।
+
+
+
+भगवान ने महसूस किया—
+
+मनुष्य कमजोर नहीं है,
+
+वह अकेला है।
+
+
+
+और अकेलापन
+
+सबसे भारी बोझ होता है।
+
+
+
+भगवान ने स्वयं से पूछा—
+
+“अगर मैं उसके साथ चलूँ,
+
+तो क्या उसका बोझ हल्का होगा?”
+
+
+
+यह प्रश्न सत्ता का नहीं था,
+
+यह साथ का प्रश्न था।
+
+
+
+स्वर्ग में देवदूत पास आए।
+
+उनकी आँखों में जिज्ञासा थी,
+
+पर कोई भय नहीं।
+
+
+
+एक देवदूत ने कहा,
+
+“प्रभु, आप सब जानते हैं।”
+
+
+
+भगवान ने उत्तर दिया,
+
+“जानना और जीना—
+
+दो अलग बातें हैं।”
+
+
+
+दूसरे देवदूत ने कहा,
+
+“मनुष्य को नियम दिए गए हैं।”
+
+
+
+भगवान ने कहा,
+
+“नियम दिशा देते हैं,
+
+पर सहारा नहीं बनते।”
+
+
+
+तीसरे ने पूछा,
+
+“क्या आपको मनुष्य बनना होगा?”
+
+
+
+भगवान कुछ क्षण चुप रहे।
+
+
+
+फिर बोले—
+
+“अगर मनुष्य के दुख की भाषा
+
+उसके जीवन में लिखी है,
+
+तो मुझे उस भाषा को
+
+उसकी ही स्याही में पढ़ना होगा।”
+
+
+
+यह वाक्य
+
+निर्णय बन चुका था।
+
+
+
+भगवान जानते थे
+
+मनुष्य होना क्या है—
+
+
+
+मतलब सीमित होना।
+
+मतलब भूल करना।
+
+मतलब प्रतीक्षा करना।
+
+मतलब किसी के न होने से
+
+खाली हो जाना।
+
+
+
+मनुष्य बनना
+
+मतलब हर सवाल का
+
+तुरंत जवाब न मिलना।
+
+
+
+और ईश्वर के लिए
+
+यह सबसे कठिन था।
+
+
+
+क्योंकि वे
+
+हमेशा उत्तर रहे थे,
+
+कभी प्रश्न नहीं।
+
+
+
+भगवान ने सोचा—
+
+“क्या मैं सह पाऊँगा
+
+असहायता?”
+
+“क्या मैं सह पाऊँगा
+
+असफलता?”
+
+“क्या मैं सह पाऊँगा
+
+अपने ही प्रश्नों का
+
+उत्तर न होना?”
+
+
+
+यह भय नहीं था।
+
+यह ईमानदारी थी।
+
+
+
+उन्होंने पृथ्वी को फिर देखा।
+
+
+
+एक बच्चा
+
+अपनी माँ का हाथ पकड़े
+
+डर के बावजूद चल रहा था।
+
+
+
+भगवान ने समझा—
+
+मनुष्य डरता है,
+
+पर रुकता नहीं।
+
+
+
+एक महिला
+
+अपने टूटे सपनों को
+
+चुपचाप समेट रही थी,
+
+ताकि उसके बच्चे
+
+पूरा सपना देख सकें।
+
+
+
+भगवान ने समझा—
+
+मनुष्य त्याग करता है,
+
+पर दिखाता नहीं।
+
+
+
+एक युवा
+
+असफल होकर भी
+
+अगले दिन फिर खड़ा हो रहा था।
+
+
+
+भगवान ने समझा—
+
+मनुष्य हारता है,
+
+पर समाप्त नहीं होता।
+
+
+
+यही देखकर
+
+भगवान का निर्णय
+
+और गहरा हुआ।
+
+
+
+उन्होंने कहा—
+
+“अगर मनुष्य इतना सह सकता है,
+
+तो मैं भी सहूँगा।”
+
+
+
+यह कोई परीक्षा नहीं थी।
+
+यह बराबरी का भाव था।
+
+
+
+स्वर्ग में नियम लिखे गए थे—
+
+पर उस दिन
+
+करुणा ने
+
+नियमों से ऊपर
+
+स्थान ले लिया।
+
+
+
+भगवान ने स्पष्ट देखा—
+
+यदि वे केवल
+
+ऊपर से दया करेंगे,
+
+तो मनुष्य
+
+हमेशा नीचे ही रहेगा।
+
+
+
+पर यदि वे
+
+नीचे आकर साथ चलेंगे,
+
+तो मनुष्य
+
+खुद को अकेला नहीं मानेगा।
+
+
+
+यही निर्णय था।
+
+
+
+न शक्ति दिखाने का,
+
+न चमत्कार करने का।
+
+
+
+बस
+
+मनुष्य बनने का।
+
+
+
+देवदूत मौन थे।
+
+क्योंकि वे समझ गए थे—
+
+यह कोई साधारण अवतार नहीं है।
+
+
+
+यह दुख को समझने का अवतार है।
+
+
+
+भगवान ने कहा—
+
+“मैं उसे यह नहीं बताऊँगा
+
+कि वह क्यों दुखी है।”
+
+“मैं बस उसके साथ रहूँगा
+
+जब वह दुखी होगा।”
+
+
+
+यह वाक्य
+
+स्वर्ग में गूँज नहीं बना,
+
+वह भीतर उतर गया।
+
+
+
+भगवान ने जाना—
+
+मनुष्य को उपदेश नहीं चाहिए,
+
+उसे उपस्थिति चाहिए।
+
+
+
+और इस उपस्थिति के लिए
+
+उन्हें
+
+अपनी सर्वज्ञता छोड़नी होगी,
+
+अपनी सुरक्षा छोड़नी होगी,
+
+अपनी ऊँचाई छोड़नी होगी।
+
+
+
+यह त्याग था—
+
+पर किसी से बड़ा बनने का नहीं,
+
+किसी के पास होने का।
+
+
+
+निर्णय हो चुका था।
+
+
+
+स्वर्ग वैसा ही था,
+
+पर ईश्वर बदल चुके थे।
+
+
+
+अब वे
+
+दृष्टा नहीं रहेंगे,
+
+अब वे
+
+यात्री बनेंगे।
+
+
+
+और यह यात्रा
+
+शक्ति से नहीं,
+
+संवेदना से शुरू होगी।
+
+_________________________________________
+
+
+अध्याय 4 : मनुष्य का रूप
+
+
+निर्णय के बाद कोई शोर नहीं हुआ।
+
+न आकाश बदला,
+
+न समय रुका।
+
+
+
+पर भीतर—
+
+सब कुछ बदल चुका था।
+
+
+
+ईश्वर अब केवल देखने वाले नहीं थे।
+
+वे उस राह पर बढ़ चुके थे
+
+जहाँ से लौटना
+
+संभव नहीं होता।
+
+
+
+मनुष्य का रूप
+
+किसी वस्त्र की तरह नहीं पहना जा सकता।
+
+यह शरीर से पहले
+
+स्वीकार माँगता है।
+
+
+
+स्वर्ग में कोई उत्सव नहीं था,
+
+क्योंकि यह आगमन नहीं—
+
+अवरोहण था।
+
+
+
+ईश्वर जानते थे
+
+कि मनुष्य बनना
+
+मतलब सीमित होना।
+
+
+
+मतलब भूख लगना
+
+और उसका तुरंत उत्तर न मिलना।
+
+मतलब थक जाना
+
+और फिर भी चलना।
+
+मतलब रोना
+
+और अपने आँसू पोंछ लेना।
+
+
+
+मनुष्य का रूप
+
+केवल शरीर नहीं होता,
+
+उसके साथ
+
+असंख्य बोझ आते हैं।
+
+
+
+ईश्वर ने उन बोझों को
+
+पहले ही स्वीकार कर लिया।
+
+
+
+उन्होंने देखा—
+
+मनुष्य का शरीर
+
+नाज़ुक होता है।
+
+एक छोटी-सी चोट
+
+पूरे दिन की दिशा बदल सकती है।
+
+
+
+पर मनुष्य
+
+फिर भी जीता है।
+
+
+
+ईश्वर ने सोचा—
+
+“मैं शक्ति छोड़ रहा हूँ,
+
+पर अनुभव पाने जा रहा हूँ।”
+
+
+
+यह सौदा
+
+नुकसान का नहीं था,
+
+यह समझ का था।
+
+
+
+मनुष्य का रूप चुनते समय
+
+ईश्वर ने कोई विशेषता नहीं चुनी।
+
+न कोई राजघराना,
+
+न कोई दिव्यता का चिन्ह।
+
+
+
+क्योंकि वे
+
+विशेष नहीं बनना चाहते थे।
+
+वे साधारण बनना चाहते थे।
+
+
+
+साधारण—
+
+जहाँ कोई पहचान नहीं,
+
+कोई विशेष सम्मान नहीं।
+
+
+
+क्योंकि
+
+दुख सबसे ज़्यादा
+
+साधारण जीवन में ही रहता है।
+
+
+
+ईश्वर ने देखा—
+
+अधिकतर दुख
+
+महलों में नहीं,
+
+छोटे कमरों में पलता है।
+
+
+
+अधिकतर पीड़ा
+
+सिंहासन पर नहीं,
+
+रोज़मर्रा की कुर्सियों पर बैठी होती है।
+
+
+
+इसलिए
+
+उन्होंने मनुष्य का रूप
+
+एक आम मनुष्य का चुना।
+
+
+
+जहाँ सुबह
+
+काम की चिंता से होती है,
+
+और रात
+
+खुद से सवालों में बीतती है।
+
+
+
+मनुष्य का शरीर
+
+उन्हें बाँधने वाला था।
+
+अब वे
+
+हर जगह एक साथ नहीं होंगे।
+
+
+
+अब उन्हें
+
+चलकर पहुँचना होगा,
+
+प्रतीक्षा करनी होगी,
+
+और कई बार
+
+देर हो जाएगी।
+
+
+
+ईश्वर ने इसे स्वीकार किया।
+
+
+
+क्योंकि
+
+मनुष्य भी
+
+अक्सर देर से ही
+
+खुद तक पहुँच पाता है।
+
+
+
+उन्होंने जाना—
+
+मनुष्य का जीवन
+
+संभावनाओं से नहीं,
+
+सीमाओं से बनता है।
+
+
+
+मनुष्य का रूप
+
+उनके लिए
+
+एक पाठ था।
+
+
+
+भूख का पाठ।
+
+थकान का पाठ।
+
+अनिश्चितता का पाठ।
+
+
+
+और सबसे कठिन—
+
+अकेलेपन का पाठ।
+
+
+
+क्योंकि
+
+मनुष्य के चारों ओर लोग होते हैं,
+
+पर भीतर
+
+अक्सर कोई नहीं होता।
+
+
+
+ईश्वर ने यह भी स्वीकार किया
+
+कि उन्हें
+
+गलत समझा जाएगा।
+
+उन्हें
+
+नज़रअंदाज़ किया जाएगा।
+
+उनकी बातों को
+
+साधारण समझ लिया जाएगा।
+
+
+
+और शायद
+
+उनकी चुप्पी को
+
+कमज़ोरी माना जाएगा।
+
+
+
+मनुष्य का रूप
+
+उन्हें यह सब सिखाएगा।
+
+
+
+स्वर्ग में रहते हुए
+
+ईश्वर को
+
+कभी प्रतीक्षा नहीं करनी पड़ी थी।
+
+
+
+अब
+
+उन्हें इंतज़ार करना होगा—
+
+बस के आने का,
+
+किसी के जवाब का,
+
+और कई बार
+
+अपनी ही उम्मीदों का।
+
+
+
+उन्होंने महसूस किया—
+
+यही वह जगह है
+
+जहाँ मनुष्य टूटता है।
+
+
+
+प्रतीक्षा में।
+
+
+
+मनुष्य का रूप
+
+उन्हें समय से बाँध देगा।
+
+अब हर चीज़
+
+धीरे-धीरे होगी।
+
+
+
+पर शायद
+
+यही धीरेपन में
+
+मनुष्य का सच छिपा है।
+
+
+
+ईश्वर ने एक अंतिम बार
+
+अपनी असीम सत्ता को देखा।
+
+
+
+उन्होंने उसे छोड़ा नहीं—
+
+बस पीछे रखा।
+
+
+
+क्योंकि
+
+यदि वे शक्ति साथ लाते,
+
+तो समझ
+
+कभी सामने नहीं आती।
+
+
+
+मनुष्य का रूप
+
+अब तैयार था।
+
+
+
+न कोई चमक,
+
+न कोई घोषणा।
+
+
+
+बस
+
+एक साधारण शुरुआत।
+
+
+
+क्योंकि
+
+सच में जो गहरा होता है,
+
+वह
+
+शोर नहीं करता।
+
+
+
+और इसी मौन में
+
+ईश्वर
+
+मनुष्य बन गए।
+
+_________________________________________
+
+अध्याय 5 : पृथ्वी पर पहला कदम
+
+जब ईश्वर ने पृथ्वी पर पहला कदम रखा,
+
+तो धरती नहीं काँपी।
+
+न कोई बिजली गिरी,
+
+न कोई आकाश फटा।
+
+
+
+क्योंकि यह आगमन
+
+शक्ति का नहीं था,
+
+संवेदना का था।
+
+
+
+पाँव ज़मीन से टकराए,
+
+और पहली बार
+
+ईश्वर ने
+
+ठंडक महसूस की।
+
+
+
+यह ठंडक
+
+स्वर्ग की शांति जैसी नहीं थी।
+
+यह कुछ अलग थी—
+
+कच्ची,
+
+अनिश्चित,
+
+और सजीव।
+
+
+
+हवा चली।
+
+उसमें सुगंध भी थी,
+
+और धूल भी।
+
+
+
+ईश्वर ने साँस ली।
+
+यह साधारण साँस नहीं थी।
+
+यह सीमित साँस थी।
+
+
+
+हर साँस के साथ
+
+एक प्रश्न जुड़ा था—
+
+“अगर यह रुक गई, तो?”
+
+
+
+मनुष्य इसी डर के साथ
+
+हर दिन जीता है।
+
+
+
+ईश्वर कुछ क्षण
+
+खामोश खड़े रहे।
+
+वे किसी दिशा में नहीं जा रहे थे।
+
+
+
+क्योंकि
+
+मनुष्य का जीवन
+
+अक्सर ऐसे ही शुरू होता है—
+
+बिना दिशा के।
+
+
+
+उन्होंने चारों ओर देखा।
+
+
+
+लोग चल रहे थे।
+
+कोई जल्दी में था,
+
+कोई बोझ में।
+
+
+
+किसी के चेहरे पर मुस्कान थी,
+
+पर आँखें
+
+कुछ और कह रही थीं।
+
+
+
+ईश्वर ने पहली बार
+
+भीड़ देखी।
+
+
+
+स्वर्ग में
+
+भीड़ नहीं होती।
+
+वहाँ सब
+
+अपनी जगह पर होते हैं।
+
+
+
+यहाँ
+
+सब अपनी जगह
+
+खोज रहे थे।
+
+
+
+ईश्वर ने महसूस किया—
+
+भीड़ में होना
+
+और अकेला होना
+
+एक साथ संभव है।
+
+
+
+एक बच्चा
+
+अपने पिता का हाथ पकड़े
+
+चल रहा था।
+
+पिता फोन में व्यस्त था।
+
+
+
+बच्चे ने कुछ कहा,
+
+पिता ने सुना नहीं।
+
+
+
+ईश्वर ने यह दृश्य
+
+अपने भीतर दर्ज कर लिया।
+
+
+
+यही तो मनुष्य का दुख है—
+
+कहा गया शब्द
+
+सुना नहीं जाता।
+
+
+
+भूख का पहला अनुभव
+
+ज्यादा देर नहीं लगा।
+
+
+
+पेट में हल्की-सी
+
+खालीपन की अनुभूति हुई।
+
+
+
+ईश्वर रुके।
+
+
+
+स्वर्ग में
+
+भूख कभी नहीं लगी थी।
+
+ज़रूरत नहीं थी।
+
+
+
+यहाँ
+
+ज़रूरत ही जीवन थी।
+
+
+
+उन्होंने एक ठेले वाले को देखा।
+
+रोटी की खुशबू
+
+हवा में तैर रही थी।
+
+
+
+ईश्वर ने समझा—
+
+भूख
+
+सिर्फ़ शरीर की नहीं होती।
+
+यह सम्मान की भी होती है।
+
+
+
+रोटी माँगना
+
+आसान नहीं था।
+
+
+
+पहली बार
+
+ईश्वर ने
+
+संकोच महसूस किया।
+
+
+
+और यही संकोच
+
+मनुष्य को
+
+चुप बनाता है।
+
+
+
+उन्होंने देखा—
+
+कुछ लोग खाते हुए भी
+
+असंतुष्ट थे,
+
+और कुछ लोग
+
+बिना खाए भी
+
+धैर्यवान थे।
+
+
+
+ईश्वर ने जाना—
+
+दुख मात्रा का नहीं,
+
+तुलना का परिणाम होता है।
+
+
+
+उन्होंने आगे बढ़ना चाहा,
+
+पर थकान
+
+पाँवों में उतरने लगी।
+
+
+
+यह थकान
+
+कुछ कदमों की नहीं थी,
+
+यह जिम्मेदारी की थी।
+
+
+
+मनुष्य
+
+हर दिन इसी थकान के साथ
+
+घर लौटता है।
+
+
+
+ईश्वर ने सोचा—
+
+“मनुष्य हारता नहीं,
+
+बस थक जाता है।”
+
+
+
+रात होने लगी।
+
+
+
+आकाश में तारे उभरे।
+
+पर वे
+
+अब वैसे नहीं दिख रहे थे।
+
+
+
+स्वर्ग से देखे तारे
+
+सुंदर थे।
+
+धरती से देखे तारे
+
+दूर थे।
+
+
+
+यही फर्क था।
+
+
+
+धरती पर
+
+सब कुछ
+
+थोड़ा दूर होता है।
+
+
+
+सपने,
+
+शांति,
+
+और कभी-कभी
+
+खुद लोग भी।
+
+
+
+ईश्वर ने एक जगह बैठकर
+
+रात बिताने का निश्चय किया।
+
+
+
+कोई बिस्तर नहीं था।
+
+कोई सुविधा नहीं थी।
+
+
+
+बस
+
+एक कठोर ज़मीन
+
+और
+
+खुला आकाश।
+
+
+
+यही
+
+कई मनुष्यों की
+
+रोज़ की सच्चाई थी।
+
+
+
+पहली बार
+
+ईश्वर ने
+
+नींद से पहले
+
+डर महसूस किया।
+
+
+
+न किसी शत्रु का,
+
+बल्कि
+
+अगले दिन का।
+
+
+
+मनुष्य
+
+इसी डर के साथ
+
+सोता है।
+
+
+
+ईश्वर ने आँखें बंद कीं।
+
+
+
+मन में कोई मंत्र नहीं था।
+
+कोई शक्ति नहीं थी।
+
+
+
+बस
+
+एक विचार था—
+
+“अगर मैं कल जागा,
+
+तो क्या बेहतर होगा?”
+
+
+
+यही प्रश्न
+
+हर मनुष्य
+
+हर रात
+
+खुद से पूछता है।
+
+
+
+और इसी प्रश्न के साथ
+
+ईश्वर की
+
+पहली रात
+
+धरती पर
+
+पूरी हुई।
+
+_________________________________________
+
+
+अध्याय 6 : आँसुओं की दुनिया
+
+सुबह हुई।
+
+सूरज निकला—
+
+पर वह वैसा नहीं था
+
+जैसा स्वर्ग से दिखता था।
+
+
+
+धरती का सूरज
+
+रोशनी देता है,
+
+पर राहत नहीं।
+
+
+
+ईश्वर ने आँखें खोलीं।
+
+शरीर में हल्की जकड़न थी।
+
+ज़मीन ने रात भर
+
+अपनी कठोरता याद दिलाई थी।
+
+
+
+यही तो मनुष्य की सुबह होती है—
+
+नींद पूरी नहीं,
+
+पर दिन पूरा करना होता है।
+
+
+
+ईश्वर उठे।
+
+पहला कदम
+
+अब उतना हल्का नहीं था।
+
+
+
+उन्होंने महसूस किया—
+
+हर नया दिन
+
+एक अवसर नहीं,
+
+कई बार
+
+एक परीक्षा होता है।
+
+
+
+वे आगे बढ़े।
+
+
+
+सड़क पर
+
+ज़िंदगी चल रही थी।
+
+कोई हँस रहा था,
+
+कोई रो रहा था,
+
+और अधिकतर
+
+दोनों के बीच कहीं अटके हुए थे।
+
+
+
+ईश्वर ने एक और दृश्य देखा।
+
+
+
+एक महिला
+
+सार्वजनिक नल के पास
+
+पानी भर रही थी।
+
+उसके हाथ तेज़ी से चल रहे थे,
+
+पर आँखें
+
+कहीं और थीं।
+
+
+
+पानी गिरा,
+
+हाथ काँपे,
+
+और तभी
+
+एक बूँद
+
+उसकी आँख से टपकी।
+
+
+
+वह जल्दी से
+
+आँसू पोंछ लेती है।
+
+
+
+किसी ने देखा नहीं।
+
+किसी ने पूछा नहीं।
+
+
+
+ईश्वर समझ गए—
+
+मनुष्य रोता है,
+
+पर दिखाता नहीं।
+
+
+
+क्योंकि
+
+आँसू यहाँ
+
+कमज़ोरी माने जाते हैं।
+
+
+
+उन्होंने एक बच्चा देखा
+
+जो गिर गया था।
+
+घुटना छिल गया था।
+
+
+
+वह रोना चाहता था,
+
+पर आस-पास के लोग
+
+हँस रहे थे।
+
+
+
+वह चुप हो गया।
+
+
+
+ईश्वर ने महसूस किया—
+
+मनुष्य को
+
+बचपन से ही
+
+चुप रहना सिखाया जाता है।
+
+
+
+यही चुप्पी
+
+बड़ी होकर
+
+दुख बन जाती है।
+
+
+
+ईश्वर आगे बढ़े।
+
+
+
+एक अस्पताल के बाहर
+
+लोग बैठे थे।
+
+
+
+कोई डॉक्टर का इंतज़ार कर रहा था,
+
+कोई किसी ख़बर का,
+
+और कोई
+
+किसी चमत्कार का।
+
+
+
+वहाँ
+
+कोई ज़ोर से नहीं रो रहा था।
+
+
+
+पर हवा में
+
+आँसू घुले हुए थे।
+
+
+
+ईश्वर ने जाना—
+
+सबसे भारी रोना
+
+वह होता है
+
+जो आवाज़ नहीं करता।
+
+
+
+एक आदमी
+
+दीवार से टेक लगाकर
+
+बैठा था।
+
+
+
+उसकी आँखें लाल थीं,
+
+पर चेहरा
+
+स्थिर।
+
+
+
+ईश्वर उसके पास बैठे।
+
+
+
+कोई बातचीत नहीं हुई।
+
+कोई प्रश्न नहीं।
+
+
+
+कुछ देर बाद
+
+उस आदमी ने कहा—
+
+“सब कहते हैं मजबूत बनो…
+
+पर कोई यह नहीं पूछता
+
+कि कितना मजबूत?”
+
+
+
+ईश्वर ने
+
+पहली बार
+
+किसी मनुष्य के आँसू
+
+अपने भीतर महसूस किए।
+
+
+
+यह आँसू
+
+गालों पर नहीं बहे थे,
+
+यह सीधे
+
+दिल से गिरे थे।
+
+
+
+ईश्वर को समझ आया—
+
+मनुष्य रोता नहीं,
+
+वह भीगता है।
+
+
+
+दुख उसे
+
+धीरे-धीरे
+
+भिगो देता है।
+
+
+
+एक और दृश्य।
+
+
+
+एक युवा लड़का
+
+खिड़की के पास बैठा था।
+
+उसके हाथ में
+
+काग़ज़ का एक टुकड़ा था।
+
+
+
+उस पर लिखा था—
+
+“मैं कोशिश कर रहा हूँ।”
+
+
+
+बस इतना ही।
+
+
+
+ईश्वर ने जाना—
+
+कभी-कभी
+
+मनुष्य के पास
+
+कहने के लिए
+
+यही बचता है।
+
+
+
+कोई बड़ी कहानी नहीं,
+
+कोई शिकायत नहीं।
+
+
+
+बस
+
+एक स्वीकार।
+
+
+
+ईश्वर ने स्वयं से पूछा—
+
+“क्या मैंने मनुष्य को
+
+इतना अकेला कर दिया?”
+
+
+
+और उसी क्षण
+
+उन्हें उत्तर मिला—
+
+यह अकेलापन
+
+उनकी बनाई सृष्टि का नहीं,
+
+मनुष्य के
+
+एक-दूसरे से दूर होने का परिणाम था।
+
+
+
+मनुष्य
+
+दुख से नहीं टूटता,
+
+वह
+
+अकेले दुख से टूटता है।
+
+
+
+ईश्वर ने देखा—
+
+आँसू
+
+हर जगह थे।
+
+
+
+कभी नौकरी के काग़ज़ों में,
+
+कभी परीक्षा की कॉपी में,
+
+कभी रिश्तों की चुप्पी में।
+
+
+
+और सबसे ज़्यादा
+
+रातों में।
+
+
+
+जहाँ
+
+कोई देखने वाला नहीं होता,
+
+और मनुष्य
+
+खुद से भी
+
+नज़रें नहीं मिला पाता।
+
+
+
+ईश्वर ने महसूस किया—
+
+यह दुनिया
+
+आँसुओं से बनी है,
+
+पर उन्हें
+
+सहेजना
+
+किसी ने नहीं सीखा।
+
+
+
+स्वर्ग में
+
+आँसू नहीं होते।
+
+
+
+इसलिए
+
+यह पाठ
+
+ईश्वर के लिए
+
+सबसे कठिन था।
+
+
+
+क्योंकि
+
+हर आँसू
+
+उन्हें थोड़ा-थोड़ा
+
+मनुष्य बना रहा था।
+
+
+
+और इसी एहसास के साथ
+
+ईश्वर ने जाना—
+
+अगर वे सच में
+
+मनुष्य को समझना चाहते हैं,
+
+तो उन्हें
+
+इन आँसुओं से
+
+मुँह नहीं मोड़ना होगा।
+
+
+
+उन्हें
+
+यहीं रुकना होगा।
+
+यहीं बैठना होगा।
+
+और चुपचाप
+
+साथ देना होगा।
+
+_________________________________________
+
+
+अध्याय 7 : संघर्ष और संवेदनाएँ
+
+
+संघर्ष हमेशा शोर नहीं करता।
+
+कभी-कभी वह
+
+सुबह की अलार्म घड़ी में छिपा होता है,
+
+कभी अधूरी नींद में,
+
+और कभी उस मुस्कान में
+
+जो आदत बन चुकी होती है।
+
+
+
+ईश्वर ने अब
+
+दुख देख लिया था,
+
+आँसू महसूस कर लिए थे।
+
+
+
+अब वे
+
+संघर्ष को
+
+जीने वाले थे।
+
+
+
+सुबह होते ही
+
+लोग फिर चल पड़े।
+
+कल की थकान
+
+आज की ज़िम्मेदारी में बदल चुकी थी।
+
+
+
+ईश्वर भी
+
+उनके साथ चल रहे थे—
+
+न कोई पहचान,
+
+न कोई विशेष स्थान।
+
+
+
+यही
+
+मनुष्य की सबसे बड़ी सच्चाई थी—
+
+सब एक जैसे चलते हैं,
+
+पर सबका बोझ अलग होता है।
+
+
+
+ईश्वर ने एक मज़दूर को देखा।
+
+कंधे पर बोरी थी,
+
+पसीना माथे से बह रहा था।
+
+
+
+हर कदम के साथ
+
+उसकी साँस
+
+थोड़ी भारी हो रही थी।
+
+
+
+कोई उसे नहीं देख रहा था।
+
+सब उसे पार कर रहे थे।
+
+
+
+ईश्वर ने महसूस किया—
+
+मनुष्य का संघर्ष
+
+अक्सर अदृश्य होता है।
+
+
+
+जिसे दुनिया नहीं देखती,
+
+वही सबसे ज़्यादा थकाता है।
+
+
+
+एक महिला
+
+दफ़्तर की सीढ़ियाँ चढ़ रही थी।
+
+हाथ में फ़ाइलें,
+
+दिमाग़ में घर की चिंता।
+
+
+
+उसने सीढ़ियों पर
+
+कुछ क्षण
+
+दम लिया।
+
+
+
+किसी ने नहीं पूछा—
+
+“ठीक हो?”
+
+
+
+क्योंकि
+
+यहाँ हर कोई
+
+अपने संघर्ष में
+
+डूबा हुआ था।
+
+
+
+ईश्वर ने समझा—
+
+मनुष्य
+
+दूसरे का दर्द नहीं देखता,
+
+क्योंकि वह
+
+खुद से ही
+
+नज़र नहीं हटा पाता।
+
+
+
+एक युवा
+
+इंटरव्यू से बाहर निकला।
+
+चेहरा शांत,
+
+पर भीतर
+
+टूटा हुआ।
+
+
+
+फोन निकाला,
+
+माँ का नंबर देखा,
+
+फिर रख दिया।
+
+
+
+ईश्वर ने देखा—
+
+मनुष्य
+
+अपनी असफलता
+
+अपनों से भी
+
+छुपा लेता है।
+
+
+
+क्योंकि
+
+वह उन्हें
+
+दुख नहीं देना चाहता।
+
+
+
+यही संवेदना
+
+उसे और अकेला कर देती है।
+
+
+
+ईश्वर अब
+
+संघर्ष को
+
+सिर्फ़ देख नहीं रहे थे—
+
+वे उसे
+
+अपने भीतर
+
+उतार रहे थे।
+
+
+
+थकान
+
+अब केवल शरीर में नहीं,
+
+मन में भी थी।
+
+
+
+हर चेहरा
+
+कुछ कह रहा था।
+
+
+
+एक दुकानदार
+
+पूरे दिन ग्राहकों से
+
+बातें करता रहा,
+
+पर शाम को
+
+खुद से
+
+कोई बात नहीं बची।
+
+
+
+एक छात्र
+
+किताबों में
+
+डूबा रहा,
+
+पर अपने सवालों से
+
+बचता रहा।
+
+
+
+ईश्वर ने जाना—
+
+मनुष्य का संघर्ष
+
+सिर्फ़ रोज़ी-रोटी का नहीं है,
+
+यह
+
+पहचान का भी है।
+
+
+
+“मैं कौन हूँ?”
+
+“क्या मैं काफ़ी हूँ?”
+
+“क्या मेरा होना
+
+किसी के लिए मायने रखता है?”
+
+
+
+ये प्रश्न
+
+हर संघर्ष के नीचे
+
+चुपचाप बैठे रहते हैं।
+
+
+
+ईश्वर ने पहली बार
+
+स्वयं को
+
+कमज़ोर महसूस किया।
+
+
+
+यह कमज़ोरी
+
+शक्ति की कमी नहीं थी,
+
+यह
+
+संवेदना की अधिकता थी।
+
+
+
+दूसरों का दर्द
+
+अब उन्हें
+
+भारी लगने लगा था।
+
+
+
+यही तो मनुष्य की दशा है—
+
+वह
+
+दूसरों का बोझ
+
+अपने भीतर रख लेता है,
+
+और फिर
+
+खुद थक जाता है।
+
+
+
+ईश्वर को
+
+एक क्षण के लिए
+
+रुकना पड़ा।
+
+
+
+उन्होंने महसूस किया—
+
+संघर्ष केवल सहने से नहीं,
+
+समझने से हल्का होता है।
+
+
+
+पर मनुष्य के पास
+
+समझने का समय नहीं होता।
+
+
+
+क्योंकि
+
+उसे हर दिन
+
+लड़ना होता है।
+
+
+
+फिर भी
+
+मनुष्य संवेदनशील रहता है।
+
+
+
+एक छोटा-सा दृश्य
+
+ईश्वर के भीतर उतर गया।
+
+
+
+एक लड़का
+
+अपने से छोटे भाई को
+
+स्कूल छोड़ने आया था।
+
+उसकी अपनी क्लास छूट रही थी।
+
+
+
+वह मुस्कुरा रहा था।
+
+
+
+ईश्वर ने जाना—
+
+संघर्ष के बीच भी
+
+मनुष्य
+
+संवेदना नहीं छोड़ता।
+
+
+
+यही उसे
+
+अब तक
+
+जीवित रखे हुए है।
+
+
+
+ईश्वर ने समझा—
+
+अगर संवेदना न होती,
+
+तो संघर्ष
+
+कब का
+
+मनुष्य को तोड़ चुका होता।
+
+
+
+संघर्ष और संवेदना
+
+एक-दूसरे के
+
+विरोधी नहीं हैं।
+
+
+
+वे
+
+एक-दूसरे के
+
+सहारे हैं।
+
+
+
+और इसी एहसास के साथ
+
+ईश्वर ने स्वीकार किया—
+
+मनुष्य कमजोर नहीं है,
+
+वह
+
+संवेदनशील है।
+
+
+
+और यही संवेदनशीलता
+
+उसका सबसे बड़ा संघर्ष भी है,
+
+और
+
+सबसे बड़ी शक्ति भी।
+
+_________________________________________
+
+अध्याय 8 : प्रश्न जो उत्तर बन गए
+
+
+
+कुछ प्रश्न ऐसे होते हैं
+
+जो पूछे नहीं जाते,
+
+बस
+
+मन में पलते रहते हैं।
+
+
+
+ईश्वर अब तक
+
+मनुष्य का दुख,
+
+उसके आँसू,
+
+उसके संघर्ष
+
+सब देख चुके थे।
+
+
+
+पर सबसे गहरे
+
+वे प्रश्न थे
+
+जो किसी ने
+
+कभी ज़ोर से नहीं पूछे।
+
+
+
+ये प्रश्न
+
+भीड़ में नहीं उठते,
+
+ये
+
+अकेलेपन में जन्म लेते हैं।
+
+
+
+ईश्वर एक शाम
+
+एक छोटे-से पार्क में बैठे थे।
+
+सामने बच्चे खेल रहे थे,
+
+पीछे कुछ लोग
+
+थके क़दमों से लौट रहे थे।
+
+
+
+सब कुछ सामान्य था।
+
+
+
+और यही
+
+मनुष्य के प्रश्नों की
+
+सबसे बड़ी विशेषता है—
+
+वे
+
+सामान्य जीवन में ही
+
+छिपे रहते हैं।
+
+
+
+एक बुज़ुर्ग व्यक्ति
+
+पास आकर बैठा।
+
+कुछ देर चुप रहा।
+
+
+
+फिर बोला—
+
+“ज़िंदगी अगर इतनी मुश्किल थी,
+
+तो क्या ज़रूरी था
+
+कि इसे इतना लंबा बनाया जाए?”
+
+
+
+यह प्रश्न
+
+ईश्वर के भीतर
+
+सीधे उतर गया।
+
+
+
+यह शिकायत नहीं थी।
+
+यह थकान थी।
+
+
+
+ईश्वर के पास
+
+कोई तैयार उत्तर नहीं था।
+
+
+
+और पहली बार
+
+उन्होंने
+
+उत्तर न देना चुना।
+
+
+
+क्योंकि
+
+कभी-कभी
+
+साथ बैठना
+
+उत्तर से ज़्यादा
+
+ज़रूरी होता है।
+
+
+
+एक और प्रश्न
+
+उन्हें मिला।
+
+
+
+एक युवती
+
+फोन पर किसी से कह रही थी—
+
+“मैं ठीक हूँ।”
+
+
+
+कॉल कटते ही
+
+उसकी आँखें
+
+भर आईं।
+
+
+
+उसने मन में पूछा—
+
+“अगर मैं सच कह दूँ,
+
+तो क्या कोई रुक जाएगा?”
+
+
+
+ईश्वर ने समझा—
+
+मनुष्य का सबसे बड़ा प्रश्न
+
+यह नहीं है
+
+कि समाधान क्या है,
+
+बल्कि यह है—
+
+क्या कोई रहेगा?
+
+
+
+एक छात्र
+
+किताब बंद कर
+
+खिड़की से बाहर देखने लगा।
+
+
+
+उसके मन में
+
+एक ही सवाल था—
+
+“अगर मैं सफल नहीं हुआ,
+
+तो क्या मैं असफल कहलाऊँगा?”
+
+
+
+ईश्वर ने महसूस किया—
+
+मनुष्य
+
+खुद को
+
+नतीजों में बाँध चुका है।
+
+
+
+वह
+
+अपने होने की कीमत
+
+अंकों, पदों
+
+और प्रशंसा में खोजता है।
+
+
+
+यहीं से
+
+अधिकतर दुख शुरू होता है।
+
+
+
+ईश्वर के भीतर
+
+प्रश्न उठने लगे।
+
+
+
+“क्या मैंने मनुष्य को
+
+बहुत ज़्यादा उम्मीदें दे दीं?”
+
+“क्या मैंने उसे
+
+कम होने की
+
+इजाज़त नहीं दी?”
+
+
+
+ये प्रश्न
+
+अब केवल
+
+मनुष्य के नहीं रहे थे।
+
+
+
+ये
+
+ईश्वर के अपने प्रश्न बन गए थे।
+
+
+
+एक माँ
+
+अपने बच्चे के लिए
+
+खाना बनाते हुए
+
+सोच रही थी—
+
+“क्या मैं काफ़ी हूँ?”
+
+
+
+ईश्वर ने देखा—
+
+मनुष्य
+
+दूसरों के लिए
+
+सब कुछ बन जाता है,
+
+पर
+
+खुद के लिए
+
+अक्सर
+
+कुछ नहीं बचता।
+
+
+
+यही प्रश्न
+
+धीरे-धीरे
+
+उत्तर बनने लगे।
+
+
+
+उत्तर शब्दों में नहीं,
+
+अनुभव में।
+
+
+
+ईश्वर ने जाना—
+
+मनुष्य को
+
+हर प्रश्न का उत्तर नहीं चाहिए।
+
+
+
+उसे यह जानना है
+
+कि उसका प्रश्न
+
+गलत नहीं है।
+
+
+
+कि उसका थकना
+
+अपराध नहीं है।
+
+कि उसका रोना
+
+कमज़ोरी नहीं है।
+
+
+
+और यही स्वीकार
+
+सबसे बड़ा उत्तर है।
+
+
+
+ईश्वर ने महसूस किया—
+
+जिन प्रश्नों का
+
+कोई सीधा उत्तर नहीं,
+
+वही
+
+सबसे सच्चे होते हैं।
+
+
+
+क्योंकि
+
+वे मनुष्य को
+
+अपने भीतर
+
+झाँकने पर मजबूर करते हैं।
+
+
+
+एक आदमी
+
+अकेले बैठे-बैठे
+
+आकाश देख रहा था।
+
+
+
+उसने धीमे से कहा—
+
+“अगर कोई ऊपर है,
+
+तो क्या वह
+
+हमारा इंतज़ार करता है?”
+
+
+
+ईश्वर ने उस क्षण
+
+कोई चमत्कार नहीं किया।
+
+कोई संकेत नहीं दिया।
+
+
+
+बस
+
+उसके पास
+
+थोड़ी देर
+
+बैठे रहे।
+
+
+
+और यही
+
+उत्तर बन गया।
+
+
+
+ईश्वर ने समझा—
+
+उत्तर
+
+ऊपर से नहीं गिरते।
+
+वे
+
+साथ बैठने से
+
+जन्म लेते हैं।
+
+
+
+अब प्रश्न
+
+उन्हें डराने नहीं लगे थे।
+
+
+
+क्योंकि
+
+हर प्रश्न
+
+उन्हें मनुष्य के
+
+और क़रीब ला रहा था।
+
+
+
+और इसी क़रीबी में
+
+ईश्वर ने जाना—
+
+मनुष्य का सच
+
+उत्तर में नहीं,
+
+संबंध में है।________________________________________
+
+अध्याय 9 : करुणा का साक्षात्कार
+
+
+करुणा कोई भावना नहीं है।
+
+यह वह क्षण है
+
+जब किसी और का दर्द
+
+अपना लगने लगता है।
+
+
+
+ईश्वर अब तक
+
+मनुष्य को देख चुके थे,
+
+सुन चुके थे,
+
+समझ चुके थे।
+
+
+
+पर अब
+
+वे एक ऐसे मोड़ पर थे
+
+जहाँ समझ
+
+पर्याप्त नहीं थी।
+
+
+
+यहाँ
+
+अनुभव
+
+पूरी तरह उतर चुका था।
+
+
+
+एक दिन
+
+ईश्वर एक छोटे से कमरे में पहुँचे।
+
+कमरा साधारण था—
+
+दीवारों पर दरारें,
+
+एक कोने में पुरानी कुर्सी।
+
+
+
+वहाँ एक व्यक्ति बैठा था।
+
+न रो रहा था,
+
+न बोल रहा था।
+
+
+
+बस
+
+बैठा था।
+
+
+
+उसकी आँखों में
+
+वह थकान थी
+
+जो शब्दों से
+
+परे होती है।
+
+
+
+ईश्वर उसके सामने बैठे।
+
+कोई परिचय नहीं,
+
+कोई प्रश्न नहीं।
+
+
+
+कुछ देर बाद
+
+उस व्यक्ति ने कहा—
+
+“मुझे समझाने की कोशिश मत करना।”
+
+
+
+ईश्वर ने
+
+कोई उत्तर नहीं दिया।
+
+
+
+क्योंकि
+
+वे अब जानते थे—
+
+कभी-कभी
+
+समझाना
+
+दर्द को और गहरा कर देता है।
+
+
+
+वह व्यक्ति बोला—
+
+“सब कहते हैं
+
+सब ठीक हो जाएगा…
+
+पर कोई यह नहीं बताता
+
+कि तब तक कैसे जिया जाए।”
+
+
+
+यह वाक्य
+
+ईश्वर के भीतर
+
+स्थिर हो गया।
+
+
+
+यही वह जगह थी
+
+जहाँ करुणा
+
+पूरा रूप लेती है।
+
+
+
+करुणा
+
+किसी को खींचकर
+
+उठाने का नाम नहीं है।
+
+
+
+करुणा
+
+किसी के पास
+
+बैठ जाने का साहस है।
+
+
+
+ईश्वर ने महसूस किया—
+
+मनुष्य को
+
+मजबूत बनाने की
+
+ज़रूरत नहीं।
+
+
+
+उसे
+
+कमज़ोर होने की
+
+इजाज़त चाहिए।
+
+
+
+एक और दृश्य
+
+उनके सामने आया।
+
+
+
+एक माँ
+
+अपने बीमार बच्चे को
+
+गोद में लिए बैठी थी।
+
+
+
+डॉक्टर बाहर गया हुआ था।
+
+कमरे में
+
+बस साँसों की आवाज़ थी।
+
+
+
+माँ की आँखों में
+
+डर था,
+
+पर चेहरा
+
+शांत।
+
+
+
+ईश्वर ने महसूस किया—
+
+करुणा
+
+कभी-कभी
+
+डर के साथ
+
+शांत रहना होती है।
+
+
+
+माँ ने धीमे से कहा—
+
+“भगवान,
+
+मुझे ताक़त मत देना…
+
+बस मुझे टूटने मत देना।”
+
+
+
+यह प्रार्थना
+
+ईश्वर के लिए
+
+सबसे सच्ची थी।
+
+
+
+क्योंकि
+
+यह शक्ति की माँग नहीं थी,
+
+यह साथ की माँग थी।
+
+
+
+ईश्वर ने समझा—
+
+करुणा का अर्थ
+
+दर्द को खत्म करना नहीं है।
+
+
+
+दर्द के साथ
+
+मानव बने रहना
+
+ही करुणा है।
+
+
+
+एक वृद्ध
+
+अपने जीवन के अंतिम दिनों में
+
+अकेला बैठा था।
+
+
+
+लोग आ चुके थे,
+
+मिल चुके थे,
+
+फिर चले गए थे।
+
+
+
+अब कमरे में
+
+बस चुप्पी थी।
+
+
+
+ईश्वर उसके पास बैठे।
+
+
+
+वृद्ध ने पूछा—
+
+“क्या मैंने ठीक से जिया?”
+
+
+
+यह प्रश्न
+
+किसी लेखे-जोखे का नहीं था।
+
+यह
+
+स्वीकृति का था।
+
+
+
+ईश्वर ने कहा—
+
+“आपने महसूस किया,
+
+यही काफ़ी है।”
+
+
+
+वृद्ध की आँखें
+
+भीग गईं।
+
+
+
+यह
+
+करुणा का साक्षात्कार था।
+
+
+
+जब
+
+एक वाक्य
+
+किसी जीवन को
+
+हल्का कर दे।
+
+
+
+ईश्वर ने जाना—
+
+करुणा
+
+बड़ी बातों में नहीं होती।
+
+
+
+वह
+
+छोटे क्षणों में रहती है।
+
+
+
+एक हाथ थामने में।
+
+एक चुप्पी साझा करने में।
+
+एक बिना शर्त
+
+सुन लेने में।
+
+
+
+अब ईश्वर
+
+चमत्कार नहीं करना चाहते थे।
+
+
+
+क्योंकि
+
+करुणा
+
+सबसे बड़ा चमत्कार है।
+
+
+
+यह वह शक्ति है
+
+जो बिना बदले
+
+सब बदल देती है।
+
+
+
+और उस दिन
+
+ईश्वर ने महसूस किया—
+
+वे मनुष्य को
+
+सिखाने नहीं आए थे।
+
+
+
+वे
+
+उसके साथ बैठने
+
+आए थे।
+
+
+
+अध्याय 9 यहीं समाप्त होता है—
+
+जहाँ ईश्वर
+
+करुणा को
+
+देखते नहीं,
+
+जीते हैं।
+
+_________________________________________________
+
+अध्याय 10 : मनुष्य को समझने वाला ईश्वर
+
+
+
+अब कोई प्रश्न शेष नहीं था।
+
+कम से कम
+
+वैसे प्रश्न नहीं,
+
+जिनका उत्तर
+
+शब्दों में दिया जा सके।
+
+
+
+ईश्वर बहुत कुछ देख चुके थे।
+
+बहुत कुछ सह चुके थे।
+
+और सबसे महत्वपूर्ण—
+
+बहुत कुछ महसूस कर चुके थे।
+
+
+
+अब वे जानते थे
+
+कि मनुष्य का दुख
+
+किसी एक कारण से नहीं होता।
+
+यह छोटे-छोटे क्षणों में
+
+इकट्ठा होता है—
+
+अनसुनी बातों में,
+
+अधूरी उम्मीदों में,
+
+और अकेली रातों में।
+
+
+
+ईश्वर अब
+
+मनुष्य को ऊपर से नहीं देख रहे थे।
+
+वे
+
+उसके बराबर बैठ चुके थे।
+
+
+
+एक साधारण शाम थी।
+
+सूरज ढल रहा था।
+
+लोग अपने-अपने घर लौट रहे थे।
+
+
+
+ईश्वर भी
+
+चल रहे थे।
+
+
+
+अब उनके कदमों में
+
+संकोच नहीं था।
+
+थकान थी,
+
+पर स्वीकार भी था।
+
+
+
+उन्होंने महसूस किया—
+
+मनुष्य दुखी होने के बावजूद
+
+जीवन से भागता नहीं है।
+
+
+
+वह
+
+हर सुबह उठता है,
+
+हर दिन निभाता है,
+
+और हर रात
+
+खुद को समझाने की
+
+एक और कोशिश करता है।
+
+
+
+यही
+
+उसकी सबसे बड़ी बहादुरी है।
+
+
+
+ईश्वर ने सोचा—
+
+“मनुष्य कमजोर नहीं है।”
+
+“वह बस
+
+हर दिन
+
+अपने भीतर की लड़ाई
+
+लड़ता है।”
+
+
+
+एक छोटा-सा दृश्य
+
+उनके सामने आया।
+
+
+
+एक आदमी
+
+दिन भर की थकान के बाद
+
+अपने बच्चे के साथ
+
+ज़मीन पर बैठा खेल रहा था।
+
+
+
+उसकी हँसी
+
+पूरी तरह सच्ची थी।
+
+
+
+ईश्वर ने समझा—
+
+मनुष्य
+
+दुख में भी
+
+खुशी निकाल लेता है।
+
+
+
+यह कोई साधारण क्षमता नहीं है।
+
+यह
+
+जीवन से प्रेम है।
+
+
+
+ईश्वर ने देखा—
+
+लोग गिरते हैं,
+
+टूटते हैं,
+
+पर फिर भी
+
+किसी न किसी तरह
+
+एक-दूसरे का हाथ
+
+थाम लेते हैं।
+
+
+
+और जहाँ
+
+हाथ थामे जाते हैं,
+
+वहीं
+
+जीवन चलता है।
+
+
+
+अब ईश्वर को
+
+कोई स्पष्टीकरण नहीं चाहिए था।
+
+
+
+क्योंकि
+
+उन्होंने उत्तर पा लिया था।
+
+
+
+मनुष्य दुखी इसलिए नहीं है
+
+कि जीवन कठिन है।
+
+वह दुखी है
+
+क्योंकि वह
+
+महसूस करता है।
+
+
+
+और जो महसूस करता है,
+
+वही
+
+सच में
+
+जीवित होता है।
+
+
+
+ईश्वर ने स्वीकार किया—
+
+मनुष्य का दुख
+
+कमज़ोरी नहीं है।
+
+यह
+
+उसकी गहराई का प्रमाण है।
+
+
+
+यदि मनुष्य न रोता,
+
+तो वह पत्थर होता।
+
+यदि वह न थकता,
+
+तो वह मशीन होता।
+
+
+
+पर वह
+
+मनुष्य है।
+
+
+
+और यही
+
+उसका सबसे बड़ा सत्य है।
+
+
+
+ईश्वर ने जाना—
+
+मनुष्य को बदले जाने की
+
+ज़रूरत नहीं है।
+
+
+
+उसे
+
+समझे जाने की
+
+ज़रूरत है।
+
+
+
+और जब कोई
+
+उसे समझ लेता है,
+
+तो आधा दुख
+
+वहीं समाप्त हो जाता है।
+
+
+
+अब ईश्वर
+
+लौटने की तैयारी में नहीं थे।
+
+क्योंकि
+
+वे कहीं गए ही नहीं थे।
+
+
+
+वे
+
+हर उस जगह थे
+
+जहाँ कोई
+
+बिना बोले
+
+कुछ कह रहा था।
+
+
+
+हर उस चुप्पी में,
+
+हर उस आँसू में,
+
+हर उस साँस में
+
+जो भारी होकर भी
+
+चल रही थी।
+
+
+
+ईश्वर अब
+
+सिंहासन पर नहीं थे।
+
+वे
+
+मनुष्य के पास थे।
+
+
+
+और यही
+
+इस यात्रा का
+
+अंत नहीं,
+
+सार्थकता थी।
+
+
+
+ईश्वर ने
+
+मनुष्य को समझ लिया था।
+
+
+
+और शायद
+
+यही
+
+मनुष्य के लिए
+
+पर्याप्त था।
+
+_________________________________________
+
+
+
+योगेश सारस्वत, जयपुर राजस्थान
+
+
+
+
+
+
+
+    </script>
+
+    <!-- 1. TOP UTILITY BAR (DATE & TIME) -->
+    <div class="top-utility-bar">
+        <div class="utility-left">
+            <span class="utility-badge">100% FREE DIGITAL LIBRARY</span>
+            <span>Read & Listen Hindi & English E-Books Online Anytime</span>
+        </div>
+        <div class="top-utility-item">
+            <i class="fa-regular fa-clock"></i>
+            <span id="liveDateTime">Loading Date & Time...</span>
+        </div>
+    </div>
+
+    <!-- 2. MAIN STICKY HEADER -->
+    <header class="main-header">
+        <div class="header-inner">
+            <a href="https://www.manie-book.online/" id="headerLogoLink" class="site-logo">
+                <img id="siteLogoImg" src="" alt="Mani E-Book Logo">
+            </a>
+
+            <div class="nav-right-group">
+                <nav>
+                    <ul class="navbar-links" id="navbarLinks" aria-label="Main navigation">
+                        <li class="mobile-nav-close-row">
+                            <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close navigation">
+                                <i class="fa-solid fa-xmark"></i>
+                            </button>
+                        </li>
+                        <li><a href="https://www.manie-book.online/">Home</a></li>
+                        <li><a href="https://www.manie-book.online/about.html">About Us</a></li>
+                        <li><a href="https://www.manie-book.online/authors.html">Authors</a></li>
+                        <li><a href="https://www.manie-book.online/team.html">Our Team</a></li>
+                        <li><a href="https://www.manie-book.online/upload.html">Become A Author</a></li>
+                        <li><a href="https://www.manie-book.online/disclaimer.html">Disclaimer</a></li>
+                    </ul>
+                </nav>
+
+                <button class="saved-shelf-btn" onclick="openSavedShelf()" title="Your Saved Books">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span>My Shelf</span>
+                    <span class="saved-count-pill" id="savedCountBadge">0</span>
+                </button>
+
+                <button class="mobile-menu-toggle" onclick="toggleMobileNav()" aria-label="Toggle Menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE -->
+    <section class="full-bleed-header-banner" aria-label="Book Header Banner">
+        <img id="topHeaderBannerImg" src="" alt="Mani E-Book Header Banner">
+    </section>
+
+    <!-- 4. FULL-SCREEN BORDERED CONTENT SECTION -->
+    <main class="reader-main-wrapper">
+        <div class="reader-border-box theme-white" id="readerBorderBox">
+            <div class="reader-controls-bar">
+                <div class="ai-voice-toolbar" title="Listen Full Content in Clear AI Voice (Hindi & English)">
+                    <button type="button" class="ai-voice-btn" id="aiVoiceToggleBtn" onclick="toggleAIVoice()">
+                        <i class="fa-solid fa-volume-high" id="aiVoiceIcon"></i>
+                        <span id="aiVoiceLabel">Listen E-Book</span>
+                    </button>
+
+                    <div class="ai-audio-wave" id="aiAudioWave" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                    </div>
+
+                    <select id="aiVoiceRateSelect" class="ai-speed-select" onchange="changeAIVoiceSpeed()" title="Voice Speed">
+                        <option value="0.85">0.85x</option>
+                        <option value="1" selected>1.0x</option>
+                        <option value="1.15">1.15x</option>
+                        <option value="1.3">1.3x</option>
+                    </select>
+
+                    <button type="button" class="ai-voice-stop-btn" id="aiVoiceStopBtn" onclick="stopAIVoice(true)" title="Stop Voice">
+                        <i class="fa-solid fa-stop"></i> Stop
+                    </button>
+
+                    <span class="ai-voice-status-text" id="aiVoiceStatus">Listen Hindi &amp; English Voice</span>
+                </div>
+
+                <div class="theme-switcher-wrapper">
+                    <div class="desktop-theme-boxes" role="group" aria-label="Reading Theme">
+                        <button type="button" class="theme-box-btn box-white active-theme" id="themeBtnWhite" onclick="setReaderTheme('white')">
+                            <i class="fa-regular fa-sun"></i> White
+                        </button>
+                        <button type="button" class="theme-box-btn box-cream" id="themeBtnCream" onclick="setReaderTheme('cream')">
+                            <i class="fa-solid fa-book-open"></i> Cream
+                        </button>
+                        <button type="button" class="theme-box-btn box-dark" id="themeBtnDark" onclick="setReaderTheme('dark')">
+                            <i class="fa-solid fa-moon"></i> Dark
+                        </button>
+                    </div>
+
+                    <select id="mobileThemeDropdown" class="mobile-theme-dropdown" onchange="setReaderTheme(this.value)" aria-label="Select Reading Theme">
+                        <option value="white" selected>Theme: White</option>
+                        <option value="cream">Theme: Cream</option>
+                        <option value="dark">Theme: Dark</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- AUTO-FORMATTED LEFT-ALIGNED CONTENT AREA -->
+            <article class="story-content-area" id="storyContentArea">
+                <div class="story-book-header">
+                    <!-- Title & Views automatic BOOK_SETTINGS se load honge -->
+                    <h1 class="story-book-title" data-book-title></h1>
+                    <div class="story-book-meta">
+                        <span><i class="fa-solid fa-eye" style="color:#f17329;"></i> <span data-book-views></span> Views</span>
+                        <span><i class="fa-solid fa-language" style="color:#2563eb;"></i> Listen Hindi &amp; English Voice</span>
+                    </div>
+                </div>
+
+                <div id="formattedStoryBody"></div>
+
+                <div class="story-end-bar">
+                    <div style="font-weight:700; font-size:14px;">&copy; Mani E-Book Digital Edition</div>
+                    <button type="button" class="story-share-btn" onclick="shareThisBook()">
+                        <i class="fa-solid fa-share-nodes"></i> Share This Book
+                    </button>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- SAVED SHELF MODAL -->
+    <div class="lib-overlay" id="savedShelfOverlay" onclick="closeSavedShelf()">
+        <div class="lib-popup" onclick="event.stopPropagation()">
+            <span class="lib-close" onclick="closeSavedShelf()">&times;</span>
+            <h3 style="margin-bottom: 8px; color: #1e3a8a;"><i class="fa-solid fa-bookmark" style="color:#f17329;"></i> My Saved Reading Shelf</h3>
+            <p style="font-size:13px; color:#64748b; margin-bottom:14px;">Click below to bookmark this book anytime.</p>
+            <div id="savedShelfBody" style="padding:14px; border:1px solid #e2e8f0; border-radius:12px;"></div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Mani E-Book. All Rights Reserved.</p>
+        <p>Read Free Books Anytime, Anywhere</p>
+    </footer>
+
+    <div id="maniToast" class="mani-toast" role="status" aria-live="polite"></div>
+
+    <script>
+        /* ================= SINGLE-SOURCE SYNC FOR BOOK TITLE & VIEWS ================= */
+        function syncBookSettings() {
+            const title = (BOOK_SETTINGS.bookTitle || "").trim();
+            const views = (BOOK_SETTINGS.bookViews || "").trim();
+
+            document.querySelectorAll('[data-book-title]').forEach(el => {
+                el.textContent = title;
+            });
+
+            document.querySelectorAll('[data-book-views]').forEach(el => {
+                el.textContent = views;
+            });
+
+            const bannerEl = document.getElementById('topHeaderBannerImg');
+            if (bannerEl && BOOK_SETTINGS.headerBannerUrl) bannerEl.src = BOOK_SETTINGS.headerBannerUrl;
+
+            const logoEl = document.getElementById('siteLogoImg');
+            if (logoEl && BOOK_SETTINGS.siteLogoUrl) logoEl.src = BOOK_SETTINGS.siteLogoUrl;
+
+            document.title = title ? `${title} | Mani E-Book` : "Mani E-Book | Digital Reader";
+        }
+        syncBookSettings();
+
+        /* ================= LIVE DATE & TIME ================= */
+        function updateLiveClock() {
+            const now = new Date();
+            const clockEl = document.getElementById('liveDateTime');
+            if (clockEl) {
+                clockEl.textContent = now.toLocaleString('en-IN', {
+                    weekday: 'short',
+                    day: '2-digit',
+                    month: 'short',
+                    year: 'numeric',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                    second: '2-digit',
+                    hour12: true
+                });
+            }
+        }
+        setInterval(updateLiveClock, 1000);
+        updateLiveClock();
+
+        /* ================= MOBILE NAVIGATION ================= */
+        function toggleMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            const isOpen = nav.classList.toggle('open');
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', String(isOpen));
+        }
+
+        function closeMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            if (nav) nav.classList.remove('open');
+            document.body.style.overflow = '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', 'false');
+        }
+
+        /* ================= TOAST NOTIFICATION ================= */
+        let toastTimer = null;
+        function showManiToast(message) {
+            const toast = document.getElementById('maniToast');
+            if (!toast) return;
+            toast.innerHTML = `<i class="fa-solid fa-circle-check" style="color:#4ade80;"></i> <span>${message}</span>`;
+            toast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove('show'), 2800);
+        }
+
+        /* ================= THEME SWITCHER ================= */
+        function setReaderTheme(themeName) {
+            const box = document.getElementById('readerBorderBox');
+            if (!box) return;
+
+            box.classList.remove('theme-white', 'theme-cream', 'theme-dark');
+            if (themeName === 'cream') box.classList.add('theme-cream');
+            else if (themeName === 'dark') box.classList.add('theme-dark');
+            else {
+                themeName = 'white';
+                box.classList.add('theme-white');
+            }
+
+            const btnWhite = document.getElementById('themeBtnWhite');
+            const btnCream = document.getElementById('themeBtnCream');
+            const btnDark = document.getElementById('themeBtnDark');
+            if (btnWhite) btnWhite.classList.toggle('active-theme', themeName === 'white');
+            if (btnCream) btnCream.classList.toggle('active-theme', themeName === 'cream');
+            if (btnDark) btnDark.classList.toggle('active-theme', themeName === 'dark');
+
+            const mobileSelect = document.getElementById('mobileThemeDropdown');
+            if (mobileSelect && mobileSelect.value !== themeName) {
+                mobileSelect.value = themeName;
+            }
+        }
+
+        /* ================= MY SHELF BOOKMARK SYSTEM ================= */
+        function isCurrentBookSaved() {
+            try {
+                const list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                return list.includes(BOOK_SETTINGS.bookTitle);
+            } catch (e) {
+                return false;
+            }
+        }
+
+        function updateSavedBadge() {
+            const badge = document.getElementById('savedCountBadge');
+            if (badge) badge.textContent = isCurrentBookSaved() ? '1' : '0';
+        }
+
+        function toggleCurrentBookSave() {
+            try {
+                let list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                if (list.includes(BOOK_SETTINGS.bookTitle)) {
+                    list = list.filter(t => t !== BOOK_SETTINGS.bookTitle);
+                    showManiToast('Removed from My Shelf');
+                } else {
+                    list.push(BOOK_SETTINGS.bookTitle);
+                    showManiToast('Saved to My Shelf!');
+                }
+                localStorage.setItem('maniEbookSingleSaved', JSON.stringify(list));
+            } catch (e) {}
+            updateSavedBadge();
+            openSavedShelf();
+        }
+
+        function openSavedShelf() {
+            const body = document.getElementById('savedShelfBody');
+            const saved = isCurrentBookSaved();
+            body.innerHTML = `
+                <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; text-align:left;">
+                    <img src="${BOOK_SETTINGS.coverImageUrl}" alt="${BOOK_SETTINGS.bookTitle}" style="width:52px; height:76px; object-fit:cover; border-radius:6px;">
+                    <div style="flex:1;">
+                        <div style="font-weight:800; color:#0f172a; font-size:14px;">${BOOK_SETTINGS.bookTitle}</div>
+                        <div style="font-size:12px; color:#64748b; margin-top:2px;"><i class="fa-solid fa-eye" style="color:#f17329;"></i> ${BOOK_SETTINGS.bookViews} Views</div>
+                    </div>
+                    <button type="button" onclick="toggleCurrentBookSave()" style="padding:8px 14px; border-radius:8px; border:none; background:${saved ? '#dc2626' : '#1e3a8a'}; color:#fff; font-weight:700; font-size:12px; cursor:pointer;">
+                        ${saved ? 'Remove' : 'Save Book'}
+                    </button>
+                </div>
+            `;
+            document.getElementById('savedShelfOverlay').style.display = 'flex';
+        }
+
+        function closeSavedShelf() {
+            document.getElementById('savedShelfOverlay').style.display = 'none';
+        }
+        updateSavedBadge();
+
+        /* ================= AUTO-FORMATTER FOR RAW SIMPLE CONTENT ================= */
+        let formattedBlocks = [];
+
+        function escapeHTML(str) {
+            return str
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function buildFormattedStoryContent() {
+            const rawScript = document.getElementById('rawBookStoryText');
+            const container = document.getElementById('formattedStoryBody');
+            if (!rawScript || !container) return;
+
+            const rawText = rawScript.textContent || '';
+            const lines = rawText
+                .split(/\r?\n/)
+                .map(line => line.trim())
+                .filter(line => line.length > 0);
+
+            container.innerHTML = '';
+            formattedBlocks = [];
+
+            lines.forEach((line, index) => {
+                if (index === 0 && /^\d+[kKmM]?\s*Views$/i.test(line)) {
+                    return;
+                }
+
+                if (/^[_\-*=]{5,}$/.test(line)) {
+                    const hr = document.createElement('hr');
+                    hr.className = 'story-divider';
+                    container.appendChild(hr);
+                    return;
+                }
+
+                const isChapterHeading = /^(अध्याय\s*[-–—:.\d]*|chapter\s*[-–—:.\d]*)/i.test(line);
+
+                let el;
+                if (isChapterHeading) {
+                    el = document.createElement('h2');
+                    el.className = 'story-chapter-heading';
+                    el.innerHTML = escapeHTML(line);
+                } else {
+                    el = document.createElement('p');
+                    el.className = 'story-paragraph';
+                    el.innerHTML = escapeHTML(line);
+                }
+
+                const blockIndex = formattedBlocks.length;
+                el.setAttribute('data-block-index', String(blockIndex));
+                container.appendChild(el);
+
+                formattedBlocks.push({
+                    index: blockIndex,
+                    text: line,
+                    element: el
+                });
+            });
+        }
+
+        buildFormattedStoryContent();
+
+        function shareThisBook() {
+            const pageUrl = window.location.href;
+            const shareText = `पढ़ें "${BOOK_SETTINGS.bookTitle}" पूरी किताब मुफ्त में Mani E-Book पर: ${pageUrl}`;
+            if (navigator.share) {
+                navigator.share({
+                    title: BOOK_SETTINGS.bookTitle,
+                    text: shareText,
+                    url: pageUrl
+                }).catch(() => {});
+            } else if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(shareText).then(() => {
+                    showManiToast('Book link copied! Share with your friends.');
+                });
+            } else {
+                showManiToast('Share link ready: ' + pageUrl);
+            }
+        }
+
+        /* ================= ZERO-ERROR AI VOICE ENGINE ================= */
+        const voiceEngine = {
+            isPlaying: false,
+            isPaused: false,
+            sentenceQueue: [],
+            currentIndex: 0,
+            sessionToken: 0,
+            keepAliveTimer: null,
+            voices: []
+        };
+
+        function loadSystemVoices() {
+            if (!('speechSynthesis' in window)) return;
+            const list = window.speechSynthesis.getVoices();
+            if (list && list.length > 0) {
+                voiceEngine.voices = list;
+            }
+        }
+
+        if ('speechSynthesis' in window) {
+            loadSystemVoices();
+            window.speechSynthesis.onvoiceschanged = loadSystemVoices;
+        }
+
+        function detectTextLanguage(text) {
+            const hindiChars = text.match(/[\u0900-\u097F]/g) || [];
+            const englishChars = text.match(/[A-Za-z]/g) || [];
+            return hindiChars.length >= englishChars.length ? 'hi-IN' : 'en-IN';
+        }
+
+        function getBestVoiceForLang(langCode) {
+            if (!voiceEngine.voices || voiceEngine.voices.length === 0) {
+                loadSystemVoices();
+            }
+            const voices = voiceEngine.voices || [];
+            if (voices.length === 0) return null;
+
+            const isHindi = langCode.startsWith('hi');
+            const preferredNames = isHindi
+                ? ['natural', 'neural', 'swara', 'madhur', 'google हिन्दी', 'google hindi', 'hindi', 'hi-in', 'lekha', 'hemant', 'kalpana']
+                : ['natural', 'neural', 'aria', 'jenny', 'guy', 'neerja', 'prabhat', 'google uk english', 'google us english', 'samantha', 'daniel', 'en-in', 'en-us', 'en-gb'];
+
+            for (const kw of preferredNames) {
+                const match = voices.find(v => {
+                    const nameLow = (v.name || '').toLowerCase();
+                    const langLow = (v.lang || '').toLowerCase();
+                    const langOk = isHindi ? langLow.startsWith('hi') : langLow.startsWith('en');
+                    return langOk && nameLow.includes(kw);
+                });
+                if (match) return match;
+            }
+
+            const fallback = voices.find(v => (v.lang || '').toLowerCase().startsWith(isHindi ? 'hi' : 'en'));
+            return fallback || voices[0];
+        }
+
+        function buildSentenceQueue() {
+            const queue = [];
+            for (const block of formattedBlocks) {
+                const cleaned = block.text
+                    .replace(/[—–]+/g, ', ')
+                    .replace(/\s+/g, ' ')
+                    .trim();
+                if (!cleaned) continue;
+
+                const sentences = cleaned.match(/[^।.!?]+[।.!?]*|[^।.!?]+$/g) || [cleaned];
+                for (let s of sentences) {
+                    s = s.trim();
+                    if (!s) continue;
+                    if (s.length <= 155) {
+                        queue.push({ text: s, blockIndex: block.index });
+                    } else {
+                        const parts = s.split(/([,;:])/);
+                        let buf = '';
+                        for (const p of parts) {
+                            if ((buf + p).length > 155 && buf.trim().length > 0) {
+                                queue.push({ text: buf.trim(), blockIndex: block.index });
+                                buf = p;
+                            } else {
+                                buf += p;
+                            }
+                        }
+                        if (buf.trim()) {
+                            queue.push({ text: buf.trim(), blockIndex: block.index });
+                        }
+                    }
+                }
+            }
+            return queue;
+        }
+
+        function highlightCurrentBlock(blockIndex) {
+            document.querySelectorAll('.speaking-now').forEach(el => el.classList.remove('speaking-now'));
+            if (blockIndex === null || blockIndex === undefined) return;
+            const block = formattedBlocks[blockIndex];
+            if (block && block.element) {
+                block.element.classList.add('speaking-now');
+                const rect = block.element.getBoundingClientRect();
+                const inView = rect.top >= 90 && rect.bottom <= (window.innerHeight - 60);
+                if (!inView) {
+                    block.element.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+            }
+        }
+
+        function updateAIVoiceUI() {
+            const btn = document.getElementById('aiVoiceToggleBtn');
+            const icon = document.getElementById('aiVoiceIcon');
+            const label = document.getElementById('aiVoiceLabel');
+            const wave = document.getElementById('aiAudioWave');
+            const stopBtn = document.getElementById('aiVoiceStopBtn');
+            const statusText = document.getElementById('aiVoiceStatus');
+
+            if (!btn) return;
+
+            btn.classList.remove('playing', 'paused');
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                btn.classList.add('playing');
+                icon.className = 'fa-solid fa-pause';
+                label.textContent = 'Pause Voice';
+                wave.classList.add('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Reading aloud...';
+            } else if (voiceEngine.isPlaying && voiceEngine.isPaused) {
+                btn.classList.add('paused');
+                icon.className = 'fa-solid fa-play';
+                label.textContent = 'Resume Voice';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Paused (Click Resume to continue)';
+            } else {
+                icon.className = 'fa-solid fa-volume-high';
+                label.textContent = 'Listen E-Book';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'none';
+                if (statusText) statusText.textContent = 'Listen Hindi & English Voice';
+            }
+        }
+
+        function startKeepAlive() {
+            stopKeepAlive();
+            voiceEngine.keepAliveTimer = setInterval(() => {
+                if (voiceEngine.isPlaying && !voiceEngine.isPaused && 'speechSynthesis' in window) {
+                    if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+                        window.speechSynthesis.pause();
+                        window.speechSynthesis.resume();
+                    }
+                }
+            }, 8500);
+        }
+
+        function stopKeepAlive() {
+            if (voiceEngine.keepAliveTimer) {
+                clearInterval(voiceEngine.keepAliveTimer);
+                voiceEngine.keepAliveTimer = null;
+            }
+        }
+
+        function cancelSpeechSynthesis() {
+            voiceEngine.sessionToken++;
+            stopKeepAlive();
+            if ('speechSynthesis' in window) {
+                try {
+                    window.speechSynthesis.cancel();
+                } catch (e) {}
+            }
+        }
+
+        function speakFromCurrentIndex(token) {
+            if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+
+            if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                stopAIVoice(false);
+                showManiToast('Complete E-Book Audio Finished');
+                return;
+            }
+
+            const item = voiceEngine.sentenceQueue[voiceEngine.currentIndex];
+            highlightCurrentBlock(item.blockIndex);
+
+            const langCode = detectTextLanguage(item.text);
+            const utterance = new SpeechSynthesisUtterance(item.text);
+            const selectedVoice = getBestVoiceForLang(langCode);
+
+            if (selectedVoice) {
+                utterance.voice = selectedVoice;
+                utterance.lang = selectedVoice.lang || langCode;
+            } else {
+                utterance.lang = langCode;
+            }
+
+            const rateSelect = document.getElementById('aiVoiceRateSelect');
+            utterance.rate = rateSelect ? parseFloat(rateSelect.value) || 1.0 : 1.0;
+            utterance.pitch = 1.0;
+            utterance.volume = 1.0;
+
+            utterance.onend = function () {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                voiceEngine.currentIndex++;
+                speakFromCurrentIndex(token);
+            };
+
+            utterance.onerror = function (event) {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                if (event && (event.error === 'interrupted' || event.error === 'canceled')) return;
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 120);
+            };
+
+            try {
+                window.speechSynthesis.speak(utterance);
+            } catch (e) {
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 150);
+            }
+        }
+
+        function toggleAIVoice() {
+            if (!('speechSynthesis' in window)) {
+                showManiToast('आपके ब्राउज़र में AI Voice उपलब्ध नहीं है।');
+                return;
+            }
+
+            if (!voiceEngine.isPlaying) {
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    voiceEngine.sentenceQueue = buildSentenceQueue();
+                }
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    showManiToast('पढ़ने के लिए कोई कंटेंट नहीं मिला।');
+                    return;
+                }
+                if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                    voiceEngine.currentIndex = 0;
+                }
+
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                voiceEngine.isPlaying = true;
+                voiceEngine.isPaused = false;
+                updateAIVoiceUI();
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+                showManiToast('Start Reading');
+                return;
+            }
+
+            if (!voiceEngine.isPaused) {
+                voiceEngine.isPaused = true;
+                cancelSpeechSynthesis();
+                updateAIVoiceUI();
+                showManiToast('Pause Reading');
+                return;
+            }
+
+            voiceEngine.isPaused = false;
+            const token = ++voiceEngine.sessionToken;
+            updateAIVoiceUI();
+            startKeepAlive();
+            speakFromCurrentIndex(token);
+            showManiToast('Start Again Reading');
+        }
+
+        function changeAIVoiceSpeed() {
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+            }
+        }
+
+        function stopAIVoice(showMsg) {
+            cancelSpeechSynthesis();
+            voiceEngine.isPlaying = false;
+            voiceEngine.isPaused = false;
+            voiceEngine.currentIndex = 0;
+            highlightCurrentBlock(null);
+            updateAIVoiceUI();
+            if (showMsg) {
+                showManiToast('Stop Reading');
+            }
+        }
+
+        window.addEventListener('beforeunload', () => {
+            cancelSpeechSynthesis();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeMobileNav();
+                closeSavedShelf();
+            }
+        });
+
+        /* ================= STRICT SECURITY ================= */
+        (function enforceStrictSecurity() {
+            document.addEventListener('contextmenu', function (e) {
+                e.preventDefault();
+                return false;
+            }, { capture: true });
+
+            ['copy', 'cut', 'dragstart', 'drop', 'dragover', 'selectstart'].forEach(function (evt) {
+                document.addEventListener(evt, function (e) {
+                    e.preventDefault();
+                    return false;
+                }, { capture: true });
+            });
+
+            document.addEventListener('keydown', function (e) {
+                const key = (e.key || '').toLowerCase();
+                const ctrlOrMeta = e.ctrlKey || e.metaKey;
+
+                if (e.key === 'F12' || e.keyCode === 123) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && e.shiftKey && ['i', 'j', 'c', 'k', 'm'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && ['u', 's', 'p', 'c', 'x', 'a', '+', '-', '=', '_', '0'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+            }, { capture: true });
+
+            window.addEventListener('wheel', function (e) {
+                if (e.ctrlKey || e.metaKey) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+
+            ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (gEvt) {
+                document.addEventListener(gEvt, function (e) {
+                    e.preventDefault();
+                }, { passive: false, capture: true });
+            });
+
+            document.addEventListener('touchmove', function (e) {
+                if (e.touches && e.touches.length > 1) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+        })();
+    </script>
+</body>
+</html>
