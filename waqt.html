@@ -1,0 +1,2104 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Mani E-Book — Read Full Digital Book Online">
+    <meta name="author" content="Mani E-Book">
+    <title>Mani E-Book</title>
+
+    <!-- Website Favicon Icon -->
+    <link rel="icon" type="image/jpeg" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+    <link rel="apple-touch-icon" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- =========================================================================
+         YAHAN SE EK HI JAGAH PAR BOOK TITLE AUR VIEWS BADLEIN (SIRF YAHI EDIT KAREIN)
+         ========================================================================= -->
+    <script>
+        const BOOK_SETTINGS = {
+            bookTitle: "वक्त की धार",   // <-- Book Title yahan badlein
+            bookViews: "53K",                        // <-- Views yahan badlein (jaise "250K" ya "1.2M")
+            coverImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNr5383ulUBhDpqRe_LAgxXpgpsrvOD2XsC2kS3RwwnTREI0f_fuKrWhyeuuUpcs1DSUCY5M011NMAd_NojYjN0DzSJq7OoXJ86FncYv_Y197UlPd-sku6ltVrQEbZh49DVr6gD4WkkdXnFaEcnF1muxKbi66akjcVwnh1arjkX-jJBGPs8XECLkAkkpH5/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg",
+            headerBannerUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0abkHZK3GUaez6mw3pOI7LBx62_3ygUasiWWg0lxcjqzSXCwqlXwflBcPvo30bzIJTX5slboY2LFtcqW-0b6vrvIDlBSsFSlT8nuTpf11u7GK_uFqx1KYzcAEK0aFC9FxOb95j6EwrfuAvOkFyep_OWRGWJLyCjosEfK89LzK9_wuZvbx1t00-aeXtiRm/s1600/start.jpg",
+            siteLogoUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipa2JUqgSdfGTpJvsbhv3CLA1a_r4ReqpLK3Np6aKsQIePitUtvcLnunyfpVeOg5Enuu9LiVwHsuX4hWeq_bokbSE3aB5SHxcWEId95mIul4-Rn_daTv7aInRcR-PP3eKcbnjeDM3qR5OOVAnHp2hX47ZmYfr3kgPd7CEjSyf6DGUb17pVWpPy7i7JLxQ3/s1600/Add%20a%20heading.png"
+        };
+    </script>
+
+    <style>
+        /* ================= GLOBAL RESET & STRICT SECURITY LOCK ================= */
+        :root {
+            --primary-navy: #1e3a8a;
+            --primary-blue: #2563eb;
+            --accent-orange: #f17329;
+            --accent-gold: #d97706;
+            --surface-bg: #f1f5f9;
+            --text-dark: #0f172a;
+            --text-muted: #475569;
+            --footer-red: #d32f2f;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Segoe UI', sans-serif;
+            background-color: var(--surface-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+            touch-action: pan-x pan-y !important;
+            -ms-touch-action: pan-x pan-y !important;
+            -webkit-text-size-adjust: 100% !important;
+            -webkit-user-select: none !important;
+            -moz-user-select: none !important;
+            -ms-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+        }
+
+        img, svg {
+            max-width: 100%;
+            display: block;
+            -webkit-user-drag: none !important;
+            user-drag: none !important;
+            -webkit-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+            pointer-events: none !important;
+        }
+
+        /* ================= 1. TOP UTILITY BAR (DATE & TIME) ================= */
+        .top-utility-bar {
+            width: 100%;
+            background: linear-gradient(90deg, #0f172a 0%, #1e3a8a 100%);
+            color: #ffffff;
+            padding: 8px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12.5px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .utility-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #e2e8f0;
+        }
+
+        .utility-badge {
+            background: rgba(241, 115, 41, 0.22);
+            border: 1px solid rgba(241, 115, 41, 0.55);
+            color: #fdba74;
+            padding: 2px 10px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 11px;
+        }
+
+        .top-utility-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 600;
+        }
+
+        /* ================= 2. MAIN STICKY HEADER ================= */
+        .main-header {
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+            position: sticky;
+            top: 0;
+            z-index: 9990;
+        }
+
+        .header-inner {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 8px 22px;
+            min-height: 64px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .site-logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .site-logo img {
+            height: 46px;
+            width: auto;
+            border-radius: 6px;
+            object-fit: contain;
+        }
+
+        .nav-right-group {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-left: auto;
+        }
+
+        .navbar-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            list-style: none;
+        }
+
+        .navbar-links a {
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 600;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+
+        .navbar-links a:hover {
+            color: var(--accent-orange);
+        }
+
+        .saved-shelf-btn {
+            background: #eff6ff;
+            color: var(--primary-navy);
+            border: 1px solid #bfdbfe;
+            padding: 8px 13px;
+            border-radius: 999px;
+            font-size: 12.5px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            white-space: nowrap;
+            transition: all 0.2s;
+        }
+
+        .saved-shelf-btn:hover {
+            background: var(--primary-navy);
+            color: #ffffff;
+        }
+
+        .saved-count-pill {
+            background: var(--accent-orange);
+            color: #fff;
+            font-size: 11px;
+            padding: 1px 7px;
+            border-radius: 999px;
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 23px;
+            color: #1e293b;
+            cursor: pointer;
+        }
+
+        .mobile-nav-close-row { display: none; }
+
+        /* ================= 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE ================= */
+        .full-bleed-header-banner {
+            width: 100vw;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: linear-gradient(90deg, #1b100a 0%, #2d1a10 50%, #1b100a 100%);
+            line-height: 0;
+            position: relative;
+        }
+
+        .full-bleed-header-banner img {
+            width: 100%;
+            height: clamp(82px, 21vw, 300px);
+            max-height: 300px;
+            object-fit: fill;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .full-bleed-header-banner img {
+                width: 100%;
+                height: clamp(78px, 21vw, 155px);
+                max-height: 155px;
+                object-fit: fill;
+                display: block;
+            }
+        }
+
+        /* ================= 4. FULL-SCREEN BORDERED CONTENT READER CONTAINER ================= */
+        .reader-main-wrapper {
+            width: 100%;
+            padding: 18px 18px 28px 18px;
+        }
+
+        .reader-border-box {
+            width: 100%;
+            background: #ffffff;
+            color: #0f172a;
+            border: 2px solid #cbd5e1;
+            border-radius: 14px;
+            box-shadow: 0 10px 32px rgba(15, 23, 42, 0.08);
+            overflow: hidden;
+            transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+        }
+
+        .reader-border-box.theme-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .reader-border-box.theme-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .reader-border-box.theme-dark {
+            background-color: #0f172a;
+            color: #f1f5f9;
+            border-color: #334155;
+        }
+
+        /* ================= TOP BAR ABOVE TEXT: AI VOICE + THEME BOXES ================= */
+        .reader-controls-bar {
+            width: 100%;
+            padding: 14px 24px;
+            background: rgba(15, 23, 42, 0.04);
+            border-bottom: 1.5px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .reader-border-box.theme-cream .reader-controls-bar {
+            background: rgba(180, 145, 85, 0.12);
+            border-bottom-color: rgba(180, 145, 85, 0.35);
+        }
+
+        .reader-border-box.theme-dark .reader-controls-bar {
+            background: #1e293b;
+            border-bottom-color: #334155;
+        }
+
+        .ai-voice-toolbar {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .ai-voice-btn {
+            background: linear-gradient(135deg, #f17329 0%, #ea580c 100%);
+            color: #ffffff;
+            border: none;
+            padding: 9px 18px;
+            border-radius: 8px;
+            font-size: 13.5px;
+            font-weight: 800;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(234, 88, 12, 0.28);
+            transition: transform 0.15s ease, background 0.2s ease;
+        }
+
+        .ai-voice-btn:hover { transform: translateY(-1px); }
+
+        .ai-voice-btn.playing {
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            box-shadow: 0 4px 12px rgba(22, 163, 74, 0.32);
+        }
+
+        .ai-voice-btn.paused {
+            background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.32);
+        }
+
+        .ai-voice-stop-btn {
+            background: #dc2626;
+            color: #ffffff;
+            border: none;
+            padding: 9px 13px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .ai-voice-stop-btn:hover { background: #b91c1c; }
+
+        .ai-speed-select {
+            background: #ffffff;
+            color: #0f172a;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .ai-speed-select {
+            background: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        .ai-audio-wave {
+            display: none;
+            align-items: flex-end;
+            gap: 3px;
+            height: 16px;
+            padding: 0 4px;
+        }
+
+        .ai-audio-wave.active { display: inline-flex; }
+
+        .ai-audio-wave span {
+            width: 3px;
+            height: 100%;
+            background: #16a34a;
+            border-radius: 2px;
+            animation: audioWaveBounce 0.7s ease-in-out infinite;
+        }
+
+        .ai-audio-wave span:nth-child(2) { animation-delay: 0.15s; }
+        .ai-audio-wave span:nth-child(3) { animation-delay: 0.3s; }
+
+        @keyframes audioWaveBounce {
+            0%, 100% { height: 4px; }
+            50% { height: 16px; }
+        }
+
+        .ai-voice-status-text {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #475569;
+        }
+
+        .reader-border-box.theme-dark .ai-voice-status-text { color: #cbd5e1; }
+
+        .theme-switcher-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .desktop-theme-boxes {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .theme-box-btn {
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+            border: 2px solid transparent;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+        }
+
+        .theme-box-btn:hover { transform: translateY(-1px); }
+
+        .theme-box-btn.box-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .theme-box-btn.box-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .theme-box-btn.box-dark {
+            background-color: #0f172a;
+            color: #ffffff;
+            border-color: #475569;
+        }
+
+        .theme-box-btn.active-theme {
+            border-color: var(--accent-orange) !important;
+            box-shadow: 0 0 0 2px rgba(241, 115, 41, 0.28);
+        }
+
+        .mobile-theme-dropdown {
+            display: none;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            border: 1.5px solid #cbd5e1;
+            background-color: #ffffff;
+            color: #0f172a;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .mobile-theme-dropdown {
+            background-color: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        /* ================= FORMATTED STORY CONTENT AREA ================= */
+        .story-content-area {
+            width: 100%;
+            padding: 28px 34px 36px 34px;
+            text-align: left !important;
+            font-size: 18.5px;
+            line-height: 1.85;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        .story-book-header {
+            text-align: left;
+            padding-bottom: 18px;
+            margin-bottom: 24px;
+            border-bottom: 2px solid rgba(148, 163, 184, 0.35);
+        }
+
+        .story-book-title {
+            font-size: clamp(24px, 3vw, 34px);
+            font-weight: 800;
+            color: var(--primary-navy);
+            line-height: 1.3;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-book-title { color: #fde68a; }
+
+        .story-book-meta {
+            margin-top: 6px;
+            font-size: 13.5px;
+            font-weight: 700;
+            opacity: 0.78;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .story-chapter-heading {
+            font-size: clamp(20px, 2.4vw, 25px);
+            font-weight: 800;
+            color: #b45309;
+            margin-top: 34px;
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 1.5px solid rgba(217, 119, 6, 0.35);
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-chapter-heading {
+            color: #fbbf24;
+            border-bottom-color: rgba(251, 191, 36, 0.35);
+        }
+
+        .story-sub-heading {
+            font-size: clamp(17.5px, 2vw, 20.5px);
+            font-weight: 800;
+            color: #1e3a8a;
+            margin-top: 24px;
+            margin-bottom: 10px;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-sub-heading { color: #93c5fd; }
+
+        .story-divider {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(148, 163, 184, 0.6), rgba(148, 163, 184, 0.1));
+            margin: 26px 0;
+        }
+
+        .story-paragraph {
+            margin-bottom: 14px;
+            text-align: left !important;
+            font-weight: 400;
+            padding: 3px 6px;
+            border-radius: 6px;
+            transition: background-color 0.2s ease;
+        }
+
+        .story-paragraph.dialogue-line { font-weight: 400; }
+
+        .story-paragraph.speaking-now,
+        .story-chapter-heading.speaking-now,
+        .story-sub-heading.speaking-now {
+            background-color: rgba(241, 115, 41, 0.16);
+            box-shadow: -3px 0 0 #f17329;
+        }
+
+        .reader-border-box.theme-dark .story-paragraph.speaking-now,
+        .reader-border-box.theme-dark .story-chapter-heading.speaking-now,
+        .reader-border-box.theme-dark .story-sub-heading.speaking-now {
+            background-color: rgba(251, 191, 36, 0.18);
+            box-shadow: -3px 0 0 #fbbf24;
+        }
+
+        .story-end-bar {
+            margin-top: 32px;
+            padding-top: 20px;
+            border-top: 2px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            text-align: left;
+        }
+
+        .story-share-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 11px 22px;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(22, 163, 74, 0.28);
+        }
+
+        .story-share-btn:hover { opacity: 0.94; }
+
+        /* ================= SAVED SHELF MODAL ================= */
+        .lib-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.82);
+            backdrop-filter: blur(6px);
+            z-index: 99995;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+        }
+
+        .lib-popup {
+            background: #ffffff;
+            width: 95%;
+            max-width: 520px;
+            padding: 24px;
+            border-radius: 16px;
+            position: relative;
+            text-align: center;
+            max-height: 82vh;
+            overflow-y: auto;
+        }
+
+        .lib-close {
+            position: absolute;
+            top: 10px;
+            right: 16px;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* ================= FOOTER ================= */
+        .site-footer {
+            width: 100%;
+            background-color: var(--footer-red);
+            color: #ffffff;
+            text-align: center;
+            padding: 26px 16px;
+            margin-top: 20px;
+            font-size: 14.5px;
+            font-weight: 600;
+        }
+
+        .site-footer p {
+            margin: 4px 0;
+            color: #ffffff;
+        }
+
+        .mani-toast {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%) translateY(90px);
+            background: #0f172a;
+            color: #ffffff;
+            padding: 11px 20px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 700;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+            z-index: 999999;
+            opacity: 0;
+            transition: transform 0.35s ease, opacity 0.35s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .mani-toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+
+        @media (max-width: 768px) {
+            .utility-left { display: none; }
+            .top-utility-bar { justify-content: center; padding: 7px 12px; }
+            .header-inner { padding: 7px 12px; min-height: 56px; }
+            .site-logo img { height: 38px; }
+            .mobile-menu-toggle { display: inline-flex; position: relative; z-index: 10051; }
+
+            .navbar-links {
+                display: none;
+                position: fixed !important;
+                inset: 0 !important;
+                width: 100vw !important;
+                height: 100dvh !important;
+                background: rgba(5, 8, 15, 0.96) !important;
+                backdrop-filter: blur(14px);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 22px;
+                z-index: 10050 !important;
+            }
+            .navbar-links.open { display: flex !important; }
+            .navbar-links li a { color: #ffffff !important; font-size: 22px !important; font-weight: 800; }
+            .mobile-nav-close-row {
+                display: block !important;
+                position: absolute;
+                top: 16px;
+                right: 20px;
+            }
+            .mobile-nav-close {
+                background: none;
+                border: none;
+                color: #ffffff;
+                font-size: 34px;
+                cursor: pointer;
+            }
+
+            .reader-main-wrapper { padding: 10px 10px 20px 10px; }
+            .reader-border-box { border-radius: 10px; }
+            .reader-controls-bar { padding: 10px 12px; gap: 8px; }
+            .desktop-theme-boxes { display: none !important; }
+            .mobile-theme-dropdown { display: inline-block !important; }
+            .ai-voice-btn { padding: 8px 12px; font-size: 12.5px; }
+            .ai-speed-select { padding: 7px 8px; font-size: 12px; }
+            .story-content-area { padding: 18px 16px 26px 16px; font-size: 16.5px; line-height: 1.78; }
+        }
+    </style>
+</head>
+<body>
+
+    <script type="text/plain" id="rawBookStoryText">
+
+
+
+
+
+
+
+
+
+प्रस्तावना
+
+यह किताब किसी कहानी से शुरू नहीं होती, बल्कि एक सवाल से शुरू होती है—हम अपने आज को कहाँ छोड़ आते हैं? हम सब जीवन में आगे बढ़ना चाहते हैं, बेहतर बनना चाहते हैं, लेकिन अक्सर यह नहीं देख पाते कि हम हर दिन क्या खो रहे हैं। यह किताब उसी खोए हुए आज की तलाश है।
+
+
+
+हम ऐसे समय में जी रहे हैं जहाँ भविष्य की बातें बहुत होती हैं—कल क्या करेंगे, कल क्या बनेंगे, कल क्या बदलेंगे। लेकिन इन्हीं कल की योजनाओं के बीच आज चुपचाप निकल जाता है। यह किताब उसी चुप्पी को शब्द देने की कोशिश है। यह उन आदतों पर रोशनी डालती है, जो दिखने में छोटी हैं, लेकिन जीवन को भीतर से खोखला कर देती हैं।
+
+
+
+यह किताब किसी को दोषी ठहराने के लिए नहीं लिखी गई है। न यह उपदेश देती है, न किसी आदर्श जीवन का दावा करती है। यह केवल एक आईना है, जिसमें पाठक अपने ही जीवन की झलक देख सके। जो दिखे, वह असहज हो सकता है, लेकिन वही सच्चा है।
+
+
+
+इन पन्नों में आप किसी महान सफलता की कहानियाँ नहीं पाएँगे, बल्कि साधारण इंसान की साधारण भूलें मिलेंगी—काम को टालना, आज से भागना, कल पर भरोसा करना। क्योंकि यही भूलें सबसे ज़्यादा आम हैं, और सबसे ज़्यादा खतरनाक भी।
+
+
+
+यह किताब उन लोगों के लिए है जो यह महसूस करते हैं कि वे व्यस्त तो हैं, लेकिन संतुष्ट नहीं। जो बहुत कुछ करना चाहते हैं, लेकिन शुरुआत नहीं कर पा रहे। जो यह जानते हैं कि कुछ बदलना चाहिए, लेकिन यह नहीं जानते कि कहाँ से।
+
+
+
+हर अध्याय एक ठहराव है—भागती ज़िंदगी में खुद से मिलने का एक मौका। अगर यह किताब आपको कहीं भी रुकने पर मजबूर कर दे, सोचने पर मजबूर कर दे, या अपने आज को थोड़ा-सा बेहतर जीने की प्रेरणा दे, तो इसका उद्देश्य पूरा हो जाएगा।
+
+
+
+क्योंकि जीवन बाद में नहीं जिया जाता।
+
+जीवन हमेशा—आज में ही होता है।
+
+_______________________________________
+
+
+
+लेखक
+
+
+
+लेखक कोई ऐसा व्यक्ति नहीं है जिसने जीवन को पूरी तरह समझ लिया हो, बल्कि ऐसा इंसान है जो जीवन को समझने की कोशिश में लगातार ठोकरें खाता रहा है। यही ठोकरें, यही रुकना–चलना, और यही भीतर के सवाल इस किताब की नींव बने हैं।
+
+
+
+लेखक ने जीवन को बहुत पास से देखा है—टाले गए फैसलों में, अधूरे वादों में, और “कल कर लेंगे” कहकर खोए हुए आज में। यह किताब किसी ऊँचे मंच से दिया गया भाषण नहीं है, बल्कि अपने ही अनुभवों से निकला हुआ संवाद है। वह संवाद, जो लेखक हर दिन खुद से करता रहा है।
+
+
+
+लेखक मानता है कि जीवन की सबसे बड़ी भूल बड़े गलत फैसले नहीं होते, बल्कि वे छोटे-छोटे आज होते हैं जिन्हें हम बिना जिए छोड़ देते हैं। उसी समझ से यह किताब जन्मी है। न यह सफलता की गारंटी देती है, न असफलता से बचने के सूत्र—यह सिर्फ़ ईमानदारी से आज को देखने का साहस देती है।
+
+
+
+लेखक लिखता है क्योंकि लिखना उसके लिए खुद से मिलने का तरीका है। शब्द उसके लिए दिखावा नहीं, बल्कि स्वीकार हैं। जो लिखा गया है, वह पहले जिया गया है—या जिए जाने की कोशिश में है।
+
+
+
+यह किताब लेखक की पहचान नहीं, बल्कि उसकी खोज है।
+
+और अगर इस खोज में पाठक को अपना ही कोई सवाल, कोई डर, या कोई अधूरापन दिखाई दे जाए—तो लेखक खुद को भाग्यशाली मानेगा।
+
+
+_________________________________________________
+
+अध्याय 1 : आज से भागता इंसान
+
+
+
+आज इंसान के पास सबसे ज़्यादा चीज़ें हैं—सूचना, साधन, सुविधाएँ, अवसर—लेकिन उसके पास जो सबसे कम है, वह है आज। वह हर समय या तो बीते हुए कल में उलझा रहता है, या आने वाले कल के सपनों में खोया रहता है। आज उसके लिए केवल एक पुल बनकर रह गया है, जिस पर वह ठहरता नहीं, बस पार कर जाना चाहता है। यही आज से भागने की प्रवृत्ति धीरे-धीरे उसके जीवन को खोखला कर देती है।
+
+
+
+इंसान जब सुबह उठता है, तो उसके दिमाग़ में आज का नहीं, बल्कि कल का बोझ होता है। कल जो नहीं हो पाया, जो अधूरा रह गया, जो छूट गया—वही उसे बेचैन करता है। वह सोचता है कि आज थोड़ा आराम कर लूँ, कल सब ठीक से करूँगा। यह “कल” इतना भरोसेमंद लगता है कि आज को वह बिना अपराधबोध के कुर्बान कर देता है। उसे लगता है कि आज अगर नहीं किया तो क्या हुआ, कल तो है ही। लेकिन वह यह भूल जाता है कि कल हमेशा आज बनकर ही आता है, और अगर आज ही खोखला है तो कल भी खोखला ही होगा।
+
+
+
+आज से भागने का एक बड़ा कारण डर है। आज फैसले लेने पड़ते हैं, आज मेहनत करनी पड़ती है, आज असफल होने की संभावना होती है। कल इन सब से राहत देता है, क्योंकि कल में कुछ भी वास्तविक नहीं होता। कल सिर्फ़ कल्पना है, और कल्पना में न असफलता का दर्द होता है, न मेहनत की थकान। इसलिए इंसान कल में शरण ले लेता है। वह सोचता है—कल पढ़ लूँगा, कल बदल जाऊँगा, कल शुरुआत करूँगा। आज उसे सुरक्षित नहीं लगता, क्योंकि आज में जवाबदेही है।
+
+
+
+धीरे-धीरे यह आदत बन जाती है। इंसान हर ज़रूरी काम को कल पर टालता जाता है। जो बात आज किसी से कहनी चाहिए थी, वह कल कहने की सोचता है। जो कदम आज उठाना चाहिए था, वह कल उठाने का भरोसा रखता है। उसे लगता है कि यह टालना कोई बड़ी बात नहीं है, लेकिन यही छोटे-छोटे टालने उसके जीवन की दिशा तय कर देते हैं। एक समय आता है जब वह पीछे मुड़कर देखता है और पाता है कि उसके पास पछतावे के अलावा कुछ नहीं बचा।
+
+
+
+आज से भागने वाला इंसान अक्सर यह शिकायत करता है कि समय बहुत तेज़ भाग रहा है। उसे लगता है कि कल ही तो वह जवान था, और आज उम्र ढल गई। लेकिन सच यह है कि समय नहीं भागता, इंसान आज से भागता है। वह हर दिन को बिना जीए छोड़ देता है, और जब कई दिन ऐसे ही निकल जाते हैं, तो उसे लगता है कि समय उड़ गया। वास्तव में समय वहीं था, वही था—बस इंसान मौजूद नहीं था।
+
+
+
+आज से भागने का एक और कारण तुलना है। इंसान आज को इसलिए भी स्वीकार नहीं कर पाता क्योंकि वह खुद की तुलना दूसरों से करता है। उसे लगता है कि आज वह वहाँ नहीं है जहाँ उसे होना चाहिए था। यह सोच उसे आज से और दूर कर देती है। वह वर्तमान को स्वीकार करने के बजाय भविष्य में खुद को बेहतर देखने लगता है। लेकिन बिना आज को स्वीकार किए कोई भी भविष्य सशक्त नहीं बन सकता।
+
+
+
+आज का सामना करना साहस मांगता है। आज आईने की तरह है—यह इंसान को उसकी असल स्थिति दिखाता है। कल उसे झूठा दिलासा देता है, पर आज सच दिखाता है। इसलिए बहुत से लोग सच से बचने के लिए आज से भागते हैं। वे खुद से कहते हैं कि अभी सही समय नहीं है। लेकिन सही समय कभी नहीं आता; सही समय बनाया जाता है, और वह केवल आज में ही बनाया जा सकता है।
+
+
+
+आज से भागता इंसान अक्सर यह भी कहता है कि परिस्थितियाँ ठीक नहीं हैं। वह मानता है कि जब हालात सुधरेंगे, तब वह बदलेगा। लेकिन हालात तभी सुधरते हैं जब इंसान आज में बदलाव करता है। अगर वह हर बार परिस्थितियों का इंतज़ार करता रहेगा, तो परिस्थितियाँ भी उसका इंतज़ार करती रहेंगी, और दोनों एक-दूसरे को देखते हुए समय गँवा देंगे।
+
+
+
+धीरे-धीरे इंसान की संवेदनाएँ भी कुंद होने लगती हैं। आज को महसूस न करने वाला इंसान खुशी को भी पूरी तरह महसूस नहीं कर पाता। वह खुश होता है तो सोचता है—अभी और बेहतर होना बाकी है। दुखी होता है तो सोचता है—कल सब ठीक हो जाएगा। इस तरह वह न पूरी तरह दुखी होता है, न पूरी तरह खुश। उसका जीवन अधूरा-सा हो जाता है।
+
+
+
+आज से भागना केवल कामों तक सीमित नहीं रहता, यह रिश्तों में भी घुस जाता है। इंसान सोचता है कि आज नहीं तो कल बात कर लेंगे, आज नहीं तो कल माफ़ कर देंगे, आज नहीं तो कल समय दे देंगे। लेकिन रिश्ते आज के स्पर्श से जीवित रहते हैं। कल के वादों से नहीं। जब वह रिश्तों को भी कल पर टाल देता है, तो एक दिन पाता है कि कल तो आ गया, लेकिन रिश्ता कहीं खो गया।
+
+
+
+आज का सबसे बड़ा सच यह है कि यही एकमात्र समय है जो वास्तव में हमारे पास है। कल एक संभावना है, गारंटी नहीं। फिर भी इंसान उसी अनिश्चित कल पर भरोसा करता है और निश्चित आज को हल्के में ले लेता है। यह विरोधाभास उसके जीवन की सबसे बड़ी त्रासदी बन जाता है।
+
+
+
+आज से भागता इंसान अक्सर यह नहीं समझ पाता कि बड़े परिवर्तन छोटे आज से ही शुरू होते हैं। कोई भी महान उपलब्धि एक ही दिन में नहीं होती, लेकिन हर उपलब्धि का बीज किसी न किसी आज में ही बोया जाता है। जब वह आज को बेकार समझता है, तो वह उस बीज को बोने से इंकार कर देता है।
+
+
+
+अंततः एक दिन ऐसा आता है जब इंसान थक जाता है। वह महसूस करता है कि उसने बहुत कुछ सोचा, बहुत कुछ चाहा, लेकिन बहुत कम जिया। तब उसे एहसास होता है कि समस्या समय की नहीं थी, समस्या उसके आज से भागने की थी। लेकिन तब तक कई आज बीत चुके होते हैं, जिन्हें लौटाया नहीं जा सकता।
+
+
+
+आज से भागता इंसान अगर रुककर एक पल के लिए अपने जीवन को देखे, तो उसे समझ में आएगा कि आज कोई दुश्मन नहीं है। आज ही वह ज़मीन है जिस पर कल की इमारत खड़ी होती है। अगर ज़मीन कमज़ोर है, तो इमारत चाहे जितनी सुंदर हो, टिक नहीं सकती।
+
+
+
+यह अध्याय इसी सच्चाई की ओर इशारा करता है कि इंसान जब तक आज से भागता रहेगा, तब तक वह अपने ही जीवन से दूर रहेगा। आज को स्वीकार करना आसान नहीं है, लेकिन यही एकमात्र रास्ता है जो उसे खुद के करीब ले जा सकता है। क्योंकि जो इंसान आज को जीना सीख लेता है, वही सच में भविष्य का मालिक बनता है।
+
+_________________________________________________
+
+अध्याय 2 : कल कहकर टलता जीवन
+
+
+
+इंसान के जीवन में सबसे ज़्यादा बोला जाने वाला शब्द अगर कोई है, तो वह है—कल। यह शब्द जितना छोटा है, उतना ही खतरनाक भी। यह नज़र नहीं आता, हाथ में नहीं आता, फिर भी इंसान इसी पर सबसे ज़्यादा भरोसा करता है। कल एक ऐसा आश्वासन बन जाता है, जो कभी लिखित नहीं होता, कभी तय नहीं होता, लेकिन फिर भी जीवन के सबसे ज़रूरी फैसले उसी के हवाले कर दिए जाते हैं। धीरे-धीरे यह कल, जीवन को आगे बढ़ाने के बजाय उसे टालने का बहाना बन जाता है।
+
+
+
+कल कहकर टलता जीवन अचानक नहीं रुकता, वह धीरे-धीरे ठहरता है। पहले इंसान छोटे काम टालता है—आज नहीं, कल कर लेंगे। फिर ज़रूरी काम टलते हैं—अभी समय नहीं है, कल देखेंगे। और एक दिन वही कल, उसकी आदत बन जाता है। तब वह यह भी नहीं सोचता कि जो टल रहा है, वह जीवन ही है। उसे लगता है कि वह सिर्फ़ काम टाल रहा है, जबकि सच यह है कि वह अपने ही जीवन को टाल रहा होता है।
+
+
+
+कल का सबसे बड़ा भ्रम यह है कि वह हमेशा उपलब्ध रहेगा। इंसान मान लेता है कि कल तो आएगा ही, और जब आएगा तब सब संभाल लेंगे। वह यह नहीं समझ पाता कि कल का आना उसके हाथ में नहीं है। जो उसके हाथ में है, वह सिर्फ़ आज है, लेकिन वह उसी को सबसे कम महत्व देता है। यह विडंबना ही है कि जो सबसे अनिश्चित है, उस पर सबसे ज़्यादा भरोसा किया जाता है।
+
+
+
+कल पर टालने की मानसिकता इंसान को जिम्मेदारी से दूर ले जाती है। आज निर्णय लेने पड़ते हैं, आज परिणाम झेलने पड़ते हैं, आज गलती होने का खतरा होता है। कल इन सब से बचने का आसान रास्ता देता है। कल कह देने से इंसान खुद को अस्थायी राहत दे देता है। वह सोचता है कि अभी टाल दिया, बाद में देख लेंगे। लेकिन यह राहत बहुत महंगी पड़ती है, क्योंकि यह धीरे-धीरे उसके आत्मविश्वास को खा जाती है।
+
+
+
+जब जीवन कल पर टलता है, तो इंसान अपने भीतर एक अजीब सा बोझ महसूस करने लगता है। अधूरे काम, अधूरे फैसले, अधूरी बातें—सब मिलकर उसके मन पर दबाव बनाते हैं। वह थका हुआ महसूस करता है, बिना यह समझे कि थकान मेहनत से नहीं, टालने से पैदा हो रही है। अधूरापन उसे भीतर से खोखला करने लगता है।
+
+
+
+कल कहकर टलता जीवन सपनों को भी कमज़ोर कर देता है। सपने देखने में इंसान आगे होता है, लेकिन उन्हें पूरा करने की बारी आती है तो वह कल का सहारा ले लेता है। वह सोचता है—अभी नहीं, जब सही समय आएगा। धीरे-धीरे सपने भी यह मान लेते हैं कि उनका कोई तय समय नहीं है। एक समय ऐसा आता है जब सपने धुंधले पड़ जाते हैं, और इंसान यह भी याद नहीं कर पाता कि उसने कभी क्या चाहा था।
+
+
+
+यह कल केवल आलस्य से नहीं आता, कई बार यह डर से पैदा होता है। डर असफल होने का, डर अस्वीकार किए जाने का, डर बदलने का। कल उस डर को टालने का साधन बन जाता है। इंसान सोचता है कि आज डर लगेगा, कल शायद नहीं लगेगा। लेकिन डर कल भी वही रहता है, बस समय निकल जाता है। डर कम नहीं होता, अवसर कम हो जाते हैं।
+
+
+
+कल कहकर टलता जीवन रिश्तों में भी दरार डालता है। इंसान सोचता है—कल बात कर लेंगे, कल समय देंगे, कल माफी माँग लेंगे। लेकिन रिश्ते इंतज़ार नहीं करते। भावनाएँ आज की माँग करती हैं। जब इंसान हर भावना को कल पर टाल देता है, तो रिश्ते धीरे-धीरे ठंडे पड़ने लगते हैं। एक दिन कल आता है, लेकिन सामने वाला नहीं होता।
+
+
+
+जीवन में कई ऐसे मोड़ आते हैं जहाँ एक छोटा-सा आज पूरे भविष्य को बदल सकता है। लेकिन कल की आदत इंसान की आँखों पर पट्टी बाँध देती है। वह उन मोड़ों को पहचान ही नहीं पाता। वह सोचता है कि अवसर फिर आएगा। लेकिन अवसर बार-बार नहीं आते, और जब आते हैं, तो आज के रूप में ही आते हैं।
+
+
+
+कल कहकर टलता जीवन आत्मसम्मान को भी चोट पहुँचाता है। इंसान जब बार-बार खुद से किए वादे पूरे नहीं कर पाता, तो धीरे-धीरे वह खुद पर भरोसा खोने लगता है। वह खुद को कमजोर समझने लगता है, जबकि समस्या उसकी क्षमता में नहीं, उसकी आदत में होती है। कल की आदत उसे भीतर से तोड़ती रहती है।
+
+
+
+एक समय ऐसा भी आता है जब इंसान खुद को समझाने लगता है कि अभी जीवन पड़ा है। वह मान लेता है कि उम्र, समय, अवसर—सब बहुत हैं। यह भ्रम उसे और लापरवाह बना देता है। लेकिन समय चुपचाप निकलता रहता है। वह न चेतावनी देता है, न शोर मचाता है। जब इंसान को इसका एहसास होता है, तब तक बहुत कुछ हाथ से निकल चुका होता है।
+
+
+
+कल पर टलता जीवन अक्सर पछतावे में बदल जाता है। जब इंसान पीछे मुड़कर देखता है, तो उसे अपने किए से ज़्यादा अपने न किए हुए काम याद आते हैं। वे बातें जो कही नहीं गईं, वे कदम जो उठाए नहीं गए, वे मौके जो जाने दिए गए—सब मिलकर उसे कचोटते हैं। तब वह समझता है कि कल ने उससे कितना कुछ छीन लिया।
+
+
+
+कल की सबसे खतरनाक बात यह है कि वह कभी दोषी नहीं ठहराया जाता। इंसान अपनी नाकामी का दोष परिस्थितियों को देता है, लोगों को देता है, समय को देता है—लेकिन उस कल को नहीं, जिसे उसने खुद चुना था। वह यह स्वीकार नहीं कर पाता कि उसने अपने जीवन को खुद ही टाला था।
+
+
+
+जीवन तब आगे बढ़ता है जब इंसान कल के मोह से बाहर आता है। जब वह यह समझता है कि कल कोई जादुई दिन नहीं है, बल्कि आज का ही बढ़ा हुआ रूप है। अगर आज खाली है, तो कल भी खाली होगा। अगर आज में साहस नहीं है, तो कल में भी नहीं होगा। यह समझ आते ही इंसान के भीतर एक हलचल शुरू होती है।
+
+
+
+कल कहकर टलता जीवन तब रुकता है जब इंसान आज को अपनाने का फैसला करता है। यह फैसला आसान नहीं होता, क्योंकि आज में जिम्मेदारी है, मेहनत है, और असफलता का खतरा है। लेकिन आज में ही सच्चा जीवन भी है। जो इंसान आज को चुन लेता है, वह धीरे-धीरे कल को भी अपने पक्ष में कर लेता है।
+
+
+
+यह अध्याय इस सच्चाई को उजागर करता है कि जीवन को टालने का सबसे आसान और सबसे घातक तरीका है—कल। जब तक इंसान कल के भरोसे जीता रहेगा, तब तक उसका जीवन अधर में लटका रहेगा। और जिस दिन वह कल से आँखें हटाकर आज को देख लेता है, उसी दिन उसका जीवन सच में चलना शुरू करता है।
+
+_________________________________________________
+
+अध्याय 3 : टूटते संकल्प, बढ़ती उम्र
+
+
+
+संकल्प इंसान के जीवन की वह डोर होते हैं जिनसे वह अपने आज को भविष्य से बाँधता है। जब यह डोर मज़बूत होती है, तो जीवन आगे बढ़ता है; जब यह ढीली पड़ती है, तो जीवन वहीं ठहर जाता है। उम्र बढ़ना एक स्वाभाविक प्रक्रिया है, लेकिन संकल्पों का टूटना कोई मजबूरी नहीं, बल्कि धीरे-धीरे पनपती आदत है। यही आदत समय के साथ इंसान को भीतर से कमज़ोर कर देती है।
+
+
+
+बचपन और युवावस्था में इंसान संकल्प बड़े उत्साह से करता है। उसे लगता है कि समय बहुत है, ऊर्जा बहुत है, और सब कुछ संभव है। वह अपने लिए नियम बनाता है, लक्ष्य तय करता है, और खुद से वादे करता है। लेकिन जैसे-जैसे उम्र बढ़ती है, संकल्पों की जगह समझौते लेने लगते हैं। वह खुद से कहने लगता है—अब इतना ज़रूरी नहीं, अब इतना करना मुश्किल है, अब समय नहीं बचा। इस तरह संकल्प धीरे-धीरे टूटने लगते हैं।
+
+
+
+टूटते संकल्पों का सबसे बड़ा कारण समय की कमी नहीं, बल्कि प्राथमिकताओं का बदलना है। इंसान अपने आराम को, अपने डर को, अपनी सुविधा को संकल्पों से ऊपर रख देता है। वह जानता है कि जो करना चाहिए, वह कर सकता है, लेकिन वह करता नहीं। यह न करने की आदत ही उसके संकल्पों को खोखला बना देती है। बाहर से वह व्यस्त दिखता है, भीतर से वह खाली होता चला जाता है।
+
+
+
+हर टूटा हुआ संकल्प इंसान के आत्मविश्वास पर एक छोटी-सी चोट करता है। पहली बार यह चोट महसूस नहीं होती, दूसरी बार हल्की-सी चुभन होती है, लेकिन बार-बार टूटते संकल्प इंसान को यह मानने पर मजबूर कर देते हैं कि वह खुद पर भरोसा नहीं कर सकता। वह दूसरों से किए वादे तो किसी तरह निभा लेता है, लेकिन खुद से किए वादों को सबसे पहले तोड़ देता है।
+
+
+
+उम्र बढ़ने के साथ इंसान अक्सर यह बहाना बना लेता है कि अब बदलाव का समय निकल गया है। वह सोचता है कि जो होना था, हो गया; जो नहीं हुआ, वह अब नहीं हो सकता। यह सोच उसे निष्क्रिय बना देती है। जबकि सच्चाई यह है कि उम्र बढ़ने से अवसर कम नहीं होते, बल्कि संकल्प कमजोर होने से अवसर हाथ से निकलते हैं।
+
+
+
+टूटते संकल्प इंसान को धीरे-धीरे अपने ही जीवन से समझौता करना सिखा देते हैं। वह वही जीवन स्वीकार कर लेता है जो उसे मिला है, न कि वह जो वह बना सकता था। वह अपने सपनों को यथार्थ के नाम पर छोटा कर देता है। उसे लगता है कि यही समझदारी है, जबकि वास्तव में यह थकान होती है—मन की थकान, इच्छाओं की थकान।
+
+
+
+उम्र का बढ़ना इंसान को अनुभव देता है, लेकिन टूटते संकल्प उस अनुभव को बोझ में बदल देते हैं। वह अनुभव, जो मार्गदर्शन कर सकता था, डर बन जाता है। वह कहता है—मैं जानता हूँ, मैंने देखा है, यह नहीं हो सकता। इस तरह अनुभव और संकल्प के बीच टकराव शुरू हो जाता है, और अक्सर संकल्प हार जाता है।
+
+
+
+टूटते संकल्प केवल बड़े लक्ष्यों तक सीमित नहीं रहते। वे छोटी आदतों में भी दिखते हैं। आज समय पर उठने का संकल्प, आज सच बोलने का संकल्प, आज खुद के लिए समय निकालने का संकल्प—ये सब धीरे-धीरे टूटते हैं। इंसान सोचता है कि यह छोटी बातें हैं, लेकिन यही छोटी बातें मिलकर उसके जीवन की दिशा तय करती हैं।
+
+
+
+उम्र बढ़ने के साथ इंसान अपने भीतर एक अजीब-सा डर पाल लेता है—गलती करने का डर। वह सोचता है कि अब गलती की गुंजाइश नहीं है। यह डर उसे कुछ नया शुरू करने से रोकता है। जबकि सच्चाई यह है कि गलती न करने का डर ही सबसे बड़ी गलती बन जाता है। टूटते संकल्प इसी डर की देन होते हैं।
+
+
+
+एक समय ऐसा आता है जब इंसान अपने वर्तमान को अपनी उम्र के हिसाब से सही ठहराने लगता है। वह कहता है—इस उम्र में इतना ही काफी है। यह वाक्य सुनने में शांत लगता है, लेकिन इसके पीछे छिपी हार बहुत गहरी होती है। यह हार बाहर की नहीं, भीतर की होती है। यह वह पल होता है जब संकल्प पूरी तरह चुप हो जाते हैं।
+
+
+
+टूटते संकल्प इंसान को यह भी सिखा देते हैं कि वह खुद से अपेक्षा कम रखे। वह खुद को चुनौती देना बंद कर देता है। वह सुरक्षित जीवन को चुनता है, भले ही वह जीवन उसे संतोष न दे। उम्र बढ़ती जाती है, लेकिन भीतर की आग बुझती जाती है।
+
+
+
+जब इंसान पीछे मुड़कर देखता है, तो उसे यह एहसास होता है कि उम्र से ज़्यादा उसे अपने टूटे संकल्पों का अफ़सोस है। वह सोचता है कि अगर उसने कुछ संकल्प निभा लिए होते, तो आज उसका जीवन अलग होता। यह एहसास देर से आता है, लेकिन जब आता है, तो बहुत भारी होता है।
+
+
+
+यह अध्याय इस सच्चाई को सामने रखता है कि उम्र का बढ़ना प्राकृतिक है, लेकिन संकल्पों का टूटना विकल्प है। इंसान चाहे तो हर उम्र में अपने संकल्पों को जीवित रख सकता है। फर्क सिर्फ़ इतना है कि क्या वह अपने आज को अपनी सुविधा से ज़्यादा महत्व देता है, या अपने संकल्पों से।
+
+
+
+जब संकल्प जीवित रहते हैं, तो उम्र सिर्फ़ एक संख्या रह जाती है। और जब संकल्प टूट जाते हैं, तो वही उम्र इंसान के लिए एक बहाना बन जाती है। जीवन की असली परीक्षा उम्र की नहीं, संकल्पों की होती है।
+
+________________________________________________
+
+अध्याय 4 : समय की चुप्पी और हमारी बहानेबाज़ी
+
+
+
+समय कभी शोर नहीं मचाता। वह न शिकायत करता है, न चेतावनी देता है, न यह बताता है कि वह कितना कीमती है। वह बस चलता रहता है—शांत, निरंतर और निष्पक्ष। इंसान ही है जो समय की इस चुप्पी को अपनी सहूलियत समझ लेता है। उसे लगता है कि जब तक समय कुछ कह नहीं रहा, तब तक सब ठीक है। इसी भ्रम में वह बहाने गढ़ता है, टालता है, और सोचता है कि अभी कोई जल्दी नहीं है।
+
+
+
+समय की चुप्पी दरअसल उसकी सबसे बड़ी ताक़त है। वह बिना रुके आगे बढ़ता रहता है, चाहे इंसान जागे या सोए, चाहे वह मेहनत करे या बहाने बनाए। इंसान को यह चुप्पी धोखा देती है। अगर समय शोर मचाता, तो शायद इंसान डर जाता, संभल जाता। लेकिन चुप्पी में बहाने पनपते हैं। बहाने हमेशा शोर में नहीं, खामोशी में जन्म लेते हैं।
+
+
+
+बहाने इंसान को तुरंत राहत देते हैं। वह खुद से कहता है—आज मन ठीक नहीं है, हालात सही नहीं हैं, जिम्मेदारियाँ ज़्यादा हैं। हर बहाना उसे आज से बचा लेता है। वह सोचता है कि उसने कोई गलत काम नहीं किया, बस परिस्थिति ने रोक दिया। लेकिन समय इन बहानों को सुनता नहीं। उसके लिए हर बहाना एक खोया हुआ पल है।
+
+
+
+समय की चुप्पी इंसान को यह भ्रम देती है कि उसके पास बहुत कुछ बाकी है। वह सोचता है—कल भी वही 24 घंटे होंगे, अगले महीने भी वही समय मिलेगा, अगले साल भी वही अवसर होंगे। लेकिन समय कभी यह वादा नहीं करता। वह बस आगे बढ़ता है। इंसान उसकी चुप्पी को स्थिरता समझ लेता है, जबकि वह सबसे तेज़ गति से चल रहा होता है।
+
+
+
+बहाने अक्सर सच्चाई से भागने का तरीका होते हैं। जब इंसान को अपने भीतर झाँकना मुश्किल लगता है, तो वह बाहरी कारण ढूँढ लेता है। वह समय को दोष देता है—समय नहीं मिला। जबकि सच यह होता है कि उसने समय को प्राथमिकता नहीं दी। समय कभी नहीं कहता कि मैं नहीं हूँ; इंसान खुद तय करता है कि वह किसे समय देगा और किसे नहीं।
+
+
+
+समय की चुप्पी इंसान की बहानेबाज़ी को उजागर नहीं करती, लेकिन उसका परिणाम ज़रूर दिखाती है। धीरे-धीरे अवसर कम होने लगते हैं, रिश्ते कमजोर होने लगते हैं, सपने धुंधले पड़ने लगते हैं। तब इंसान चौंकता है और कहता है—पता नहीं समय कहाँ चला गया। समय वहीं था, बस इंसान बहानों में उलझा हुआ था।
+
+
+
+बहाने सिर्फ़ कामों तक सीमित नहीं रहते, वे भावनाओं में भी घुस जाते हैं। इंसान कहता है—अभी कहने का मन नहीं है, अभी जताने का समय नहीं है। वह सोचता है कि भावनाएँ बाद में भी ज़ाहिर की जा सकती हैं। लेकिन समय भावनाओं का इंतज़ार नहीं करता। जो भावना आज नहीं कही गई, वह कल अपनी तीव्रता खो देती है।
+
+
+
+समय की चुप्पी का एक खतरनाक पहलू यह है कि वह इंसान को चेतावनी नहीं देती कि अब देर हो रही है। देर का एहसास तब होता है जब देर हो चुकी होती है। तब बहाने भी साथ छोड़ देते हैं। इंसान के पास केवल यह सवाल बचता है—काश उस दिन मैंने बहाना न बनाया होता।
+
+
+
+बहाने इंसान को धीरे-धीरे खुद से दूर कर देते हैं। वह अपने भीतर जानता है कि वह टाल रहा है, लेकिन वह इसे स्वीकार नहीं करता। यह अस्वीकार उसे असहज करता है, और उस असहजता से बचने के लिए वह और बहाने गढ़ता है। यह एक चक्र बन जाता है, जिससे बाहर निकलना मुश्किल होता जाता है।
+
+
+
+समय की चुप्पी इंसान को यह भी सिखाती है कि समय निष्पक्ष है। वह किसी के लिए नहीं रुकता, किसी को विशेष अवसर नहीं देता। जो समझदारी से उसका उपयोग करता है, उसे वह आगे बढ़ने देता है। जो बहानों में उसे गँवाता है, उसे वह पीछे छोड़ देता है—बिना किसी भेदभाव के।
+
+
+
+बहाने अक्सर बहुत तर्कसंगत लगते हैं। वे इतने समझदार लगते हैं कि इंसान खुद को दोषी महसूस ही नहीं करता। लेकिन समय को तर्क समझ में नहीं आते। वह परिणाम समझता है। परिणाम यह दिखाते हैं कि किसने समय का सम्मान किया और किसने नहीं।
+
+
+
+एक दिन इंसान महसूस करता है कि समय की चुप्पी अब उसे डराने लगी है। उसे एहसास होता है कि यह चुप्पी उसकी दोस्त नहीं थी, बल्कि एक परीक्षा थी। और वह उस परीक्षा में बहानों के सहारे हारता चला गया। तब वह समझता है कि समय कभी उसका दुश्मन नहीं था, उसकी बहानेबाज़ी थी।
+
+
+
+यह अध्याय यह स्पष्ट करता है कि समय की चुप्पी को हल्के में लेना सबसे बड़ी भूल है। समय बोलता नहीं, लेकिन बहुत कुछ कह जाता है। और इंसान जब तक बहानों के पीछे छिपा रहता है, तब तक वह उस चुप्पी की भाषा समझ नहीं पाता। जिस दिन वह बहानों को छोड़ देता है, उसी दिन समय उसके लिए अर्थपूर्ण होना शुरू करता है।
+
+_________________________________________________
+
+
+अध्याय 5 : जो सोचा था, जो हुआ नहीं
+
+
+
+इंसान अपने जीवन की शुरुआत उम्मीदों से करता है। वह बहुत कुछ सोचता है—कैसा बनेगा, कहाँ पहुँचेगा, लोग उसे कैसे जानेंगे। उसके मन में भविष्य की एक स्पष्ट तस्वीर होती है, जिसमें सब कुछ उसकी कल्पना के अनुसार चलता है। लेकिन जैसे-जैसे समय बीतता है, वह तस्वीर धुंधली होने लगती है। एक दिन वह रुककर देखता है और महसूस करता है कि जो उसने सोचा था, वह हुआ नहीं। यहीं से भीतर एक चुप-सी टीस जन्म लेती है।
+
+
+
+जो सोचा था और जो हुआ नहीं, उसके बीच का अंतर ही इंसान को सबसे ज़्यादा परेशान करता है। यह अंतर बाहर से दिखाई नहीं देता, लेकिन भीतर लगातार सवाल खड़े करता रहता है। इंसान खुद से पूछता है—क्या मैंने गलत सोचा था, या सही किया ही नहीं? वह इन सवालों से बचने की कोशिश करता है, लेकिन ये सवाल उसका पीछा नहीं छोड़ते।
+
+
+
+अक्सर इंसान मान लेता है कि उसकी असफलताओं का कारण बाहरी परिस्थितियाँ हैं। वह सोचता है कि अगर हालात बेहतर होते, अगर लोग साथ देते, अगर समय सही होता, तो उसका जीवन वैसा ही होता जैसा उसने सोचा था। यह सोच उसे कुछ देर के लिए राहत देती है, लेकिन सच्चाई को ढक नहीं पाती। क्योंकि हर परिस्थिति के बीच भी कुछ लोग वही बनते हैं, जो वे बनना चाहते हैं।
+
+
+
+जो नहीं हुआ, उसका दुख उतना नहीं होता जितना यह एहसास कि वह हो सकता था। यह “हो सकता था” इंसान को भीतर से तोड़ता है। वह हर खोए हुए मौके को याद करता है, हर अधूरे फैसले को गिनता है। वह समझता है कि उसने जीवन से कम नहीं चाहा, लेकिन शायद कम जिया।
+
+
+
+धीरे-धीरे इंसान अपने सपनों को ही दोष देने लगता है। वह कहता है—मैंने ज़्यादा सोच लिया था, मेरी उम्मीदें ही गलत थीं। यह सोच उसे अपने भीतर समझौता करना सिखा देती है। वह खुद को यह यकीन दिलाने लगता है कि कम में संतोष ही समझदारी है। लेकिन यह संतोष अक्सर थकान से पैदा होता है, शांति से नहीं।
+
+
+
+जो सोचा था, वह इसलिए भी नहीं हुआ क्योंकि इंसान ने कई बार आज को नज़रअंदाज़ किया। उसने भविष्य की कल्पना तो की, लेकिन वर्तमान में ज़रूरी कदम नहीं उठाए। उसने मंज़िल देखी, लेकिन रास्ते पर चलने से बचता रहा। इस अंतर को वह बाद में समझता है, जब बहुत सा समय निकल चुका होता है।
+
+
+
+यह एहसास इंसान के आत्मसम्मान को भी प्रभावित करता है। वह खुद को दूसरों से तुलना करने लगता है। वह देखता है कि कुछ लोग वही पा चुके हैं, जो उसने कभी सोचा था। यह तुलना उसे और कमज़ोर कर देती है। वह खुद को कमतर समझने लगता है, जबकि सच्चाई यह होती है कि हर जीवन की गति अलग होती है।
+
+
+
+जो नहीं हुआ, उसके कारण इंसान कई बार वर्तमान को भी खराब कर लेता है। वह अपने आज की अच्छाइयों को देख ही नहीं पाता, क्योंकि उसकी आँखें उस भविष्य पर टिकी रहती हैं जो कभी आया ही नहीं। इस तरह वह दो बार हारता है—एक बार उस सपने में, जो पूरा नहीं हुआ, और दूसरी बार उस वर्तमान में, जिसे उसने जीने नहीं दिया।
+
+
+
+समय के साथ यह दूरी एक बोझ बन जाती है। इंसान बाहर से सामान्य दिखता है, लेकिन भीतर लगातार यह सोचता रहता है कि उसका जीवन कुछ और हो सकता था। यह “कुछ और” उसे बेचैन करता है। वह न पूरी तरह आगे बढ़ पाता है, न पूरी तरह पीछे छोड़ पाता है।
+
+
+
+जो सोचा था और जो हुआ नहीं, उसके बीच का अंतर तब और गहरा हो जाता है जब इंसान अपने भीतर ईमानदारी से झाँकने से डरता है। वह यह स्वीकार नहीं कर पाता कि कई बार उसने खुद ही रास्ता नहीं चुना। उसने जोखिम से बचा, बदलाव से बचा, और यही बचाव उसे वहाँ ले आया जहाँ वह है।
+
+
+
+यह अध्याय किसी को दोषी ठहराने के लिए नहीं है। यह सिर्फ़ यह दिखाने के लिए है कि सोचने और करने के बीच की दूरी कितनी भारी पड़ सकती है। सपने देखना गलत नहीं है, लेकिन उन्हें आज में उतारना ज़रूरी है। बिना कर्म के सपना सिर्फ़ एक कल्पना बनकर रह जाता है।
+
+
+
+अंततः इंसान को यह समझना पड़ता है कि जो हुआ नहीं, वह हमेशा के लिए तय नहीं होता। जीवन रुकता नहीं, बस दिशा बदलता है। अगर वह आज को पकड़ ले, तो शायद आगे का रास्ता अभी भी बदला जा सकता है। लेकिन इसके लिए उसे पहले यह स्वीकार करना होगा कि जो सोचा था, वह इसलिए नहीं हुआ क्योंकि उसने आज को हल्के में लिया।
+
+
+
+यह अध्याय इसी स्वीकार की ओर इशारा करता है। स्वीकार कि जीवन वैसा नहीं चला जैसा सोचा था, लेकिन इसका मतलब यह नहीं कि अब कुछ हो ही नहीं सकता। जब इंसान अपने आज को पूरी तरह स्वीकार कर लेता है, तभी वह उस दूरी को कम कर सकता है जो उसके सपनों और उसके जीवन के बीच बन गई है।
+
+_________________________________________________
+
+अध्याय 6 : आदत बन चुका टालना
+
+
+
+टालना शुरुआत में एक चुनाव होता है, लेकिन धीरे-धीरे वही चुनाव आदत बन जाता है। इंसान यह समझ ही नहीं पाता कि कब उसने किसी काम को टालना शुरू किया और कब वह खुद टालने वाला इंसान बन गया। उसे लगता है कि वह सिर्फ़ कुछ कामों को बाद के लिए रख रहा है, जबकि सच यह होता है कि वह अपने जीवन को ही बाद के लिए टाल रहा होता है।
+
+
+
+आदत बन चुका टालना अचानक नहीं आता। यह छोटे-छोटे फैसलों से बनता है। आज नहीं, कल; अभी नहीं, बाद में; अभी मन नहीं है—ये शब्द धीरे-धीरे इंसान की सोच का हिस्सा बन जाते हैं। शुरू में उसे लगता है कि वह स्थिति के अनुसार निर्णय ले रहा है, लेकिन असल में स्थिति उसके निर्णय लेने लगती है।
+
+
+
+टालने की आदत इंसान को यह भ्रम देती है कि उसके पास समय बहुत है। वह मान लेता है कि वह जब चाहे तब शुरू कर सकता है। यही भ्रम उसे सबसे ज़्यादा नुकसान पहुँचाता है। क्योंकि समय कभी ठहरा नहीं रहता, और जब वह शुरू करने के लिए तैयार होता है, तब तक बहुत कुछ बदल चुका होता है।
+
+
+
+आदत बन चुका टालना आत्मअनुशासन को धीरे-धीरे खत्म कर देता है। इंसान खुद से कहता है कि वह बाद में बेहतर तरीके से करेगा। लेकिन यह “बेहतर” कभी आता नहीं। वह खुद से किए गए छोटे वादे तोड़ता रहता है, और यही छोटे टूटे हुए वादे उसके भीतर एक चुप-सी हार पैदा कर देते हैं।
+
+
+
+टालने की आदत मेहनत से नहीं, टकराव से बचाती है। इंसान उस काम को टालता है, जिसमें असुविधा हो, डर हो, या असफलता की संभावना हो। वह आराम को चुनता है और चुनौती को टाल देता है। धीरे-धीरे वह चुनौती से इतना दूर हो जाता है कि उसे लगता है कि चुनौती उसके बस की ही नहीं है।
+
+
+
+आदत बन चुका टालना इंसान को हमेशा तैयारी की स्थिति में रखता है, लेकिन कभी शुरुआत की स्थिति में नहीं आने देता। वह कहता है—थोड़ा और सीख लूँ, थोड़ा और सोच लूँ, थोड़ा और सही समय का इंतज़ार कर लूँ। यह इंतज़ार ही उसकी दिनचर्या बन जाता है। और एक दिन उसे एहसास होता है कि वह सिर्फ़ इंतज़ार करता रहा, जीया नहीं।
+
+
+
+टालने की आदत रिश्तों में भी गहराई से असर डालती है। इंसान भावनाओं को टालता है, बातचीत को टालता है, सुलह को टालता है। वह सोचता है कि बाद में सब ठीक कर लेंगे। लेकिन बाद में अक्सर दूरी बढ़ चुकी होती है। जो बात आज कही जा सकती थी, वह कल अपना महत्व खो देती है।
+
+
+
+आदत बन चुका टालना इंसान को अपने भीतर असंतोष से भर देता है। वह बाहर से सामान्य दिखता है, लेकिन भीतर जानता है कि वह खुद के साथ ईमानदार नहीं है। यह असंतोष उसे बेचैन करता है, और उस बेचैनी से बचने के लिए वह और ज़्यादा टालने लगता है। यह एक दुष्चक्र बन जाता है।
+
+
+
+टालने की आदत इंसान की पहचान का हिस्सा बन जाती है। लोग उसे गंभीरता से लेना बंद कर देते हैं। उसके शब्दों में वजन नहीं रहता, क्योंकि उसके कार्य समय पर नहीं आते। धीरे-धीरे वह भी खुद को हल्के में लेने लगता है। यह सबसे खतरनाक अवस्था होती है, जब इंसान खुद की नज़र में ही गिरने लगता है।
+
+
+
+एक समय ऐसा आता है जब इंसान यह मान लेता है कि वह ऐसा ही है। वह टालने को अपने स्वभाव का हिस्सा मान लेता है। यह स्वीकार उसे बदलने की संभावना से भी दूर कर देता है। वह सोचता है कि अब कुछ बदलना मुश्किल है। जबकि सच्चाई यह होती है कि आदतें बनी हैं, तो बदली भी जा सकती हैं।
+
+
+
+आदत बन चुका टालना इंसान को वर्तमान से काट देता है। वह हमेशा अधूरे भविष्य में जीता है। न उसका आज पूरा होता है, न उसका कल स्पष्ट होता है। वह लगातार बीच में अटका रहता है। यही अटकाव उसके जीवन को भारी बना देता है।
+
+
+
+यह अध्याय यह बताने के लिए है कि टालना कोई मासूम आदत नहीं है। यह धीरे-धीरे इंसान के समय, आत्मविश्वास और संभावनाओं को खा जाता है। जब तक इंसान इसे पहचानता है, तब तक यह उसकी जड़ों में उतर चुका होता है।
+
+
+
+लेकिन पहचान ही बदलाव की पहली सीढ़ी है। जिस दिन इंसान यह स्वीकार कर लेता है कि उसने टालने को अपनी आदत बना लिया है, उसी दिन से वह उस आदत को तोड़ना शुरू कर सकता है। क्योंकि जीवन बाद में नहीं, केवल आज में ही जिया जा सकता है।
+
+_________________________________________________
+
+अध्याय 7 : खोया हुआ आज, अधूरा कल
+
+
+
+इंसान अक्सर यह मानकर चलता है कि आज चला गया तो क्या हुआ, कल तो बेहतर होगा। उसे लगता है कि एक दिन की चूक कुछ नहीं बिगाड़ती। लेकिन यही सोच धीरे-धीरे उसके जीवन की सबसे बड़ी भूल बन जाती है। क्योंकि हर खोया हुआ आज, आने वाले कल को अधूरा बना देता है। आज और कल के बीच का रिश्ता बहुत गहरा है—आज की लापरवाही कल की कमी बन जाती है।
+
+
+
+आज को खोना अचानक नहीं होता। यह तब होता है जब इंसान वर्तमान में मौजूद नहीं रहता। वह शरीर से आज में होता है, लेकिन मन से कहीं और। वह काम करता है, लेकिन पूरी तरह नहीं। वह रिश्तों में होता है, लेकिन जुड़ा नहीं होता। इस अधूरेपन में आज धीरे-धीरे फिसल जाता है, और इंसान को पता भी नहीं चलता।
+
+
+
+जब आज खोता है, तो कल अपने आप बेहतर नहीं हो जाता। बल्कि कल पर बोझ बढ़ जाता है। जो जिम्मेदारी आज निभानी थी, वह कल ढोनी पड़ती है। जो मेहनत आज करनी थी, वह कल भारी लगती है। इस तरह कल शुरू होने से पहले ही थका हुआ होता है।
+
+
+
+खोया हुआ आज इंसान के आत्मसम्मान को भी प्रभावित करता है। वह जानता है कि उसने अपने समय का सही उपयोग नहीं किया। यह एहसास उसे भीतर से खाता है। वह खुद को समझाता है कि कोई बात नहीं, आगे संभाल लेंगे। लेकिन यह समझाना असल में एक और आज को खोने की तैयारी होती है।
+
+
+
+अधूरा कल केवल कामों में नहीं दिखता, यह भावनाओं में भी दिखाई देता है। जब इंसान आज किसी को समय नहीं देता, तो कल उसका रिश्ता अधूरा रह जाता है। जब वह आज अपनी बात नहीं कहता, तो कल उसके भीतर अनकहे शब्द जमा हो जाते हैं। ये अनकहे शब्द धीरे-धीरे दूरी बना देते हैं।
+
+
+
+इंसान अक्सर सोचता है कि कल उसे ज्यादा ऊर्जा मिलेगी, ज्यादा समय मिलेगा। लेकिन ऊर्जा और समय कोई अलग से आने वाली चीज़ नहीं हैं। वे आज के व्यवहार से ही बनते हैं। जो इंसान आज खुद को थका देता है, वह कल भी थका ही रहता है—सिर्फ़ कारण बदल जाता है।
+
+
+
+खोया हुआ आज इंसान को अवसरों से भी दूर कर देता है। अवसर आज आते हैं, कल नहीं। कल सिर्फ़ उनके परिणाम आते हैं। जो आज चूक गया, वह कल सिर्फ़ अफ़सोस करता है। इंसान यह बात बहुत देर से समझता है, जब अवसर हाथ से निकल चुके होते हैं।
+
+
+
+अधूरा कल इंसान को लगातार बेचैन रखता है। वह न पूरी तरह आज में जी पाता है, न कल के लिए तैयार हो पाता है। उसके भीतर एक स्थायी असंतोष बना रहता है। यह असंतोष उसे और आज खोने की ओर धकेलता है।
+
+
+
+खोया हुआ आज इंसान को यह भ्रम भी देता है कि वह व्यस्त है। वह दिन भर भागता है, लेकिन अंत में कुछ ठोस नहीं होता। वह समझता है कि वह मेहनत कर रहा है, जबकि सच यह होता है कि वह केवल समय खर्च कर रहा है। मेहनत और व्यस्तता में यही फर्क है।
+
+
+
+जब इंसान बार-बार आज खोता है, तो कल की उम्मीद भी कमजोर पड़ने लगती है। वह भविष्य को लेकर उत्साहित नहीं रह पाता। उसे लगता है कि कुछ बदलेगा नहीं। यह निराशा उसे निष्क्रिय बना देती है, और यही निष्क्रियता एक और आज को खो देती है।
+
+
+
+एक दिन इंसान रुककर देखता है और महसूस करता है कि उसका कल कभी पूरा ही नहीं हुआ। हर कल के साथ कोई न कोई कमी रही। तब उसे समझ आता है कि समस्या कल में नहीं थी, समस्या आज में थी। उसने हर आज को हल्के में लिया था।
+
+
+
+यह अध्याय इस सच्चाई को सामने रखता है कि आज और कल एक-दूसरे से अलग नहीं हैं। आज का हर क्षण कल की नींव है। अगर नींव कमजोर है, तो इमारत अधूरी ही रहेगी। इंसान जब तक इस संबंध को नहीं समझता, तब तक वह हर दिन कुछ न कुछ खोता रहेगा।
+
+
+
+खोया हुआ आज वापस नहीं आता। लेकिन जो आज अभी मौजूद है, वह अभी भी बचाया जा सकता है। जब इंसान यह समझ लेता है कि हर आज की कीमत है, तभी उसका कल पूरा होने लगता है। क्योंकि पूरा कल, केवल जिया हुआ आज मांगता है।
+
+_________________________________________________
+
+अध्याय 8 : समय नहीं रुकता, हम रुक जाते हैं
+
+
+
+इंसान अक्सर यह कहता है कि समय बहुत तेज़ भाग रहा है। उसे लगता है कि कल ही उसने शुरुआत की थी और आज सब कुछ बदल गया। वह समय को दोष देता है, मानो समय ने उसके साथ कोई चाल चल दी हो। लेकिन सच्चाई इससे बिल्कुल उलटी है। समय कभी नहीं रुकता, न तेज़ चलता है, न धीमा। वह बस चलता रहता है। रुकता है तो इंसान—अपने डर, आदतों और भ्रमों में।
+
+
+
+समय हर दिन वही गति रखता है। सूरज उतने ही समय में उगता और ढलता है, रात उतनी ही लंबी होती है, दिन उतना ही। फर्क सिर्फ़ इतना है कि इंसान उस समय में कितना मौजूद है। जब वह जीवन में आगे बढ़ रहा होता है, तो समय सामान्य लगता है। जब वह ठहर जाता है, तो उसे लगता है कि समय भाग गया।
+
+
+
+इंसान रुकता तब है जब वह बदलाव से डरता है। वह जानता है कि आगे बढ़ने के लिए उसे कुछ छोड़ना पड़ेगा—पुरानी आदतें, पुरानी सोच, पुराने बहाने। यह छोड़ना उसे असुरक्षित लगता है। इसलिए वह वहीं खड़ा रह जाता है जहाँ उसे जाना नहीं चाहिए था। समय आगे बढ़ जाता है, और वह पीछे छूट जाता है।
+
+
+
+रुक जाना हमेशा दिखाई नहीं देता। बाहर से इंसान व्यस्त दिख सकता है—काम करता हुआ, बोलता हुआ, भागता हुआ। लेकिन भीतर वह ठहरा होता है। उसकी सोच नहीं बढ़ती, उसका साहस नहीं बढ़ता, उसका दृष्टिकोण नहीं बदलता। यह भीतर का ठहराव सबसे खतरनाक होता है, क्योंकि इसमें समय का एहसास भी नहीं होता।
+
+
+
+समय नहीं रुकता, लेकिन अवसर रुकते नहीं। वे आते हैं और चले जाते हैं। जो इंसान रुक जाता है, वह उन अवसरों को पहचान ही नहीं पाता। बाद में जब वह पीछे देखता है, तो उसे लगता है कि उसके साथ कुछ अन्याय हुआ है। जबकि सच यह होता है कि उसने खुद को आगे बढ़ने नहीं दिया।
+
+
+
+इंसान रुकता तब भी है जब वह अपने अतीत में फँस जाता है। कभी पछतावे में, कभी गर्व में। वह या तो जो गलत हुआ, उसी को बार-बार जीता रहता है, या जो अच्छा हुआ, उसी पर टिक जाता है। दोनों ही स्थितियों में वह वर्तमान से कट जाता है। समय आगे बढ़ता रहता है, और वह पीछे ही खड़ा रहता है।
+
+
+
+रुक जाना धीरे-धीरे जीवन की गति को कम कर देता है। इंसान जोखिम लेना बंद कर देता है। वह सुरक्षित विकल्पों में सिमट जाता है। उसे लगता है कि स्थिरता ही शांति है। लेकिन यह स्थिरता धीरे-धीरे जड़ता में बदल जाती है। और जड़ता में जीवन नहीं, सिर्फ़ दिन गुजरते हैं।
+
+
+
+समय नहीं रुकता, इसलिए रुकने की कीमत बहुत भारी होती है। इंसान सोचता है कि वह थोड़ी देर ठहर रहा है, लेकिन समय उसे हमेशा के लिए पीछे छोड़ देता है। जब वह चलने का मन बनाता है, तब तक रास्ते बदल चुके होते हैं।
+
+
+
+रुकने का सबसे बड़ा नुकसान यह है कि इंसान खुद पर भरोसा खोने लगता है। उसे लगता है कि वह अब चल नहीं सकता, बदल नहीं सकता। यह विश्वासघात बाहर से नहीं, भीतर से होता है। और यही भीतर का टूटना उसे सबसे ज़्यादा रोकता है।
+
+
+
+एक समय ऐसा आता है जब इंसान यह स्वीकार कर लेता है कि समय को दोष देना आसान था, खुद को देखना मुश्किल। वह समझता है कि समय ने कुछ नहीं छीना, उसने खुद ही आगे बढ़ने से मना किया था। यह स्वीकार कड़वा होता है, लेकिन यही उसे फिर से चलने की ताक़त देता है।
+
+
+
+यह अध्याय यह स्पष्ट करता है कि जीवन की दौड़ में समय कोई प्रतिद्वंद्वी नहीं है। प्रतिद्वंद्वी है—हमारा ठहराव। समय हर किसी को बराबर मौका देता है। फर्क सिर्फ़ इतना है कि कौन चलता रहता है और कौन रुक जाता है।
+
+
+
+जिस दिन इंसान यह समझ लेता है कि समय नहीं रुका था, वह खुद रुका हुआ था—उसी दिन से उसकी चाल दोबारा शुरू होती है। क्योंकि चलना ही जीवन है, और रुक जाना धीरे-धीरे जीवन से दूर हो जाना है।
+
+_________________________________________________
+
+
+अध्याय 9 : जागने की आख़िरी पुकार
+
+
+
+हर इंसान के जीवन में एक ऐसा क्षण आता है जब भीतर से कोई आवाज़ उठती है। यह आवाज़ तेज़ नहीं होती, न किसी शोर के साथ आती है। यह एक गहरी, शांत, लेकिन बेचैन कर देने वाली पुकार होती है—जागने की पुकार। यह तब आती है जब इंसान बहुत कुछ खो चुका होता है, या खोने की कगार पर होता है। यह कोई बाहरी चेतावनी नहीं, बल्कि अंतरात्मा की आख़िरी कोशिश होती है।
+
+
+
+यह पुकार अचानक नहीं आती। यह धीरे-धीरे बनती है—हर टाले गए काम से, हर छोड़े गए अवसर से, हर अनकहे शब्द से। इंसान शुरू में इसे नज़रअंदाज़ करता है। वह खुद को व्यस्त रखता है, शोर में डुबो देता है, ताकि उस आवाज़ को सुनना न पड़े। लेकिन यह आवाज़ दबती नहीं, बस इंतज़ार करती है।
+
+
+
+जागने की यह पुकार अक्सर थकान के रूप में सामने आती है। इंसान कहता है कि वह जीवन से थक गया है। लेकिन वह जीवन से नहीं, अपने अधूरेपन से थका होता है। वह उस व्यक्ति से थका होता है, जो वह बन सकता था, लेकिन बना नहीं। यह थकान शरीर की नहीं, आत्मा की होती है।
+
+
+
+जब यह पुकार आती है, तो इंसान अपने जीवन को अलग नज़र से देखने लगता है। उसे एहसास होता है कि वह बहुत समय से सिर्फ़ निभा रहा था, जी नहीं रहा था। उसके दिन भरे हुए थे, लेकिन अर्थहीन थे। यह एहसास दर्दनाक होता है, क्योंकि इसमें कोई और दोषी नहीं होता—सिवाय खुद के।
+
+
+
+बहुत से लोग इस पुकार को भी टाल देते हैं। वे कहते हैं—अभी नहीं, बाद में देखेंगे। लेकिन यह पुकार बार-बार नहीं आती। यह आख़िरी इसलिए होती है क्योंकि इसके बाद सिर्फ़ आदत बचती है। जब इंसान इस आवाज़ को भी अनसुना कर देता है, तो वह अपने भीतर एक तरह की चुप्पी स्वीकार कर लेता है—एक समझौते वाली चुप्पी।
+
+
+
+जागने की आख़िरी पुकार इंसान को डराती है, क्योंकि यह उससे ईमानदारी माँगती है। यह कहती है—अब बहाने नहीं चलेंगे। अब यह मानना पड़ेगा कि जो जीवन है, वह तुम्हारे चुनावों का परिणाम है। यह स्वीकार करना आसान नहीं होता, लेकिन यही स्वीकार इंसान को आज़ाद भी करता है।
+
+
+
+यह पुकार इंसान को यह याद दिलाती है कि अभी भी देर नहीं हुई है। भले ही बहुत कुछ चला गया हो, लेकिन जो बचा है, वह अभी भी जीवन है। यह आवाज़ उम्मीद से भरी होती है, लेकिन वह उम्मीद मेहनत माँगती है। यह कहती है—अब अगर नहीं जागे, तो फिर कभी नहीं।
+
+
+
+जागने की यह पुकार किसी बड़े हादसे के रूप में भी आ सकती है—किसी रिश्ते का टूटना, किसी सपने का बिखरना, किसी अपने का खो जाना। ऐसे क्षण इंसान को हिला देते हैं। वह या तो पूरी तरह टूट जाता है, या पूरी तरह जाग जाता है। यह चुनाव उसी क्षण होता है।
+
+
+
+जो इंसान इस पुकार को सुन लेता है, वह तुरंत महान नहीं बन जाता। वह बस ईमानदार हो जाता है। वह अपने आज को देखता है, स्वीकार करता है, और एक छोटा-सा कदम उठाता है। यही छोटा कदम आगे चलकर उसका रास्ता बदल देता है।
+
+
+
+जागने की आख़िरी पुकार कोई चमत्कार नहीं करती। यह सिर्फ़ रास्ता दिखाती है। चलना इंसान को खुद होता है। लेकिन एक बार वह चलना शुरू कर देता है, तो उसे एहसास होता है कि वह जितना कमजोर समझ रहा था, उतना था नहीं।
+
+
+
+यह अध्याय इस सच्चाई को सामने रखता है कि हर इंसान को जागने का एक मौका मिलता है। फर्क सिर्फ़ इतना है कि कौन उस पुकार को सुनता है और कौन उसे भी टाल देता है। क्योंकि जो इस आख़िरी पुकार पर भी नहीं जागता, उसके लिए समय नहीं, सिर्फ़ आदतें चलती रहती हैं।
+
+_________________________________________________
+
+
+अध्याय 10 : जब आज ही सब कुछ है
+
+
+
+जीवन के अंत में इंसान को यह एहसास नहीं सताता कि उसके पास क्या नहीं था, बल्कि यह सताता है कि उसने जो था, उसे जिया नहीं। बहुत देर बाद वह समझता है कि जीवन कोई लंबी योजना नहीं था, बल्कि छोटे-छोटे आज का सिलसिला था। जब तक वह कल की प्रतीक्षा करता रहा, तब तक जीवन चुपचाप निकलता रहा। और जब उसने पीछे मुड़कर देखा, तो पाया कि सच में जो कुछ था, वह हमेशा आज ही था।
+
+
+
+आज ही वह एकमात्र समय है, जो इंसान के हाथ में होता है। कल की कोई गारंटी नहीं, और कल की कोई ज़रूरत भी नहीं, अगर आज सही तरह से जिया जाए। लेकिन इंसान इस सच्चाई को बहुत देर से समझता है। वह सोचता है कि जीवन बाद में खुलेगा, बाद में आसान होगा, बाद में खुशियाँ देगा। यह “बाद में” कभी नहीं आता। आता है तो बस आज, हर दिन।
+
+
+
+जब इंसान यह मान लेता है कि आज ही सब कुछ है, तब उसके जीवन की गति बदल जाती है। वह बड़े वादों से बाहर आ जाता है और छोटे कदमों में भरोसा करने लगता है। वह समझता है कि हर सही निर्णय, हर ईमानदार कोशिश, हर सच्ची भावना—आज में ही जन्म लेती है। यही छोटे आज मिलकर जीवन बनाते हैं।
+
+
+
+आज को स्वीकार करना मतलब यह नहीं कि भविष्य की कोई सोच न हो। इसका मतलब है कि भविष्य को आज पर टालना बंद कर दिया जाए। जो करना है, वह आज किया जाए। जो कहना है, वह आज कहा जाए। जो बदलना है, वह आज बदला जाए। क्योंकि बदलाव कभी कल से शुरू नहीं होता।
+
+
+
+जब इंसान आज में जीने लगता है, तो उसका डर भी बदल जाता है। वह असफलता से नहीं डरता, क्योंकि वह जानता है कि कोशिश करना ही आज की जीत है। वह परिणामों से ज़्यादा प्रक्रिया को महत्व देता है। यह सोच उसे हल्का कर देती है।
+
+
+
+आज ही सब कुछ है—यह समझ रिश्तों को भी गहराई देती है। इंसान समय देने लगता है, सुनने लगता है, महसूस करने लगता है। वह यह नहीं सोचता कि कल मिल लेंगे। वह जानता है कि आज का साथ ही सच्चा साथ है। यही समझ रिश्तों को जीवित रखती है।
+
+
+
+आज को जीने वाला इंसान पछतावे से दूर रहता है। उसके जीवन में समस्याएँ हो सकती हैं, असफलताएँ हो सकती हैं, लेकिन एक संतोष होता है कि उसने अपने समय को टाला नहीं। यह संतोष ही उसकी सबसे बड़ी कमाई बन जाती है।
+
+
+
+जब आज ही सब कुछ बन जाता है, तब इंसान समय को दोष देना बंद कर देता है। वह जानता है कि समय ने उसे बराबर अवसर दिया था। फर्क सिर्फ़ इतना था कि वह उस अवसर को पहचान पाया या नहीं।
+
+
+
+यह अध्याय किसी उपदेश की तरह नहीं, बल्कि एक ठहराव की तरह है। एक ऐसा ठहराव जहाँ इंसान रुककर अपने जीवन को देख सके और यह समझ सके कि उसे कहीं और नहीं जाना है। उसे यहीं रहना है—आज में।
+
+
+
+किताब यहीं खत्म नहीं होती, बल्कि यहीं से शुरू होती है। क्योंकि जिस दिन इंसान यह समझ लेता है कि आज ही सब कुछ है, उसी दिन उसका जीवन सच में चलना शुरू करता है।
+
+_________________________________________________
+
+
+नवनीत गुप्ता, कानपुर
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+
+    <!-- 1. TOP UTILITY BAR (DATE & TIME) -->
+    <div class="top-utility-bar">
+        <div class="utility-left">
+            <span class="utility-badge">100% FREE DIGITAL LIBRARY</span>
+            <span>Read & Listen Hindi & English E-Books Online Anytime</span>
+        </div>
+        <div class="top-utility-item">
+            <i class="fa-regular fa-clock"></i>
+            <span id="liveDateTime">Loading Date & Time...</span>
+        </div>
+    </div>
+
+    <!-- 2. MAIN STICKY HEADER -->
+    <header class="main-header">
+        <div class="header-inner">
+            <a href="https://www.manie-book.online/" id="headerLogoLink" class="site-logo">
+                <img id="siteLogoImg" src="" alt="Mani E-Book Logo">
+            </a>
+
+            <div class="nav-right-group">
+                <nav>
+                    <ul class="navbar-links" id="navbarLinks" aria-label="Main navigation">
+                        <li class="mobile-nav-close-row">
+                            <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close navigation">
+                                <i class="fa-solid fa-xmark"></i>
+                            </button>
+                        </li>
+                        <li><a href="https://www.manie-book.online/">Home</a></li>
+                        <li><a href="https://www.manie-book.online/about.html">About Us</a></li>
+                        <li><a href="https://www.manie-book.online/authors.html">Authors</a></li>
+                        <li><a href="https://www.manie-book.online/team.html">Our Team</a></li>
+                        <li><a href="https://www.manie-book.online/upload.html">Become A Author</a></li>
+                        <li><a href="https://www.manie-book.online/disclaimer.html">Disclaimer</a></li>
+                    </ul>
+                </nav>
+
+                <button class="saved-shelf-btn" onclick="openSavedShelf()" title="Your Saved Books">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span>My Shelf</span>
+                    <span class="saved-count-pill" id="savedCountBadge">0</span>
+                </button>
+
+                <button class="mobile-menu-toggle" onclick="toggleMobileNav()" aria-label="Toggle Menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE -->
+    <section class="full-bleed-header-banner" aria-label="Book Header Banner">
+        <img id="topHeaderBannerImg" src="" alt="Mani E-Book Header Banner">
+    </section>
+
+    <!-- 4. FULL-SCREEN BORDERED CONTENT SECTION -->
+    <main class="reader-main-wrapper">
+        <div class="reader-border-box theme-white" id="readerBorderBox">
+            <div class="reader-controls-bar">
+                <div class="ai-voice-toolbar" title="Listen Full Content in Clear AI Voice (Hindi & English)">
+                    <button type="button" class="ai-voice-btn" id="aiVoiceToggleBtn" onclick="toggleAIVoice()">
+                        <i class="fa-solid fa-volume-high" id="aiVoiceIcon"></i>
+                        <span id="aiVoiceLabel">Listen E-Book</span>
+                    </button>
+
+                    <div class="ai-audio-wave" id="aiAudioWave" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                    </div>
+
+                    <select id="aiVoiceRateSelect" class="ai-speed-select" onchange="changeAIVoiceSpeed()" title="Voice Speed">
+                        <option value="0.85">0.85x</option>
+                        <option value="1" selected>1.0x</option>
+                        <option value="1.15">1.15x</option>
+                        <option value="1.3">1.3x</option>
+                    </select>
+
+                    <button type="button" class="ai-voice-stop-btn" id="aiVoiceStopBtn" onclick="stopAIVoice(true)" title="Stop Voice">
+                        <i class="fa-solid fa-stop"></i> Stop
+                    </button>
+
+                    <span class="ai-voice-status-text" id="aiVoiceStatus">Listen Hindi &amp; English Voice</span>
+                </div>
+
+                <div class="theme-switcher-wrapper">
+                    <div class="desktop-theme-boxes" role="group" aria-label="Reading Theme">
+                        <button type="button" class="theme-box-btn box-white active-theme" id="themeBtnWhite" onclick="setReaderTheme('white')">
+                            <i class="fa-regular fa-sun"></i> White
+                        </button>
+                        <button type="button" class="theme-box-btn box-cream" id="themeBtnCream" onclick="setReaderTheme('cream')">
+                            <i class="fa-solid fa-book-open"></i> Cream
+                        </button>
+                        <button type="button" class="theme-box-btn box-dark" id="themeBtnDark" onclick="setReaderTheme('dark')">
+                            <i class="fa-solid fa-moon"></i> Dark
+                        </button>
+                    </div>
+
+                    <select id="mobileThemeDropdown" class="mobile-theme-dropdown" onchange="setReaderTheme(this.value)" aria-label="Select Reading Theme">
+                        <option value="white" selected>Theme: White</option>
+                        <option value="cream">Theme: Cream</option>
+                        <option value="dark">Theme: Dark</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- AUTO-FORMATTED LEFT-ALIGNED CONTENT AREA -->
+            <article class="story-content-area" id="storyContentArea">
+                <div class="story-book-header">
+                    <!-- Title & Views automatic BOOK_SETTINGS se load honge -->
+                    <h1 class="story-book-title" data-book-title></h1>
+                    <div class="story-book-meta">
+                        <span><i class="fa-solid fa-eye" style="color:#f17329;"></i> <span data-book-views></span> Views</span>
+                        <span><i class="fa-solid fa-language" style="color:#2563eb;"></i> Listen Hindi &amp; English Voice</span>
+                    </div>
+                </div>
+
+                <div id="formattedStoryBody"></div>
+
+                <div class="story-end-bar">
+                    <div style="font-weight:700; font-size:14px;">&copy; Mani E-Book Digital Edition</div>
+                    <button type="button" class="story-share-btn" onclick="shareThisBook()">
+                        <i class="fa-solid fa-share-nodes"></i> Share This Book
+                    </button>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- SAVED SHELF MODAL -->
+    <div class="lib-overlay" id="savedShelfOverlay" onclick="closeSavedShelf()">
+        <div class="lib-popup" onclick="event.stopPropagation()">
+            <span class="lib-close" onclick="closeSavedShelf()">&times;</span>
+            <h3 style="margin-bottom: 8px; color: #1e3a8a;"><i class="fa-solid fa-bookmark" style="color:#f17329;"></i> My Saved Reading Shelf</h3>
+            <p style="font-size:13px; color:#64748b; margin-bottom:14px;">Click below to bookmark this book anytime.</p>
+            <div id="savedShelfBody" style="padding:14px; border:1px solid #e2e8f0; border-radius:12px;"></div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Mani E-Book. All Rights Reserved.</p>
+        <p>Read Free Books Anytime, Anywhere</p>
+    </footer>
+
+    <div id="maniToast" class="mani-toast" role="status" aria-live="polite"></div>
+
+    <script>
+        /* ================= SINGLE-SOURCE SYNC FOR BOOK TITLE & VIEWS ================= */
+        function syncBookSettings() {
+            const title = (BOOK_SETTINGS.bookTitle || "").trim();
+            const views = (BOOK_SETTINGS.bookViews || "").trim();
+
+            document.querySelectorAll('[data-book-title]').forEach(el => {
+                el.textContent = title;
+            });
+
+            document.querySelectorAll('[data-book-views]').forEach(el => {
+                el.textContent = views;
+            });
+
+            const bannerEl = document.getElementById('topHeaderBannerImg');
+            if (bannerEl && BOOK_SETTINGS.headerBannerUrl) bannerEl.src = BOOK_SETTINGS.headerBannerUrl;
+
+            const logoEl = document.getElementById('siteLogoImg');
+            if (logoEl && BOOK_SETTINGS.siteLogoUrl) logoEl.src = BOOK_SETTINGS.siteLogoUrl;
+
+            document.title = title ? `${title} | Mani E-Book` : "Mani E-Book | Digital Reader";
+        }
+        syncBookSettings();
+
+        /* ================= LIVE DATE & TIME ================= */
+        function updateLiveClock() {
+            const now = new Date();
+            const clockEl = document.getElementById('liveDateTime');
+            if (clockEl) {
+                clockEl.textContent = now.toLocaleString('en-IN', {
+                    weekday: 'short',
+                    day: '2-digit',
+                    month: 'short',
+                    year: 'numeric',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                    second: '2-digit',
+                    hour12: true
+                });
+            }
+        }
+        setInterval(updateLiveClock, 1000);
+        updateLiveClock();
+
+        /* ================= MOBILE NAVIGATION ================= */
+        function toggleMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            const isOpen = nav.classList.toggle('open');
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', String(isOpen));
+        }
+
+        function closeMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            if (nav) nav.classList.remove('open');
+            document.body.style.overflow = '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', 'false');
+        }
+
+        /* ================= TOAST NOTIFICATION ================= */
+        let toastTimer = null;
+        function showManiToast(message) {
+            const toast = document.getElementById('maniToast');
+            if (!toast) return;
+            toast.innerHTML = `<i class="fa-solid fa-circle-check" style="color:#4ade80;"></i> <span>${message}</span>`;
+            toast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove('show'), 2800);
+        }
+
+        /* ================= THEME SWITCHER ================= */
+        function setReaderTheme(themeName) {
+            const box = document.getElementById('readerBorderBox');
+            if (!box) return;
+
+            box.classList.remove('theme-white', 'theme-cream', 'theme-dark');
+            if (themeName === 'cream') box.classList.add('theme-cream');
+            else if (themeName === 'dark') box.classList.add('theme-dark');
+            else {
+                themeName = 'white';
+                box.classList.add('theme-white');
+            }
+
+            const btnWhite = document.getElementById('themeBtnWhite');
+            const btnCream = document.getElementById('themeBtnCream');
+            const btnDark = document.getElementById('themeBtnDark');
+            if (btnWhite) btnWhite.classList.toggle('active-theme', themeName === 'white');
+            if (btnCream) btnCream.classList.toggle('active-theme', themeName === 'cream');
+            if (btnDark) btnDark.classList.toggle('active-theme', themeName === 'dark');
+
+            const mobileSelect = document.getElementById('mobileThemeDropdown');
+            if (mobileSelect && mobileSelect.value !== themeName) {
+                mobileSelect.value = themeName;
+            }
+        }
+
+        /* ================= MY SHELF BOOKMARK SYSTEM ================= */
+        function isCurrentBookSaved() {
+            try {
+                const list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                return list.includes(BOOK_SETTINGS.bookTitle);
+            } catch (e) {
+                return false;
+            }
+        }
+
+        function updateSavedBadge() {
+            const badge = document.getElementById('savedCountBadge');
+            if (badge) badge.textContent = isCurrentBookSaved() ? '1' : '0';
+        }
+
+        function toggleCurrentBookSave() {
+            try {
+                let list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                if (list.includes(BOOK_SETTINGS.bookTitle)) {
+                    list = list.filter(t => t !== BOOK_SETTINGS.bookTitle);
+                    showManiToast('Removed from My Shelf');
+                } else {
+                    list.push(BOOK_SETTINGS.bookTitle);
+                    showManiToast('Saved to My Shelf!');
+                }
+                localStorage.setItem('maniEbookSingleSaved', JSON.stringify(list));
+            } catch (e) {}
+            updateSavedBadge();
+            openSavedShelf();
+        }
+
+        function openSavedShelf() {
+            const body = document.getElementById('savedShelfBody');
+            const saved = isCurrentBookSaved();
+            body.innerHTML = `
+                <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; text-align:left;">
+                    <img src="${BOOK_SETTINGS.coverImageUrl}" alt="${BOOK_SETTINGS.bookTitle}" style="width:52px; height:76px; object-fit:cover; border-radius:6px;">
+                    <div style="flex:1;">
+                        <div style="font-weight:800; color:#0f172a; font-size:14px;">${BOOK_SETTINGS.bookTitle}</div>
+                        <div style="font-size:12px; color:#64748b; margin-top:2px;"><i class="fa-solid fa-eye" style="color:#f17329;"></i> ${BOOK_SETTINGS.bookViews} Views</div>
+                    </div>
+                    <button type="button" onclick="toggleCurrentBookSave()" style="padding:8px 14px; border-radius:8px; border:none; background:${saved ? '#dc2626' : '#1e3a8a'}; color:#fff; font-weight:700; font-size:12px; cursor:pointer;">
+                        ${saved ? 'Remove' : 'Save Book'}
+                    </button>
+                </div>
+            `;
+            document.getElementById('savedShelfOverlay').style.display = 'flex';
+        }
+
+        function closeSavedShelf() {
+            document.getElementById('savedShelfOverlay').style.display = 'none';
+        }
+        updateSavedBadge();
+
+        /* ================= AUTO-FORMATTER FOR RAW SIMPLE CONTENT ================= */
+        let formattedBlocks = [];
+
+        function escapeHTML(str) {
+            return str
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function buildFormattedStoryContent() {
+            const rawScript = document.getElementById('rawBookStoryText');
+            const container = document.getElementById('formattedStoryBody');
+            if (!rawScript || !container) return;
+
+            const rawText = rawScript.textContent || '';
+            const lines = rawText
+                .split(/\r?\n/)
+                .map(line => line.trim())
+                .filter(line => line.length > 0);
+
+            container.innerHTML = '';
+            formattedBlocks = [];
+
+            lines.forEach((line, index) => {
+                if (index === 0 && /^\d+[kKmM]?\s*Views$/i.test(line)) {
+                    return;
+                }
+
+                if (/^[_\-*=]{5,}$/.test(line)) {
+                    const hr = document.createElement('hr');
+                    hr.className = 'story-divider';
+                    container.appendChild(hr);
+                    return;
+                }
+
+                const isChapterHeading = /^(अध्याय\s*[-–—:.\d]*|chapter\s*[-–—:.\d]*)/i.test(line);
+
+                let el;
+                if (isChapterHeading) {
+                    el = document.createElement('h2');
+                    el.className = 'story-chapter-heading';
+                    el.innerHTML = escapeHTML(line);
+                } else {
+                    el = document.createElement('p');
+                    el.className = 'story-paragraph';
+                    el.innerHTML = escapeHTML(line);
+                }
+
+                const blockIndex = formattedBlocks.length;
+                el.setAttribute('data-block-index', String(blockIndex));
+                container.appendChild(el);
+
+                formattedBlocks.push({
+                    index: blockIndex,
+                    text: line,
+                    element: el
+                });
+            });
+        }
+
+        buildFormattedStoryContent();
+
+        function shareThisBook() {
+            const pageUrl = window.location.href;
+            const shareText = `पढ़ें "${BOOK_SETTINGS.bookTitle}" पूरी किताब मुफ्त में Mani E-Book पर: ${pageUrl}`;
+            if (navigator.share) {
+                navigator.share({
+                    title: BOOK_SETTINGS.bookTitle,
+                    text: shareText,
+                    url: pageUrl
+                }).catch(() => {});
+            } else if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(shareText).then(() => {
+                    showManiToast('Book link copied! Share with your friends.');
+                });
+            } else {
+                showManiToast('Share link ready: ' + pageUrl);
+            }
+        }
+
+        /* ================= ZERO-ERROR AI VOICE ENGINE ================= */
+        const voiceEngine = {
+            isPlaying: false,
+            isPaused: false,
+            sentenceQueue: [],
+            currentIndex: 0,
+            sessionToken: 0,
+            keepAliveTimer: null,
+            voices: []
+        };
+
+        function loadSystemVoices() {
+            if (!('speechSynthesis' in window)) return;
+            const list = window.speechSynthesis.getVoices();
+            if (list && list.length > 0) {
+                voiceEngine.voices = list;
+            }
+        }
+
+        if ('speechSynthesis' in window) {
+            loadSystemVoices();
+            window.speechSynthesis.onvoiceschanged = loadSystemVoices;
+        }
+
+        function detectTextLanguage(text) {
+            const hindiChars = text.match(/[\u0900-\u097F]/g) || [];
+            const englishChars = text.match(/[A-Za-z]/g) || [];
+            return hindiChars.length >= englishChars.length ? 'hi-IN' : 'en-IN';
+        }
+
+        function getBestVoiceForLang(langCode) {
+            if (!voiceEngine.voices || voiceEngine.voices.length === 0) {
+                loadSystemVoices();
+            }
+            const voices = voiceEngine.voices || [];
+            if (voices.length === 0) return null;
+
+            const isHindi = langCode.startsWith('hi');
+            const preferredNames = isHindi
+                ? ['natural', 'neural', 'swara', 'madhur', 'google हिन्दी', 'google hindi', 'hindi', 'hi-in', 'lekha', 'hemant', 'kalpana']
+                : ['natural', 'neural', 'aria', 'jenny', 'guy', 'neerja', 'prabhat', 'google uk english', 'google us english', 'samantha', 'daniel', 'en-in', 'en-us', 'en-gb'];
+
+            for (const kw of preferredNames) {
+                const match = voices.find(v => {
+                    const nameLow = (v.name || '').toLowerCase();
+                    const langLow = (v.lang || '').toLowerCase();
+                    const langOk = isHindi ? langLow.startsWith('hi') : langLow.startsWith('en');
+                    return langOk && nameLow.includes(kw);
+                });
+                if (match) return match;
+            }
+
+            const fallback = voices.find(v => (v.lang || '').toLowerCase().startsWith(isHindi ? 'hi' : 'en'));
+            return fallback || voices[0];
+        }
+
+        function buildSentenceQueue() {
+            const queue = [];
+            for (const block of formattedBlocks) {
+                const cleaned = block.text
+                    .replace(/[—–]+/g, ', ')
+                    .replace(/\s+/g, ' ')
+                    .trim();
+                if (!cleaned) continue;
+
+                const sentences = cleaned.match(/[^।.!?]+[।.!?]*|[^।.!?]+$/g) || [cleaned];
+                for (let s of sentences) {
+                    s = s.trim();
+                    if (!s) continue;
+                    if (s.length <= 155) {
+                        queue.push({ text: s, blockIndex: block.index });
+                    } else {
+                        const parts = s.split(/([,;:])/);
+                        let buf = '';
+                        for (const p of parts) {
+                            if ((buf + p).length > 155 && buf.trim().length > 0) {
+                                queue.push({ text: buf.trim(), blockIndex: block.index });
+                                buf = p;
+                            } else {
+                                buf += p;
+                            }
+                        }
+                        if (buf.trim()) {
+                            queue.push({ text: buf.trim(), blockIndex: block.index });
+                        }
+                    }
+                }
+            }
+            return queue;
+        }
+
+        function highlightCurrentBlock(blockIndex) {
+            document.querySelectorAll('.speaking-now').forEach(el => el.classList.remove('speaking-now'));
+            if (blockIndex === null || blockIndex === undefined) return;
+            const block = formattedBlocks[blockIndex];
+            if (block && block.element) {
+                block.element.classList.add('speaking-now');
+                const rect = block.element.getBoundingClientRect();
+                const inView = rect.top >= 90 && rect.bottom <= (window.innerHeight - 60);
+                if (!inView) {
+                    block.element.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+            }
+        }
+
+        function updateAIVoiceUI() {
+            const btn = document.getElementById('aiVoiceToggleBtn');
+            const icon = document.getElementById('aiVoiceIcon');
+            const label = document.getElementById('aiVoiceLabel');
+            const wave = document.getElementById('aiAudioWave');
+            const stopBtn = document.getElementById('aiVoiceStopBtn');
+            const statusText = document.getElementById('aiVoiceStatus');
+
+            if (!btn) return;
+
+            btn.classList.remove('playing', 'paused');
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                btn.classList.add('playing');
+                icon.className = 'fa-solid fa-pause';
+                label.textContent = 'Pause Voice';
+                wave.classList.add('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Reading aloud...';
+            } else if (voiceEngine.isPlaying && voiceEngine.isPaused) {
+                btn.classList.add('paused');
+                icon.className = 'fa-solid fa-play';
+                label.textContent = 'Resume Voice';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Paused (Click Resume to continue)';
+            } else {
+                icon.className = 'fa-solid fa-volume-high';
+                label.textContent = 'Listen E-Book';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'none';
+                if (statusText) statusText.textContent = 'Listen Hindi & English Voice';
+            }
+        }
+
+        function startKeepAlive() {
+            stopKeepAlive();
+            voiceEngine.keepAliveTimer = setInterval(() => {
+                if (voiceEngine.isPlaying && !voiceEngine.isPaused && 'speechSynthesis' in window) {
+                    if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+                        window.speechSynthesis.pause();
+                        window.speechSynthesis.resume();
+                    }
+                }
+            }, 8500);
+        }
+
+        function stopKeepAlive() {
+            if (voiceEngine.keepAliveTimer) {
+                clearInterval(voiceEngine.keepAliveTimer);
+                voiceEngine.keepAliveTimer = null;
+            }
+        }
+
+        function cancelSpeechSynthesis() {
+            voiceEngine.sessionToken++;
+            stopKeepAlive();
+            if ('speechSynthesis' in window) {
+                try {
+                    window.speechSynthesis.cancel();
+                } catch (e) {}
+            }
+        }
+
+        function speakFromCurrentIndex(token) {
+            if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+
+            if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                stopAIVoice(false);
+                showManiToast('Complete E-Book Audio Finished');
+                return;
+            }
+
+            const item = voiceEngine.sentenceQueue[voiceEngine.currentIndex];
+            highlightCurrentBlock(item.blockIndex);
+
+            const langCode = detectTextLanguage(item.text);
+            const utterance = new SpeechSynthesisUtterance(item.text);
+            const selectedVoice = getBestVoiceForLang(langCode);
+
+            if (selectedVoice) {
+                utterance.voice = selectedVoice;
+                utterance.lang = selectedVoice.lang || langCode;
+            } else {
+                utterance.lang = langCode;
+            }
+
+            const rateSelect = document.getElementById('aiVoiceRateSelect');
+            utterance.rate = rateSelect ? parseFloat(rateSelect.value) || 1.0 : 1.0;
+            utterance.pitch = 1.0;
+            utterance.volume = 1.0;
+
+            utterance.onend = function () {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                voiceEngine.currentIndex++;
+                speakFromCurrentIndex(token);
+            };
+
+            utterance.onerror = function (event) {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                if (event && (event.error === 'interrupted' || event.error === 'canceled')) return;
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 120);
+            };
+
+            try {
+                window.speechSynthesis.speak(utterance);
+            } catch (e) {
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 150);
+            }
+        }
+
+        function toggleAIVoice() {
+            if (!('speechSynthesis' in window)) {
+                showManiToast('आपके ब्राउज़र में AI Voice उपलब्ध नहीं है।');
+                return;
+            }
+
+            if (!voiceEngine.isPlaying) {
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    voiceEngine.sentenceQueue = buildSentenceQueue();
+                }
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    showManiToast('पढ़ने के लिए कोई कंटेंट नहीं मिला।');
+                    return;
+                }
+                if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                    voiceEngine.currentIndex = 0;
+                }
+
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                voiceEngine.isPlaying = true;
+                voiceEngine.isPaused = false;
+                updateAIVoiceUI();
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+                showManiToast('Start Reading');
+                return;
+            }
+
+            if (!voiceEngine.isPaused) {
+                voiceEngine.isPaused = true;
+                cancelSpeechSynthesis();
+                updateAIVoiceUI();
+                showManiToast('Pause Reading');
+                return;
+            }
+
+            voiceEngine.isPaused = false;
+            const token = ++voiceEngine.sessionToken;
+            updateAIVoiceUI();
+            startKeepAlive();
+            speakFromCurrentIndex(token);
+            showManiToast('Start Again Reading');
+        }
+
+        function changeAIVoiceSpeed() {
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+            }
+        }
+
+        function stopAIVoice(showMsg) {
+            cancelSpeechSynthesis();
+            voiceEngine.isPlaying = false;
+            voiceEngine.isPaused = false;
+            voiceEngine.currentIndex = 0;
+            highlightCurrentBlock(null);
+            updateAIVoiceUI();
+            if (showMsg) {
+                showManiToast('Stop Reading');
+            }
+        }
+
+        window.addEventListener('beforeunload', () => {
+            cancelSpeechSynthesis();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeMobileNav();
+                closeSavedShelf();
+            }
+        });
+
+        /* ================= STRICT SECURITY ================= */
+        (function enforceStrictSecurity() {
+            document.addEventListener('contextmenu', function (e) {
+                e.preventDefault();
+                return false;
+            }, { capture: true });
+
+            ['copy', 'cut', 'dragstart', 'drop', 'dragover', 'selectstart'].forEach(function (evt) {
+                document.addEventListener(evt, function (e) {
+                    e.preventDefault();
+                    return false;
+                }, { capture: true });
+            });
+
+            document.addEventListener('keydown', function (e) {
+                const key = (e.key || '').toLowerCase();
+                const ctrlOrMeta = e.ctrlKey || e.metaKey;
+
+                if (e.key === 'F12' || e.keyCode === 123) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && e.shiftKey && ['i', 'j', 'c', 'k', 'm'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && ['u', 's', 'p', 'c', 'x', 'a', '+', '-', '=', '_', '0'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+            }, { capture: true });
+
+            window.addEventListener('wheel', function (e) {
+                if (e.ctrlKey || e.metaKey) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+
+            ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (gEvt) {
+                document.addEventListener(gEvt, function (e) {
+                    e.preventDefault();
+                }, { passive: false, capture: true });
+            });
+
+            document.addEventListener('touchmove', function (e) {
+                if (e.touches && e.touches.length > 1) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+        })();
+    </script>
+</body>
+</html>
