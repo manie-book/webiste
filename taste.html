@@ -1,0 +1,2326 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Mani E-Book — Read Full Digital Book Online">
+    <meta name="author" content="Mani E-Book">
+    <title>Mani E-Book</title>
+
+    <!-- Website Favicon Icon -->
+    <link rel="icon" type="image/jpeg" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+    <link rel="apple-touch-icon" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- =========================================================================
+         YAHAN SE EK HI JAGAH PAR BOOK TITLE AUR VIEWS BADLEIN (SIRF YAHI EDIT KAREIN)
+         ========================================================================= -->
+    <script>
+        const BOOK_SETTINGS = {
+            bookTitle: "The Taste of Struggle",   // <-- Book Title yahan badlein
+            bookViews: "49K",                        // <-- Views yahan badlein (jaise "250K" ya "1.2M")
+            coverImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNr5383ulUBhDpqRe_LAgxXpgpsrvOD2XsC2kS3RwwnTREI0f_fuKrWhyeuuUpcs1DSUCY5M011NMAd_NojYjN0DzSJq7OoXJ86FncYv_Y197UlPd-sku6ltVrQEbZh49DVr6gD4WkkdXnFaEcnF1muxKbi66akjcVwnh1arjkX-jJBGPs8XECLkAkkpH5/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg",
+            headerBannerUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0abkHZK3GUaez6mw3pOI7LBx62_3ygUasiWWg0lxcjqzSXCwqlXwflBcPvo30bzIJTX5slboY2LFtcqW-0b6vrvIDlBSsFSlT8nuTpf11u7GK_uFqx1KYzcAEK0aFC9FxOb95j6EwrfuAvOkFyep_OWRGWJLyCjosEfK89LzK9_wuZvbx1t00-aeXtiRm/s1600/start.jpg",
+            siteLogoUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipa2JUqgSdfGTpJvsbhv3CLA1a_r4ReqpLK3Np6aKsQIePitUtvcLnunyfpVeOg5Enuu9LiVwHsuX4hWeq_bokbSE3aB5SHxcWEId95mIul4-Rn_daTv7aInRcR-PP3eKcbnjeDM3qR5OOVAnHp2hX47ZmYfr3kgPd7CEjSyf6DGUb17pVWpPy7i7JLxQ3/s1600/Add%20a%20heading.png"
+        };
+    </script>
+
+    <style>
+        /* ================= GLOBAL RESET & STRICT SECURITY LOCK ================= */
+        :root {
+            --primary-navy: #1e3a8a;
+            --primary-blue: #2563eb;
+            --accent-orange: #f17329;
+            --accent-gold: #d97706;
+            --surface-bg: #f1f5f9;
+            --text-dark: #0f172a;
+            --text-muted: #475569;
+            --footer-red: #d32f2f;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Segoe UI', sans-serif;
+            background-color: var(--surface-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+            touch-action: pan-x pan-y !important;
+            -ms-touch-action: pan-x pan-y !important;
+            -webkit-text-size-adjust: 100% !important;
+            -webkit-user-select: none !important;
+            -moz-user-select: none !important;
+            -ms-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+        }
+
+        img, svg {
+            max-width: 100%;
+            display: block;
+            -webkit-user-drag: none !important;
+            user-drag: none !important;
+            -webkit-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+            pointer-events: none !important;
+        }
+
+        /* ================= 1. TOP UTILITY BAR (DATE & TIME) ================= */
+        .top-utility-bar {
+            width: 100%;
+            background: linear-gradient(90deg, #0f172a 0%, #1e3a8a 100%);
+            color: #ffffff;
+            padding: 8px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12.5px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .utility-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #e2e8f0;
+        }
+
+        .utility-badge {
+            background: rgba(241, 115, 41, 0.22);
+            border: 1px solid rgba(241, 115, 41, 0.55);
+            color: #fdba74;
+            padding: 2px 10px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 11px;
+        }
+
+        .top-utility-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 600;
+        }
+
+        /* ================= 2. MAIN STICKY HEADER ================= */
+        .main-header {
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+            position: sticky;
+            top: 0;
+            z-index: 9990;
+        }
+
+        .header-inner {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 8px 22px;
+            min-height: 64px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .site-logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .site-logo img {
+            height: 46px;
+            width: auto;
+            border-radius: 6px;
+            object-fit: contain;
+        }
+
+        .nav-right-group {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-left: auto;
+        }
+
+        .navbar-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            list-style: none;
+        }
+
+        .navbar-links a {
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 600;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+
+        .navbar-links a:hover {
+            color: var(--accent-orange);
+        }
+
+        .saved-shelf-btn {
+            background: #eff6ff;
+            color: var(--primary-navy);
+            border: 1px solid #bfdbfe;
+            padding: 8px 13px;
+            border-radius: 999px;
+            font-size: 12.5px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            white-space: nowrap;
+            transition: all 0.2s;
+        }
+
+        .saved-shelf-btn:hover {
+            background: var(--primary-navy);
+            color: #ffffff;
+        }
+
+        .saved-count-pill {
+            background: var(--accent-orange);
+            color: #fff;
+            font-size: 11px;
+            padding: 1px 7px;
+            border-radius: 999px;
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 23px;
+            color: #1e293b;
+            cursor: pointer;
+        }
+
+        .mobile-nav-close-row { display: none; }
+
+        /* ================= 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE ================= */
+        .full-bleed-header-banner {
+            width: 100vw;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: linear-gradient(90deg, #1b100a 0%, #2d1a10 50%, #1b100a 100%);
+            line-height: 0;
+            position: relative;
+        }
+
+        .full-bleed-header-banner img {
+            width: 100%;
+            height: clamp(82px, 21vw, 300px);
+            max-height: 300px;
+            object-fit: fill;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .full-bleed-header-banner img {
+                width: 100%;
+                height: clamp(78px, 21vw, 155px);
+                max-height: 155px;
+                object-fit: fill;
+                display: block;
+            }
+        }
+
+        /* ================= 4. FULL-SCREEN BORDERED CONTENT READER CONTAINER ================= */
+        .reader-main-wrapper {
+            width: 100%;
+            padding: 18px 18px 28px 18px;
+        }
+
+        .reader-border-box {
+            width: 100%;
+            background: #ffffff;
+            color: #0f172a;
+            border: 2px solid #cbd5e1;
+            border-radius: 14px;
+            box-shadow: 0 10px 32px rgba(15, 23, 42, 0.08);
+            overflow: hidden;
+            transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+        }
+
+        .reader-border-box.theme-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .reader-border-box.theme-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .reader-border-box.theme-dark {
+            background-color: #0f172a;
+            color: #f1f5f9;
+            border-color: #334155;
+        }
+
+        /* ================= TOP BAR ABOVE TEXT: AI VOICE + THEME BOXES ================= */
+        .reader-controls-bar {
+            width: 100%;
+            padding: 14px 24px;
+            background: rgba(15, 23, 42, 0.04);
+            border-bottom: 1.5px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .reader-border-box.theme-cream .reader-controls-bar {
+            background: rgba(180, 145, 85, 0.12);
+            border-bottom-color: rgba(180, 145, 85, 0.35);
+        }
+
+        .reader-border-box.theme-dark .reader-controls-bar {
+            background: #1e293b;
+            border-bottom-color: #334155;
+        }
+
+        .ai-voice-toolbar {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .ai-voice-btn {
+            background: linear-gradient(135deg, #f17329 0%, #ea580c 100%);
+            color: #ffffff;
+            border: none;
+            padding: 9px 18px;
+            border-radius: 8px;
+            font-size: 13.5px;
+            font-weight: 800;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(234, 88, 12, 0.28);
+            transition: transform 0.15s ease, background 0.2s ease;
+        }
+
+        .ai-voice-btn:hover { transform: translateY(-1px); }
+
+        .ai-voice-btn.playing {
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            box-shadow: 0 4px 12px rgba(22, 163, 74, 0.32);
+        }
+
+        .ai-voice-btn.paused {
+            background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.32);
+        }
+
+        .ai-voice-stop-btn {
+            background: #dc2626;
+            color: #ffffff;
+            border: none;
+            padding: 9px 13px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .ai-voice-stop-btn:hover { background: #b91c1c; }
+
+        .ai-speed-select {
+            background: #ffffff;
+            color: #0f172a;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .ai-speed-select {
+            background: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        .ai-audio-wave {
+            display: none;
+            align-items: flex-end;
+            gap: 3px;
+            height: 16px;
+            padding: 0 4px;
+        }
+
+        .ai-audio-wave.active { display: inline-flex; }
+
+        .ai-audio-wave span {
+            width: 3px;
+            height: 100%;
+            background: #16a34a;
+            border-radius: 2px;
+            animation: audioWaveBounce 0.7s ease-in-out infinite;
+        }
+
+        .ai-audio-wave span:nth-child(2) { animation-delay: 0.15s; }
+        .ai-audio-wave span:nth-child(3) { animation-delay: 0.3s; }
+
+        @keyframes audioWaveBounce {
+            0%, 100% { height: 4px; }
+            50% { height: 16px; }
+        }
+
+        .ai-voice-status-text {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #475569;
+        }
+
+        .reader-border-box.theme-dark .ai-voice-status-text { color: #cbd5e1; }
+
+        .theme-switcher-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .desktop-theme-boxes {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .theme-box-btn {
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+            border: 2px solid transparent;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+        }
+
+        .theme-box-btn:hover { transform: translateY(-1px); }
+
+        .theme-box-btn.box-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .theme-box-btn.box-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .theme-box-btn.box-dark {
+            background-color: #0f172a;
+            color: #ffffff;
+            border-color: #475569;
+        }
+
+        .theme-box-btn.active-theme {
+            border-color: var(--accent-orange) !important;
+            box-shadow: 0 0 0 2px rgba(241, 115, 41, 0.28);
+        }
+
+        .mobile-theme-dropdown {
+            display: none;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            border: 1.5px solid #cbd5e1;
+            background-color: #ffffff;
+            color: #0f172a;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .mobile-theme-dropdown {
+            background-color: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        /* ================= FORMATTED STORY CONTENT AREA ================= */
+        .story-content-area {
+            width: 100%;
+            padding: 28px 34px 36px 34px;
+            text-align: left !important;
+            font-size: 18.5px;
+            line-height: 1.85;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        .story-book-header {
+            text-align: left;
+            padding-bottom: 18px;
+            margin-bottom: 24px;
+            border-bottom: 2px solid rgba(148, 163, 184, 0.35);
+        }
+
+        .story-book-title {
+            font-size: clamp(24px, 3vw, 34px);
+            font-weight: 800;
+            color: var(--primary-navy);
+            line-height: 1.3;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-book-title { color: #fde68a; }
+
+        .story-book-meta {
+            margin-top: 6px;
+            font-size: 13.5px;
+            font-weight: 700;
+            opacity: 0.78;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .story-chapter-heading {
+            font-size: clamp(20px, 2.4vw, 25px);
+            font-weight: 800;
+            color: #b45309;
+            margin-top: 34px;
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 1.5px solid rgba(217, 119, 6, 0.35);
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-chapter-heading {
+            color: #fbbf24;
+            border-bottom-color: rgba(251, 191, 36, 0.35);
+        }
+
+        .story-sub-heading {
+            font-size: clamp(17.5px, 2vw, 20.5px);
+            font-weight: 800;
+            color: #1e3a8a;
+            margin-top: 24px;
+            margin-bottom: 10px;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-sub-heading { color: #93c5fd; }
+
+        .story-divider {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(148, 163, 184, 0.6), rgba(148, 163, 184, 0.1));
+            margin: 26px 0;
+        }
+
+        .story-paragraph {
+            margin-bottom: 14px;
+            text-align: left !important;
+            font-weight: 400;
+            padding: 3px 6px;
+            border-radius: 6px;
+            transition: background-color 0.2s ease;
+        }
+
+        .story-paragraph.dialogue-line { font-weight: 400; }
+
+        .story-paragraph.speaking-now,
+        .story-chapter-heading.speaking-now,
+        .story-sub-heading.speaking-now {
+            background-color: rgba(241, 115, 41, 0.16);
+            box-shadow: -3px 0 0 #f17329;
+        }
+
+        .reader-border-box.theme-dark .story-paragraph.speaking-now,
+        .reader-border-box.theme-dark .story-chapter-heading.speaking-now,
+        .reader-border-box.theme-dark .story-sub-heading.speaking-now {
+            background-color: rgba(251, 191, 36, 0.18);
+            box-shadow: -3px 0 0 #fbbf24;
+        }
+
+        .story-end-bar {
+            margin-top: 32px;
+            padding-top: 20px;
+            border-top: 2px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            text-align: left;
+        }
+
+        .story-share-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 11px 22px;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(22, 163, 74, 0.28);
+        }
+
+        .story-share-btn:hover { opacity: 0.94; }
+
+        /* ================= SAVED SHELF MODAL ================= */
+        .lib-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.82);
+            backdrop-filter: blur(6px);
+            z-index: 99995;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+        }
+
+        .lib-popup {
+            background: #ffffff;
+            width: 95%;
+            max-width: 520px;
+            padding: 24px;
+            border-radius: 16px;
+            position: relative;
+            text-align: center;
+            max-height: 82vh;
+            overflow-y: auto;
+        }
+
+        .lib-close {
+            position: absolute;
+            top: 10px;
+            right: 16px;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* ================= FOOTER ================= */
+        .site-footer {
+            width: 100%;
+            background-color: var(--footer-red);
+            color: #ffffff;
+            text-align: center;
+            padding: 26px 16px;
+            margin-top: 20px;
+            font-size: 14.5px;
+            font-weight: 600;
+        }
+
+        .site-footer p {
+            margin: 4px 0;
+            color: #ffffff;
+        }
+
+        .mani-toast {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%) translateY(90px);
+            background: #0f172a;
+            color: #ffffff;
+            padding: 11px 20px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 700;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+            z-index: 999999;
+            opacity: 0;
+            transition: transform 0.35s ease, opacity 0.35s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .mani-toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+
+        @media (max-width: 768px) {
+            .utility-left { display: none; }
+            .top-utility-bar { justify-content: center; padding: 7px 12px; }
+            .header-inner { padding: 7px 12px; min-height: 56px; }
+            .site-logo img { height: 38px; }
+            .mobile-menu-toggle { display: inline-flex; position: relative; z-index: 10051; }
+
+            .navbar-links {
+                display: none;
+                position: fixed !important;
+                inset: 0 !important;
+                width: 100vw !important;
+                height: 100dvh !important;
+                background: rgba(5, 8, 15, 0.96) !important;
+                backdrop-filter: blur(14px);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 22px;
+                z-index: 10050 !important;
+            }
+            .navbar-links.open { display: flex !important; }
+            .navbar-links li a { color: #ffffff !important; font-size: 22px !important; font-weight: 800; }
+            .mobile-nav-close-row {
+                display: block !important;
+                position: absolute;
+                top: 16px;
+                right: 20px;
+            }
+            .mobile-nav-close {
+                background: none;
+                border: none;
+                color: #ffffff;
+                font-size: 34px;
+                cursor: pointer;
+            }
+
+            .reader-main-wrapper { padding: 10px 10px 20px 10px; }
+            .reader-border-box { border-radius: 10px; }
+            .reader-controls-bar { padding: 10px 12px; gap: 8px; }
+            .desktop-theme-boxes { display: none !important; }
+            .mobile-theme-dropdown { display: inline-block !important; }
+            .ai-voice-btn { padding: 8px 12px; font-size: 12.5px; }
+            .ai-speed-select { padding: 7px 8px; font-size: 12px; }
+            .story-content-area { padding: 18px 16px 26px 16px; font-size: 16.5px; line-height: 1.78; }
+        }
+    </style>
+</head>
+<body>
+
+    <script type="text/plain" id="rawBookStoryText">
+
+
+
+Introduction
+Not every story begins with privilege.
+Some begin with silence, hunger, and unanswered questions.
+
+This book is not about extraordinary talent or overnight success.
+It is about ordinary people carrying invisible weight—and choosing not to give up.
+
+The Taste of Struggle is a journey from emptiness to meaning. From survival to self-made strength. From hunger that weakens the body to hunger that sharpens the soul.
+
+Struggle is often misunderstood. It is seen as failure, delay, or misfortune. But for those who start from zero, struggle becomes a teacher. It teaches discipline when comfort is absent. It teaches humility when pride is dangerous. And it teaches resilience when quitting feels easier than continuing.
+
+This story is for those who have slept with dreams louder than their stomachs.
+For those who were never handed shortcuts.
+For those who learned early that effort is not optional.
+
+Arjun’s journey is not unique because of where it ends—but because of how it begins. With nothing guaranteed. With no safety net. With hunger—not just for food, but for dignity.
+
+Through each chapter, this book explores a simple truth:
+Those who receive everything ready-made rarely understand its value. But those who build from nothing carry depth, patience, and perspective that success alone can never teach.
+
+This is not a motivational promise.
+It is a lived reality.
+
+If you have ever felt invisible while trying your best…
+If you have ever questioned whether your struggle would ever mean something…
+If you have ever started with less and expected more from yourself…
+
+Then this book is for you.
+
+Because struggle does not break everyone.
+Some people taste it—and become stronger.
+
+And sometimes, that taste stays forever—not as pain, but as power.
+
+Welcome to The Taste of Struggle.
+
+
+
+Author’s Note
+This book was not written to impress.
+It was written to remember.
+
+Every word in The Taste of Struggle comes from observation, experience, and quiet reflection. Not all of it is literal. Not all of it is fiction. But all of it is true in spirit.
+
+This story belongs to anyone who has started from zero. To those who learned early that life does not offer equal beginnings. To those who understood hunger—not only as an empty stomach, but as a constant reminder to move forward.
+
+Arjun is a character, but his journey is familiar. It lives in millions of untold stories—of parents who sacrificed silently, of children who grew up early, of individuals who carried responsibility before they carried confidence.
+
+I wrote this book for the moments no one sees.
+For the effort that goes unnoticed.
+For the strength that grows quietly.
+
+This is not a guide to success.
+It is a reminder that struggle is not weakness—and self-made strength is never accidental.
+
+If this book makes you pause, reflect, or feel understood, then it has done its job.
+
+And if you are still struggling—keep going.
+The taste may be bitter now, but one day it will remind you of how far you’ve come.
+
+Thank you for reading.
+
+— Manish Chaudhary
+
+Chapter 1: The Taste of Struggle
+The first taste of struggle is never dramatic.
+It does not arrive with thunder or warnings.
+It comes quietly—like hunger that grows slowly, like silence in a room where dreams were once loud.
+
+Arjun learned this truth long before he understood the meaning of success.
+
+He was born in a narrow lane where houses leaned against each other for support, much like the people living inside them. The walls were thin, the roofs leaked during monsoon, and privacy was a luxury no one could afford. Yet, this place had something stronger than cement—resilience. People here woke up before the sun not because they loved mornings, but because survival demanded it.
+
+Arjun’s childhood was not filled with toys or bedtime stories. It was filled with sounds—the whistle of the pressure cooker early in the morning, the clatter of utensils, the coughing of his father before leaving for work, and the soft prayers his mother whispered while counting the remaining grains of rice.
+
+His father, Ramesh, worked as a daily wage laborer. Some days he earned enough to bring vegetables home. Some days he came back with tired eyes and empty hands. His mother stitched clothes for neighbors, her fingers always sore, her back always bent, yet her spirit unbroken.
+
+They never spoke openly about poverty. It lived with them like an uninvited guest—always present, always watching.
+
+Arjun was seven when he first understood what hunger really meant.
+
+It was not just an empty stomach.
+It was the ache that made concentration impossible.
+It was the embarrassment of asking for more food when there was none.
+It was the shame of lying to friends, saying, “I already ate,” just to avoid explaining why he hadn’t.
+
+That night, his mother served him half a roti and a spoon of lentils. She smiled as if it were a feast.
+
+“Eat slowly,” she said. “Food tastes better when you respect it.”
+
+Arjun didn’t understand then. But years later, he would remember those words as wisdom carved out of pain.
+
+School was his escape. Not because it was easy—but because it offered hope. The classroom smelled of chalk and sweat, but to Arjun, it smelled like possibility. He sat on the last bench, his uniform faded, shoes torn at the edges. He avoided eye contact when teachers spoke about excursions, picnics, or fees.
+
+Books became his closest companions. They didn’t ask questions. They didn’t judge his clothes. They opened doors to worlds where people rose from nothing and built everything.
+
+Yet, life outside the pages was unforgiving.
+
+At the age of ten, Arjun started helping his father after school. Carrying bricks, cleaning construction sites, fetching water for workers. His hands hardened early, his innocence leaving quietly. Other children played cricket in the evenings. Arjun counted coins.
+
+Some nights, he fell asleep without dinner. Hunger wrapped around him like a cold blanket. He would stare at the ceiling, imagining the taste of warm food, promising himself silently that this life would not be permanent.
+
+Promises made in hunger are different.
+They are not loud.
+They are not boastful.
+They are desperate—and therefore, powerful.
+
+One afternoon, a classmate mocked him.
+
+“You smell like cement,” the boy laughed.
+
+The class joined in.
+
+Arjun lowered his head, his ears burning, his fists clenched. He wanted to disappear. Instead, something hardened inside him—not anger, but resolve.
+
+That day, he walked home silently.
+
+His mother noticed his quietness.
+
+“What happened?” she asked.
+
+He shook his head. “Nothing.”
+
+She looked at him for a long moment, then said softly, “People who start with comfort don’t understand effort. And people who understand effort don’t need approval.”
+
+Those words stayed with him like a shield.
+
+Years passed. Struggle changed its shape but never left. Hunger became less frequent, but its memory stayed sharp. Arjun learned discipline early. He studied under streetlights when electricity failed. He reused notebooks. He borrowed books. He listened more than he spoke.
+
+While others dreamed casually, Arjun dreamed strategically.
+
+At sixteen, he got his first real opportunity—a part-time job at a small grocery store. The pay was low, the hours long, but the lessons priceless. He learned how money moved, how people negotiated, how survival required patience and alertness.
+
+Every rupee he earned felt heavier than gold.
+
+He didn’t spend on pleasures. He invested in hope—exam forms, reference books, bus passes.
+
+There were moments of doubt. Nights when exhaustion whispered, Why are you trying so hard?
+Moments when watching others succeed effortlessly felt unfair.
+
+But then hunger reminded him.
+
+Hunger never lies.
+
+It tells you who you are when nothing is guaranteed.
+It strips life of illusions and leaves behind truth.
+
+Arjun realized something profound:
+Those who receive everything ready-made often talk about dreams.
+Those who start from zero talk about survival—and build dreams silently.
+
+The day Arjun received his college admission letter, his hands trembled. Not because it was a prestigious institute—it wasn’t. But because it was earned.
+
+His father held the letter carefully, as if it were fragile.
+
+“You did this,” he said, voice heavy. “You broke the cycle.”
+
+Arjun looked around their small house. The same walls. The same struggles. Yet something had shifted.
+
+Hope had entered quietly—just like struggle once did.
+
+That night, they shared a simple meal. No celebration, no grand words. Just peace.
+
+As Arjun lay down, hunger absent but remembered, he understood the true taste of struggle.
+
+It wasn’t bitterness.
+It wasn’t anger.
+It was strength—slowly built, deeply rooted.
+
+And this was only the beginning.
+
+Chapter 2: Hunger Has a Memory
+Hunger never truly leaves a person.
+Even when the stomach is full, it waits quietly—somewhere between memory and instinct.
+
+Arjun discovered this during his first year of college.
+
+The campus was bigger than anything he had ever seen. Tall buildings, wide corridors, students walking with confidence, laughter echoing freely. For many, this place was just another step. For Arjun, it was unfamiliar territory—exciting, intimidating, and fragile, like a dream that could break if held too tightly.
+
+He carried two things with him every day: a worn backpack and an invisible fear of falling back.
+
+College life demanded more than intelligence. It demanded money—for books, projects, transport, food. Arjun had prepared himself mentally, but reality always arrives heavier than imagination.
+
+He attended classes during the day and worked at night. Sometimes at the grocery store, sometimes loading trucks, sometimes cleaning offices. Sleep became optional. Fatigue became routine.
+
+There were days when his body protested.
+
+His hands shook during lectures. His eyes burned while reading. His legs ached as he climbed hostel stairs that never seemed to end. Friends suggested rest.
+
+“You’re overworking,” they said casually.
+
+Arjun smiled. They didn’t understand.
+Rest was a privilege. Survival was a necessity.
+
+Hunger returned—not always physical, but emotional.
+The hunger to belong.
+The hunger to stop feeling like an outsider.
+The hunger to prove that he deserved to be there.
+
+One evening, during a group discussion, a student mocked his simple English.
+
+“You sound like you learned from textbooks only,” the boy laughed.
+
+Others smiled politely.
+
+Arjun felt the familiar heat in his chest. The old feeling—the one from childhood—rose again. But this time, he didn’t lower his head.
+
+He spoke slowly, choosing words carefully.
+
+“I learned from textbooks because no one taught me for free.”
+
+Silence followed.
+
+That night, Arjun didn’t sleep. Not from anger, but from realization.
+
+Struggle had given him something rare: clarity.
+
+People who never struggle fear embarrassment.
+People who struggle fear stagnation.
+
+Arjun began to observe more closely. Many students were talented, but distracted. Comfortable. Unaware of how fragile opportunity could be.
+
+He treated every class like borrowed time.
+
+He sat in the front row. Asked questions. Stayed back to clarify doubts. He wasn’t trying to impress anyone—he was trying to survive the future.
+
+His professors noticed.
+
+One of them, Professor Mehta, called him after class.
+
+“You work harder than most,” he said. “Why?”
+
+Arjun answered honestly. “Because I can’t afford failure.”
+
+The professor nodded. “That’s dangerous,” he said. “But also powerful.”
+
+Slowly, opportunities opened—small ones at first. A research assistant role. A recommendation letter. Exposure to ideas Arjun had never encountered before.
+
+Yet, with growth came pressure.
+
+There were moments when he felt torn between worlds. At home, he was becoming distant. At college, he was still different.
+
+When his father fell ill, Arjun missed classes to work extra shifts. When exams came, he studied through fever and exhaustion.
+
+No one applauded this effort. And that was okay.
+
+Struggle doesn’t ask for applause.
+It asks for endurance.
+
+One night, after receiving his semester results—better than expected—Arjun walked alone. The city lights flickered. The smell of street food filled the air.
+
+He bought a plate of hot food. Simple. Affordable.
+
+As he ate, something unexpected happened.
+
+He slowed down.
+
+He tasted the food.
+
+And suddenly, he remembered the half roti from childhood. His mother’s forced smile. The nights of hunger.
+
+Tears welled up—not from sadness, but gratitude.
+
+Hunger had taught him discipline.
+Struggle had taught him humility.
+Failure had taught him patience.
+
+He understood then:
+The goal was never just success.
+The goal was never money or recognition.
+
+The goal was freedom—from fear, from dependence, from helplessness.
+
+And freedom, he realized, was expensive.
+But he was willing to pay the price.
+
+As Arjun stood up, wiping his hands, he felt stronger—not because life had become easier, but because he had become harder to break.
+
+Hunger had a memory.
+And instead of weakening him, it was shaping him.
+
+The journey was far from over.
+But for the first time, Arjun wasn’t just surviving.
+
+He was becoming.
+
+Chapter 3: When the World Tests You
+The world does not test you when you are weak.
+It tests you the moment you start believing that you might finally be strong enough.
+
+Arjun faced his real test not in failure, but in momentum.
+
+College life was no longer unfamiliar. He knew the corridors, the shortcuts, the faces. His grades were improving. Professors recognized his discipline. For the first time, people stopped looking at him with curiosity and started looking at him with expectation.
+
+And expectations are heavy.
+
+He was selected for an internship interview at a mid-sized firm. Nothing extraordinary—no fancy building, no famous name—but to Arjun, it felt like a door cracking open. This wasn’t survival work. This was a step toward identity.
+
+The interview day arrived.
+
+Arjun stood in front of the mirror, adjusting his borrowed formal shirt. The sleeves were slightly long. The collar was stiff. But his posture was straight.
+
+His mother watched silently.
+
+“Eat something,” she said.
+
+“I will later,” Arjun replied.
+
+She knew that tone. Nervous hunger. The kind that doesn’t come from an empty stomach, but from fear of disappointment.
+
+The interview room was air-conditioned, silent, intimidating. Other candidates spoke confidently, casually mentioning skills, connections, experiences. Arjun listened, absorbing every word.
+
+When his turn came, he spoke honestly. About his background. About his work. About learning under pressure.
+
+The interviewer paused.
+
+“You’ve done a lot on your own,” he said. “But this role requires flexibility. Long hours. Low initial pay.”
+
+Arjun didn’t hesitate. “I’m used to that,” he said quietly.
+
+He got the internship.
+
+But success never comes alone. It brings choice—and sacrifice.
+
+The internship hours clashed with his part-time job. The job paid immediately. The internship promised growth later. Arjun stood at the familiar crossroads: certainty versus possibility.
+
+That night, he didn’t sleep.
+
+Hunger returned—not for food, but for direction.
+
+He remembered his father’s tired face. His mother’s bent back. He remembered nights when “later” never came.
+
+And he made the hardest decision so far.
+
+He quit the paying job.
+
+The first month was brutal.
+
+Savings disappeared quickly. Travel costs added up. There were days when he skipped meals again—not because there was nothing, but because priorities demanded discipline.
+
+His friends questioned him.
+
+“Why suffer again?” they asked. “You were finally stable.”
+
+Arjun smiled weakly. Stability without growth was another kind of trap.
+
+At the internship, reality was harsh. No sympathy. No shortcuts. Mistakes were corrected publicly. Deadlines were tight. Feedback was blunt.
+
+“You’re slow.”
+“You need to think sharper.”
+“You need confidence.”
+
+Each comment felt like a test.
+
+Some nights, Arjun wondered if he had overestimated himself. If struggle had only made him resilient, not capable.
+
+One evening, after a long day, he sat alone on a bench outside the office. The city moved around him—cars honking, people laughing, life continuing effortlessly.
+
+He felt invisible.
+
+For the first time in years, doubt whispered louder than hunger.
+
+What if this is your limit?
+
+He closed his eyes.
+
+And then he remembered something important.
+
+Struggle had never promised comfort.
+It had promised preparation.
+
+The next day, Arjun arrived earlier. He stayed later. He asked questions without fear. He listened without ego. He worked not to impress—but to improve.
+
+Slowly, things changed.
+
+Tasks that once felt overwhelming became manageable. Feedback softened. Trust built quietly.
+
+One senior noticed.
+
+“You don’t break easily,” she said one day. “That matters more than talent.”
+
+That sentence stayed with him.
+
+Midway through the internship, Arjun faced another blow. His father’s health worsened. Medical expenses rose. Pressure tightened from all sides.
+
+Family needed money. Internship needed focus. College needed performance.
+
+The world was testing not his ability—but his priorities.
+
+Arjun took a deep breath and did what struggle had taught him best: balance through sacrifice.
+
+He reduced personal expenses further. Took weekend freelance work. Slept less. Planned more. Complained never.
+
+No one saw this version of effort. No one documented it.
+
+But this was where strength was forged—not in visible victories, but in invisible endurance.
+
+At the end of the internship, Arjun was called in.
+
+“We’d like to extend an offer,” the manager said. “It’s not glamorous. But it’s a start.”
+
+Arjun nodded.
+
+A start was all he ever asked for.
+
+As he walked out of the building that day, he didn’t feel triumphant. He felt calm.
+
+The world had tested him.
+Not with failure—but with pressure.
+Not with loss—but with responsibility.
+
+And he had not run.
+
+He knew now:
+Struggle doesn’t end when you move forward.
+It evolves.
+
+But so do you.
+
+And somewhere deep inside, hunger smiled—not because it had returned, but because it had fulfilled its purpose.
+
+Arjun wasn’t just chasing survival anymore.
+
+He was earning his place.
+
+Chapter 4: The Cost of Becoming Self-Made
+Becoming self-made sounds heroic.
+But no one talks enough about what it costs.
+
+Arjun learned this not when he struggled to rise—but when he finally started rising.
+
+The job offer was modest, but real. A fixed income. A routine. A sense of direction. For the first time in his life, the future was no longer a dark tunnel. It had shape. It had structure.
+
+And yet, something felt heavier than before.
+
+Workdays stretched long. Expectations followed him home. His phone rang more than it ever had—with responsibilities disguised as opportunities.
+
+“You’re dependable,” his manager said.
+“You handle pressure well.”
+“We need you on this.”
+
+Dependability is a compliment—but also a burden.
+
+Arjun noticed a change in himself. He spoke less. Smiled less. Thought more. He measured time carefully now, because time had become currency.
+
+Friends drifted away—not out of conflict, but mismatch. Their conversations revolved around weekends, parties, comfort. Arjun’s mind revolved around stability, growth, and obligation.
+
+No one was wrong.
+They were just walking different paths.
+
+At home, things improved slightly. Bills were paid on time. Groceries lasted longer. Medical visits didn’t require borrowing anymore. His parents were proud—but also worried.
+
+“You don’t rest,” his mother said one night.
+
+“I will,” Arjun replied. But they both knew he wouldn’t.
+
+Self-made people rarely rest peacefully.
+Rest feels undeserved.
+Silence feels risky.
+
+The hunger had changed again. It was no longer about food or money. It was about relevance. About not slipping. About proving—again and again—that the climb wasn’t luck.
+
+One evening, Arjun received a message from an old schoolmate. The same boy who once laughed at his smell of cement.
+
+“Good to see you doing well,” the message read. “Hard work pays off.”
+
+Arjun stared at the screen for a long time.
+
+Did it?
+
+Hard work paid—but slowly. Selectively. With interest charged in exhaustion and isolation.
+
+He didn’t reply.
+
+At work, competition sharpened. New hires arrived—confident, polished, well-connected. They spoke fluently. Negotiated boldly. Took space naturally.
+
+Arjun observed quietly.
+
+He realized something unsettling:
+Struggle prepares you to endure—but not always to demand.
+
+He had learned how to survive storms.
+He was still learning how to claim sunshine.
+
+There were moments when self-doubt crept in.
+
+Am I enough?
+Or am I just working harder to hide fear?
+
+Late nights became common. He would sit alone, laptop open, lights dim, listening to the city breathe outside his window. Success felt closer—but lonelier.
+
+And loneliness has a sound.
+
+It’s the silence after achievement, when no one is there to witness the effort. When praise feels distant. When progress feels invisible.
+
+Arjun thought about his childhood again. About hunger. About struggle.
+
+Back then, life was hard—but simple.
+Now, life was stable—but complex.
+
+He understood then:
+Struggle doesn’t disappear when you succeed.
+It changes form.
+
+One day, a junior colleague asked him, “How do you manage everything without complaining?”
+
+Arjun paused.
+
+“I learned early,” he said slowly, “that complaining doesn’t reduce pain. Clarity does.”
+
+That night, for the first time in years, Arjun allowed himself to stop.
+
+He didn’t open his laptop.
+He didn’t plan tomorrow.
+He sat quietly.
+
+And something important happened.
+
+He acknowledged his cost.
+
+The missed moments.
+The distance.
+The tiredness.
+
+Not with regret—but with respect.
+
+Self-made strength, he realized, is not about denying pain.
+It’s about choosing it consciously.
+
+As he lay down to sleep, Arjun felt something rare.
+
+Not hunger.
+Not pressure.
+But balance—fragile, temporary, yet real.
+
+He knew the road ahead would demand more. More decisions. More sacrifices. More courage.
+
+But now, he also knew this:
+
+He wasn’t empty anymore.
+He was built.
+
+And whatever the cost had been—
+It had not been wasted.
+
+Chapter 5: When Success Feels Heavier Than Failure
+Failure is loud.
+Success is quiet—and that silence can be heavy.
+
+Arjun learned this during the phase of life people usually celebrate.
+
+From the outside, everything seemed aligned. A stable job. Respect at work. Financial breathing space. The kind of progress relatives point to during family gatherings.
+
+But inside, Arjun felt an unfamiliar weight.
+
+Failure had always given him direction.
+Success asked a different question: Now what?
+
+With struggle, every step had purpose—escape, survival, proof. With success, purpose blurred. Expectations replaced urgency.
+
+People began asking new questions.
+
+“When will you upgrade?”
+“When will you settle?”
+“When will you relax?”
+
+Relax.
+
+The word felt foreign.
+
+Arjun noticed how people responded differently to him now. Advice turned into requests. Respect turned into assumption.
+
+“You can manage,” they said.
+
+And he did—because he always had.
+
+But success had removed something essential: invisibility. When he struggled, he was unnoticed. Now, eyes followed him. Opinions formed. Judgments waited.
+
+He felt watched.
+
+At work, achievements brought more responsibility—but not always fulfillment. He delivered consistently, yet felt replaceable. Praise came quickly and faded faster.
+
+He realized something painful:
+Success doesn’t guarantee meaning.
+It only creates space to search for it.
+
+One evening, Arjun visited his old neighborhood. The same narrow lanes. The same leaning houses. Different faces.
+
+A boy sat outside a small shop, barefoot, counting coins.
+
+The sight stopped Arjun.
+
+He saw himself.
+
+Memories returned—not softly, but sharply. Hunger. Shame. Promise.
+
+The boy looked up. Their eyes met.
+
+Arjun smiled.
+
+In that moment, something inside him shifted.
+
+Success had taken him forward—but memory brought him back to himself.
+
+That night, Arjun couldn’t sleep. He thought deeply—not about what he had achieved, but about what he was becoming.
+
+He asked himself a question he had avoided for years:
+
+If struggle built me, what is success building?
+
+The answer didn’t come immediately.
+
+Over the next few weeks, Arjun started mentoring a junior colleague informally. Then another. He helped without credit. Spoke honestly. Listened patiently.
+
+Something changed.
+
+The heaviness softened.
+
+He realized:
+Purpose doesn’t arrive with success.
+It is assigned through service.
+
+Helping others didn’t reduce his ambition—it refined it. It reminded him that strength gains meaning when shared.
+
+Hunger had once taught him discipline.
+Struggle had taught him resilience.
+Now, success was teaching him responsibility.
+
+Not to impress.
+Not to dominate.
+But to lift.
+
+Arjun stopped measuring life by comparison. He stopped chasing validation disguised as progress. He began choosing alignment over applause.
+
+One morning, as he prepared for work, he noticed something new in the mirror.
+
+Peace.
+
+Not loud.
+Not perfect.
+But present.
+
+Success no longer felt like a burden.
+It felt like a platform.
+
+A place to stand—and reach back.
+
+Arjun understood now:
+
+Failure builds endurance.
+Struggle builds strength.
+But success—true success—builds legacy.
+
+And legacy, he knew, was not about how far you go alone.
+
+It was about how many you help rise with you.
+
+Chapter 6: The Hunger That Never Dies
+Hunger never truly disappears.
+It either destroys you—or defines you.
+
+Arjun understood this when life finally slowed down enough for him to hear his own thoughts.
+
+The chaos had reduced. The pressure was familiar. The fear of falling back had loosened its grip. From the outside, he looked settled. From the inside, something still moved—restless, alert, awake.
+
+It wasn’t anxiety anymore.
+It wasn’t desperation.
+
+It was hunger—refined.
+
+The hunger to grow without forgetting.
+The hunger to succeed without becoming hollow.
+The hunger to remember where it all began.
+
+Arjun noticed that the more comfortable life became, the more intentional he had to be. Comfort, he realized, was subtle. It didn’t attack. It invited.
+
+And that made it dangerous.
+
+He watched people around him—talented, capable—slowly settle into routines that dulled them. They were safe, but asleep.
+
+Arjun refused that sleep.
+
+He kept learning. Reading. Observing. Asking questions—not because he lacked confidence, but because curiosity kept him honest.
+
+Sometimes, late at night, he still remembered hunger in its raw form. The empty stomach. The half meals. The quiet promises.
+
+Those memories didn’t hurt anymore.
+They guided.
+
+One weekend, Arjun returned home earlier than usual. His mother was sorting old items. Worn clothes. Old notebooks. Forgotten tools.
+
+She held up a small, torn notebook.
+
+“You used to write in this,” she said.
+
+Arjun opened it.
+
+Inside were uneven lines, childish handwriting, sentences filled with hope and urgency.
+
+I will change this life.
+I will not stay hungry.
+I will make it.
+
+He smiled.
+
+Not with pride—but with recognition.
+
+That boy had survived.
+That promise had been kept.
+
+Arjun realized something powerful:
+Hunger had been his teacher, not his enemy.
+
+It taught him respect—for effort, for time, for people.
+It taught him empathy—not as a concept, but as instinct.
+
+That’s why he noticed unnoticed people. That’s why he listened when others ignored. That’s why success never made him cruel.
+
+He knew how thin the line was.
+
+One day, a young intern asked him, “Aren’t you afraid of losing what you’ve built?”
+
+Arjun thought carefully before answering.
+
+“I’m not afraid of losing things,” he said. “I’m afraid of losing myself.”
+
+The intern didn’t fully understand. But Arjun did.
+
+The hunger that never dies is not about wanting more.
+It’s about refusing to forget less.
+
+Forgetting struggle makes people careless.
+Remembering it makes them conscious.
+
+As years passed, Arjun’s life didn’t become perfect. There were setbacks. Missed chances. Hard days. But panic never returned.
+
+Because hunger had trained him.
+
+Trained him to stay grounded.
+Trained him to move forward without arrogance.
+Trained him to stay human.
+
+One evening, as the sun set quietly, Arjun sat alone and reflected.
+
+Struggle had shaped his spine.
+Hunger had shaped his soul.
+And choice—daily, deliberate choice—was shaping his future.
+
+He understood now:
+
+Some people are born full and spend their lives searching for meaning.
+Others are born empty and spend their lives building it.
+
+Arjun belonged to the second kind.
+
+And as long as the hunger lived—not in his stomach, but in his spirit—
+He knew he would never stop growing.
+
+Not upward.
+But inward.
+
+
+
+Chapter 7: From Survival to Significance
+Survival teaches you how to live.
+Significance teaches you why.
+
+Arjun reached this understanding quietly—without announcement, without applause.
+
+Life had settled into rhythm. Not comfort, not chaos—balance. The kind earned through years of conscious effort. He no longer woke up afraid of hunger or failure. But he also didn’t wake up careless.
+
+He woke up aware.
+
+Awareness was his greatest reward.
+
+He understood now that survival had sharpened his instincts, but significance demanded intention. It was no longer enough to move forward. He had to move meaningfully.
+
+People often asked him, “What changed everything for you?”
+
+Arjun never answered immediately. Because the truth wasn’t a single moment—it was accumulation. Of nights without food. Of days without rest. Of years without certainty.
+
+What changed everything was not success.
+
+It was perspective.
+
+He had seen life from the bottom—where dignity is fragile and effort is invisible. And that vision never left him, even when he stood higher.
+
+That’s why he didn’t measure people by status.
+That’s why he didn’t confuse confidence with character.
+That’s why he believed struggle was not shame—but training.
+
+Arjun began investing his time differently. He spoke less about himself and more about ideas. He helped without needing credit. He guided without controlling.
+
+Not because he had everything figured out—but because he remembered what it felt like to have no one.
+
+One evening, while addressing a small group of young students from backgrounds like his own, Arjun paused mid-sentence.
+
+He looked at their faces—hopeful, uncertain, hungry in the same way he once was.
+
+And he felt something rare.
+
+Completion.
+
+Not the end of ambition.
+But the fulfillment of purpose.
+
+He told them something simple:
+
+“Don’t rush to escape struggle. Learn from it. Because one day, it will become your strength.”
+
+That night, as Arjun walked alone, he realized something profound.
+
+He was no longer running from his past.
+He was carrying it with pride.
+
+Survival had taught him endurance.
+Struggle had taught him humility.
+Hunger had taught him value.
+Success had taught him responsibility.
+
+And significance—significance was teaching him legacy.
+
+Not legacy written in headlines or wealth—but in impact. In lives touched quietly. In paths made clearer for others.
+
+Arjun finally understood the full meaning of hunger.
+
+Hunger was never about food.
+It was about becoming.
+
+Becoming aware.
+Becoming capable.
+Becoming useful.
+
+As long as a person remembers where they started, they never lose direction. And as long as they use what they’ve earned to lift others, they never lose meaning.
+
+The boy who once slept hungry now slept peacefully—not because life was easy, but because it was honest.
+
+His journey had not erased struggle.
+It had transformed it.
+
+From survival…
+to strength…
+to significance.
+
+And that was the true taste of struggle.
+
+ENDING 
+The Taste of Struggle
+Not everyone begins life with choices.
+Some begin with hunger—and learn to build their own strength.
+
+The Taste of Struggle is a powerful, emotionally grounded story of a boy who starts with nothing but determination. Through hunger, hardship, and relentless effort, Arjun learns that struggle is not a curse—it is training.
+
+This book is not about instant success or borrowed confidence. It is about silent battles, unseen effort, and the long road of becoming self-made. It explores the truth that those who grow up with comfort rarely understand the value of effort, while those who rise from nothing carry a depth that success alone cannot teach.
+
+Written with honesty and restraint, this story speaks to anyone who has ever felt invisible while trying their best. To those who were never given shortcuts. To those who had to earn every step forward.
+
+This is not just a story of survival.
+It is a story of meaning.
+
+If you believe that struggle shapes character, that hunger sharpens purpose, and that true strength is built—not given—this book will stay with you long after the last page.
+
+
+
+
+    </script>
+
+    <!-- 1. TOP UTILITY BAR (DATE & TIME) -->
+    <div class="top-utility-bar">
+        <div class="utility-left">
+            <span class="utility-badge">100% FREE DIGITAL LIBRARY</span>
+            <span>Read & Listen Hindi & English E-Books Online Anytime</span>
+        </div>
+        <div class="top-utility-item">
+            <i class="fa-regular fa-clock"></i>
+            <span id="liveDateTime">Loading Date & Time...</span>
+        </div>
+    </div>
+
+    <!-- 2. MAIN STICKY HEADER -->
+    <header class="main-header">
+        <div class="header-inner">
+            <a href="https://www.manie-book.online/" id="headerLogoLink" class="site-logo">
+                <img id="siteLogoImg" src="" alt="Mani E-Book Logo">
+            </a>
+
+            <div class="nav-right-group">
+                <nav>
+                    <ul class="navbar-links" id="navbarLinks" aria-label="Main navigation">
+                        <li class="mobile-nav-close-row">
+                            <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close navigation">
+                                <i class="fa-solid fa-xmark"></i>
+                            </button>
+                        </li>
+                        <li><a href="https://www.manie-book.online/">Home</a></li>
+                        <li><a href="https://www.manie-book.online/about.html">About Us</a></li>
+                        <li><a href="https://www.manie-book.online/authors.html">Authors</a></li>
+                        <li><a href="https://www.manie-book.online/team.html">Our Team</a></li>
+                        <li><a href="https://www.manie-book.online/upload.html">Become A Author</a></li>
+                        <li><a href="https://www.manie-book.online/disclaimer.html">Disclaimer</a></li>
+                    </ul>
+                </nav>
+
+                <button class="saved-shelf-btn" onclick="openSavedShelf()" title="Your Saved Books">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span>My Shelf</span>
+                    <span class="saved-count-pill" id="savedCountBadge">0</span>
+                </button>
+
+                <button class="mobile-menu-toggle" onclick="toggleMobileNav()" aria-label="Toggle Menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE -->
+    <section class="full-bleed-header-banner" aria-label="Book Header Banner">
+        <img id="topHeaderBannerImg" src="" alt="Mani E-Book Header Banner">
+    </section>
+
+    <!-- 4. FULL-SCREEN BORDERED CONTENT SECTION -->
+    <main class="reader-main-wrapper">
+        <div class="reader-border-box theme-white" id="readerBorderBox">
+            <div class="reader-controls-bar">
+                <div class="ai-voice-toolbar" title="Listen Full Content in Clear AI Voice (Hindi & English)">
+                    <button type="button" class="ai-voice-btn" id="aiVoiceToggleBtn" onclick="toggleAIVoice()">
+                        <i class="fa-solid fa-volume-high" id="aiVoiceIcon"></i>
+                        <span id="aiVoiceLabel">Listen E-Book</span>
+                    </button>
+
+                    <div class="ai-audio-wave" id="aiAudioWave" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                    </div>
+
+                    <select id="aiVoiceRateSelect" class="ai-speed-select" onchange="changeAIVoiceSpeed()" title="Voice Speed">
+                        <option value="0.85">0.85x</option>
+                        <option value="1" selected>1.0x</option>
+                        <option value="1.15">1.15x</option>
+                        <option value="1.3">1.3x</option>
+                    </select>
+
+                    <button type="button" class="ai-voice-stop-btn" id="aiVoiceStopBtn" onclick="stopAIVoice(true)" title="Stop Voice">
+                        <i class="fa-solid fa-stop"></i> Stop
+                    </button>
+
+                    <span class="ai-voice-status-text" id="aiVoiceStatus">Listen Hindi &amp; English Voice</span>
+                </div>
+
+                <div class="theme-switcher-wrapper">
+                    <div class="desktop-theme-boxes" role="group" aria-label="Reading Theme">
+                        <button type="button" class="theme-box-btn box-white active-theme" id="themeBtnWhite" onclick="setReaderTheme('white')">
+                            <i class="fa-regular fa-sun"></i> White
+                        </button>
+                        <button type="button" class="theme-box-btn box-cream" id="themeBtnCream" onclick="setReaderTheme('cream')">
+                            <i class="fa-solid fa-book-open"></i> Cream
+                        </button>
+                        <button type="button" class="theme-box-btn box-dark" id="themeBtnDark" onclick="setReaderTheme('dark')">
+                            <i class="fa-solid fa-moon"></i> Dark
+                        </button>
+                    </div>
+
+                    <select id="mobileThemeDropdown" class="mobile-theme-dropdown" onchange="setReaderTheme(this.value)" aria-label="Select Reading Theme">
+                        <option value="white" selected>Theme: White</option>
+                        <option value="cream">Theme: Cream</option>
+                        <option value="dark">Theme: Dark</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- AUTO-FORMATTED LEFT-ALIGNED CONTENT AREA -->
+            <article class="story-content-area" id="storyContentArea">
+                <div class="story-book-header">
+                    <!-- Title & Views automatic BOOK_SETTINGS se load honge -->
+                    <h1 class="story-book-title" data-book-title></h1>
+                    <div class="story-book-meta">
+                        <span><i class="fa-solid fa-eye" style="color:#f17329;"></i> <span data-book-views></span> Views</span>
+                        <span><i class="fa-solid fa-language" style="color:#2563eb;"></i> Listen Hindi &amp; English Voice</span>
+                    </div>
+                </div>
+
+                <div id="formattedStoryBody"></div>
+
+                <div class="story-end-bar">
+                    <div style="font-weight:700; font-size:14px;">&copy; Mani E-Book Digital Edition</div>
+                    <button type="button" class="story-share-btn" onclick="shareThisBook()">
+                        <i class="fa-solid fa-share-nodes"></i> Share This Book
+                    </button>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- SAVED SHELF MODAL -->
+    <div class="lib-overlay" id="savedShelfOverlay" onclick="closeSavedShelf()">
+        <div class="lib-popup" onclick="event.stopPropagation()">
+            <span class="lib-close" onclick="closeSavedShelf()">&times;</span>
+            <h3 style="margin-bottom: 8px; color: #1e3a8a;"><i class="fa-solid fa-bookmark" style="color:#f17329;"></i> My Saved Reading Shelf</h3>
+            <p style="font-size:13px; color:#64748b; margin-bottom:14px;">Click below to bookmark this book anytime.</p>
+            <div id="savedShelfBody" style="padding:14px; border:1px solid #e2e8f0; border-radius:12px;"></div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Mani E-Book. All Rights Reserved.</p>
+        <p>Read Free Books Anytime, Anywhere</p>
+    </footer>
+
+    <div id="maniToast" class="mani-toast" role="status" aria-live="polite"></div>
+
+    <script>
+        /* ================= SINGLE-SOURCE SYNC FOR BOOK TITLE & VIEWS ================= */
+        function syncBookSettings() {
+            const title = (BOOK_SETTINGS.bookTitle || "").trim();
+            const views = (BOOK_SETTINGS.bookViews || "").trim();
+
+            document.querySelectorAll('[data-book-title]').forEach(el => {
+                el.textContent = title;
+            });
+
+            document.querySelectorAll('[data-book-views]').forEach(el => {
+                el.textContent = views;
+            });
+
+            const bannerEl = document.getElementById('topHeaderBannerImg');
+            if (bannerEl && BOOK_SETTINGS.headerBannerUrl) bannerEl.src = BOOK_SETTINGS.headerBannerUrl;
+
+            const logoEl = document.getElementById('siteLogoImg');
+            if (logoEl && BOOK_SETTINGS.siteLogoUrl) logoEl.src = BOOK_SETTINGS.siteLogoUrl;
+
+            document.title = title ? `${title} | Mani E-Book` : "Mani E-Book | Digital Reader";
+        }
+        syncBookSettings();
+
+        /* ================= LIVE DATE & TIME ================= */
+        function updateLiveClock() {
+            const now = new Date();
+            const clockEl = document.getElementById('liveDateTime');
+            if (clockEl) {
+                clockEl.textContent = now.toLocaleString('en-IN', {
+                    weekday: 'short',
+                    day: '2-digit',
+                    month: 'short',
+                    year: 'numeric',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                    second: '2-digit',
+                    hour12: true
+                });
+            }
+        }
+        setInterval(updateLiveClock, 1000);
+        updateLiveClock();
+
+        /* ================= MOBILE NAVIGATION ================= */
+        function toggleMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            const isOpen = nav.classList.toggle('open');
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', String(isOpen));
+        }
+
+        function closeMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            if (nav) nav.classList.remove('open');
+            document.body.style.overflow = '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', 'false');
+        }
+
+        /* ================= TOAST NOTIFICATION ================= */
+        let toastTimer = null;
+        function showManiToast(message) {
+            const toast = document.getElementById('maniToast');
+            if (!toast) return;
+            toast.innerHTML = `<i class="fa-solid fa-circle-check" style="color:#4ade80;"></i> <span>${message}</span>`;
+            toast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove('show'), 2800);
+        }
+
+        /* ================= THEME SWITCHER ================= */
+        function setReaderTheme(themeName) {
+            const box = document.getElementById('readerBorderBox');
+            if (!box) return;
+
+            box.classList.remove('theme-white', 'theme-cream', 'theme-dark');
+            if (themeName === 'cream') box.classList.add('theme-cream');
+            else if (themeName === 'dark') box.classList.add('theme-dark');
+            else {
+                themeName = 'white';
+                box.classList.add('theme-white');
+            }
+
+            const btnWhite = document.getElementById('themeBtnWhite');
+            const btnCream = document.getElementById('themeBtnCream');
+            const btnDark = document.getElementById('themeBtnDark');
+            if (btnWhite) btnWhite.classList.toggle('active-theme', themeName === 'white');
+            if (btnCream) btnCream.classList.toggle('active-theme', themeName === 'cream');
+            if (btnDark) btnDark.classList.toggle('active-theme', themeName === 'dark');
+
+            const mobileSelect = document.getElementById('mobileThemeDropdown');
+            if (mobileSelect && mobileSelect.value !== themeName) {
+                mobileSelect.value = themeName;
+            }
+        }
+
+        /* ================= MY SHELF BOOKMARK SYSTEM ================= */
+        function isCurrentBookSaved() {
+            try {
+                const list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                return list.includes(BOOK_SETTINGS.bookTitle);
+            } catch (e) {
+                return false;
+            }
+        }
+
+        function updateSavedBadge() {
+            const badge = document.getElementById('savedCountBadge');
+            if (badge) badge.textContent = isCurrentBookSaved() ? '1' : '0';
+        }
+
+        function toggleCurrentBookSave() {
+            try {
+                let list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                if (list.includes(BOOK_SETTINGS.bookTitle)) {
+                    list = list.filter(t => t !== BOOK_SETTINGS.bookTitle);
+                    showManiToast('Removed from My Shelf');
+                } else {
+                    list.push(BOOK_SETTINGS.bookTitle);
+                    showManiToast('Saved to My Shelf!');
+                }
+                localStorage.setItem('maniEbookSingleSaved', JSON.stringify(list));
+            } catch (e) {}
+            updateSavedBadge();
+            openSavedShelf();
+        }
+
+        function openSavedShelf() {
+            const body = document.getElementById('savedShelfBody');
+            const saved = isCurrentBookSaved();
+            body.innerHTML = `
+                <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; text-align:left;">
+                    <img src="${BOOK_SETTINGS.coverImageUrl}" alt="${BOOK_SETTINGS.bookTitle}" style="width:52px; height:76px; object-fit:cover; border-radius:6px;">
+                    <div style="flex:1;">
+                        <div style="font-weight:800; color:#0f172a; font-size:14px;">${BOOK_SETTINGS.bookTitle}</div>
+                        <div style="font-size:12px; color:#64748b; margin-top:2px;"><i class="fa-solid fa-eye" style="color:#f17329;"></i> ${BOOK_SETTINGS.bookViews} Views</div>
+                    </div>
+                    <button type="button" onclick="toggleCurrentBookSave()" style="padding:8px 14px; border-radius:8px; border:none; background:${saved ? '#dc2626' : '#1e3a8a'}; color:#fff; font-weight:700; font-size:12px; cursor:pointer;">
+                        ${saved ? 'Remove' : 'Save Book'}
+                    </button>
+                </div>
+            `;
+            document.getElementById('savedShelfOverlay').style.display = 'flex';
+        }
+
+        function closeSavedShelf() {
+            document.getElementById('savedShelfOverlay').style.display = 'none';
+        }
+        updateSavedBadge();
+
+        /* ================= AUTO-FORMATTER FOR RAW SIMPLE CONTENT ================= */
+        let formattedBlocks = [];
+
+        function escapeHTML(str) {
+            return str
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function buildFormattedStoryContent() {
+            const rawScript = document.getElementById('rawBookStoryText');
+            const container = document.getElementById('formattedStoryBody');
+            if (!rawScript || !container) return;
+
+            const rawText = rawScript.textContent || '';
+            const lines = rawText
+                .split(/\r?\n/)
+                .map(line => line.trim())
+                .filter(line => line.length > 0);
+
+            container.innerHTML = '';
+            formattedBlocks = [];
+
+            lines.forEach((line, index) => {
+                if (index === 0 && /^\d+[kKmM]?\s*Views$/i.test(line)) {
+                    return;
+                }
+
+                if (/^[_\-*=]{5,}$/.test(line)) {
+                    const hr = document.createElement('hr');
+                    hr.className = 'story-divider';
+                    container.appendChild(hr);
+                    return;
+                }
+
+                const isChapterHeading = /^(अध्याय\s*[-–—:.\d]*|chapter\s*[-–—:.\d]*)/i.test(line);
+
+                let el;
+                if (isChapterHeading) {
+                    el = document.createElement('h2');
+                    el.className = 'story-chapter-heading';
+                    el.innerHTML = escapeHTML(line);
+                } else {
+                    el = document.createElement('p');
+                    el.className = 'story-paragraph';
+                    el.innerHTML = escapeHTML(line);
+                }
+
+                const blockIndex = formattedBlocks.length;
+                el.setAttribute('data-block-index', String(blockIndex));
+                container.appendChild(el);
+
+                formattedBlocks.push({
+                    index: blockIndex,
+                    text: line,
+                    element: el
+                });
+            });
+        }
+
+        buildFormattedStoryContent();
+
+        function shareThisBook() {
+            const pageUrl = window.location.href;
+            const shareText = `पढ़ें "${BOOK_SETTINGS.bookTitle}" पूरी किताब मुफ्त में Mani E-Book पर: ${pageUrl}`;
+            if (navigator.share) {
+                navigator.share({
+                    title: BOOK_SETTINGS.bookTitle,
+                    text: shareText,
+                    url: pageUrl
+                }).catch(() => {});
+            } else if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(shareText).then(() => {
+                    showManiToast('Book link copied! Share with your friends.');
+                });
+            } else {
+                showManiToast('Share link ready: ' + pageUrl);
+            }
+        }
+
+        /* ================= ZERO-ERROR AI VOICE ENGINE ================= */
+        const voiceEngine = {
+            isPlaying: false,
+            isPaused: false,
+            sentenceQueue: [],
+            currentIndex: 0,
+            sessionToken: 0,
+            keepAliveTimer: null,
+            voices: []
+        };
+
+        function loadSystemVoices() {
+            if (!('speechSynthesis' in window)) return;
+            const list = window.speechSynthesis.getVoices();
+            if (list && list.length > 0) {
+                voiceEngine.voices = list;
+            }
+        }
+
+        if ('speechSynthesis' in window) {
+            loadSystemVoices();
+            window.speechSynthesis.onvoiceschanged = loadSystemVoices;
+        }
+
+        function detectTextLanguage(text) {
+            const hindiChars = text.match(/[\u0900-\u097F]/g) || [];
+            const englishChars = text.match(/[A-Za-z]/g) || [];
+            return hindiChars.length >= englishChars.length ? 'hi-IN' : 'en-IN';
+        }
+
+        function getBestVoiceForLang(langCode) {
+            if (!voiceEngine.voices || voiceEngine.voices.length === 0) {
+                loadSystemVoices();
+            }
+            const voices = voiceEngine.voices || [];
+            if (voices.length === 0) return null;
+
+            const isHindi = langCode.startsWith('hi');
+            const preferredNames = isHindi
+                ? ['natural', 'neural', 'swara', 'madhur', 'google हिन्दी', 'google hindi', 'hindi', 'hi-in', 'lekha', 'hemant', 'kalpana']
+                : ['natural', 'neural', 'aria', 'jenny', 'guy', 'neerja', 'prabhat', 'google uk english', 'google us english', 'samantha', 'daniel', 'en-in', 'en-us', 'en-gb'];
+
+            for (const kw of preferredNames) {
+                const match = voices.find(v => {
+                    const nameLow = (v.name || '').toLowerCase();
+                    const langLow = (v.lang || '').toLowerCase();
+                    const langOk = isHindi ? langLow.startsWith('hi') : langLow.startsWith('en');
+                    return langOk && nameLow.includes(kw);
+                });
+                if (match) return match;
+            }
+
+            const fallback = voices.find(v => (v.lang || '').toLowerCase().startsWith(isHindi ? 'hi' : 'en'));
+            return fallback || voices[0];
+        }
+
+        function buildSentenceQueue() {
+            const queue = [];
+            for (const block of formattedBlocks) {
+                const cleaned = block.text
+                    .replace(/[—–]+/g, ', ')
+                    .replace(/\s+/g, ' ')
+                    .trim();
+                if (!cleaned) continue;
+
+                const sentences = cleaned.match(/[^।.!?]+[।.!?]*|[^।.!?]+$/g) || [cleaned];
+                for (let s of sentences) {
+                    s = s.trim();
+                    if (!s) continue;
+                    if (s.length <= 155) {
+                        queue.push({ text: s, blockIndex: block.index });
+                    } else {
+                        const parts = s.split(/([,;:])/);
+                        let buf = '';
+                        for (const p of parts) {
+                            if ((buf + p).length > 155 && buf.trim().length > 0) {
+                                queue.push({ text: buf.trim(), blockIndex: block.index });
+                                buf = p;
+                            } else {
+                                buf += p;
+                            }
+                        }
+                        if (buf.trim()) {
+                            queue.push({ text: buf.trim(), blockIndex: block.index });
+                        }
+                    }
+                }
+            }
+            return queue;
+        }
+
+        function highlightCurrentBlock(blockIndex) {
+            document.querySelectorAll('.speaking-now').forEach(el => el.classList.remove('speaking-now'));
+            if (blockIndex === null || blockIndex === undefined) return;
+            const block = formattedBlocks[blockIndex];
+            if (block && block.element) {
+                block.element.classList.add('speaking-now');
+                const rect = block.element.getBoundingClientRect();
+                const inView = rect.top >= 90 && rect.bottom <= (window.innerHeight - 60);
+                if (!inView) {
+                    block.element.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+            }
+        }
+
+        function updateAIVoiceUI() {
+            const btn = document.getElementById('aiVoiceToggleBtn');
+            const icon = document.getElementById('aiVoiceIcon');
+            const label = document.getElementById('aiVoiceLabel');
+            const wave = document.getElementById('aiAudioWave');
+            const stopBtn = document.getElementById('aiVoiceStopBtn');
+            const statusText = document.getElementById('aiVoiceStatus');
+
+            if (!btn) return;
+
+            btn.classList.remove('playing', 'paused');
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                btn.classList.add('playing');
+                icon.className = 'fa-solid fa-pause';
+                label.textContent = 'Pause Voice';
+                wave.classList.add('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Reading aloud...';
+            } else if (voiceEngine.isPlaying && voiceEngine.isPaused) {
+                btn.classList.add('paused');
+                icon.className = 'fa-solid fa-play';
+                label.textContent = 'Resume Voice';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Paused (Click Resume to continue)';
+            } else {
+                icon.className = 'fa-solid fa-volume-high';
+                label.textContent = 'Listen E-Book';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'none';
+                if (statusText) statusText.textContent = 'Listen Hindi & English Voice';
+            }
+        }
+
+        function startKeepAlive() {
+            stopKeepAlive();
+            voiceEngine.keepAliveTimer = setInterval(() => {
+                if (voiceEngine.isPlaying && !voiceEngine.isPaused && 'speechSynthesis' in window) {
+                    if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+                        window.speechSynthesis.pause();
+                        window.speechSynthesis.resume();
+                    }
+                }
+            }, 8500);
+        }
+
+        function stopKeepAlive() {
+            if (voiceEngine.keepAliveTimer) {
+                clearInterval(voiceEngine.keepAliveTimer);
+                voiceEngine.keepAliveTimer = null;
+            }
+        }
+
+        function cancelSpeechSynthesis() {
+            voiceEngine.sessionToken++;
+            stopKeepAlive();
+            if ('speechSynthesis' in window) {
+                try {
+                    window.speechSynthesis.cancel();
+                } catch (e) {}
+            }
+        }
+
+        function speakFromCurrentIndex(token) {
+            if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+
+            if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                stopAIVoice(false);
+                showManiToast('Complete E-Book Audio Finished');
+                return;
+            }
+
+            const item = voiceEngine.sentenceQueue[voiceEngine.currentIndex];
+            highlightCurrentBlock(item.blockIndex);
+
+            const langCode = detectTextLanguage(item.text);
+            const utterance = new SpeechSynthesisUtterance(item.text);
+            const selectedVoice = getBestVoiceForLang(langCode);
+
+            if (selectedVoice) {
+                utterance.voice = selectedVoice;
+                utterance.lang = selectedVoice.lang || langCode;
+            } else {
+                utterance.lang = langCode;
+            }
+
+            const rateSelect = document.getElementById('aiVoiceRateSelect');
+            utterance.rate = rateSelect ? parseFloat(rateSelect.value) || 1.0 : 1.0;
+            utterance.pitch = 1.0;
+            utterance.volume = 1.0;
+
+            utterance.onend = function () {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                voiceEngine.currentIndex++;
+                speakFromCurrentIndex(token);
+            };
+
+            utterance.onerror = function (event) {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                if (event && (event.error === 'interrupted' || event.error === 'canceled')) return;
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 120);
+            };
+
+            try {
+                window.speechSynthesis.speak(utterance);
+            } catch (e) {
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 150);
+            }
+        }
+
+        function toggleAIVoice() {
+            if (!('speechSynthesis' in window)) {
+                showManiToast('आपके ब्राउज़र में AI Voice उपलब्ध नहीं है।');
+                return;
+            }
+
+            if (!voiceEngine.isPlaying) {
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    voiceEngine.sentenceQueue = buildSentenceQueue();
+                }
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    showManiToast('पढ़ने के लिए कोई कंटेंट नहीं मिला।');
+                    return;
+                }
+                if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                    voiceEngine.currentIndex = 0;
+                }
+
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                voiceEngine.isPlaying = true;
+                voiceEngine.isPaused = false;
+                updateAIVoiceUI();
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+                showManiToast('Start Reading');
+                return;
+            }
+
+            if (!voiceEngine.isPaused) {
+                voiceEngine.isPaused = true;
+                cancelSpeechSynthesis();
+                updateAIVoiceUI();
+                showManiToast('Pause Reading');
+                return;
+            }
+
+            voiceEngine.isPaused = false;
+            const token = ++voiceEngine.sessionToken;
+            updateAIVoiceUI();
+            startKeepAlive();
+            speakFromCurrentIndex(token);
+            showManiToast('Start Again Reading');
+        }
+
+        function changeAIVoiceSpeed() {
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+            }
+        }
+
+        function stopAIVoice(showMsg) {
+            cancelSpeechSynthesis();
+            voiceEngine.isPlaying = false;
+            voiceEngine.isPaused = false;
+            voiceEngine.currentIndex = 0;
+            highlightCurrentBlock(null);
+            updateAIVoiceUI();
+            if (showMsg) {
+                showManiToast('Stop Reading');
+            }
+        }
+
+        window.addEventListener('beforeunload', () => {
+            cancelSpeechSynthesis();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeMobileNav();
+                closeSavedShelf();
+            }
+        });
+
+        /* ================= STRICT SECURITY ================= */
+        (function enforceStrictSecurity() {
+            document.addEventListener('contextmenu', function (e) {
+                e.preventDefault();
+                return false;
+            }, { capture: true });
+
+            ['copy', 'cut', 'dragstart', 'drop', 'dragover', 'selectstart'].forEach(function (evt) {
+                document.addEventListener(evt, function (e) {
+                    e.preventDefault();
+                    return false;
+                }, { capture: true });
+            });
+
+            document.addEventListener('keydown', function (e) {
+                const key = (e.key || '').toLowerCase();
+                const ctrlOrMeta = e.ctrlKey || e.metaKey;
+
+                if (e.key === 'F12' || e.keyCode === 123) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && e.shiftKey && ['i', 'j', 'c', 'k', 'm'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && ['u', 's', 'p', 'c', 'x', 'a', '+', '-', '=', '_', '0'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+            }, { capture: true });
+
+            window.addEventListener('wheel', function (e) {
+                if (e.ctrlKey || e.metaKey) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+
+            ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (gEvt) {
+                document.addEventListener(gEvt, function (e) {
+                    e.preventDefault();
+                }, { passive: false, capture: true });
+            });
+
+            document.addEventListener('touchmove', function (e) {
+                if (e.touches && e.touches.length > 1) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+        })();
+    </script>
+</body>
+</html>
