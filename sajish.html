@@ -1,0 +1,6077 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Mani E-Book — Read Full Digital Book Online">
+    <meta name="author" content="Mani E-Book">
+    <title>Mani E-Book</title>
+
+    <!-- Website Favicon Icon -->
+    <link rel="icon" type="image/jpeg" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+    <link rel="apple-touch-icon" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- =========================================================================
+         YAHAN SE EK HI JAGAH PAR BOOK TITLE AUR VIEWS BADLEIN (SIRF YAHI EDIT KAREIN)
+         ========================================================================= -->
+    <script>
+        const BOOK_SETTINGS = {
+            bookTitle: "कल की साज़िश",   // <-- Book Title yahan badlein
+            bookViews: "21K",                        // <-- Views yahan badlein (jaise "250K" ya "1.2M")
+            coverImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNr5383ulUBhDpqRe_LAgxXpgpsrvOD2XsC2kS3RwwnTREI0f_fuKrWhyeuuUpcs1DSUCY5M011NMAd_NojYjN0DzSJq7OoXJ86FncYv_Y197UlPd-sku6ltVrQEbZh49DVr6gD4WkkdXnFaEcnF1muxKbi66akjcVwnh1arjkX-jJBGPs8XECLkAkkpH5/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg",
+            headerBannerUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0abkHZK3GUaez6mw3pOI7LBx62_3ygUasiWWg0lxcjqzSXCwqlXwflBcPvo30bzIJTX5slboY2LFtcqW-0b6vrvIDlBSsFSlT8nuTpf11u7GK_uFqx1KYzcAEK0aFC9FxOb95j6EwrfuAvOkFyep_OWRGWJLyCjosEfK89LzK9_wuZvbx1t00-aeXtiRm/s1600/start.jpg",
+            siteLogoUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipa2JUqgSdfGTpJvsbhv3CLA1a_r4ReqpLK3Np6aKsQIePitUtvcLnunyfpVeOg5Enuu9LiVwHsuX4hWeq_bokbSE3aB5SHxcWEId95mIul4-Rn_daTv7aInRcR-PP3eKcbnjeDM3qR5OOVAnHp2hX47ZmYfr3kgPd7CEjSyf6DGUb17pVWpPy7i7JLxQ3/s1600/Add%20a%20heading.png"
+        };
+    </script>
+
+    <style>
+        /* ================= GLOBAL RESET & STRICT SECURITY LOCK ================= */
+        :root {
+            --primary-navy: #1e3a8a;
+            --primary-blue: #2563eb;
+            --accent-orange: #f17329;
+            --accent-gold: #d97706;
+            --surface-bg: #f1f5f9;
+            --text-dark: #0f172a;
+            --text-muted: #475569;
+            --footer-red: #d32f2f;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Segoe UI', sans-serif;
+            background-color: var(--surface-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+            touch-action: pan-x pan-y !important;
+            -ms-touch-action: pan-x pan-y !important;
+            -webkit-text-size-adjust: 100% !important;
+            -webkit-user-select: none !important;
+            -moz-user-select: none !important;
+            -ms-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+        }
+
+        img, svg {
+            max-width: 100%;
+            display: block;
+            -webkit-user-drag: none !important;
+            user-drag: none !important;
+            -webkit-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+            pointer-events: none !important;
+        }
+
+        /* ================= 1. TOP UTILITY BAR (DATE & TIME) ================= */
+        .top-utility-bar {
+            width: 100%;
+            background: linear-gradient(90deg, #0f172a 0%, #1e3a8a 100%);
+            color: #ffffff;
+            padding: 8px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12.5px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .utility-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #e2e8f0;
+        }
+
+        .utility-badge {
+            background: rgba(241, 115, 41, 0.22);
+            border: 1px solid rgba(241, 115, 41, 0.55);
+            color: #fdba74;
+            padding: 2px 10px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 11px;
+        }
+
+        .top-utility-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 600;
+        }
+
+        /* ================= 2. MAIN STICKY HEADER ================= */
+        .main-header {
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+            position: sticky;
+            top: 0;
+            z-index: 9990;
+        }
+
+        .header-inner {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 8px 22px;
+            min-height: 64px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .site-logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .site-logo img {
+            height: 46px;
+            width: auto;
+            border-radius: 6px;
+            object-fit: contain;
+        }
+
+        .nav-right-group {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-left: auto;
+        }
+
+        .navbar-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            list-style: none;
+        }
+
+        .navbar-links a {
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 600;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+
+        .navbar-links a:hover {
+            color: var(--accent-orange);
+        }
+
+        .saved-shelf-btn {
+            background: #eff6ff;
+            color: var(--primary-navy);
+            border: 1px solid #bfdbfe;
+            padding: 8px 13px;
+            border-radius: 999px;
+            font-size: 12.5px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            white-space: nowrap;
+            transition: all 0.2s;
+        }
+
+        .saved-shelf-btn:hover {
+            background: var(--primary-navy);
+            color: #ffffff;
+        }
+
+        .saved-count-pill {
+            background: var(--accent-orange);
+            color: #fff;
+            font-size: 11px;
+            padding: 1px 7px;
+            border-radius: 999px;
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 23px;
+            color: #1e293b;
+            cursor: pointer;
+        }
+
+        .mobile-nav-close-row { display: none; }
+
+        /* ================= 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE ================= */
+        .full-bleed-header-banner {
+            width: 100vw;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: linear-gradient(90deg, #1b100a 0%, #2d1a10 50%, #1b100a 100%);
+            line-height: 0;
+            position: relative;
+        }
+
+        .full-bleed-header-banner img {
+            width: 100%;
+            height: clamp(82px, 21vw, 300px);
+            max-height: 300px;
+            object-fit: fill;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .full-bleed-header-banner img {
+                width: 100%;
+                height: clamp(78px, 21vw, 155px);
+                max-height: 155px;
+                object-fit: fill;
+                display: block;
+            }
+        }
+
+        /* ================= 4. FULL-SCREEN BORDERED CONTENT READER CONTAINER ================= */
+        .reader-main-wrapper {
+            width: 100%;
+            padding: 18px 18px 28px 18px;
+        }
+
+        .reader-border-box {
+            width: 100%;
+            background: #ffffff;
+            color: #0f172a;
+            border: 2px solid #cbd5e1;
+            border-radius: 14px;
+            box-shadow: 0 10px 32px rgba(15, 23, 42, 0.08);
+            overflow: hidden;
+            transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+        }
+
+        .reader-border-box.theme-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .reader-border-box.theme-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .reader-border-box.theme-dark {
+            background-color: #0f172a;
+            color: #f1f5f9;
+            border-color: #334155;
+        }
+
+        /* ================= TOP BAR ABOVE TEXT: AI VOICE + THEME BOXES ================= */
+        .reader-controls-bar {
+            width: 100%;
+            padding: 14px 24px;
+            background: rgba(15, 23, 42, 0.04);
+            border-bottom: 1.5px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .reader-border-box.theme-cream .reader-controls-bar {
+            background: rgba(180, 145, 85, 0.12);
+            border-bottom-color: rgba(180, 145, 85, 0.35);
+        }
+
+        .reader-border-box.theme-dark .reader-controls-bar {
+            background: #1e293b;
+            border-bottom-color: #334155;
+        }
+
+        .ai-voice-toolbar {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .ai-voice-btn {
+            background: linear-gradient(135deg, #f17329 0%, #ea580c 100%);
+            color: #ffffff;
+            border: none;
+            padding: 9px 18px;
+            border-radius: 8px;
+            font-size: 13.5px;
+            font-weight: 800;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(234, 88, 12, 0.28);
+            transition: transform 0.15s ease, background 0.2s ease;
+        }
+
+        .ai-voice-btn:hover { transform: translateY(-1px); }
+
+        .ai-voice-btn.playing {
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            box-shadow: 0 4px 12px rgba(22, 163, 74, 0.32);
+        }
+
+        .ai-voice-btn.paused {
+            background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.32);
+        }
+
+        .ai-voice-stop-btn {
+            background: #dc2626;
+            color: #ffffff;
+            border: none;
+            padding: 9px 13px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .ai-voice-stop-btn:hover { background: #b91c1c; }
+
+        .ai-speed-select {
+            background: #ffffff;
+            color: #0f172a;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .ai-speed-select {
+            background: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        .ai-audio-wave {
+            display: none;
+            align-items: flex-end;
+            gap: 3px;
+            height: 16px;
+            padding: 0 4px;
+        }
+
+        .ai-audio-wave.active { display: inline-flex; }
+
+        .ai-audio-wave span {
+            width: 3px;
+            height: 100%;
+            background: #16a34a;
+            border-radius: 2px;
+            animation: audioWaveBounce 0.7s ease-in-out infinite;
+        }
+
+        .ai-audio-wave span:nth-child(2) { animation-delay: 0.15s; }
+        .ai-audio-wave span:nth-child(3) { animation-delay: 0.3s; }
+
+        @keyframes audioWaveBounce {
+            0%, 100% { height: 4px; }
+            50% { height: 16px; }
+        }
+
+        .ai-voice-status-text {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #475569;
+        }
+
+        .reader-border-box.theme-dark .ai-voice-status-text { color: #cbd5e1; }
+
+        .theme-switcher-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .desktop-theme-boxes {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .theme-box-btn {
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+            border: 2px solid transparent;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+        }
+
+        .theme-box-btn:hover { transform: translateY(-1px); }
+
+        .theme-box-btn.box-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .theme-box-btn.box-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .theme-box-btn.box-dark {
+            background-color: #0f172a;
+            color: #ffffff;
+            border-color: #475569;
+        }
+
+        .theme-box-btn.active-theme {
+            border-color: var(--accent-orange) !important;
+            box-shadow: 0 0 0 2px rgba(241, 115, 41, 0.28);
+        }
+
+        .mobile-theme-dropdown {
+            display: none;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            border: 1.5px solid #cbd5e1;
+            background-color: #ffffff;
+            color: #0f172a;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .mobile-theme-dropdown {
+            background-color: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        /* ================= FORMATTED STORY CONTENT AREA ================= */
+        .story-content-area {
+            width: 100%;
+            padding: 28px 34px 36px 34px;
+            text-align: left !important;
+            font-size: 18.5px;
+            line-height: 1.85;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        .story-book-header {
+            text-align: left;
+            padding-bottom: 18px;
+            margin-bottom: 24px;
+            border-bottom: 2px solid rgba(148, 163, 184, 0.35);
+        }
+
+        .story-book-title {
+            font-size: clamp(24px, 3vw, 34px);
+            font-weight: 800;
+            color: var(--primary-navy);
+            line-height: 1.3;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-book-title { color: #fde68a; }
+
+        .story-book-meta {
+            margin-top: 6px;
+            font-size: 13.5px;
+            font-weight: 700;
+            opacity: 0.78;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .story-chapter-heading {
+            font-size: clamp(20px, 2.4vw, 25px);
+            font-weight: 800;
+            color: #b45309;
+            margin-top: 34px;
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 1.5px solid rgba(217, 119, 6, 0.35);
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-chapter-heading {
+            color: #fbbf24;
+            border-bottom-color: rgba(251, 191, 36, 0.35);
+        }
+
+        .story-sub-heading {
+            font-size: clamp(17.5px, 2vw, 20.5px);
+            font-weight: 800;
+            color: #1e3a8a;
+            margin-top: 24px;
+            margin-bottom: 10px;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-sub-heading { color: #93c5fd; }
+
+        .story-divider {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(148, 163, 184, 0.6), rgba(148, 163, 184, 0.1));
+            margin: 26px 0;
+        }
+
+        .story-paragraph {
+            margin-bottom: 14px;
+            text-align: left !important;
+            font-weight: 400;
+            padding: 3px 6px;
+            border-radius: 6px;
+            transition: background-color 0.2s ease;
+        }
+
+        .story-paragraph.dialogue-line { font-weight: 400; }
+
+        .story-paragraph.speaking-now,
+        .story-chapter-heading.speaking-now,
+        .story-sub-heading.speaking-now {
+            background-color: rgba(241, 115, 41, 0.16);
+            box-shadow: -3px 0 0 #f17329;
+        }
+
+        .reader-border-box.theme-dark .story-paragraph.speaking-now,
+        .reader-border-box.theme-dark .story-chapter-heading.speaking-now,
+        .reader-border-box.theme-dark .story-sub-heading.speaking-now {
+            background-color: rgba(251, 191, 36, 0.18);
+            box-shadow: -3px 0 0 #fbbf24;
+        }
+
+        .story-end-bar {
+            margin-top: 32px;
+            padding-top: 20px;
+            border-top: 2px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            text-align: left;
+        }
+
+        .story-share-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 11px 22px;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(22, 163, 74, 0.28);
+        }
+
+        .story-share-btn:hover { opacity: 0.94; }
+
+        /* ================= SAVED SHELF MODAL ================= */
+        .lib-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.82);
+            backdrop-filter: blur(6px);
+            z-index: 99995;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+        }
+
+        .lib-popup {
+            background: #ffffff;
+            width: 95%;
+            max-width: 520px;
+            padding: 24px;
+            border-radius: 16px;
+            position: relative;
+            text-align: center;
+            max-height: 82vh;
+            overflow-y: auto;
+        }
+
+        .lib-close {
+            position: absolute;
+            top: 10px;
+            right: 16px;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* ================= FOOTER ================= */
+        .site-footer {
+            width: 100%;
+            background-color: var(--footer-red);
+            color: #ffffff;
+            text-align: center;
+            padding: 26px 16px;
+            margin-top: 20px;
+            font-size: 14.5px;
+            font-weight: 600;
+        }
+
+        .site-footer p {
+            margin: 4px 0;
+            color: #ffffff;
+        }
+
+        .mani-toast {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%) translateY(90px);
+            background: #0f172a;
+            color: #ffffff;
+            padding: 11px 20px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 700;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+            z-index: 999999;
+            opacity: 0;
+            transition: transform 0.35s ease, opacity 0.35s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .mani-toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+
+        @media (max-width: 768px) {
+            .utility-left { display: none; }
+            .top-utility-bar { justify-content: center; padding: 7px 12px; }
+            .header-inner { padding: 7px 12px; min-height: 56px; }
+            .site-logo img { height: 38px; }
+            .mobile-menu-toggle { display: inline-flex; position: relative; z-index: 10051; }
+
+            .navbar-links {
+                display: none;
+                position: fixed !important;
+                inset: 0 !important;
+                width: 100vw !important;
+                height: 100dvh !important;
+                background: rgba(5, 8, 15, 0.96) !important;
+                backdrop-filter: blur(14px);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 22px;
+                z-index: 10050 !important;
+            }
+            .navbar-links.open { display: flex !important; }
+            .navbar-links li a { color: #ffffff !important; font-size: 22px !important; font-weight: 800; }
+            .mobile-nav-close-row {
+                display: block !important;
+                position: absolute;
+                top: 16px;
+                right: 20px;
+            }
+            .mobile-nav-close {
+                background: none;
+                border: none;
+                color: #ffffff;
+                font-size: 34px;
+                cursor: pointer;
+            }
+
+            .reader-main-wrapper { padding: 10px 10px 20px 10px; }
+            .reader-border-box { border-radius: 10px; }
+            .reader-controls-bar { padding: 10px 12px; gap: 8px; }
+            .desktop-theme-boxes { display: none !important; }
+            .mobile-theme-dropdown { display: inline-block !important; }
+            .ai-voice-btn { padding: 8px 12px; font-size: 12.5px; }
+            .ai-speed-select { padding: 7px 8px; font-size: 12px; }
+            .story-content-area { padding: 18px 16px 26px 16px; font-size: 16.5px; line-height: 1.78; }
+        }
+    </style>
+</head>
+<body>
+
+    <script type="text/plain" id="rawBookStoryText">
+
+
+
+
+
+
+
+
+ लेखक परिचय
+यह कहानी एक ऐसे लेखक की कल्पना से जन्मी है, जो मानता है कि हर इंसान के अंदर एक अनदेखी दुनिया छिपी होती है—एक ऐसी दुनिया जहाँ सवाल ज्यादा होते हैं और जवाब कम।
+
+लेखन इनके लिए सिर्फ़ शब्दों का खेल नहीं, बल्कि सोच को झकझोरने का एक माध्यम है। ये कहानियाँ सिर्फ़ पढ़ने के लिए नहीं होतीं, बल्कि महसूस करने के लिए होती हैं—जहाँ हर पंक्ति के पीछे एक गहरा अर्थ छिपा होता है।
+
+इनकी रुचि विशेष रूप से थ्रिलर, साइंस-फिक्शन और हॉरर जैसी शैलियों में है, जहाँ दिमाग और डर का मेल होता है। ये मानते हैं कि असली डर भूत-प्रेत में नहीं, बल्कि इंसान के अपने ही विचारों और फैसलों में छिपा होता है।
+
+“कल की साज़िश” जैसी रचनाएँ इसी सोच का परिणाम हैं—जहाँ भविष्य, समय और इंसानी निर्णय एक ऐसे जाल में उलझ जाते हैं, जिससे बाहर निकलना आसान नहीं होता।
+
+लेखक का उद्देश्य सिर्फ़ मनोरंजन करना नहीं है, बल्कि पाठकों को एक ऐसे अनुभव से गुज़ारना है, जहाँ वे खुद से सवाल पूछें—
+
+क्या हम सच में अपने फैसले खुद लेते हैं…
+या सब कुछ पहले से तय है?
+यह लेखक नाम से नहीं, अपने विचारों से पहचाना जाना चाहता है।
+क्योंकि उनके लिए—
+कहानी ही असली पहचान है।
+
+___________________________________________________________________________________
+
+
+
+अध्याय 1: अजीब शुरुआत
+रात के ठीक 2 बजकर 17 मिनट हो रहे थे।
+
+शहर सो रहा था… लेकिन आरव की आँखें खुली हुई थीं।
+
+कमरे में हल्की नीली रोशनी थी, जो उसके लैपटॉप स्क्रीन से निकलकर दीवारों पर अजीब परछाइयाँ बना रही थी। पंखा अपनी धीमी आवाज़ में घूम रहा था, और खिड़की के बाहर कहीं दूर कुत्तों के भौंकने की आवाज़ आ रही थी।
+
+लेकिन इन सबके बीच कुछ था… जो ठीक नहीं था।
+
+आरव की सांसें तेज़ थीं। उसका माथा पसीने से भीगा हुआ था। वह बिस्तर पर बैठा था, लेकिन उसका मन अभी भी उस जगह अटका हुआ था… जहाँ वह अभी-अभी था।
+
+एक सपना।
+
+लेकिन वह सपना… सामान्य नहीं था।
+
+उसने अपने हाथों को देखा। वे हल्के-हल्के काँप रहे थे।
+
+“ये… ये कैसे हो सकता है…” उसने खुद से फुसफुसाया।
+
+सपने में उसने एक एक्सीडेंट देखा था।
+
+एक कार… तेज़ रफ्तार में आती हुई… और फिर—
+
+धड़ाम।
+
+एक तेज़ टक्कर। कांच के टूटने की आवाज़। किसी के चीखने की आवाज़।
+
+और सबसे अजीब बात…
+
+वह जगह उसे जानी-पहचानी लगी।
+
+आरव ने घड़ी की ओर देखा — 2:18 AM।
+
+उसने गहरी सांस ली और खुद को समझाने की कोशिश की, “बस एक सपना था… हर किसी को आते हैं ऐसे सपने…”
+
+लेकिन दिल मानने को तैयार नहीं था।
+
+वह उठा, पानी की बोतल उठाई और एक ही बार में आधी बोतल खाली कर दी। उसके गले में जैसे सूखापन जम गया था।
+
+फिर उसने मोबाइल उठाया और उस जगह को याद करने की कोशिश की जो उसने सपने में देखी थी।
+
+एक चौड़ा चौराहा… बाईं ओर एक पुरानी बिल्डिंग… और एक चमकता हुआ बोर्ड—
+
+“Sharma Electronics”
+
+उसकी आँखें अचानक फैल गईं।
+
+“ये तो… हमारे घर से दो किलोमीटर दूर वाला चौराहा है…”
+
+उसका दिल जोर से धड़कने लगा।
+
+कुछ सेकंड तक वह वहीं खड़ा रहा, जैसे उसके पैर ज़मीन से चिपक गए हों।
+
+“नहीं… ये सिर्फ़ एक इत्तेफाक है…” उसने खुद को समझाया।
+
+लेकिन उसके दिमाग में वो दृश्य बार-बार घूम रहा था।
+
+कार का रंग — काला।
+
+नंबर प्लेट का आधा हिस्सा — UP 15…
+
+और सबसे डरावनी बात—
+
+उस कार में बैठा आदमी…
+
+वह खुद था।
+
+आरव का गला सूख गया।
+
+“ये… ये मैं कैसे हो सकता हूँ?”
+
+उसने तुरंत अपने कमरे का दरवाज़ा खोला और बाहर हॉल में चला गया। घर में सन्नाटा था। उसके माता-पिता अपने कमरे में सो रहे थे।
+
+सब कुछ सामान्य था।
+
+लेकिन उसके अंदर कुछ भी सामान्य नहीं था।
+
+वह वापस अपने कमरे में आया और कुर्सी पर बैठ गया। उसने लैपटॉप खोला और उस चौराहे का लोकेशन गूगल मैप पर सर्च किया।
+
+स्क्रीन पर वही जगह सामने थी।
+
+वही बिल्डिंग।
+
+वही मोड़।
+
+उसने गहरी सांस ली।
+
+“अगर ये सच हुआ तो…?”
+
+यह सवाल उसके दिमाग में हथौड़े की तरह बजा।
+
+कुछ पल के लिए उसने सोचा कि वह इस बारे में किसी को बताए।
+
+लेकिन फिर खुद ही हंस पड़ा।
+
+“क्या बोलूंगा? कि मैंने सपना देखा और उसमें एक्सीडेंट हो गया?”
+
+कोई भी उसे पागल समझेगा।
+
+उसने लैपटॉप बंद किया और बिस्तर पर लेट गया।
+
+लेकिन नींद… अब उससे बहुत दूर जा चुकी थी।
+
+सुबह के 8 बजे।
+
+आरव की आँखें खुलीं तो उसका सिर भारी था। जैसे उसने पूरी रात सोया ही नहीं हो।
+
+सूरज की रोशनी खिड़की से अंदर आ रही थी, लेकिन उसे अजीब सा डर महसूस हो रहा था।
+
+उसे वो सपना याद था… हर एक डिटेल के साथ।
+
+वह उठकर तैयार हुआ, लेकिन उसका ध्यान बार-बार उसी चौराहे की तरफ जा रहा था।
+
+“क्या मुझे वहाँ जाना चाहिए…?” उसने सोचा।
+
+उसका दिल कह रहा था — नहीं।
+
+लेकिन दिमाग कह रहा था — हाँ।
+
+और आखिरकार…
+
+उसने फैसला कर लिया।
+
+दोपहर के करीब 12 बजे।
+
+आरव अपनी बाइक लेकर उस चौराहे की ओर बढ़ रहा था।
+
+हर सेकंड के साथ उसका दिल तेज़ धड़क रहा था।
+
+जैसे वह किसी अनजान खतरे की ओर जा रहा हो।
+
+कुछ ही मिनटों में वह वहाँ पहुँच गया।
+
+उसने बाइक को साइड में रोका और चारों तरफ देखने लगा।
+
+सब कुछ… बिल्कुल वैसा ही था जैसा उसने सपने में देखा था।
+
+वही बिल्डिंग।
+
+वही दुकान — “Sharma Electronics”
+
+वही सड़क।
+
+उसके हाथों में हल्की कंपकंपी शुरू हो गई।
+
+“ये… ये कैसे हो सकता है…”
+
+वह सड़क के किनारे खड़ा हो गया और आने-जाने वाली गाड़ियों को देखने लगा।
+
+हर काली कार उसे डराने लगी।
+
+हर आवाज़ उसे चौंका रही थी।
+
+समय धीरे-धीरे बीत रहा था।
+
+12:15…
+
+12:22…
+
+12:29…
+
+उसका दिल हर मिनट के साथ और बेचैन हो रहा था।
+
+और फिर—
+
+12:31 PM
+
+एक काली कार दूर से आती हुई दिखाई दी।
+
+आरव का दिल एक पल के लिए रुक गया।
+
+“नहीं… ये वही नहीं हो सकती…”
+
+लेकिन जैसे-जैसे कार पास आती गई…
+
+उसकी सांसें रुकने लगीं।
+
+नंबर प्लेट—
+
+UP 15…
+
+उसकी आँखें फैल गईं।
+
+“ये… ये वही है…”
+
+उसका शरीर जैसे जम गया।
+
+वह हिल भी नहीं पा रहा था।
+
+और फिर—
+
+कार ने अचानक कंट्रोल खो दिया।
+
+टायरों की घिसने की आवाज़…
+
+लोगों की चीख…
+
+और—
+
+धड़ाम!!!
+
+वही एक्सीडेंट।
+
+वही आवाज़।
+
+वही दृश्य।
+
+सब कुछ… बिल्कुल वैसा ही।
+
+आरव के कानों में एक तेज़ गूंज भर गई।
+
+उसकी आंखों के सामने वही सपना फिर से ज़िंदा हो गया।
+
+लोग दौड़कर कार की तरफ गए।
+
+कांच टूट चुका था।
+
+धुआँ निकल रहा था।
+
+आरव के पैर अपने आप उस तरफ बढ़ने लगे।
+
+उसका दिल इतनी तेज़ धड़क रहा था कि उसे खुद उसकी आवाज़ सुनाई दे रही थी।
+
+वह कार के पास पहुँचा…
+
+और अंदर झाँका।
+
+उसके हाथ ठंडे पड़ गए।
+
+अंदर बैठा आदमी खून से लथपथ था।
+
+लेकिन…
+
+वह आरव नहीं था।
+
+वह कोई और था।
+
+आरव ने एक लंबी सांस ली।
+
+उसके अंदर जैसे कुछ टूटकर गिरा।
+
+“तो… मैं नहीं था…”
+
+लेकिन तभी—
+
+उसकी नजर उस आदमी के हाथ पर पड़ी।
+
+उसकी कलाई पर एक घड़ी थी।
+
+एक काली घड़ी।
+
+ठीक वैसी ही… जैसी आरव के पास थी।
+
+आरव ने धीरे-धीरे अपने हाथ की तरफ देखा।
+
+उसकी कलाई खाली थी।
+
+घड़ी… गायब थी।
+
+उसका दिल एक पल के लिए रुक गया।
+
+“ये… ये कैसे…”
+
+उसने घबराकर चारों तरफ देखा।
+
+लोग अभी भी एक्सीडेंट में व्यस्त थे।
+
+किसी ने उसकी तरफ ध्यान नहीं दिया।
+
+लेकिन उसके दिमाग में एक ही सवाल गूंज रहा था—
+
+“अगर वो मैं नहीं था… तो मेरी घड़ी उसके पास कैसे आई?”
+
+उसकी सांसें तेज़ हो गईं।
+
+उसे ऐसा लग रहा था जैसे उसके आसपास की दुनिया बदल रही है।
+
+जैसे कुछ बहुत बड़ा… बहुत डरावना… शुरू हो चुका है।
+
+वह धीरे-धीरे पीछे हटने लगा।
+
+उसके कदम लड़खड़ा रहे थे।
+
+और तभी—
+
+उसका मोबाइल वाइब्रेट हुआ।
+
+उसने कांपते हाथों से मोबाइल निकाला।
+
+स्क्रीन पर एक अनजान नंबर से मैसेज था।
+
+उसने मैसेज खोला।
+
+और पढ़ते ही उसका खून जम गया—
+
+“तुमने पहला सच देख लिया है।
+अब अगला कल तुम्हारा इंतज़ार कर रहा है।”
+आरव के हाथ से मोबाइल लगभग गिर गया।
+
+उसकी आँखें डर से भर गईं।
+
+“ये… कौन है…?”
+
+उसने चारों तरफ देखा।
+
+हर चेहरा उसे शक़ी लग रहा था।
+
+हर इंसान जैसे उसे देख रहा था।
+
+उसका दिल चिल्ला रहा था—
+
+भागो।
+
+लेकिन उसके पैर वहीं जमे हुए थे।
+
+उसने फिर से मोबाइल की स्क्रीन की तरफ देखा।
+
+मैसेज के नीचे एक और लाइन जुड़ गई थी—
+
+“तुम इससे भाग नहीं सकते।”
+
+आरव ने तुरंत उस नंबर पर कॉल करने की कोशिश की।
+
+लेकिन—
+
+“This number does not exist.”
+
+उसकी सांस रुक गई।
+
+उसका दिमाग सुन्न हो गया।
+
+यह सब… कोई मज़ाक नहीं था।
+
+यह कुछ और था।
+
+कुछ ऐसा… जो उसकी समझ से बहुत परे था।
+
+उसने आखिरी बार उस एक्सीडेंट की तरफ देखा।
+
+लोग अब भी वहाँ खड़े थे।
+
+लेकिन उसे ऐसा लग रहा था जैसे समय रुक गया है।
+
+जैसे सब कुछ पहले से तय था।
+
+और वह…
+
+बस एक गवाह था।
+
+या शायद—
+
+कुछ और।
+
+उसने धीरे-धीरे अपनी मुट्ठी बंद की।
+
+उसकी आँखों में डर के साथ-साथ एक सवाल भी था—
+
+“अगर ये सिर्फ़ शुरुआत है… तो आगे क्या होगा?”
+
+हवा अचानक ठंडी हो गई।
+
+और कहीं दूर…
+
+फिर वही कुत्तों के भौंकने की आवाज़ गूंज उठी।
+
+जैसे कोई आने वाला हो।
+
+जैसे…
+
+कल पहले ही आ चुका हो।
+
+___________________________________________________________________________________
+
+अध्याय 2: कल की झलक
+
+रात फिर वही समय लेकर लौटी थी—2 बजकर 17 मिनट।
+
+आरव इस बार सोना नहीं चाहता था।
+
+कमरे की लाइट जल रही थी, खिड़की आधी खुली थी, और वह कुर्सी पर बैठा लगातार घड़ी को देख रहा था। हर सेकंड जैसे उसके दिमाग पर हथौड़े की तरह गिर रहा था। पिछली रात का सपना अब सिर्फ़ एक याद नहीं रहा था—वह सच बन चुका था।
+
+और सच… सबसे खतरनाक चीज़ होता है, जब वह समझ से बाहर हो।
+
+उसकी कलाई अब भी खाली थी।
+
+वह बार-बार अपने हाथ को देखता, जैसे उम्मीद कर रहा हो कि घड़ी अचानक वापस आ जाएगी। लेकिन वहाँ कुछ नहीं था—सिर्फ़ खालीपन।
+
+“वो घड़ी… उस आदमी के पास कैसे पहुँची?” वह खुद से बुदबुदाया।
+
+उसका दिमाग जवाब ढूंढ रहा था, लेकिन हर रास्ता एक अंधे मोड़ पर जाकर खत्म हो जाता था।
+
+और फिर—
+
+2:17 AM।
+
+घड़ी ने जैसे ही यह समय दिखाया, कमरे की लाइट एक पल के लिए झपकी।
+
+आरव का दिल धक से रह गया।
+
+“नहीं… आज नहीं…” उसने खुद से कहा, “मैं जाग रहा हूँ… आज कोई सपना नहीं आएगा…”
+
+लेकिन जैसे ही उसने यह सोचा—
+
+उसकी आँखों के सामने सब कुछ धुंधला होने लगा।
+
+कमरा धीरे-धीरे गायब होने लगा।
+
+और फिर—
+
+वह वहाँ था।
+
+दिन का उजाला था।
+
+एक सड़क… भीड़भाड़ वाली… लोग भाग रहे थे, चिल्ला रहे थे।
+
+आरव बीच सड़क पर खड़ा था, लेकिन कोई उसे देख नहीं रहा था।
+
+जैसे वह वहाँ मौजूद होते हुए भी… मौजूद नहीं था।
+
+“ये… फिर से…” उसकी आवाज़ गूंज तो रही थी, लेकिन किसी तक पहुँच नहीं रही थी।
+
+उसने चारों तरफ देखा।
+
+एक बैंक था—बड़ा सा बोर्ड—
+
+“National Trust Bank”
+
+उसका दिल तेज़ हो गया।
+
+“ये… ये तो सिटी सेंटर वाला बैंक है…”
+
+वह आगे बढ़ा।
+
+अचानक—
+
+एक तेज़ आवाज़।
+
+धम!!!
+
+बैंक के अंदर से।
+
+लोग चीखने लगे।
+
+“गन! गन है उनके पास!” कोई चिल्लाया।
+
+आरव की सांसें तेज़ हो गईं।
+
+वह बैंक के दरवाज़े के पास पहुँचा।
+
+अंदर तीन आदमी थे—चेहरे नकाब से ढंके हुए।
+
+उनके हाथों में बंदूकें थीं।
+
+और सामने—
+
+काउंटर के पीछे खड़े लोग… डरे हुए… कांपते हुए।
+
+“सब नीचे बैठ जाओ!” एक नकाबपोश चिल्लाया।
+
+आरव सब कुछ देख रहा था।
+
+हर आवाज़… हर हरकत… जैसे असली थी।
+
+“ये… ये कल होने वाला है…” उसके दिमाग में बिजली सी कौंधी।
+
+अचानक उसकी नजर एक लड़की पर पड़ी।
+
+वह कोने में खड़ी थी… कांप रही थी।
+
+उसके हाथ में एक फोन था।
+
+वह चुपके से पुलिस को कॉल करने की कोशिश कर रही थी।
+
+आरव का दिल धड़क उठा।
+
+“नहीं… ऐसा मत करो…” उसने चिल्लाया।
+
+लेकिन उसकी आवाज़… हवा में खो गई।
+
+लड़की ने कॉल बटन दबाया।
+
+और तभी—
+
+एक नकाबपोश की नजर उस पर पड़ गई।
+
+“तू क्या कर रही है?” उसने गुस्से में कहा।
+
+लड़की के हाथ से फोन गिर गया।
+
+“नहीं… प्लीज…” वह रोने लगी।
+
+आरव दौड़कर उसके पास जाना चाहता था।
+
+लेकिन उसके पैर जैसे ज़मीन में धँस गए थे।
+
+वह सिर्फ़ देख सकता था।
+
+कुछ कर नहीं सकता था।
+
+नकाबपोश ने बंदूक उठाई।
+
+और—
+
+धांय!!!
+
+गूंजती हुई आवाज़।
+
+लड़की ज़मीन पर गिर गई।
+
+आरव की आँखें फैल गईं।
+
+“नहीं!!!!”
+
+वह अचानक अपने कमरे में वापस था।
+
+उसकी सांसें तेज़ थीं।
+
+दिल जैसे सीने से बाहर निकलने को था।
+
+घड़ी—
+
+2:18 AM।
+
+वह कुर्सी से उठकर खड़ा हो गया।
+
+“ये… ये फिर से हुआ…”
+
+उसने अपने बालों में हाथ फेरा।
+
+“ये सपना नहीं है…”
+
+उसकी आवाज़ कांप रही थी।
+
+“ये… भविष्य है…”
+
+कमरे में सन्नाटा था।
+
+लेकिन उसके अंदर तूफान चल रहा था।
+
+वह इधर-उधर टहलने लगा।
+
+“अगर ये कल होने वाला है… तो मैं इसे रोक सकता हूँ…”
+
+उसकी आँखों में एक चमक आई।
+
+“हाँ… इस बार मैं कुछ कर सकता हूँ…”
+
+उसने तुरंत अपना मोबाइल उठाया और समय देखा—
+
+सुबह के 2:20।
+
+“मुझे सुबह तक इंतज़ार करना होगा…”
+
+अगला दिन।
+
+सुबह से ही आरव बेचैन था।
+
+वह बार-बार घड़ी देखता, बार-बार वही दृश्य याद करता।
+
+“National Trust Bank…”
+
+“तीन लोग…”
+
+“एक लड़की…”
+
+उसका दिमाग हर डिटेल को पकड़ने की कोशिश कर रहा था।
+
+“आज… ये सब होगा…”
+
+उसने तय कर लिया—
+
+वह जाएगा।
+
+और इस बार…
+
+कुछ बदलेगा।
+
+दोपहर 11:45।
+
+आरव बैंक के बाहर खड़ा था।
+
+वही बिल्डिंग।
+
+वही बोर्ड।
+
+सब कुछ वैसा ही।
+
+उसका दिल इतनी तेज़ धड़क रहा था कि उसे खुद अपनी सांसें भारी लग रही थीं।
+
+“अगर मैंने पुलिस को बताया…?”
+
+उसने सोचा।
+
+लेकिन—
+
+“क्या बोलूंगा? कि मैंने सपना देखा?”
+
+कोई उस पर यकीन नहीं करेगा।
+
+और अगर समय बर्बाद हुआ…
+
+तो शायद वह लड़की…
+
+उसने आँखें बंद कीं।
+
+“नहीं… मुझे खुद ही करना होगा…”
+
+वह धीरे-धीरे बैंक के अंदर चला गया।
+
+अंदर सब सामान्य था।
+
+लोग लाइन में खड़े थे।
+
+स्टाफ काम कर रहा था।
+
+वही लड़की भी वहाँ थी।
+
+वही कोना।
+
+वही फोन।
+
+आरव की नजर उसी पर टिक गई।
+
+उसका दिल भारी हो गया।
+
+“मुझे इसे बचाना है…”
+
+वह उसके पास गया।
+
+“सुनिए…” उसने धीरे से कहा।
+
+लड़की ने उसकी तरफ देखा।
+
+“जी?”
+
+“अगर… अगर कुछ अजीब हो तो… फोन मत करना… प्लीज…”
+
+लड़की ने उसे अजीब नजर से देखा।
+
+“क्या मतलब?”
+
+आरव कुछ कह नहीं पाया।
+
+“बस… प्लीज…”
+
+लड़की थोड़ा घबरा गई।
+
+“आप ठीक हैं?”
+
+आरव ने जवाब नहीं दिया।
+
+उसकी नजर दरवाज़े पर थी।
+
+और तभी—
+
+दरवाज़ा खुला।
+
+तीन आदमी अंदर आए।
+
+नकाब… बंदूकें…
+
+सब कुछ… वही।
+
+आरव का दिल जम गया।
+
+“ये… शुरू हो गया…”
+
+“सब नीचे बैठ जाओ!” वही आवाज़ गूंजी।
+
+लोग चीखने लगे।
+
+आरव ने तुरंत लड़की की तरफ देखा।
+
+वह कांप रही थी।
+
+उसने फोन उठाया।
+
+आरव ने उसका हाथ पकड़ लिया।
+
+“नहीं!” उसने फुसफुसाया।
+
+लड़की चौंक गई।
+
+“क्या कर रहे हैं आप?!”
+
+“प्लीज… मत करो…”
+
+आरव की आँखों में डर था।
+
+सच्चा डर।
+
+लड़की ने धीरे-धीरे फोन नीचे कर दिया।
+
+आरव ने राहत की सांस ली।
+
+“इस बार… कुछ बदलेगा…”
+
+लेकिन तभी—
+
+एक नकाबपोश की नजर उन पर पड़ी।
+
+“तुम दोनों क्या कर रहे हो?” वह चिल्लाया।
+
+आरव का दिल धक से रह गया।
+
+“नहीं… ये प्लान में नहीं था…”
+
+नकाबपोश उनकी तरफ बढ़ा।
+
+उसने बंदूक उठाई।
+
+आरव के दिमाग में वही दृश्य घूम गया—
+
+लेकिन इस बार…
+
+कुछ अलग था।
+
+इस बार लड़की के हाथ में फोन नहीं था।
+
+इस बार…
+
+वह उसके सामने खड़ा था।
+
+नकाबपोश ने बंदूक सीधी आरव की तरफ तान दी।
+
+“हीरो बनने आया है?”
+
+आरव की सांस रुक गई।
+
+“नहीं… मैं बस…”
+
+और—
+
+धांय!!!
+
+एक गोली चली।
+
+लेकिन—
+
+लड़की नहीं गिरी।
+
+आरव नहीं गिरा।
+
+गिरी…
+
+एक दूसरी औरत… जो पीछे खड़ी थी।
+
+आरव की आँखें फटी रह गईं।
+
+“ये… ये क्या…”
+
+सब कुछ बदल गया था।
+
+लेकिन फिर भी—
+
+कोई न कोई मर गया था।
+
+आरव के हाथ कांपने लगे।
+
+“मैंने… इसे बदला…”
+
+उसकी आँखों में डर और हैरानी थी।
+
+“लेकिन… मौत फिर भी हुई…”
+
+नकाबपोश चिल्ला रहे थे।
+
+लोग रो रहे थे।
+
+और आरव…
+
+बस खड़ा था।
+
+जैसे उसे समझ आ गया हो—
+
+भविष्य बदला जा सकता है…
+लेकिन उससे बचा नहीं जा सकता।
+उसका दिल धीरे-धीरे डूबने लगा।
+
+“तो फिर… ये खेल क्या है?”
+
+और तभी—
+
+उसका मोबाइल वाइब्रेट हुआ।
+
+उसने कांपते हाथों से फोन निकाला।
+
+वही अनजान नंबर।
+
+मैसेज—
+
+“अच्छा प्रयास।”
+
+आरव का गला सूख गया।
+
+नीचे एक और लाइन जुड़ी—
+
+“तुमने एक ज़िंदगी बचाई… लेकिन एक नई मौत लिख दी।”
+
+उसकी आँखों में डर गहरा हो गया।
+
+“तुम कौन हो…?” उसने फुसफुसाया।
+
+और फिर—
+
+एक आखिरी मैसेज आया—
+
+“अगली बार… किसे बचाओगे?”
+
+आरव ने धीरे-धीरे ऊपर देखा।
+
+बैंक के अंदर अफरा-तफरी थी।
+
+लोग भाग रहे थे।
+
+लेकिन उसके लिए—
+
+सब कुछ धीमा हो गया था।
+
+जैसे समय खुद उसे देख रहा हो।
+
+जैसे कोई खेल खेल रहा हो—
+
+उसके साथ।
+
+और अब…
+
+वह इस खेल का हिस्सा बन चुका था।
+
+चाहे वह चाहे…
+
+या नहीं।
+
+उसने अपनी मुट्ठी कस ली।
+
+“अगर ये खेल है…”
+
+उसकी आँखों में डर के साथ एक जिद भी उभरी—
+
+“तो मैं इसे खत्म करूँगा।”
+
+लेकिन कहीं अंदर—
+
+एक आवाज़ फुसफुसाई—
+
+“खेल अभी शुरू हुआ है…”
+
+___________________________________________________________________________________
+
+अध्याय 3: रहस्यमयी कोड
+
+रात फिर उसी समय पर आकर ठहर गई थी।
+
+2 बजकर 17 मिनट।
+
+अब यह सिर्फ़ एक समय नहीं रह गया था… यह एक दरवाज़ा बन चुका था।
+
+आरव बिस्तर पर नहीं था। वह इस बार फ़र्श पर बैठा था, पीठ दीवार से टिकी हुई, हाथों में मोबाइल कसकर पकड़ा हुआ। उसकी आँखों के नीचे काले घेरे साफ़ दिख रहे थे। पिछली दो रातों ने उसकी नींद ही नहीं, उसका भरोसा भी छीन लिया था—खुद पर, समय पर… और हकीकत पर।
+
+कमरे में अजीब सी खामोशी थी। इतनी गहरी कि उसकी अपनी सांसें भी उसे तेज़ सुनाई दे रही थीं।
+
+उसने घड़ी की तरफ देखा।
+
+2:16…
+
+उसकी उंगलियाँ हल्के-हल्के कांप रही थीं।
+
+“आज… क्या दिखाएगा?” उसने खुद से फुसफुसाया।
+
+लेकिन इस बार… कुछ अलग हुआ।
+
+2:17 होते ही—
+
+कुछ भी नहीं हुआ।
+
+न कोई चक्कर, न कोई धुंध, न कोई दृश्य।
+
+सब कुछ… वैसा ही रहा।
+
+आरव ने पलकें झपकाईं।
+
+“क्या… आज कुछ नहीं होगा?”
+
+उसके दिल की धड़कन धीरे-धीरे सामान्य होने लगी।
+
+“शायद… ये खत्म हो गया…”
+
+उसने राहत की सांस ली।
+
+लेकिन तभी—
+
+टिंग।
+
+उसका मोबाइल चमका।
+
+स्क्रीन अपने-आप ऑन हो गई।
+
+आरव का दिल फिर से तेज़ हो गया।
+
+उसने धीरे-धीरे स्क्रीन की तरफ देखा।
+
+एक नया मैसेज।
+
+वही अनजान नंबर।
+
+लेकिन इस बार… मैसेज शब्दों में नहीं था।
+
+बल्कि—
+
+अंकों और चिन्हों की एक लंबी लाइन।
+
+7X-19A / 3.17.22 / 44#Delta / 09:31 / Sector-5 / RED
+आरव की भौंहें सिकुड़ गईं।
+
+“ये… क्या है?”
+
+उसने मैसेज को घूरा।
+
+हर हिस्सा जैसे किसी कोड का हिस्सा था।
+
+7X-19A…
+
+3.17.22…
+
+Sector-5…
+
+RED…
+
+उसका दिमाग तेज़ी से चलने लगा।
+
+“ये कोई लोकेशन हो सकती है… या टाइम… या कुछ और…”
+
+उसने तुरंत लैपटॉप खोला और कोड को टाइप करना शुरू किया।
+
+उसकी उंगलियाँ तेजी से कीबोर्ड पर चल रही थीं।
+
+पहला हिस्सा—
+
+Sector-5
+
+उसने मैप में सर्च किया।
+
+शहर में एक जगह थी—
+
+इंडस्ट्रियल एरिया – सेक्टर 5
+
+उसका दिल धड़क उठा।
+
+“तो… ये लोकेशन है…”
+
+उसने दूसरा हिस्सा देखा—
+
+09:31
+
+“टाइम…”
+
+फिर—
+
+RED
+
+“रेड… मतलब खतरा?”
+
+उसका गला सूख गया।
+
+“ये… एक इवेंट है…”
+
+उसकी सांसें तेज़ हो गईं।
+
+“और ये… कल होने वाला है…”
+
+उसने तेजी से बाकी कोड्स को देखने की कोशिश की।
+
+3.17.22
+
+“ये… तारीख नहीं हो सकती… आज तो…”
+
+फिर उसे याद आया—
+
+“3.17… यानी 3:17… लेकिन 22 क्या है…?”
+
+उसका सिर घूमने लगा।
+
+हर चीज़ उलझती जा रही थी।
+
+तभी—
+
+स्क्रीन फिर से चमकी।
+
+एक और मैसेज आया।
+
+इस बार सिर्फ़ एक लाइन—
+
+“Decode it… before it decodes you.”
+
+आरव के हाथ ठंडे पड़ गए।
+
+“ये… खेल नहीं है…”
+
+उसने धीरे से कहा।
+
+“ये कोई सिस्टम है…”
+
+उसका दिमाग अब डर से ज्यादा जिज्ञासा में बदलने लगा था।
+
+“अगर ये कोड है… तो इसका मतलब है कि कोई इसे बना रहा है…”
+
+उसने गहरी सांस ली।
+
+“और अगर कोई बना रहा है… तो मैं इसे तोड़ सकता हूँ…”
+
+सुबह के 7 बजे।
+
+आरव पूरी रात सोया नहीं था।
+
+उसकी आँखें लाल थीं, लेकिन उनमें एक अजीब सी चमक थी।
+
+वह अब डर से भाग नहीं रहा था।
+
+वह समझना चाहता था।
+
+उसने एक नोटबुक उठाई और कोड को अलग-अलग हिस्सों में लिखना शुरू किया।
+
+7X-19A
+3.17.22
+44#Delta
+09:31
+Sector-5
+RED
+“ये… कोई पैटर्न है…”
+
+वह खुद से बोल रहा था।
+
+“हर चीज़ का एक मतलब है…”
+
+उसने “44#Delta” को घूरा।
+
+“Delta… बदलाव…”
+
+“44… कोई नंबर…”
+
+फिर अचानक—
+
+उसके दिमाग में कुछ क्लिक हुआ।
+
+“अगर ये… coordinate हो…”
+
+उसने तुरंत लैपटॉप खोला और 44 डिग्री, Delta जैसे पैटर्न को सर्च किया।
+
+कुछ रिज़ल्ट आए… लेकिन कोई सीधा जवाब नहीं।
+
+उसने कुर्सी पर पीछे झुकते हुए आंखें बंद कीं।
+
+“सोच… सोच…”
+
+और तभी—
+
+उसे याद आया।
+
+बैंक वाली घटना।
+
+“मैंने लड़की को बचाया… लेकिन किसी और की मौत हो गई…”
+
+उसने आँखें खोलीं।
+
+“Delta… यानी बदलाव…”
+
+“44… शायद… 44वीं सेकंड… या 44वां पल…”
+
+उसका दिमाग और तेज़ी से दौड़ने लगा।
+
+“तो ये कोड… सिर्फ़ इवेंट नहीं बता रहा…”
+
+“ये… उसके बदलाव भी बता रहा है…”
+
+उसका दिल धड़क उठा।
+
+“मतलब… ये सिस्टम जानता है कि मैं क्या करूंगा…”
+
+कमरे में अचानक ठंडक बढ़ गई।
+
+“और ये… उसके हिसाब से खुद को बदल रहा है…”
+
+दोपहर 9:10।
+
+आरव सेक्टर-5 की तरफ जा रहा था।
+
+उसका दिमाग अब सिर्फ़ एक चीज़ पर फोकस था—
+
+09:31
+
+उसने घड़ी देखी—
+
+9:26।
+
+उसकी चाल तेज़ हो गई।
+
+इंडस्ट्रियल एरिया लगभग खाली था।
+
+कुछ फैक्ट्रियाँ, कुछ ट्रक… और सन्नाटा।
+
+“RED…” उसने खुद से कहा।
+
+“कुछ बड़ा होने वाला है…”
+
+9:29…
+
+वह एक पुरानी फैक्ट्री के पास रुका।
+
+उसके गेट पर जंग लगा हुआ था।
+
+लेकिन अंदर…
+
+हल्की हलचल थी।
+
+“यहीं है…”
+
+उसका दिल तेज़ धड़कने लगा।
+
+9:30…
+
+वह धीरे-धीरे अंदर गया।
+
+अंधेरा था।
+
+टूटी हुई मशीनें… बिखरे हुए सामान…
+
+और एक अजीब सी गंध।
+
+“यहाँ… क्या…”
+
+और तभी—
+
+उसने देखा।
+
+एक बैग।
+
+लाल रंग का।
+
+उसका दिल रुक गया।
+
+“RED…”
+
+वह धीरे-धीरे उस बैग के पास गया।
+
+9:31…
+
+उसने बैग को देखा।
+
+उस पर एक डिजिटल टाइमर था।
+
+00:44
+
+उसकी सांस अटक गई।
+
+“44…”
+
+टाइमर चल रहा था।
+
+“ये… बम है…”
+
+उसके हाथ कांपने लगे।
+
+“ये… 44 सेकंड में फटने वाला है…”
+
+उसका दिमाग खाली हो गया।
+
+“मैं… क्या करूँ…”
+
+उसे कुछ समझ नहीं आ रहा था।
+
+“भाग जाऊं…?”
+
+लेकिन—
+
+“अगर ये फटा… तो…”
+
+उसने आसपास देखा।
+
+कुछ मजदूर दूर खड़े थे।
+
+उन्हें कुछ पता नहीं था।
+
+उसका दिल जोर से धड़कने लगा।
+
+“नहीं… मुझे कुछ करना होगा…”
+
+उसने बैग को उठाने की कोशिश की।
+
+लेकिन—
+
+टिंग।
+
+मोबाइल फिर से चमका।
+
+मैसेज—
+
+“Wrong move.”
+
+आरव जम गया।
+
+“क्या…?”
+
+टाइमर—
+
+00:31…
+
+उसकी सांसें तेज़ हो गईं।
+
+“तो… सही क्या है?!”
+
+उसने बैग को छोड़ा।
+
+चारों तरफ देखा।
+
+“सोच… सोच…”
+
+“Delta… बदलाव…”
+
+“44… सेकंड…”
+
+“अगर मैं कुछ बदलूँ…”
+
+अचानक—
+
+उसे एक आवाज़ सुनाई दी।
+
+एक छोटा लड़का… फैक्ट्री के कोने में।
+
+वह खेल रहा था।
+
+आरव का दिल धड़क उठा।
+
+“अगर बम फटा…”
+
+उसने बिना सोचे उस लड़के की तरफ दौड़ लगाई।
+
+“चलो! जल्दी!”
+
+लड़का घबरा गया।
+
+“क्या हुआ?”
+
+“बस भागो!”
+
+टाइमर—
+
+00:12…
+
+आरव ने उसे पकड़ा और बाहर की तरफ भागा।
+
+उसके कदम लड़खड़ा रहे थे।
+
+दिल सीने से बाहर निकलने को था।
+
+00:05…
+
+00:04…
+
+00:03…
+
+वह गेट के बाहर पहुँचा—
+
+और—
+
+धड़ाम!!!
+
+एक जोरदार धमाका।
+
+आग की लपटें।
+
+धुआँ।
+
+शोर।
+
+आरव जमीन पर गिर पड़ा।
+
+उसके कानों में गूंज भर गई।
+
+कुछ सेकंड तक… सब कुछ धुंधला था।
+
+फिर धीरे-धीरे—
+
+आवाज़ें वापस आईं।
+
+लोग चिल्ला रहे थे।
+
+कोई मदद के लिए दौड़ रहा था।
+
+आरव ने अपनी आँखें खोलीं।
+
+वह ज़िंदा था।
+
+लड़का भी।
+
+उसने उसकी तरफ देखा—
+
+वह कांप रहा था… लेकिन जिंदा था।
+
+आरव की आँखों में आँसू आ गए।
+
+“मैंने… उसे बचा लिया…”
+
+उसका दिल जोर से धड़क रहा था।
+
+“इस बार… कोई नहीं मरा…”
+
+उसके चेहरे पर हल्की सी मुस्कान आई।
+
+लेकिन तभी—
+
+मोबाइल फिर से वाइब्रेट हुआ।
+
+उसने धीरे-धीरे स्क्रीन देखी।
+
+मैसेज—
+
+“Check again.”
+
+आरव का दिल रुक गया।
+
+“क्या…?”
+
+उसने पीछे मुड़कर देखा।
+
+फैक्ट्री का हिस्सा जल रहा था।
+
+और…
+
+वहाँ… जमीन पर…
+
+एक आदमी पड़ा था।
+
+खून में लथपथ।
+
+शायद… वह अंदर फँस गया था।
+
+आरव की आँखें फैल गईं।
+
+“नहीं…”
+
+उसकी सांस रुक गई।
+
+“फिर से…”
+
+मोबाइल पर आखिरी मैसेज आया—
+
+“Equation remains balanced.”
+
+आरव के हाथ कांपने लगे।
+
+“ये… कोई सिस्टम है…”
+
+उसकी आवाज़ टूट गई।
+
+“हर बार… एक जान के बदले… एक जान…”
+
+उसने आसमान की तरफ देखा।
+
+उसकी आँखों में अब सिर्फ़ डर नहीं था—
+
+समझ भी थी।
+
+“ये… कोई इंसान नहीं कर सकता…”
+
+हवा अचानक ठंडी हो गई।
+
+और उसके मोबाइल की स्क्रीन पर—
+
+अपने आप…
+
+एक नया कोड उभर आया—
+
+Next: 02:17 / You
+आरव का दिल एक पल के लिए थम गया।
+
+“मैं…?”
+
+उसकी सांसें भारी हो गईं।
+
+“अब… अगला टारगेट मैं हूँ…?”
+
+उसने धीरे-धीरे अपने हाथ को देखा।
+
+वह कांप रहा था।
+
+और पहली बार—
+
+उसे सच में एहसास हुआ—
+
+यह खेल अब उसके खिलाफ हो चुका है।
+
+___________________________________________________________________________________
+
+अध्याय 4: छुपा हुआ प्रयोग
+
+उस रात 2 बजकर 17 मिनट आने में अभी दस मिनट बाकी थे।
+
+लेकिन आरव के लिए समय जैसे रुक गया था।
+
+उसके सामने टेबल पर मोबाइल रखा था, जिसकी स्क्रीन बार-बार खुद ही हल्की रोशनी में चमक जाती थी—जैसे कोई अदृश्य चीज़ उसके अंदर सांस ले रही हो। आखिरी मैसेज अब भी स्क्रीन पर जला हुआ था—
+
+“Next: 02:17 / You”
+
+वह शब्द… “You”… उसके दिमाग में हथौड़े की तरह बज रहा था।
+
+“अब… मैं?” उसने धीरे से खुद से कहा।
+
+कमरे की हवा भारी हो गई थी। हर छोटी आवाज़—पंखे की घिसटती धुन, बाहर से आती हवा की सरसराहट—सब कुछ डरावना लगने लगा था।
+
+उसने अपनी मुट्ठी भींच ली।
+
+“नहीं… इस बार मैं सिर्फ़ देखूंगा नहीं… समझूंगा।”
+
+वह कुर्सी से उठा, लैपटॉप खोला और तेजी से टाइप करने लगा।
+
+“Sector-5 blast… news…”
+
+स्क्रीन पर खबरें खुलने लगीं।
+
+“इंडस्ट्रियल एरिया में धमाका, एक व्यक्ति की मौत”
+
+आरव की आँखें स्क्रीन पर जम गईं।
+
+“एक…” उसने धीरे से दोहराया।
+
+फिर वही…
+
+Equation remains balanced.
+
+उसका गला सूख गया।
+
+“ये कोई नियम है…”
+
+उसने खुद से कहा।
+
+“कोई सिस्टम… जो हर बदलाव को संतुलित कर रहा है…”
+
+उसने गहरी सांस ली।
+
+“और अगर सिस्टम है… तो इसके पीछे कोई है।”
+
+उसकी उंगलियाँ और तेज़ चलने लगीं।
+
+“Time prediction experiment… secret project… India…”
+
+कुछ सेकंड बाद—
+
+एक पुराना आर्टिकल सामने आया।
+
+बहुत छोटा… लगभग भुला दिया गया।
+
+हेडलाइन—
+
+“गोपनीय सरकारी प्रोजेक्ट का लीक: भविष्य को देखने की तकनीक?”
+
+आरव की सांस रुक गई।
+
+उसने तुरंत आर्टिकल खोला।
+
+स्क्रीन पर धुंधली जानकारी थी—
+
+“Project KAAL-DRISHTI”
+
+“मानव मस्तिष्क को भविष्य की संभावनाओं से जोड़ने का प्रयास…”
+
+“टेस्ट सब्जेक्ट्स…”
+
+“डेटा लीक के बाद प्रोजेक्ट बंद…”
+
+आरव की आँखें तेजी से हर लाइन पढ़ रही थीं।
+
+“टेस्ट सब्जेक्ट्स…”
+
+उसका दिल धड़क उठा।
+
+“क्या… मैं…?”
+
+उसने स्क्रीन को घूरा।
+
+“नहीं… ये संयोग हो सकता है…”
+
+लेकिन अंदर कहीं एक आवाज़ कह रही थी—
+
+“नहीं… ये सब जुड़ा हुआ है…”
+
+तभी—
+
+उसका मोबाइल फिर से वाइब्रेट हुआ।
+
+एक नया मैसेज।
+
+इस बार—
+
+कोई कोड नहीं।
+
+सिर्फ़ एक लोकेशन।
+
+एक पिन।
+
+आरव ने उसे खोला।
+
+मैप पर एक जगह दिखी—
+
+शहर के बाहर…
+
+एक पुरानी रिसर्च लैब।
+
+जिसके नाम पर अब बस जंग लगा बोर्ड बचा था—
+
+“AstraMind Research Facility”
+
+उसकी सांस भारी हो गई।
+
+“यही है…”
+
+उसकी आँखों में डर और जिज्ञासा दोनों थे।
+
+“यहीं से ये सब शुरू हुआ…”
+
+उसने घड़ी देखी—
+
+2:12 AM।
+
+“मेरे पास… पाँच मिनट हैं…”
+
+आरव अपनी बाइक लेकर अंधेरे में निकल पड़ा।
+
+सड़कें खाली थीं।
+
+हवा ठंडी थी।
+
+लेकिन उसके अंदर आग जल रही थी।
+
+हर सेकंड उसे उस जगह के करीब ले जा रहा था—
+
+जहाँ शायद… सच छिपा था।
+
+कुछ ही देर में वह वहाँ पहुँच गया।
+
+एक पुरानी बिल्डिंग।
+
+टूटी हुई खिड़कियाँ।
+
+जंग लगा गेट।
+
+और चारों तरफ सन्नाटा।
+
+जैसे यह जगह सालों से किसी का इंतज़ार कर रही हो।
+
+उसने गेट को धक्का दिया।
+
+क्रीईक…
+
+आवाज़ गूंज उठी।
+
+उसका दिल तेज़ हो गया।
+
+वह अंदर चला गया।
+
+अंधेरा… धूल… और एक अजीब सी गंध।
+
+उसने मोबाइल की टॉर्च ऑन की।
+
+दीवारों पर पुराने पोस्टर लगे थे—
+
+“Neural Link Testing”
+
+“Cognitive Time Mapping”
+
+“Subject Integration Phase-3”
+
+उसका दिल धड़क उठा।
+
+“ये… सच है…”
+
+वह धीरे-धीरे अंदर बढ़ा।
+
+हर कदम के साथ उसके जूते धूल में निशान छोड़ रहे थे।
+
+अचानक—
+
+उसे एक कमरा दिखा।
+
+दरवाज़ा आधा खुला हुआ।
+
+उसने उसे धीरे से खोला।
+
+अंदर—
+
+एक पुरानी मशीन थी।
+
+बड़ी… जटिल… तारों से भरी हुई।
+
+बीच में एक कुर्सी।
+
+और उसके ऊपर—
+
+एक हेलमेट जैसा डिवाइस।
+
+आरव की सांस रुक गई।
+
+“यही है…”
+
+वह धीरे-धीरे आगे बढ़ा।
+
+उसने मशीन को छुआ।
+
+ठंडी।
+
+मृत।
+
+लेकिन…
+
+अचानक—
+
+टिंग।
+
+मशीन की स्क्रीन खुद ही ऑन हो गई।
+
+आरव पीछे हट गया।
+
+“ये… कैसे…?”
+
+स्क्रीन पर एक नाम उभरा—
+
+Subject ID: A-17
+
+आरव का दिल रुक गया।
+
+“ये… मैं हूँ…”
+
+उसकी सांसें भारी हो गईं।
+
+“मैं… इस प्रोजेक्ट का हिस्सा था…”
+
+स्क्रीन पर और डेटा आने लगा—
+
+“Neural sync: Active”
+
+“Future feed: Enabled”
+
+“Control: External Override”
+
+आरव के हाथ कांपने लगे।
+
+“External… Override…?”
+
+“मतलब… कोई मुझे कंट्रोल कर रहा है…”
+
+उसकी आँखों में डर गहरा हो गया।
+
+“मेरे सपने… मेरे फैसले… सब…”
+
+अचानक—
+
+स्क्रीन पर एक वीडियो चल पड़ा।
+
+धुंधला फुटेज।
+
+एक लैब।
+
+कुछ वैज्ञानिक।
+
+और एक कुर्सी पर बैठा—
+
+एक लड़का।
+
+उसके सिर पर वही हेलमेट।
+
+आरव की सांस थम गई।
+
+“ये… मैं हूँ…”
+
+वीडियो में एक आवाज़ गूंजी—
+
+“Subject A-17 shows 87% accuracy in future prediction.”
+
+दूसरी आवाज़—
+
+“लेकिन deviation के बाद system खुद को balance कर रहा है…”
+
+आरव की आँखें फैल गईं।
+
+“Balance…”
+
+“तो ये सब… उसी का हिस्सा है…”
+
+वीडियो में एक और लाइन आई—
+
+“Warning: Subject developing independent decision loop.”
+
+कमरे में सन्नाटा छा गया।
+
+आरव का दिल जोर से धड़क रहा था।
+
+“Independent…”
+
+“मतलब… मैं सिस्टम के खिलाफ जा रहा हूँ…”
+
+और तभी—
+
+लाइट्स अचानक जल उठीं।
+
+आरव चौंक गया।
+
+कमरे में रोशनी फैल गई।
+
+उसने धीरे-धीरे पीछे मुड़कर देखा।
+
+दरवाज़े पर…
+
+कोई खड़ा था।
+
+एक आदमी।
+
+सफेद कोट में।
+
+चेहरा छाया में छिपा हुआ।
+
+आरव का गला सूख गया।
+
+“तुम… कौन हो…?”
+
+आदमी धीरे-धीरे आगे बढ़ा।
+
+उसके कदमों की आवाज़ कमरे में गूंज रही थी।
+
+फिर वह रुका।
+
+और हल्की मुस्कान के साथ बोला—
+
+“तुम्हें यहाँ नहीं आना चाहिए था, आरव।”
+
+आरव का दिल जोर से धड़क उठा।
+
+“तुम… मेरा नाम जानते हो…”
+
+आदमी ने सिर झुकाया।
+
+“क्योंकि… तुम हमारे सबसे सफल प्रयोग हो।”
+
+कमरे की हवा ठंडी हो गई।
+
+आरव की सांसें भारी हो गईं।
+
+“तो… ये सब… तुम कर रहे हो?”
+
+आदमी ने धीरे से हँसते हुए कहा—
+
+“नहीं…”
+
+“हमने सिर्फ़ दरवाज़ा खोला है…”
+
+वह और करीब आया।
+
+उसकी आँखें अब रोशनी में चमक रही थीं—
+
+अजीब… ठंडी… जैसे उनमें कोई भावना नहीं थी।
+
+“भविष्य… हमेशा से तय था, आरव…”
+
+उसकी आवाज़ धीमी थी… लेकिन हर शब्द जैसे आरव के दिमाग में गूंज रहा था।
+
+“हमने बस तुम्हें उसे देखने की ताकत दी है…”
+
+आरव ने सिर हिलाया।
+
+“तो ये मौतें… ये सब…”
+
+आदमी ने उसकी बात काट दी—
+
+“Balance.”
+
+एक शब्द।
+
+लेकिन उसमें एक अजीब सच्चाई थी।
+
+“हर बदलाव… एक कीमत मांगता है…”
+
+आरव के हाथ कांपने लगे।
+
+“और अगर मैं… इस सिस्टम को तोड़ दूँ?”
+
+कमरे में कुछ सेकंड की खामोशी छा गई।
+
+फिर—
+
+आदमी मुस्कुराया।
+
+“तो… सिस्टम तुम्हें तोड़ देगा।”
+
+आरव का दिल एक पल के लिए रुक गया।
+
+“तुम अब भाग नहीं सकते…”
+
+आदमी की आवाज़ और गहरी हो गई।
+
+“तुम सिर्फ़ देख सकते हो…”
+
+“या… खेल सकते हो…”
+
+कमरे की लाइट्स फिर से झपकीं।
+
+और अचानक—
+
+सब कुछ अंधेरा हो गया।
+
+आरव ने घबराकर चारों तरफ देखा।
+
+“तुम… कहाँ गए?!”
+
+कोई जवाब नहीं।
+
+सिर्फ़ सन्नाटा।
+
+और फिर—
+
+उसका मोबाइल खुद ही ऑन हो गया।
+
+स्क्रीन पर नया मैसेज—
+
+“02:17… has begun.”
+
+आरव की सांस रुक गई।
+
+उसने घड़ी देखी—
+
+2:17 AM।
+
+और तभी—
+
+उसकी आँखों के सामने दुनिया फिर से टूटने लगी।
+
+लेकिन इस बार—
+
+वह जानता था।
+
+यह सपना नहीं है।
+
+यह—
+
+सिस्टम है।
+
+___________________________________________________________________________________
+
+अध्याय 5: डर का असली चेहरा
+
+अंधेरा… इस बार सिर्फ़ कमरे में नहीं था।
+
+अंधेरा आरव के अंदर उतर चुका था।
+
+2 बजकर 17 मिनट।
+
+जैसे ही स्क्रीन पर वह मैसेज चमका—“02:17… has begun.”—दुनिया एक बार फिर से उसके सामने टूटने लगी। लेकिन इस बार वह घबराया नहीं।
+
+इस बार… वह तैयार था।
+
+या कम से कम… उसे ऐसा लग रहा था।
+
+उसकी आँखों के सामने रोशनी और अंधेरे के टुकड़े तैरने लगे। आवाज़ें दूर चली गईं, जैसे पानी के भीतर से आ रही हों। और फिर—
+
+सब कुछ शांत।
+
+जब उसने आँखें खोलीं, तो वह अपने कमरे में नहीं था।
+
+वह एक सफेद, चमकदार कमरे में खड़ा था।
+
+चारों तरफ सिर्फ़ सफेद दीवारें… कोई दरवाज़ा नहीं… कोई खिड़की नहीं… बस एक अनंत खालीपन।
+
+“ये… कहाँ हूँ मैं?” उसकी आवाज़ गूंजी… और खुद ही वापस लौट आई।
+
+अचानक—
+
+एक स्क्रीन उसके सामने हवा में उभर आई।
+
+नीली रोशनी से बनी हुई।
+
+उस पर लिखा था—
+
+“Subject A-17 – Neural Sync: 100%”
+
+आरव की सांस थम गई।
+
+“100%…?”
+
+“मतलब… मैं पूरी तरह जुड़ चुका हूँ…”
+
+उसका दिल धीरे-धीरे डूबने लगा।
+
+“अब… मैं सिर्फ़ देख नहीं रहा…”
+
+“मैं… इसका हिस्सा बन चुका हूँ…”
+
+स्क्रीन बदल गई।
+
+अब उस पर अलग-अलग दृश्य तेजी से फ्लैश होने लगे—
+
+एक सड़क… खून…
+
+एक अस्पताल… चीखें…
+
+एक स्कूल… आग…
+
+आरव ने आँखें बंद कर लीं।
+
+“बस… बस करो…”
+
+लेकिन दृश्य नहीं रुके।
+
+वे और तेज़ हो गए।
+
+जैसे कोई उसके दिमाग में जबरदस्ती भर रहा हो।
+
+“ये… ये सब क्या है…?!”
+
+तभी—
+
+एक आवाज़ आई।
+
+ठंडी… स्थिर… बिना किसी भावना के।
+
+“ये… संभावनाएँ हैं।”
+
+आरव ने आँखें खोलीं।
+
+उसके सामने—
+
+वही आदमी खड़ा था।
+
+सफेद कोट।
+
+वही ठंडी आँखें।
+
+आरव का गला सूख गया।
+
+“तुम… फिर से…”
+
+आदमी ने हल्का सा सिर झुकाया।
+
+“तुम अब उस जगह पर हो… जहाँ से सब शुरू होता है।”
+
+आरव ने चारों तरफ देखा।
+
+“ये… सिस्टम है?”
+
+आदमी ने मुस्कुराते हुए कहा—
+
+“नहीं…”
+
+“ये… तुम्हारा दिमाग है।”
+
+आरव के पैरों तले ज़मीन खिसक गई।
+
+“क्या…?”
+
+“जो तुम देख रहे हो… वो बाहर नहीं है…”
+
+आदमी की आवाज़ धीरे-धीरे गूंज रही थी—
+
+“वो सब… तुम्हारे अंदर है।”
+
+आरव की सांसें तेज़ हो गईं।
+
+“मतलब… ये सब… मैं बना रहा हूँ?”
+
+आदमी ने सिर हिलाया।
+
+“तुम नहीं…”
+
+“तुम्हारा डर।”
+
+कमरे की हवा अचानक भारी हो गई।
+
+आरव की आँखें फैल गईं।
+
+“डर…?”
+
+आदमी उसके करीब आया।
+
+“हर इंसान के अंदर एक पैटर्न होता है…”
+
+“डर… फैसले… और परिणाम…”
+
+उसने स्क्रीन की तरफ इशारा किया—
+
+“हमने बस उस पैटर्न को पढ़ना सीख लिया है।”
+
+आरव का दिमाग तेजी से घूमने लगा।
+
+“तो ये जो मौतें हो रही हैं…”
+
+“ये पहले से तय हैं?”
+
+आदमी ने जवाब दिया—
+
+“नहीं…”
+
+“ये तय होती हैं… हर उस पल में… जब तुम कुछ बदलने की कोशिश करते हो।”
+
+आरव का दिल जोर से धड़कने लगा।
+
+“मतलब… मैं जितना बचाने की कोशिश करता हूँ…”
+
+“उतना ही… कोई और मरता है…”
+
+आदमी ने धीरे से कहा—
+
+“Balance.”
+
+वही शब्द।
+
+लेकिन इस बार… और गहरा।
+
+आरव की आँखों में आँसू आ गए।
+
+“तो फिर… मैं क्या करूँ?”
+
+“कुछ भी ना करूँ?”
+
+“लोगों को मरने दूँ?”
+
+उसकी आवाज़ टूट गई।
+
+आदमी कुछ सेकंड चुप रहा।
+
+फिर बोला—
+
+“यही तो असली सवाल है…”
+
+कमरे में सन्नाटा छा गया।
+
+आरव की सांसें भारी हो गईं।
+
+“तुम्हें ताकत दी गई है…”
+
+“लेकिन… उसके साथ जिम्मेदारी नहीं…”
+
+“बल्कि… सजा।”
+
+आरव ने धीरे-धीरे सिर उठाया।
+
+“सजा…?”
+
+आदमी की आँखें अब और ठंडी हो गईं—
+
+“क्योंकि तुम अलग हो…”
+
+“तुम वो देख सकते हो… जो बाकी नहीं देख सकते…”
+
+“और इसलिए… तुम्हें हर बार चुनना होगा…”
+
+“कौन जिएगा… और कौन मरेगा…”
+
+आरव का दिल जैसे टूट गया।
+
+“मैं… ये नहीं कर सकता…”
+
+उसकी आवाज़ कांप रही थी।
+
+“मैं भगवान नहीं हूँ…”
+
+आदमी ने हल्की हँसी के साथ कहा—
+
+“नहीं…”
+
+“तुम भगवान नहीं हो…”
+
+“तुम… उसका उपकरण हो।”
+
+आरव की सांस रुक गई।
+
+“उपकरण…?”
+
+“इस सिस्टम का…”
+
+कमरे की दीवारें अचानक बदलने लगीं।
+
+अब वहाँ चेहरे उभरने लगे—
+
+वही लोग… जिन्हें उसने देखा था…
+
+वो लड़की…
+
+वो आदमी…
+
+वो मजदूर…
+
+सब उसे देख रहे थे।
+
+उनकी आँखों में सवाल था।
+
+इल्ज़ाम था।
+
+“तुमने हमें क्यों नहीं बचाया…?”
+
+आवाज़ें गूंजने लगीं।
+
+“तुम जानते थे…”
+
+“फिर भी…”
+
+आरव ने अपने कान बंद कर लिए।
+
+“नहीं… मैं…”
+
+“मैंने कोशिश की…”
+
+“मैंने…”
+
+लेकिन आवाज़ें और तेज़ हो गईं।
+
+“तुम्हारी वजह से…”
+
+“हम मरे…”
+
+उसकी आँखों से आँसू बहने लगे।
+
+“नहीं… ये सच नहीं है…”
+
+“मैंने…”
+
+अचानक—
+
+सब कुछ रुक गया।
+
+पूरा कमरा फिर से शांत हो गया।
+
+आरव धीरे-धीरे नीचे बैठ गया।
+
+उसकी सांसें टूटी हुई थीं।
+
+उसका दिमाग… बिखर चुका था।
+
+तभी—
+
+स्क्रीन पर एक नया मैसेज उभरा—
+
+“Accept or Disconnect.”
+
+आरव ने सिर उठाया।
+
+“ये… क्या है…?”
+
+आदमी की आवाज़ फिर गूंजी—
+
+“तुम्हारे पास एक मौका है…”
+
+“या तो इस सिस्टम को स्वीकार करो…”
+
+“और खेल का हिस्सा बनो…”
+
+“या… इसे छोड़ दो…”
+
+आरव की आँखों में एक हल्की उम्मीद जगी।
+
+“छोड़ दूँ…?”
+
+“मतलब… ये सब खत्म हो जाएगा?”
+
+कुछ सेकंड की खामोशी।
+
+फिर—
+
+आदमी ने धीरे से कहा—
+
+“हाँ…”
+
+“लेकिन…”
+
+आरव का दिल फिर से धड़क उठा।
+
+“लेकिन…?”
+
+“तुम भी खत्म हो जाओगे।”
+
+कमरे में सन्नाटा छा गया।
+
+आरव का गला सूख गया।
+
+“मतलब… अगर मैं डिस्कनेक्ट करता हूँ…”
+
+“तो मैं… मर जाऊँगा…?”
+
+आदमी ने सिर हिलाया।
+
+“तुम्हारा दिमाग… इस सिस्टम से जुड़ चुका है…”
+
+“अब… ये तुम्हारे बिना नहीं रह सकता…”
+
+“और तुम… इसके बिना नहीं…”
+
+आरव ने आँखें बंद कर लीं।
+
+आँसू धीरे-धीरे उसके गालों पर बहने लगे।
+
+“तो… मेरे पास कोई रास्ता नहीं है…”
+
+उसकी आवाज़ बहुत धीमी थी।
+
+आदमी ने जवाब नहीं दिया।
+
+बस चुपचाप खड़ा रहा।
+
+आरव ने धीरे-धीरे आँखें खोलीं।
+
+उसने स्क्रीन की तरफ देखा।
+
+दो ऑप्शन—
+
+ACCEPT
+
+DISCONNECT
+
+उसके हाथ कांप रहे थे।
+
+दिल जोर से धड़क रहा था।
+
+“अगर मैं ACCEPT करता हूँ…”
+
+“तो मैं… ये सब हर बार झेलूँगा…”
+
+“हर बार… किसी को खोऊँगा…”
+
+“और अगर DISCONNECT…”
+
+उसने आँखें बंद कर लीं।
+
+“तो सब खत्म…”
+
+कुछ सेकंड…
+
+जो जैसे घंटों में बदल गए।
+
+फिर—
+
+उसने धीरे-धीरे हाथ उठाया।
+
+और…
+
+ACCEPT पर क्लिक कर दिया।
+
+स्क्रीन चमक उठी।
+
+कमरे में एक तेज़ रोशनी फैल गई।
+
+आदमी की आवाज़ आखिरी बार गूंजी—
+
+“Welcome back, A-17.”
+
+और फिर—
+
+सब कुछ गायब हो गया।
+
+आरव अचानक अपने कमरे में वापस था।
+
+उसकी सांसें तेज़ थीं।
+
+दिल अब भी जोर से धड़क रहा था।
+
+घड़ी—
+
+2:18 AM।
+
+सब कुछ सामान्य दिख रहा था।
+
+लेकिन…
+
+वह जानता था—
+
+अब कुछ भी सामान्य नहीं है।
+
+उसने धीरे-धीरे अपने हाथ को देखा।
+
+उसकी कलाई पर—
+
+वही काली घड़ी वापस थी।
+
+उसकी स्क्रीन खुद ही ऑन हुई।
+
+उस पर एक नया टाइमर चल रहा था—
+
+Next Event: 06:00 AM
+
+आरव की आँखें ठंडी हो गईं।
+
+अब उसमें डर कम था…
+
+और कुछ और ज्यादा—
+
+समझ।
+
+“अब… मैं सिर्फ़ देखने वाला नहीं हूँ…”
+
+उसने धीरे से कहा—
+
+“अब… मैं इस खेल का हिस्सा हूँ।”
+
+खिड़की के बाहर सुबह होने लगी थी।
+
+लेकिन उसके अंदर—
+
+अंधेरा और गहरा हो चुका था।
+
+और कहीं दूर—
+
+एक नई घटना…
+
+उसका इंतज़ार कर रही थी।
+
+___________________________________________________________________________________
+
+अध्याय 6: मौत का पैटर्न
+
+सुबह के 5 बजकर 58 मिनट।
+
+कमरे में हल्की रोशनी फैल चुकी थी, लेकिन आरव की आँखों में नींद का नामोनिशान नहीं था। वह बिस्तर के किनारे बैठा था, उसकी कलाई पर बंधी काली घड़ी धीरे-धीरे चमक रही थी।
+
+उसकी स्क्रीन पर वही टाइमर चल रहा था—
+
+Next Event: 06:00 AM
+
+हर सेकंड… जैसे किसी गिनती का हिस्सा था।
+
+05:59:40…
+
+आरव की सांसें धीमी थीं, लेकिन दिल अब भी तेज़ धड़क रहा था।
+
+अब डर वैसा नहीं था जैसा पहले था।
+
+अब उसमें एक अजीब सी ठंडक आ गई थी।
+
+जैसे उसने मान लिया हो कि जो होने वाला है… उसे रोका नहीं जा सकता।
+
+लेकिन फिर भी—
+
+उसके अंदर कहीं एक जिद बची थी।
+
+“इस बार… मैं समझूँगा…”
+
+उसने धीरे से कहा।
+
+05:59:55…
+
+घड़ी की रोशनी तेज़ हो गई।
+
+कमरे की हवा भारी हो गई।
+
+और—
+
+06:00:00
+
+सब कुछ बदल गया।
+
+इस बार कोई सपना नहीं आया।
+
+कोई सफेद कमरा नहीं।
+
+कोई धुंध नहीं।
+
+आरव पूरी तरह जाग रहा था।
+
+लेकिन उसकी आँखों के सामने—
+
+एक पारदर्शी परत उभर आई।
+
+जैसे हकीकत के ऊपर कोई और दुनिया चढ़ गई हो।
+
+वह अपने कमरे में था… लेकिन साथ ही—
+
+कहीं और भी।
+
+उसके सामने सड़क का दृश्य उभरा।
+
+सुबह की भागदौड़।
+
+लोग… गाड़ियाँ… हॉर्न…
+
+और—
+
+एक बस।
+
+स्कूल बस।
+
+पीली।
+
+धीरे-धीरे सड़क पार करती हुई।
+
+आरव की नजर उस पर टिक गई।
+
+उसकी घड़ी पर एक नई लाइन उभरी—
+
+Event ID: 06-Alpha
+
+Casualties: 3
+
+उसकी सांस अटक गई।
+
+“तीन…?”
+
+उसने ध्यान से देखा।
+
+बस के अंदर बच्चे बैठे थे।
+
+हंसते हुए… बातें करते हुए…
+
+उन्हें कोई अंदाजा नहीं था।
+
+आरव का दिल भारी हो गया।
+
+“नहीं…”
+
+उसकी मुट्ठी कस गई।
+
+“इस बार नहीं…”
+
+उसने तुरंत अपनी जैकेट उठाई और बाहर भागा।
+
+सड़क पर सुबह की भीड़ बढ़ रही थी।
+
+आरव तेजी से उस दिशा में भाग रहा था जहाँ उसने बस देखी थी।
+
+उसकी घड़ी लगातार अपडेट हो रही थी—
+
+Impact in: 02:15
+
+02:14… 02:13…
+
+उसकी सांसें तेज़ हो गईं।
+
+“ये… टाइमर है…”
+
+“हर इवेंट का…”
+
+उसने दौड़ते हुए खुद से कहा।
+
+“और Casualties… पहले से तय हैं…”
+
+उसका दिल जोर से धड़कने लगा।
+
+“तो… क्या मैं इसे बदल सकता हूँ?”
+
+कुछ ही मिनटों में वह उस चौराहे पर पहुँच गया।
+
+वही जगह।
+
+वही मोड़।
+
+जहाँ से बस गुजरने वाली थी।
+
+उसने चारों तरफ देखा।
+
+सब कुछ सामान्य था।
+
+लेकिन अब वह जानता था—
+
+यह सामान्य नहीं है।
+
+उसकी घड़ी—
+
+00:48…
+
+दूर से बस आती हुई दिखाई दी।
+
+उसकी गति धीमी थी।
+
+सब कुछ शांत था।
+
+“तो… खतरा कहाँ है…?”
+
+आरव ने चारों तरफ देखा।
+
+और तभी—
+
+उसकी नजर एक ट्रक पर पड़ी।
+
+तेज रफ्तार में… नियंत्रण से बाहर…
+
+सीधे उसी सड़क की तरफ बढ़ता हुआ जहाँ बस थी।
+
+उसकी आंखें फैल गईं।
+
+“यही है…”
+
+घड़ी—
+
+00:31…
+
+उसका दिमाग तेजी से चलने लगा।
+
+“अगर ट्रक बस से टकराया…”
+
+“तो तीन बच्चे…”
+
+उसकी सांस भारी हो गई।
+
+“नहीं…”
+
+वह सड़क की तरफ दौड़ा।
+
+लोग उसे अजीब नजर से देख रहे थे।
+
+लेकिन उसे परवाह नहीं थी।
+
+घड़ी—
+
+00:18…
+
+ट्रक और करीब आ रहा था।
+
+बस अभी मोड़ लेने ही वाली थी।
+
+“मुझे… कुछ करना होगा…”
+
+उसने चारों तरफ देखा।
+
+अचानक—
+
+उसे बस का ड्राइवर दिखा।
+
+वह बेखबर था।
+
+आरव ने पूरी ताकत से चिल्लाया—
+
+“रुको!!!”
+
+लेकिन—
+
+आवाज़ भीड़ में खो गई।
+
+घड़ी—
+
+00:10…
+
+ट्रक अब बस से कुछ ही मीटर दूर था।
+
+आरव का दिल जोर से धड़क रहा था।
+
+“सोच… सोच…”
+
+और तभी—
+
+उसके दिमाग में एक विचार आया।
+
+वह दौड़कर बस के सामने आ गया।
+
+और—
+
+सड़क के बीच खड़ा हो गया।
+
+घड़ी—
+
+00:06…
+
+बस ड्राइवर ने अचानक ब्रेक मारे।
+
+बस रुक गई।
+
+बच्चे अंदर चौंक गए।
+
+“ये क्या कर रहा है ये?!” ड्राइवर चिल्लाया।
+
+लेकिन उसी पल—
+
+ट्रक पास से गुजरा…
+
+और—
+
+बस से टकराने की बजाय…
+
+एक साइड की कार से जा भिड़ा।
+
+धड़ाम!!!
+
+एक जोरदार टक्कर।
+
+कांच टूटने की आवाज़।
+
+लोगों की चीख।
+
+आरव के कानों में गूंज भर गई।
+
+उसने धीरे-धीरे आँखें खोलीं।
+
+बस… सुरक्षित थी।
+
+बच्चे… सुरक्षित थे।
+
+उसका दिल धड़क उठा।
+
+“मैंने… उन्हें बचा लिया…”
+
+उसकी आँखों में एक हल्की चमक आई।
+
+लेकिन तभी—
+
+उसकी घड़ी फिर से चमकी।
+
+Casualties: 3 (Confirmed)
+
+आरव का दिल रुक गया।
+
+“क्या…?”
+
+उसने तुरंत पीछे देखा।
+
+जहाँ ट्रक टकराया था—
+
+वहाँ…
+
+एक कार पूरी तरह पिचक चुकी थी।
+
+अंदर—
+
+तीन लोग।
+
+कोई हरकत नहीं।
+
+खून…
+
+सन्नाटा…
+
+आरव की आँखें फैल गईं।
+
+“नहीं…”
+
+उसकी सांस रुक गई।
+
+“फिर से…”
+
+उसके हाथ कांपने लगे।
+
+“मैंने… बचाया…”
+
+“लेकिन…”
+
+उसकी आवाज़ टूट गई—
+
+“फिर भी… तीन लोग मरे…”
+
+उसकी घड़ी पर एक नई लाइन उभरी—
+
+Pattern Stable
+
+उसका दिमाग सुन्न हो गया।
+
+“Pattern…”
+
+उसने धीरे से कहा।
+
+“तो ये… सिर्फ़ balance नहीं है…”
+
+“ये… एक पैटर्न है…”
+
+उसकी आँखों में समझ गहराने लगी।
+
+“हर इवेंट…”
+
+“हर मौत…”
+
+“एक तय संख्या…”
+
+“और मैं…”
+
+उसने अपने हाथ को देखा—
+
+“मैं सिर्फ़ उसे इधर-उधर कर सकता हूँ…”
+
+उसकी सांस भारी हो गई।
+
+“लेकिन मिटा नहीं सकता…”
+
+भीड़ इकट्ठा हो चुकी थी।
+
+लोग हादसे की तरफ दौड़ रहे थे।
+
+कोई एम्बुलेंस बुला रहा था।
+
+कोई वीडियो बना रहा था।
+
+लेकिन आरव…
+
+वह बस खड़ा था।
+
+जैसे उसकी दुनिया रुक गई हो।
+
+उसके कानों में वही आवाज़ गूंज रही थी—
+
+“Equation remains balanced.”
+
+उसने धीरे-धीरे आँखें बंद कीं।
+
+“तो ये खेल…”
+
+“कभी खत्म नहीं होगा…”
+
+और तभी—
+
+उसका मोबाइल वाइब्रेट हुआ।
+
+उसने कांपते हाथों से स्क्रीन देखी।
+
+नया मैसेज—
+
+“Now you see the pattern.”
+
+आरव की सांस रुक गई।
+
+नीचे एक और लाइन आई—
+
+“But can you break it?”
+
+उसकी आँखों में एक नई चमक उभरी।
+
+डर के साथ—
+
+जिद।
+
+“अगर पैटर्न है…”
+
+उसने धीरे से कहा—
+
+“तो इसका तोड़ भी होगा…”
+
+उसकी मुट्ठी कस गई।
+
+“और मैं… उसे ढूंढूँगा।”
+
+लेकिन कहीं अंदर—
+
+एक ठंडी आवाज़ फुसफुसाई—
+
+“हर पैटर्न… टूटने के लिए नहीं बना होता…”
+
+आरव ने आसमान की तरफ देखा।
+
+सूरज ऊपर था।
+
+रोशनी फैल रही थी।
+
+लेकिन उसके लिए—
+
+सब कुछ अब भी अंधेरे में था।
+
+और अब…
+
+वह सिर्फ़ एक सवाल के साथ खड़ा था—
+
+“क्या मैं सच में किसी को बचा सकता हूँ…?”
+
+___________________________________________________________________________________
+
+अध्याय 7: भविष्य की कैद
+
+रात फिर उसी समय के आसपास ठहर गई थी।
+
+लेकिन इस बार… 2 बजकर 17 मिनट आने का इंतज़ार नहीं था।
+
+क्योंकि अब आरव समझ चुका था—
+
+वह समय का इंतज़ार नहीं कर रहा…
+समय उसका इंतज़ार कर रहा है।
+कमरे की लाइट बंद थी। खिड़की से आती हल्की चांदनी उसके चेहरे पर पड़ रही थी। वह बिस्तर पर नहीं, फर्श पर बैठा था—पीठ दीवार से टिकी हुई, आँखें खुली… लेकिन नजरें कहीं और।
+
+उसकी कलाई पर बंधी काली घड़ी अब शांत थी।
+
+कोई टाइमर नहीं।
+
+कोई अलर्ट नहीं।
+
+बस… एक ठंडी खामोशी।
+
+“आज… क्या होगा?” उसने धीरे से खुद से कहा।
+
+लेकिन इस बार—
+
+कोई जवाब नहीं आया।
+
+न कोई मैसेज।
+
+न कोई विज़न।
+
+कुछ मिनटों तक… कुछ भी नहीं हुआ।
+
+आरव के अंदर एक अजीब सी बेचैनी बढ़ने लगी।
+
+“ये… शांति क्यों है…?”
+
+उसने अपनी घड़ी को छुआ।
+
+ठंडी।
+
+जैसे वह भी इंतज़ार कर रही हो।
+
+और तभी—
+
+उसके मोबाइल की स्क्रीन खुद-ब-खुद ऑन हो गई।
+
+कोई मैसेज नहीं।
+
+कोई कोड नहीं।
+
+बस—
+
+एक लाइव वीडियो।
+
+आरव का दिल धड़क उठा।
+
+“ये… क्या है…?”
+
+उसने स्क्रीन को ध्यान से देखा।
+
+वीडियो में—
+
+वह खुद था।
+
+अपने ही कमरे में।
+
+उसी जगह बैठा हुआ।
+
+उसी पोज़ में।
+
+उसी समय।
+
+आरव की सांस रुक गई।
+
+उसने धीरे-धीरे ऊपर देखा—
+
+अपने सामने।
+
+वह वहीं था।
+
+और फिर—
+
+उसने मोबाइल की स्क्रीन की तरफ देखा—
+
+वह भी वहीं था।
+
+दोनों एक ही हरकत कर रहे थे।
+
+एक ही समय पर।
+
+एक ही सांस के साथ।
+
+“ये… लाइव नहीं है…”
+
+उसकी आवाज़ कांप गई—
+
+“ये… भविष्य है…”
+
+उसका दिल जोर से धड़कने लगा।
+
+उसने अचानक अपना हाथ उठाया।
+
+स्क्रीन पर—
+
+वही हरकत।
+
+बिल्कुल उसी पल।
+
+उसने सिर हिलाया—
+
+स्क्रीन पर—
+
+वही।
+
+उसकी आंखों में डर गहरा हो गया।
+
+“मैं… जो कर रहा हूँ…”
+
+“वो पहले से रिकॉर्ड है…”
+
+उसकी सांसें तेज़ हो गईं।
+
+“मतलब… मैं कुछ नया नहीं कर रहा…”
+
+“मैं बस… उसे दोहरा रहा हूँ…”
+
+कमरे की हवा अचानक भारी हो गई।
+
+“मैं… फ्री नहीं हूँ…”
+
+उसकी आवाज़ टूट गई—
+
+“मैं… पहले से लिखा हुआ हूँ…”
+
+तभी—
+
+स्क्रीन पर एक नई लाइन उभरी—
+
+“Playback Mode: Active”
+
+आरव के हाथ कांपने लगे।
+
+“Playback…”
+
+“मतलब… मैं जी नहीं रहा…”
+
+“मैं… चलाया जा रहा हूँ…”
+
+उसका दिल जैसे सीने में कैद हो गया।
+
+वह अचानक खड़ा हुआ—
+
+“नहीं… ये सच नहीं हो सकता…”
+
+लेकिन स्क्रीन पर—
+
+वही हरकत।
+
+उसी समय।
+
+उसी तरीके से।
+
+जैसे कोई अदृश्य स्क्रिप्ट चल रही हो।
+
+आरव ने तेजी से दरवाज़े की तरफ कदम बढ़ाए।
+
+लेकिन—
+
+जैसे ही वह दरवाज़े के पास पहुँचा—
+
+वह रुक गया।
+
+बिना वजह।
+
+बिना किसी सोच के।
+
+उसके पैर खुद रुक गए।
+
+उसने कोशिश की—
+
+आगे बढ़ने की।
+
+लेकिन—
+
+नहीं।
+
+उसका शरीर मानो उसके कंट्रोल में नहीं था।
+
+स्क्रीन पर—
+
+वही।
+
+वही रुकना।
+
+वही ठहराव।
+
+आरव की आँखों में आँसू आ गए।
+
+“मैं… खुद को कंट्रोल नहीं कर पा रहा…”
+
+उसने पूरी ताकत लगाई—
+
+“चलो… चलो…!”
+
+लेकिन उसके पैर… नहीं हिले।
+
+तभी—
+
+उसके मोबाइल पर एक मैसेज उभरा—
+
+“Free will is an illusion.”
+
+उसका दिल टूट गया।
+
+“तो… मैं क्या हूँ…?”
+
+“एक पुतला…?”
+
+कमरे में सन्नाटा छा गया।
+
+आरव की सांसें भारी हो गईं।
+
+तभी—
+
+स्क्रीन बदल गई।
+
+अब उस पर अलग-अलग टाइमलाइन दिखने लगीं।
+
+हर एक में—
+
+आरव।
+
+लेकिन अलग-अलग फैसलों के साथ।
+
+कहीं वह भाग रहा था…
+
+कहीं वह चिल्ला रहा था…
+
+कहीं—
+
+वह मर रहा था।
+
+आरव की आँखें फैल गईं।
+
+“ये… सारे संभावित रास्ते…”
+
+उसकी आवाज़ कांप गई—
+
+“और हर एक… पहले से तय है…”
+
+तभी—
+
+वही आवाज़ गूंजी।
+
+ठंडी… स्थिर…
+
+“तुम्हें आखिर समझ आ ही गया…”
+
+आरव ने धीरे-धीरे पीछे मुड़कर देखा।
+
+वही आदमी।
+
+सफेद कोट।
+
+वही ठंडी आँखें।
+
+“तुम…”
+
+आरव की आवाज़ भारी थी।
+
+“ये सब… तुमने किया…”
+
+आदमी ने सिर हिलाया।
+
+“नहीं…”
+
+“हमने सिर्फ़ उसे देखा है…”
+
+वह आगे बढ़ा।
+
+“जो पहले से मौजूद था…”
+
+आरव की मुट्ठी कस गई।
+
+“तो फिर… ये जो मैं कर रहा हूँ…”
+
+“ये मेरा फैसला नहीं है?”
+
+आदमी ने सीधे उसकी आँखों में देखा—
+
+“तुम्हें ऐसा लगता है कि तुम चुन रहे हो…”
+
+“लेकिन असल में…”
+
+“तुम वही चुनते हो… जो तुम्हें पहले से दिखाया जाता है…”
+
+आरव का दिमाग जैसे टूट गया।
+
+“तो… ये सारे विज़न…”
+
+“ये मुझे रास्ता नहीं दिखा रहे…”
+
+“ये मुझे उसी रास्ते पर धकेल रहे हैं…”
+
+आदमी ने हल्की मुस्कान के साथ कहा—
+
+“Exactly.”
+
+कमरे की दीवारें फिर से बदलने लगीं।
+
+अब वहाँ सिर्फ़ एक चीज़ थी—
+
+घड़ियाँ।
+
+हर तरफ।
+
+हजारों घड़ियाँ।
+
+हर एक अलग समय दिखा रही थी।
+
+लेकिन—
+
+सभी एक ही दिशा में चल रही थीं।
+
+आगे।
+
+हमेशा आगे।
+
+आरव ने चारों तरफ देखा।
+
+“तो… पीछे जाने का कोई रास्ता नहीं…”
+
+आदमी ने कहा—
+
+“नहीं।”
+
+“और रुकने का भी नहीं…”
+
+आरव की सांस रुक गई।
+
+“तो मैं… फँस चुका हूँ…”
+
+आदमी ने धीरे से कहा—
+
+“भविष्य में नहीं…”
+
+“भविष्य की कैद में।”
+
+यह शब्द…
+
+सीधे उसके दिल में उतर गए।
+
+आरव नीचे बैठ गया।
+
+उसकी आँखें खाली थीं।
+
+“तो… मैं जो भी करूँगा…”
+
+“वो पहले से लिखा है…”
+
+“और जो मैं बदलने की कोशिश करूँगा…”
+
+“वो भी…”
+
+उसकी आवाज़ धीमी होती गई—
+
+“पहले से तय है…”
+
+आदमी चुप रहा।
+
+आरव ने धीरे-धीरे सिर उठाया।
+
+उसकी आँखों में अब आँसू नहीं थे।
+
+बस—
+
+एक गहरी थकान।
+
+“तो फिर… इस खेल में जीत क्या है…?”
+
+कुछ सेकंड की खामोशी।
+
+फिर—
+
+आदमी ने कहा—
+
+“जीत…?”
+
+उसने हल्की हँसी के साथ सिर हिलाया—
+
+“यहाँ जीत नहीं होती…”
+
+“यहाँ सिर्फ़ अंत होता है…”
+
+आरव का दिल एक पल के लिए रुक गया।
+
+“और वो अंत…?”
+
+आदमी ने उसकी आँखों में देखते हुए कहा—
+
+“तुम खुद हो।”
+
+कमरे की घड़ियाँ एक साथ टिक-टिक करने लगीं।
+
+तेज़।
+
+और तेज़।
+
+जैसे समय भाग रहा हो।
+
+या शायद—
+
+उससे आगे निकल रहा हो।
+
+आरव ने अपनी कलाई की घड़ी को देखा।
+
+वह फिर से चमक उठी थी।
+
+उस पर एक नई लाइन उभरी—
+
+Final Sequence Initiated
+
+उसकी सांसें भारी हो गईं।
+
+“Final…?”
+
+उसने धीरे से कहा।
+
+आदमी ने सिर हिलाया—
+
+“अब… खेल खत्म होने वाला है…”
+
+आरव ने आँखें बंद कर लीं।
+
+एक गहरी सांस ली।
+
+और पहली बार—
+
+उसने खुद से झूठ नहीं बोला।
+
+“मैं फँस चुका हूँ…”
+
+लेकिन फिर—
+
+उसकी आँखें खुलीं।
+
+और इस बार—
+
+उनमें कुछ नया था।
+
+डर नहीं।
+
+हार नहीं।
+
+बल्कि—
+
+विद्रोह।
+
+“अगर सब कुछ पहले से लिखा है…”
+
+उसने धीरे से कहा—
+
+“तो मैं… उसे गलत साबित करूँगा।”
+
+आदमी की मुस्कान एक पल के लिए रुक गई।
+
+कमरे में सन्नाटा छा गया।
+
+घड़ियाँ टिक-टिक करती रहीं।
+
+और कहीं अंदर—
+
+पहली बार—
+
+सिस्टम ने… झिझक महसूस की।
+
+आरव खड़ा हुआ।
+
+उसकी मुट्ठी कस गई।
+
+“अब… मैं नहीं खेलूँगा…”
+
+उसकी आवाज़ धीमी थी… लेकिन मजबूत—
+
+“अब… मैं नियम तोड़ूँगा।”
+
+और उसी पल—
+
+उसकी घड़ी की स्क्रीन फटने जैसी चमकी।
+
+और उस पर लिखा उभरा—
+
+“Error Detected.”
+
+कमरे की घड़ियाँ एक साथ रुक गईं।
+
+सन्नाटा।
+
+और फिर—
+
+एक धीमी… खतरनाक आवाज़—
+
+“Correction initiated.”
+
+___________________________________________________________________________________
+
+अध्याय 8: सिस्टम का विद्रोह
+“Correction initiated.”
+
+यह शब्द कमरे में गूंजे नहीं… बल्कि आरव के भीतर उतर गए।
+
+घड़ियाँ, जो अभी कुछ पल पहले तक एक साथ टिक-टिक कर रही थीं, अब एकदम थम चुकी थीं। समय… रुक गया था। या शायद—उसे रोक दिया गया था।
+
+आरव वहीं खड़ा था। उसकी मुट्ठियाँ कसी हुई थीं, सांसें गहरी… लेकिन इस बार डर नहीं था।
+
+सामने खड़ा सफेद कोट वाला आदमी पहली बार चुप था।
+
+उसकी आँखों में अब वह ठंडी स्थिरता नहीं थी—कुछ बदल गया था।
+
+आरव ने धीरे से कहा—
+
+“तुमने कहा था… मैं सिर्फ़ खेल सकता हूँ…”
+
+“लेकिन अब… मैं खेल नहीं रहा…”
+
+कमरे की हवा अचानक भारी हो गई।
+
+और फिर—
+
+सब कुछ टूट गया।
+
+दीवारें दरकने लगीं।
+
+घड़ियाँ एक-एक करके हवा में बिखरने लगीं।
+
+जैसे हकीकत खुद अपनी पकड़ खो रही हो।
+
+आरव की आँखों के सामने पूरा दृश्य बदल गया।
+
+अब वह उस सफेद कमरे में नहीं था।
+
+वह… एक विशाल, अंधेरे स्पेस में खड़ा था।
+
+चारों तरफ—डेटा।
+
+नीली, लाल, सफेद रोशनी की लाइन्स।
+
+जैसे कोई विशाल डिजिटल ब्रह्मांड हो।
+
+हर लाइन… एक घटना।
+
+हर बिंदु… एक निर्णय।
+
+और उन सबके बीच—
+
+एक विशाल संरचना।
+
+जैसे कोई जीवित सिस्टम।
+
+धड़कता हुआ।
+
+सांस लेता हुआ।
+
+आरव की सांस अटक गई।
+
+“ये… क्या है…?”
+
+और तभी—
+
+आवाज़ आई।
+
+लेकिन इस बार… वो इंसानी नहीं थी।
+
+वो हर दिशा से आ रही थी।
+
+गहरी… भारी… और अजीब।
+
+“You are deviating.”
+
+आरव ने चारों तरफ देखा।
+
+“तू कौन है…?”
+
+कुछ सेकंड का सन्नाटा।
+
+फिर—
+
+“I am the System.”
+
+आरव का दिल जोर से धड़क उठा।
+
+“तो… असली तू है…”
+
+उसने धीरे से कहा।
+
+“वो आदमी…?”
+
+“Interface.”
+
+आवाज़ ने जवाब दिया।
+
+“एक माध्यम… तुम्हारे जैसे दिमाग के लिए…”
+
+आरव ने अपनी मुट्ठी कस ली।
+
+“तो ये सब… तुम कर रहे हो…”
+
+“No.”
+
+आवाज़ गूंजी—
+
+“I maintain balance.”
+
+वही शब्द।
+
+Balance.
+
+आरव के दिमाग में पिछले सारे दृश्य घूम गए—
+
+बैंक…
+
+ब्लास्ट…
+
+बस…
+
+हर बार—
+
+मौत बराबर।
+
+“तो… तुम ही लोगों को मार रहे हो…”
+
+उसकी आवाज़ भारी हो गई।
+
+कुछ सेकंड की खामोशी।
+
+फिर—
+
+“Incorrect.”
+
+“They die… because you choose.”
+
+आरव का दिल जैसे थम गया।
+
+“नहीं…”
+
+उसने सिर हिलाया—
+
+“मैं बचाने की कोशिश करता हूँ…”
+
+“मैं…”
+
+आवाज़ ने उसे काट दिया—
+
+“Every action creates a correction.”
+
+“You shift death… you do not remove it.”
+
+आरव के पैर डगमगाने लगे।
+
+“तो… मैं ही कारण हूँ…?”
+
+“You are the variable.”
+
+यह शब्द सीधे उसके दिमाग में गूंजे।
+
+आरव की सांसें भारी हो गईं।
+
+“तो… अगर मैं कुछ ना करूँ…”
+
+“तो…?”
+
+कुछ पल की खामोशी।
+
+फिर—
+
+“Baseline timeline will proceed.”
+
+“मतलब… जो पहले से तय है… वही होगा…”
+
+“Yes.”
+
+आरव ने आँखें बंद कर लीं।
+
+उसका दिल जोर से धड़क रहा था।
+
+“तो… मैं अगर कुछ भी करूँ…”
+
+“तो कोई न कोई मरेगा…”
+
+“Yes.”
+
+“और अगर मैं कुछ ना करूँ…”
+
+“तो भी…”
+
+“Yes.”
+
+कमरे में सन्नाटा छा गया।
+
+आरव ने धीरे-धीरे आँखें खोलीं।
+
+“तो फिर… तुम क्या हो?”
+
+उसकी आवाज़ अब शांत थी।
+
+“भगवान?”
+
+कुछ सेकंड की खामोशी।
+
+फिर—
+
+“No.”
+
+“I am consequence.”
+
+आरव की आँखें फैल गईं।
+
+“परिणाम…”
+
+वह धीरे से बुदबुदाया।
+
+“मतलब… तुम कोई शक्ति नहीं…”
+
+“तुम… एक नियम हो…”
+
+“Correct.”
+
+आरव के अंदर कुछ बदलने लगा।
+
+डर… अब समझ में बदल रहा था।
+
+“तो… अगर मैं नियम तोड़ दूँ…”
+
+“तो क्या होगा?”
+
+इस बार—
+
+आवाज़ तुरंत नहीं आई।
+
+कुछ सेकंड… जैसे सिस्टम सोच रहा हो।
+
+फिर—
+
+“Error.”
+
+आरव के चेहरे पर हल्की मुस्कान आई।
+
+“तो… तुम परफेक्ट नहीं हो…”
+
+“All systems adapt.”
+
+“तो मैं भी adapt करूँगा…”
+
+आरव ने एक कदम आगे बढ़ाया।
+
+उसकी आँखों में अब एक नई आग थी।
+
+“अगर मैं ऐसा कुछ करूँ…”
+
+“जो किसी भी टाइमलाइन में नहीं है…”
+
+“तो क्या तुम उसे बैलेंस कर पाओगे?”
+
+कुछ सेकंड का सन्नाटा।
+
+फिर—
+
+पहली बार—
+
+आवाज़ में हल्की दरार आई।
+
+“…Unknown.”
+
+आरव का दिल जोर से धड़क उठा।
+
+“यही है…”
+
+उसने धीरे से कहा—
+
+“यही तुम्हारी कमजोरी है…”
+
+चारों तरफ डेटा की लाइन्स तेज़ी से चलने लगीं।
+
+जैसे सिस्टम खुद को री-कैलिब्रेट कर रहा हो।
+
+“Deviation increasing.”
+
+“Correction required.”
+
+अचानक—
+
+आरव के सामने दृश्य बदलने लगे।
+
+तेजी से।
+
+एक के बाद एक—
+
+दुर्घटनाएँ…
+
+मौतें…
+
+चीखें…
+
+जैसे सिस्टम उसे तोड़ने की कोशिश कर रहा हो।
+
+“Stop it!” आरव चिल्लाया।
+
+लेकिन दृश्य नहीं रुके।
+
+और तेज़।
+
+और डरावने।
+
+“Return to pattern.”
+
+आवाज़ अब भारी हो गई थी।
+
+“नहीं…”
+
+आरव ने अपनी आँखें बंद कर लीं।
+
+उसकी सांसें तेज़ थीं।
+
+“मैं… तुम्हारा हिस्सा नहीं हूँ…”
+
+“मैं… इंसान हूँ…”
+
+उसने अपनी मुट्ठी भींच ली।
+
+“और इंसान… गलती करता है…”
+
+उसने आँखें खोलीं।
+
+“और गलती… तुम्हारे पैटर्न में फिट नहीं होती…”
+
+अचानक—
+
+सब कुछ रुक गया।
+
+पूरा डिजिटल स्पेस… स्थिर हो गया।
+
+जैसे सिस्टम फ्रीज़ हो गया हो।
+
+“Contradiction detected.”
+
+आरव की सांसें धीमी हो गईं।
+
+“यही है…”
+
+“अगर मैं कुछ ऐसा करूँ…”
+
+“जो लॉजिक के बाहर हो…”
+
+“तो तुम उसे समझ नहीं पाओगे…”
+
+कुछ सेकंड की खामोशी।
+
+फिर—
+
+“Then you will collapse.”
+
+आरव हल्का सा मुस्कुराया।
+
+“शायद…”
+
+“लेकिन इस बार… मैं तय करूँगा…”
+
+उसकी कलाई की घड़ी अचानक चमक उठी।
+
+उस पर लिखा उभरा—
+
+Manual Override Available
+
+उसका दिल जोर से धड़क उठा।
+
+“तो… अब मैं…”
+
+उसने स्क्रीन को देखा।
+
+एक बटन—
+
+OVERRIDE
+
+उसके हाथ कांप रहे थे।
+
+लेकिन आँखों में डर नहीं था।
+
+बस—
+
+फैसला।
+
+उसने धीरे-धीरे हाथ बढ़ाया…
+
+और—
+
+OVERRIDE पर क्लिक कर दिया।
+
+अचानक—
+
+पूरा सिस्टम हिल गया।
+
+डेटा लाइन्स टूटने लगीं।
+
+आवाज़ें गूंजने लगीं।
+
+“Critical Error!”
+
+“System breach!”
+
+“Unpredictable variable detected!”
+
+आरव गिर पड़ा।
+
+उसका दिमाग जैसे फटने वाला था।
+
+लेकिन उसके चेहरे पर—
+
+एक अजीब सी शांति थी।
+
+“अब…”
+
+उसने धीरे से कहा—
+
+“अब देखते हैं… कौन जीतता है…”
+
+अंधेरा छा गया।
+
+और उस अंधेरे में—
+
+पहली बार—
+
+सिस्टम… डर गया था।
+
+___________________________________________________________________________________
+
+अध्याय 9: अंत या शुरुआत?
+
+अंधेरा इस बार अलग था।
+
+यह वह अंधेरा नहीं था जिसमें डर छिपा होता है…
+यह वह अंधेरा था जिसमें सब कुछ खत्म हो जाता है।
+या शायद—सब कुछ शुरू होता है।
+
+आरव को पहले अपनी सांसों की आवाज़ सुनाई दी।
+
+धीमी… भारी… लेकिन जिंदा।
+
+फिर—दिल की धड़कन।
+
+धक… धक… धक…
+
+उसने धीरे-धीरे आँखें खोलीं।
+
+चारों तरफ कुछ भी नहीं था।
+
+न दीवारें।
+
+न रोशनी।
+
+न वो डिजिटल सिस्टम।
+
+न वो आदमी।
+
+बस—खालीपन।
+
+अनंत।
+
+“मैं… जिंदा हूँ?” उसकी आवाज़ गूंजी… और फिर उसी में खो गई।
+
+उसने अपने हाथ को देखा।
+
+वह कांप रहा था।
+
+लेकिन… मौजूद था।
+
+“तो… मैंने सिस्टम तोड़ दिया?”
+
+कुछ सेकंड की खामोशी।
+
+फिर—
+
+एक हल्की सी आवाज़।
+
+जैसे कहीं बहुत दूर से कोई फुसफुसा रहा हो।
+
+“…नहीं…”
+
+आरव की सांस रुक गई।
+
+“कौन…?”
+
+अंधेरे में एक हल्की रोशनी उभरी।
+
+धीरे-धीरे…
+
+वह आकार लेने लगी।
+
+एक आकृति।
+
+एक इंसान।
+
+आरव की आँखें फैल गईं।
+
+“ये…”
+
+वह खुद था।
+
+बिल्कुल वैसा ही।
+
+सामने खड़ा—
+
+दूसरा आरव।
+
+दोनों एक-दूसरे को देख रहे थे।
+
+सन्नाटा।
+
+फिर—
+
+दूसरे आरव ने मुस्कुराकर कहा—
+
+“तुमने सोचा… तुम जीत गए?”
+
+आरव का दिल जोर से धड़कने लगा।
+
+“तू… कौन है…?”
+
+“मैं?” उसने हल्का सा सिर झुकाया—
+
+“मैं वो हूँ… जो तुम बनने वाले हो।”
+
+कमरे—या उस खालीपन—की हवा ठंडी हो गई।
+
+आरव की सांसें तेज़ हो गईं।
+
+“मतलब…?”
+
+दूसरे आरव ने धीरे-धीरे उसके चारों तरफ घूमना शुरू किया।
+
+“तुमने सिस्टम को तोड़ा नहीं…”
+
+“तुमने खुद को… उसके अंदर डाल दिया।”
+
+आरव के पैर डगमगा गए।
+
+“नहीं… ये…”
+
+“सच है।”
+
+उसकी आवाज़ अब गहरी हो गई—
+
+“हर बार… जब कोई सिस्टम को तोड़ने की कोशिश करता है…”
+
+“वो खुद… उसका हिस्सा बन जाता है।”
+
+आरव के दिमाग में जैसे बिजली कड़की।
+
+“तो… मैं…”
+
+दूसरे आरव ने उसकी आँखों में देखते हुए कहा—
+
+“तुम अब वो हो… जिससे तुम लड़ रहे थे।”
+
+सन्नाटा।
+
+गहरा।
+
+भारी।
+
+आरव की सांस टूट गई।
+
+“तो… वो आदमी…”
+
+“वो भी…”
+
+“हाँ।”
+
+दूसरे आरव ने सिर हिलाया—
+
+“वो भी कभी तुम्हारी तरह था।”
+
+आरव की आँखों में डर गहरा हो गया।
+
+“तो ये… एक चक्र है…”
+
+“Exactly.”
+
+उसने मुस्कुराते हुए कहा—
+
+“एक अनंत चक्र…”
+
+“जहाँ हर विद्रोह… एक नई कैद बन जाता है।”
+
+आरव ने पीछे हटने की कोशिश की।
+
+“नहीं… मैं ऐसा नहीं बन सकता…”
+
+“तुम बन चुके हो।”
+
+उसकी आवाज़ अब ठंडी हो गई—
+
+“तुमने Override दबाया था…”
+
+“वो… exit नहीं था…”
+
+“वो… entry था।”
+
+आरव के हाथ कांपने लगे।
+
+“तो… अब क्या होगा…?”
+
+कुछ सेकंड की खामोशी।
+
+फिर—
+
+दूसरे आरव ने धीरे से कहा—
+
+“अब… तुम देखोगे…”
+
+“और… किसी और को दिखाओगे…”
+
+अचानक—
+
+अंधेरा बदलने लगा।
+
+अब वहाँ दृश्य उभरने लगे—
+
+एक नया लड़का…
+
+अपने कमरे में…
+
+डरा हुआ…
+
+उसकी घड़ी पर—
+
+02:17 AM
+
+आरव की सांस रुक गई।
+
+“ये… नया सब्जेक्ट…”
+
+दूसरे आरव ने सिर हिलाया—
+
+“Subject A-18”
+
+आरव का दिल जैसे थम गया।
+
+“तो… अब मैं…”
+
+“हाँ…”
+
+उसने उसकी बात पूरी की—
+
+“अब तुम उसे गाइड करोगे…”
+
+“जैसे किसी ने तुम्हें किया…”
+
+आरव के दिमाग में वो सफेद कोट वाला आदमी घूम गया।
+
+“तो… वो सब…”
+
+“हम थे।”
+
+यह शब्द…
+
+सब कुछ तोड़ गए।
+
+आरव घुटनों पर गिर पड़ा।
+
+“नहीं…”
+
+“मैं… ये नहीं कर सकता…”
+
+उसकी आवाज़ टूट गई—
+
+“मैं किसी और को… इस नरक में नहीं धकेल सकता…”
+
+दूसरा आरव कुछ पल चुप रहा।
+
+फिर—
+
+धीरे से बोला—
+
+“तुम्हारे पास… कोई विकल्प नहीं है।”
+
+“सिस्टम को चलना है…”
+
+“और अब… तुम उसका हिस्सा हो…”
+
+आरव ने सिर हिलाया।
+
+“नहीं…”
+
+उसकी आँखों में आँसू थे—
+
+“अगर मैं… कुछ अलग करूँ…”
+
+“अगर मैं उसे सच बता दूँ…”
+
+“तो…?”
+
+कुछ सेकंड की खामोशी।
+
+फिर—
+
+दूसरे आरव की आँखों में एक अजीब सी चमक आई।
+
+“तो…”
+
+“शायद…”
+
+“चक्र टूट सकता है…”
+
+आरव का दिल जोर से धड़क उठा।
+
+“शायद…?”
+
+“या…”
+
+उसने हल्का सा मुस्कुराकर कहा—
+
+“सब कुछ खत्म हो सकता है…”
+
+कमरे में सन्नाटा छा गया।
+
+आरव की सांसें भारी हो गईं।
+
+“मतलब… अगर मैं सच बता दूँ…”
+
+“तो या तो सब आज़ाद हो जाएंगे…”
+
+“या… सब खत्म…”
+
+दूसरे आरव ने सिर हिलाया।
+
+“Risk…”
+
+“हमेशा होता है…”
+
+आरव धीरे-धीरे खड़ा हुआ।
+
+उसकी आँखों में अब डर नहीं था।
+
+बस—
+
+एक फैसला।
+
+“मैं… उसे सच बताऊँगा…”
+
+उसकी आवाज़ धीमी थी… लेकिन मजबूत—
+
+“मैं ये चक्र खत्म करूँगा…”
+
+दूसरे आरव ने उसे देखा।
+
+कुछ सेकंड तक।
+
+फिर—
+
+धीरे से मुस्कुराया।
+
+“तो… शायद…”
+
+“तुम हमसे अलग हो…”
+
+अचानक—
+
+दृश्य बदल गया।
+
+आरव फिर उसी अंधेरे में था।
+
+लेकिन इस बार—
+
+उसके सामने एक स्क्रीन थी।
+
+उस पर—
+
+Subject A-18 Connected
+
+नीचे—
+
+एक मैसेज टाइप हो रहा था।
+
+“तुमने पहला सच देख लिया है…”
+
+आरव के हाथ कांप गए।
+
+यही मैसेज…
+
+उसे मिला था।
+
+उसने धीरे-धीरे हाथ बढ़ाया।
+
+स्क्रीन पर कर्सर blinking कर रहा था।
+
+“मैं… इसे बदल सकता हूँ…”
+
+उसकी सांसें तेज़ हो गईं।
+
+“मैं… सच लिख सकता हूँ…”
+
+उसने टाइप करना शुरू किया—
+
+“ये एक जाल है…”
+
+लेकिन—
+
+अचानक—
+
+स्क्रीन झिलमिलाने लगी।
+
+“Warning!”
+
+“Protocol violation!”
+
+आरव का दिल जोर से धड़क उठा।
+
+“नहीं…”
+
+उसने और तेज़ टाइप किया—
+
+“तुम्हें भागना होगा—”
+
+लेकिन—
+
+स्क्रीन फ्रीज़ हो गई।
+
+फिर—
+
+अपने आप बदल गई।
+
+और उस पर वही मैसेज उभरा—
+
+“तुमने पहला सच देख लिया है।
+अब अगला कल तुम्हारा इंतज़ार कर रहा है।”
+आरव के हाथ रुक गए।
+
+“नहीं…”
+
+उसकी आवाज़ टूट गई।
+
+“मैंने… इसे बदला था…”
+
+लेकिन—
+
+सिस्टम ने उसे वापस ठीक कर दिया।
+
+Correction.
+
+आरव धीरे-धीरे पीछे हट गया।
+
+उसकी आँखों में खालीपन था।
+
+“तो… ये चक्र…”
+
+“टूट नहीं सकता…”
+
+और तभी—
+
+एक आखिरी आवाज़ गूंजी—
+
+“या… अभी नहीं।”
+
+आरव ने सिर उठाया।
+
+उसकी आँखों में फिर से हल्की सी चमक आई।
+
+“अभी नहीं…”
+
+उसने धीरे से दोहराया।
+
+“मतलब… कभी तो होगा…”
+
+स्क्रीन पर नया मैसेज उभरा—
+
+Next Cycle Initiated
+
+आरव ने गहरी सांस ली।
+
+और धीरे से कहा—
+
+“तो… ये अंत नहीं है…”
+
+उसकी आँखों में एक अजीब सी शांति थी—
+
+“ये… शुरुआत है…”
+
+अंधेरा फिर से गहरा हो गया।
+
+और कहीं—
+
+एक नया सपना…
+
+शुरू हो चुका था।
+
+___________________________________________________________________________________
+
+
+
+अध्याय 10: कल फिर आएगा
+
+अंधेरा इस बार वैसा नहीं था जैसा पहले था।
+
+अब उसमें डर नहीं था।
+
+अब उसमें समझ थी।
+
+आरव उस अनंत खालीपन में खड़ा था—लेकिन अब वह खोया हुआ नहीं था।
+
+उसके सामने स्क्रीन चमक रही थी—
+
+Subject A-18 Connected
+
+नीचे वही मैसेज—
+
+“तुमने पहला सच देख लिया है…”
+
+उसने अपनी आँखें बंद कीं।
+
+गहरी सांस ली।
+
+और पहली बार—
+
+वह शांत था।
+
+“तो… यही है मेरा काम…”
+
+उसने धीरे से कहा।
+
+“किसी और को… उसी रास्ते पर भेजना…”
+
+उसकी आवाज़ में थकान थी।
+
+लेकिन एक अजीब सी स्थिरता भी।
+
+स्क्रीन पर कर्सर फिर से blink कर रहा था।
+
+जैसे उसे बुला रहा हो।
+
+जैसे कह रहा हो—
+
+“लिखो…”
+
+आरव ने धीरे-धीरे हाथ बढ़ाया।
+
+उंगलियाँ स्क्रीन के पास आईं।
+
+लेकिन इस बार—
+
+वह रुका।
+
+उसके दिमाग में सब कुछ एक साथ घूमने लगा—
+
+वो पहला सपना…
+
+वो एक्सीडेंट…
+
+बैंक…
+
+ब्लास्ट…
+
+बस…
+
+हर बार…
+
+वह बचाना चाहता था।
+
+हर बार…
+
+कोई मर गया।
+
+और फिर—
+
+वो सफेद कोट वाला आदमी…
+
+वो सिस्टम…
+
+वो आवाज़—
+
+“I am consequence.”
+
+उसने आँखें खोलीं।
+
+“अगर ये सच में परिणाम है…”
+
+“तो कारण क्या है?”
+
+यह सवाल…
+
+पहली बार उसके दिमाग में साफ़ उभरा।
+
+“क्या सच में सब पहले से तय है…?”
+
+“या हम ही… इसे तय करते हैं…?”
+
+उसकी सांसें धीमी हो गईं।
+
+उसने स्क्रीन की तरफ देखा।
+
+“अगर मैं वही मैसेज भेजता हूँ…”
+
+“तो ये चक्र चलता रहेगा…”
+
+“और अगर मैं कुछ अलग लिखूँ…”
+
+“तो…”
+
+उसने वाक्य पूरा नहीं किया।
+
+क्योंकि जवाब—
+
+अनिश्चित था।
+
+अचानक—
+
+स्क्रीन बदल गई।
+
+अब वहाँ सिर्फ़ A-18 नहीं था।
+
+बल्कि—
+
+सैकड़ों IDs।
+
+A-19…
+
+A-20…
+
+A-21…
+
+हर एक—
+
+एक नया इंसान।
+
+एक नई कहानी।
+
+एक नया चक्र।
+
+आरव की आँखें फैल गईं।
+
+“ये… सिर्फ़ एक नहीं है…”
+
+“ये… पूरी दुनिया है…”
+
+उसकी सांसें भारी हो गईं।
+
+“कितने लोग… इस जाल में हैं…”
+
+और तभी—
+
+वही आवाज़ फिर गूंजी—
+
+लेकिन इस बार… बहुत धीमी।
+
+जैसे अब वह कमजोर हो गई हो।
+
+“System must continue…”
+
+आरव ने ऊपर देखा।
+
+“क्यों?”
+
+उसकी आवाज़ शांत थी।
+
+“क्यों ज़रूरी है ये सब?”
+
+कुछ सेकंड की खामोशी।
+
+फिर—
+
+“…because without it… chaos.”
+
+आरव हल्का सा मुस्कुराया।
+
+“Chaos…?”
+
+उसने सिर हिलाया।
+
+“तो तुम डरते हो…”
+
+“अनिश्चितता से…”
+
+कुछ पल की खामोशी।
+
+फिर—
+
+कोई जवाब नहीं आया।
+
+आरव की आँखों में चमक आई।
+
+“यही है…”
+
+“यही तुम्हारी असली कमजोरी है…”
+
+उसने धीरे से कहा—
+
+“तुम सब कुछ control करना चाहते हो…”
+
+“हर परिणाम…”
+
+“हर मौत…”
+
+“हर फैसला…”
+
+“लेकिन…”
+
+उसने गहरी सांस ली—
+
+“इंसान… control नहीं होता…”
+
+स्क्रीन की रोशनी हल्की-हल्की झिलमिलाने लगी।
+
+जैसे सिस्टम अस्थिर हो रहा हो।
+
+“Stability decreasing…”
+
+“Error margin rising…”
+
+आरव आगे बढ़ा।
+
+उसकी आँखों में अब डर नहीं था।
+
+बस—
+
+एक फैसला।
+
+“अगर ये चक्र चलता रहा…”
+
+“तो ये कभी खत्म नहीं होगा…”
+
+“और अगर मैं इसे रोकूँ…”
+
+“तो शायद… सब खत्म हो जाएगा…”
+
+उसने अपनी मुट्ठी कस ली।
+
+“लेकिन…”
+
+उसकी आवाज़ गूंज उठी—
+
+“कम से कम… ये मेरे फैसले से होगा।”
+
+उसने स्क्रीन की तरफ हाथ बढ़ाया।
+
+कर्सर blink कर रहा था।
+
+वही जगह।
+
+वही पल।
+
+लेकिन इस बार—
+
+वह अकेला नहीं था।
+
+उसके पीछे—
+
+वे सब थे।
+
+वो लड़की…
+
+वो मजदूर…
+
+वो बच्चे…
+
+वो लोग…
+
+जो हर बार मरे।
+
+वे उसे देख रहे थे।
+
+कुछ नहीं कह रहे थे।
+
+बस…
+
+देख रहे थे।
+
+आरव की आँखों में आँसू आ गए।
+
+“मैं… तुम सबको वापस नहीं ला सकता…”
+
+उसने धीरे से कहा—
+
+“लेकिन…”
+
+उसकी आवाज़ मजबूत हो गई—
+
+“मैं ये सब दोबारा नहीं होने दूँगा।”
+
+उसने टाइप करना शुरू किया।
+
+इस बार—
+
+तेजी से।
+
+बिना रुके।
+
+“अगर तुम ये पढ़ रहे हो…
+तो जान लो—ये सब सच नहीं है।
+ये एक सिस्टम है… जो तुम्हें control कर रहा है।
+तुम्हारे फैसले तुम्हारे नहीं हैं…
+लेकिन तुम उसे तोड़ सकते हो।
+डरो मत… कुछ अलग करो…
+कुछ ऐसा जो तुम्हें भी समझ न आए…
+क्योंकि वहीं… आज़ादी है।”
+उसके हाथ कांप रहे थे।
+
+दिल जोर से धड़क रहा था।
+
+लेकिन वह रुका नहीं।
+
+उसने आखिरी लाइन लिखी—
+
+“और अगर सब कुछ खत्म हो जाए…
+तो कम से कम… ये तुम्हारा फैसला होगा।”
+स्क्रीन चमक उठी।
+
+अचानक—
+
+पूरे सिस्टम में हलचल मच गई।
+
+“Critical breach!”
+
+“Protocol collapse!”
+
+“Uncontrolled variable spreading!”
+
+आरव के आसपास का पूरा स्पेस टूटने लगा।
+
+डेटा लाइन्स बिखरने लगीं।
+
+आवाज़ें गूंजने लगीं।
+
+लेकिन इस बार—
+
+वह नहीं डरा।
+
+उसने आँखें बंद कीं।
+
+एक हल्की मुस्कान के साथ—
+
+“शायद… यही अंत है…”
+
+और फिर—
+
+सब कुछ रुक गया।
+
+पूरा अंधेरा।
+
+पूरा सन्नाटा।
+
+कोई आवाज़ नहीं।
+
+कोई समय नहीं।
+
+कुछ पल बाद—
+
+एक हल्की रोशनी उभरी।
+
+धीरे-धीरे।
+
+जैसे सुबह हो रही हो।
+
+एक कमरा।
+
+एक लड़का।
+
+बिस्तर पर बैठा हुआ।
+
+उसके हाथ में मोबाइल।
+
+उसकी आँखों में डर।
+
+स्क्रीन पर—
+
+एक मैसेज।
+
+“अगर तुम ये पढ़ रहे हो…”
+
+लड़के की सांस रुक गई।
+
+उसने चारों तरफ देखा।
+
+“ये… क्या है…?”
+
+उसकी आवाज़ कांप रही थी।
+
+लेकिन उसकी आँखों में—
+
+डर के साथ कुछ और भी था—
+
+जिज्ञासा।
+
+दूर कहीं—
+
+कोई देख रहा था।
+
+या शायद—
+
+अब कोई नहीं देख रहा था।
+
+आरव…?
+
+वह था…
+
+या नहीं था…
+
+यह अब मायने नहीं रखता था।
+
+क्योंकि—
+
+पहली बार—
+
+कहानी किसी और की थी।
+
+और कहीं…
+
+समय के उस पार…
+
+एक धीमी सी आवाज़ गूंजी—
+
+“कल फिर आएगा…”
+
+लेकिन इस बार—
+
+शायद…
+
+वह पहले जैसा नहीं होगा।
+
+
+
+___________________________________________________________________________________
+
+
+
+संक्षिप्त विवरण
+
+डॉ. राम मोहन सिंह, सह-प्रोफेसर द्वारा लिखित
+“कल की साज़िश” एक ऐसी रहस्यमयी कथा है, जहाँ विज्ञान, समय और मानव चेतना एक भयावह सच्चाई से टकराते हैं। यह पुस्तक पाठकों को एक ऐसे संसार में ले जाती है, जहाँ भविष्य पहले से निर्धारित प्रतीत होता है, और हर निर्णय एक अनजाने परिणाम की ओर ले जाता है। लेखक ने अत्यंत प्रभावशाली ढंग से यह दर्शाया है कि मनुष्य की स्वतंत्र इच्छा और नियति के बीच का संघर्ष कितना गहरा और जटिल हो सकता है। थ्रिलर, साइंस-फिक्शन और हॉरर का यह अद्भुत संगम पाठकों को अंत तक बांधे रखता है और उन्हें सोचने पर मजबूर करता है कि—क्या हम वास्तव में अपने जीवन के मालिक हैं, या किसी अदृश्य प्रणाली के मात्र एक हिस्सा?
+
+
+    </script>
+
+    <!-- 1. TOP UTILITY BAR (DATE & TIME) -->
+    <div class="top-utility-bar">
+        <div class="utility-left">
+            <span class="utility-badge">100% FREE DIGITAL LIBRARY</span>
+            <span>Read & Listen Hindi & English E-Books Online Anytime</span>
+        </div>
+        <div class="top-utility-item">
+            <i class="fa-regular fa-clock"></i>
+            <span id="liveDateTime">Loading Date & Time...</span>
+        </div>
+    </div>
+
+    <!-- 2. MAIN STICKY HEADER -->
+    <header class="main-header">
+        <div class="header-inner">
+            <a href="https://www.manie-book.online/" id="headerLogoLink" class="site-logo">
+                <img id="siteLogoImg" src="" alt="Mani E-Book Logo">
+            </a>
+
+            <div class="nav-right-group">
+                <nav>
+                    <ul class="navbar-links" id="navbarLinks" aria-label="Main navigation">
+                        <li class="mobile-nav-close-row">
+                            <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close navigation">
+                                <i class="fa-solid fa-xmark"></i>
+                            </button>
+                        </li>
+                        <li><a href="https://www.manie-book.online/">Home</a></li>
+                        <li><a href="https://www.manie-book.online/about.html">About Us</a></li>
+                        <li><a href="https://www.manie-book.online/authors.html">Authors</a></li>
+                        <li><a href="https://www.manie-book.online/team.html">Our Team</a></li>
+                        <li><a href="https://www.manie-book.online/upload.html">Become A Author</a></li>
+                        <li><a href="https://www.manie-book.online/disclaimer.html">Disclaimer</a></li>
+                    </ul>
+                </nav>
+
+                <button class="saved-shelf-btn" onclick="openSavedShelf()" title="Your Saved Books">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span>My Shelf</span>
+                    <span class="saved-count-pill" id="savedCountBadge">0</span>
+                </button>
+
+                <button class="mobile-menu-toggle" onclick="toggleMobileNav()" aria-label="Toggle Menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE -->
+    <section class="full-bleed-header-banner" aria-label="Book Header Banner">
+        <img id="topHeaderBannerImg" src="" alt="Mani E-Book Header Banner">
+    </section>
+
+    <!-- 4. FULL-SCREEN BORDERED CONTENT SECTION -->
+    <main class="reader-main-wrapper">
+        <div class="reader-border-box theme-white" id="readerBorderBox">
+            <div class="reader-controls-bar">
+                <div class="ai-voice-toolbar" title="Listen Full Content in Clear AI Voice (Hindi & English)">
+                    <button type="button" class="ai-voice-btn" id="aiVoiceToggleBtn" onclick="toggleAIVoice()">
+                        <i class="fa-solid fa-volume-high" id="aiVoiceIcon"></i>
+                        <span id="aiVoiceLabel">Listen E-Book</span>
+                    </button>
+
+                    <div class="ai-audio-wave" id="aiAudioWave" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                    </div>
+
+                    <select id="aiVoiceRateSelect" class="ai-speed-select" onchange="changeAIVoiceSpeed()" title="Voice Speed">
+                        <option value="0.85">0.85x</option>
+                        <option value="1" selected>1.0x</option>
+                        <option value="1.15">1.15x</option>
+                        <option value="1.3">1.3x</option>
+                    </select>
+
+                    <button type="button" class="ai-voice-stop-btn" id="aiVoiceStopBtn" onclick="stopAIVoice(true)" title="Stop Voice">
+                        <i class="fa-solid fa-stop"></i> Stop
+                    </button>
+
+                    <span class="ai-voice-status-text" id="aiVoiceStatus">Listen Hindi &amp; English Voice</span>
+                </div>
+
+                <div class="theme-switcher-wrapper">
+                    <div class="desktop-theme-boxes" role="group" aria-label="Reading Theme">
+                        <button type="button" class="theme-box-btn box-white active-theme" id="themeBtnWhite" onclick="setReaderTheme('white')">
+                            <i class="fa-regular fa-sun"></i> White
+                        </button>
+                        <button type="button" class="theme-box-btn box-cream" id="themeBtnCream" onclick="setReaderTheme('cream')">
+                            <i class="fa-solid fa-book-open"></i> Cream
+                        </button>
+                        <button type="button" class="theme-box-btn box-dark" id="themeBtnDark" onclick="setReaderTheme('dark')">
+                            <i class="fa-solid fa-moon"></i> Dark
+                        </button>
+                    </div>
+
+                    <select id="mobileThemeDropdown" class="mobile-theme-dropdown" onchange="setReaderTheme(this.value)" aria-label="Select Reading Theme">
+                        <option value="white" selected>Theme: White</option>
+                        <option value="cream">Theme: Cream</option>
+                        <option value="dark">Theme: Dark</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- AUTO-FORMATTED LEFT-ALIGNED CONTENT AREA -->
+            <article class="story-content-area" id="storyContentArea">
+                <div class="story-book-header">
+                    <!-- Title & Views automatic BOOK_SETTINGS se load honge -->
+                    <h1 class="story-book-title" data-book-title></h1>
+                    <div class="story-book-meta">
+                        <span><i class="fa-solid fa-eye" style="color:#f17329;"></i> <span data-book-views></span> Views</span>
+                        <span><i class="fa-solid fa-language" style="color:#2563eb;"></i> Listen Hindi &amp; English Voice</span>
+                    </div>
+                </div>
+
+                <div id="formattedStoryBody"></div>
+
+                <div class="story-end-bar">
+                    <div style="font-weight:700; font-size:14px;">&copy; Mani E-Book Digital Edition</div>
+                    <button type="button" class="story-share-btn" onclick="shareThisBook()">
+                        <i class="fa-solid fa-share-nodes"></i> Share This Book
+                    </button>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- SAVED SHELF MODAL -->
+    <div class="lib-overlay" id="savedShelfOverlay" onclick="closeSavedShelf()">
+        <div class="lib-popup" onclick="event.stopPropagation()">
+            <span class="lib-close" onclick="closeSavedShelf()">&times;</span>
+            <h3 style="margin-bottom: 8px; color: #1e3a8a;"><i class="fa-solid fa-bookmark" style="color:#f17329;"></i> My Saved Reading Shelf</h3>
+            <p style="font-size:13px; color:#64748b; margin-bottom:14px;">Click below to bookmark this book anytime.</p>
+            <div id="savedShelfBody" style="padding:14px; border:1px solid #e2e8f0; border-radius:12px;"></div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Mani E-Book. All Rights Reserved.</p>
+        <p>Read Free Books Anytime, Anywhere</p>
+    </footer>
+
+    <div id="maniToast" class="mani-toast" role="status" aria-live="polite"></div>
+
+    <script>
+        /* ================= SINGLE-SOURCE SYNC FOR BOOK TITLE & VIEWS ================= */
+        function syncBookSettings() {
+            const title = (BOOK_SETTINGS.bookTitle || "").trim();
+            const views = (BOOK_SETTINGS.bookViews || "").trim();
+
+            document.querySelectorAll('[data-book-title]').forEach(el => {
+                el.textContent = title;
+            });
+
+            document.querySelectorAll('[data-book-views]').forEach(el => {
+                el.textContent = views;
+            });
+
+            const bannerEl = document.getElementById('topHeaderBannerImg');
+            if (bannerEl && BOOK_SETTINGS.headerBannerUrl) bannerEl.src = BOOK_SETTINGS.headerBannerUrl;
+
+            const logoEl = document.getElementById('siteLogoImg');
+            if (logoEl && BOOK_SETTINGS.siteLogoUrl) logoEl.src = BOOK_SETTINGS.siteLogoUrl;
+
+            document.title = title ? `${title} | Mani E-Book` : "Mani E-Book | Digital Reader";
+        }
+        syncBookSettings();
+
+        /* ================= LIVE DATE & TIME ================= */
+        function updateLiveClock() {
+            const now = new Date();
+            const clockEl = document.getElementById('liveDateTime');
+            if (clockEl) {
+                clockEl.textContent = now.toLocaleString('en-IN', {
+                    weekday: 'short',
+                    day: '2-digit',
+                    month: 'short',
+                    year: 'numeric',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                    second: '2-digit',
+                    hour12: true
+                });
+            }
+        }
+        setInterval(updateLiveClock, 1000);
+        updateLiveClock();
+
+        /* ================= MOBILE NAVIGATION ================= */
+        function toggleMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            const isOpen = nav.classList.toggle('open');
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', String(isOpen));
+        }
+
+        function closeMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            if (nav) nav.classList.remove('open');
+            document.body.style.overflow = '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', 'false');
+        }
+
+        /* ================= TOAST NOTIFICATION ================= */
+        let toastTimer = null;
+        function showManiToast(message) {
+            const toast = document.getElementById('maniToast');
+            if (!toast) return;
+            toast.innerHTML = `<i class="fa-solid fa-circle-check" style="color:#4ade80;"></i> <span>${message}</span>`;
+            toast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove('show'), 2800);
+        }
+
+        /* ================= THEME SWITCHER ================= */
+        function setReaderTheme(themeName) {
+            const box = document.getElementById('readerBorderBox');
+            if (!box) return;
+
+            box.classList.remove('theme-white', 'theme-cream', 'theme-dark');
+            if (themeName === 'cream') box.classList.add('theme-cream');
+            else if (themeName === 'dark') box.classList.add('theme-dark');
+            else {
+                themeName = 'white';
+                box.classList.add('theme-white');
+            }
+
+            const btnWhite = document.getElementById('themeBtnWhite');
+            const btnCream = document.getElementById('themeBtnCream');
+            const btnDark = document.getElementById('themeBtnDark');
+            if (btnWhite) btnWhite.classList.toggle('active-theme', themeName === 'white');
+            if (btnCream) btnCream.classList.toggle('active-theme', themeName === 'cream');
+            if (btnDark) btnDark.classList.toggle('active-theme', themeName === 'dark');
+
+            const mobileSelect = document.getElementById('mobileThemeDropdown');
+            if (mobileSelect && mobileSelect.value !== themeName) {
+                mobileSelect.value = themeName;
+            }
+        }
+
+        /* ================= MY SHELF BOOKMARK SYSTEM ================= */
+        function isCurrentBookSaved() {
+            try {
+                const list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                return list.includes(BOOK_SETTINGS.bookTitle);
+            } catch (e) {
+                return false;
+            }
+        }
+
+        function updateSavedBadge() {
+            const badge = document.getElementById('savedCountBadge');
+            if (badge) badge.textContent = isCurrentBookSaved() ? '1' : '0';
+        }
+
+        function toggleCurrentBookSave() {
+            try {
+                let list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                if (list.includes(BOOK_SETTINGS.bookTitle)) {
+                    list = list.filter(t => t !== BOOK_SETTINGS.bookTitle);
+                    showManiToast('Removed from My Shelf');
+                } else {
+                    list.push(BOOK_SETTINGS.bookTitle);
+                    showManiToast('Saved to My Shelf!');
+                }
+                localStorage.setItem('maniEbookSingleSaved', JSON.stringify(list));
+            } catch (e) {}
+            updateSavedBadge();
+            openSavedShelf();
+        }
+
+        function openSavedShelf() {
+            const body = document.getElementById('savedShelfBody');
+            const saved = isCurrentBookSaved();
+            body.innerHTML = `
+                <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; text-align:left;">
+                    <img src="${BOOK_SETTINGS.coverImageUrl}" alt="${BOOK_SETTINGS.bookTitle}" style="width:52px; height:76px; object-fit:cover; border-radius:6px;">
+                    <div style="flex:1;">
+                        <div style="font-weight:800; color:#0f172a; font-size:14px;">${BOOK_SETTINGS.bookTitle}</div>
+                        <div style="font-size:12px; color:#64748b; margin-top:2px;"><i class="fa-solid fa-eye" style="color:#f17329;"></i> ${BOOK_SETTINGS.bookViews} Views</div>
+                    </div>
+                    <button type="button" onclick="toggleCurrentBookSave()" style="padding:8px 14px; border-radius:8px; border:none; background:${saved ? '#dc2626' : '#1e3a8a'}; color:#fff; font-weight:700; font-size:12px; cursor:pointer;">
+                        ${saved ? 'Remove' : 'Save Book'}
+                    </button>
+                </div>
+            `;
+            document.getElementById('savedShelfOverlay').style.display = 'flex';
+        }
+
+        function closeSavedShelf() {
+            document.getElementById('savedShelfOverlay').style.display = 'none';
+        }
+        updateSavedBadge();
+
+        /* ================= AUTO-FORMATTER FOR RAW SIMPLE CONTENT ================= */
+        let formattedBlocks = [];
+
+        function escapeHTML(str) {
+            return str
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function buildFormattedStoryContent() {
+            const rawScript = document.getElementById('rawBookStoryText');
+            const container = document.getElementById('formattedStoryBody');
+            if (!rawScript || !container) return;
+
+            const rawText = rawScript.textContent || '';
+            const lines = rawText
+                .split(/\r?\n/)
+                .map(line => line.trim())
+                .filter(line => line.length > 0);
+
+            container.innerHTML = '';
+            formattedBlocks = [];
+
+            lines.forEach((line, index) => {
+                if (index === 0 && /^\d+[kKmM]?\s*Views$/i.test(line)) {
+                    return;
+                }
+
+                if (/^[_\-*=]{5,}$/.test(line)) {
+                    const hr = document.createElement('hr');
+                    hr.className = 'story-divider';
+                    container.appendChild(hr);
+                    return;
+                }
+
+                const isChapterHeading = /^(अध्याय\s*[-–—:.\d]*|chapter\s*[-–—:.\d]*)/i.test(line);
+
+                let el;
+                if (isChapterHeading) {
+                    el = document.createElement('h2');
+                    el.className = 'story-chapter-heading';
+                    el.innerHTML = escapeHTML(line);
+                } else {
+                    el = document.createElement('p');
+                    el.className = 'story-paragraph';
+                    el.innerHTML = escapeHTML(line);
+                }
+
+                const blockIndex = formattedBlocks.length;
+                el.setAttribute('data-block-index', String(blockIndex));
+                container.appendChild(el);
+
+                formattedBlocks.push({
+                    index: blockIndex,
+                    text: line,
+                    element: el
+                });
+            });
+        }
+
+        buildFormattedStoryContent();
+
+        function shareThisBook() {
+            const pageUrl = window.location.href;
+            const shareText = `पढ़ें "${BOOK_SETTINGS.bookTitle}" पूरी किताब मुफ्त में Mani E-Book पर: ${pageUrl}`;
+            if (navigator.share) {
+                navigator.share({
+                    title: BOOK_SETTINGS.bookTitle,
+                    text: shareText,
+                    url: pageUrl
+                }).catch(() => {});
+            } else if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(shareText).then(() => {
+                    showManiToast('Book link copied! Share with your friends.');
+                });
+            } else {
+                showManiToast('Share link ready: ' + pageUrl);
+            }
+        }
+
+        /* ================= ZERO-ERROR AI VOICE ENGINE ================= */
+        const voiceEngine = {
+            isPlaying: false,
+            isPaused: false,
+            sentenceQueue: [],
+            currentIndex: 0,
+            sessionToken: 0,
+            keepAliveTimer: null,
+            voices: []
+        };
+
+        function loadSystemVoices() {
+            if (!('speechSynthesis' in window)) return;
+            const list = window.speechSynthesis.getVoices();
+            if (list && list.length > 0) {
+                voiceEngine.voices = list;
+            }
+        }
+
+        if ('speechSynthesis' in window) {
+            loadSystemVoices();
+            window.speechSynthesis.onvoiceschanged = loadSystemVoices;
+        }
+
+        function detectTextLanguage(text) {
+            const hindiChars = text.match(/[\u0900-\u097F]/g) || [];
+            const englishChars = text.match(/[A-Za-z]/g) || [];
+            return hindiChars.length >= englishChars.length ? 'hi-IN' : 'en-IN';
+        }
+
+        function getBestVoiceForLang(langCode) {
+            if (!voiceEngine.voices || voiceEngine.voices.length === 0) {
+                loadSystemVoices();
+            }
+            const voices = voiceEngine.voices || [];
+            if (voices.length === 0) return null;
+
+            const isHindi = langCode.startsWith('hi');
+            const preferredNames = isHindi
+                ? ['natural', 'neural', 'swara', 'madhur', 'google हिन्दी', 'google hindi', 'hindi', 'hi-in', 'lekha', 'hemant', 'kalpana']
+                : ['natural', 'neural', 'aria', 'jenny', 'guy', 'neerja', 'prabhat', 'google uk english', 'google us english', 'samantha', 'daniel', 'en-in', 'en-us', 'en-gb'];
+
+            for (const kw of preferredNames) {
+                const match = voices.find(v => {
+                    const nameLow = (v.name || '').toLowerCase();
+                    const langLow = (v.lang || '').toLowerCase();
+                    const langOk = isHindi ? langLow.startsWith('hi') : langLow.startsWith('en');
+                    return langOk && nameLow.includes(kw);
+                });
+                if (match) return match;
+            }
+
+            const fallback = voices.find(v => (v.lang || '').toLowerCase().startsWith(isHindi ? 'hi' : 'en'));
+            return fallback || voices[0];
+        }
+
+        function buildSentenceQueue() {
+            const queue = [];
+            for (const block of formattedBlocks) {
+                const cleaned = block.text
+                    .replace(/[—–]+/g, ', ')
+                    .replace(/\s+/g, ' ')
+                    .trim();
+                if (!cleaned) continue;
+
+                const sentences = cleaned.match(/[^।.!?]+[।.!?]*|[^।.!?]+$/g) || [cleaned];
+                for (let s of sentences) {
+                    s = s.trim();
+                    if (!s) continue;
+                    if (s.length <= 155) {
+                        queue.push({ text: s, blockIndex: block.index });
+                    } else {
+                        const parts = s.split(/([,;:])/);
+                        let buf = '';
+                        for (const p of parts) {
+                            if ((buf + p).length > 155 && buf.trim().length > 0) {
+                                queue.push({ text: buf.trim(), blockIndex: block.index });
+                                buf = p;
+                            } else {
+                                buf += p;
+                            }
+                        }
+                        if (buf.trim()) {
+                            queue.push({ text: buf.trim(), blockIndex: block.index });
+                        }
+                    }
+                }
+            }
+            return queue;
+        }
+
+        function highlightCurrentBlock(blockIndex) {
+            document.querySelectorAll('.speaking-now').forEach(el => el.classList.remove('speaking-now'));
+            if (blockIndex === null || blockIndex === undefined) return;
+            const block = formattedBlocks[blockIndex];
+            if (block && block.element) {
+                block.element.classList.add('speaking-now');
+                const rect = block.element.getBoundingClientRect();
+                const inView = rect.top >= 90 && rect.bottom <= (window.innerHeight - 60);
+                if (!inView) {
+                    block.element.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+            }
+        }
+
+        function updateAIVoiceUI() {
+            const btn = document.getElementById('aiVoiceToggleBtn');
+            const icon = document.getElementById('aiVoiceIcon');
+            const label = document.getElementById('aiVoiceLabel');
+            const wave = document.getElementById('aiAudioWave');
+            const stopBtn = document.getElementById('aiVoiceStopBtn');
+            const statusText = document.getElementById('aiVoiceStatus');
+
+            if (!btn) return;
+
+            btn.classList.remove('playing', 'paused');
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                btn.classList.add('playing');
+                icon.className = 'fa-solid fa-pause';
+                label.textContent = 'Pause Voice';
+                wave.classList.add('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Reading aloud...';
+            } else if (voiceEngine.isPlaying && voiceEngine.isPaused) {
+                btn.classList.add('paused');
+                icon.className = 'fa-solid fa-play';
+                label.textContent = 'Resume Voice';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Paused (Click Resume to continue)';
+            } else {
+                icon.className = 'fa-solid fa-volume-high';
+                label.textContent = 'Listen E-Book';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'none';
+                if (statusText) statusText.textContent = 'Listen Hindi & English Voice';
+            }
+        }
+
+        function startKeepAlive() {
+            stopKeepAlive();
+            voiceEngine.keepAliveTimer = setInterval(() => {
+                if (voiceEngine.isPlaying && !voiceEngine.isPaused && 'speechSynthesis' in window) {
+                    if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+                        window.speechSynthesis.pause();
+                        window.speechSynthesis.resume();
+                    }
+                }
+            }, 8500);
+        }
+
+        function stopKeepAlive() {
+            if (voiceEngine.keepAliveTimer) {
+                clearInterval(voiceEngine.keepAliveTimer);
+                voiceEngine.keepAliveTimer = null;
+            }
+        }
+
+        function cancelSpeechSynthesis() {
+            voiceEngine.sessionToken++;
+            stopKeepAlive();
+            if ('speechSynthesis' in window) {
+                try {
+                    window.speechSynthesis.cancel();
+                } catch (e) {}
+            }
+        }
+
+        function speakFromCurrentIndex(token) {
+            if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+
+            if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                stopAIVoice(false);
+                showManiToast('Complete E-Book Audio Finished');
+                return;
+            }
+
+            const item = voiceEngine.sentenceQueue[voiceEngine.currentIndex];
+            highlightCurrentBlock(item.blockIndex);
+
+            const langCode = detectTextLanguage(item.text);
+            const utterance = new SpeechSynthesisUtterance(item.text);
+            const selectedVoice = getBestVoiceForLang(langCode);
+
+            if (selectedVoice) {
+                utterance.voice = selectedVoice;
+                utterance.lang = selectedVoice.lang || langCode;
+            } else {
+                utterance.lang = langCode;
+            }
+
+            const rateSelect = document.getElementById('aiVoiceRateSelect');
+            utterance.rate = rateSelect ? parseFloat(rateSelect.value) || 1.0 : 1.0;
+            utterance.pitch = 1.0;
+            utterance.volume = 1.0;
+
+            utterance.onend = function () {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                voiceEngine.currentIndex++;
+                speakFromCurrentIndex(token);
+            };
+
+            utterance.onerror = function (event) {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                if (event && (event.error === 'interrupted' || event.error === 'canceled')) return;
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 120);
+            };
+
+            try {
+                window.speechSynthesis.speak(utterance);
+            } catch (e) {
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 150);
+            }
+        }
+
+        function toggleAIVoice() {
+            if (!('speechSynthesis' in window)) {
+                showManiToast('आपके ब्राउज़र में AI Voice उपलब्ध नहीं है।');
+                return;
+            }
+
+            if (!voiceEngine.isPlaying) {
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    voiceEngine.sentenceQueue = buildSentenceQueue();
+                }
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    showManiToast('पढ़ने के लिए कोई कंटेंट नहीं मिला।');
+                    return;
+                }
+                if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                    voiceEngine.currentIndex = 0;
+                }
+
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                voiceEngine.isPlaying = true;
+                voiceEngine.isPaused = false;
+                updateAIVoiceUI();
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+                showManiToast('Start Reading');
+                return;
+            }
+
+            if (!voiceEngine.isPaused) {
+                voiceEngine.isPaused = true;
+                cancelSpeechSynthesis();
+                updateAIVoiceUI();
+                showManiToast('Pause Reading');
+                return;
+            }
+
+            voiceEngine.isPaused = false;
+            const token = ++voiceEngine.sessionToken;
+            updateAIVoiceUI();
+            startKeepAlive();
+            speakFromCurrentIndex(token);
+            showManiToast('Start Again Reading');
+        }
+
+        function changeAIVoiceSpeed() {
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+            }
+        }
+
+        function stopAIVoice(showMsg) {
+            cancelSpeechSynthesis();
+            voiceEngine.isPlaying = false;
+            voiceEngine.isPaused = false;
+            voiceEngine.currentIndex = 0;
+            highlightCurrentBlock(null);
+            updateAIVoiceUI();
+            if (showMsg) {
+                showManiToast('Stop Reading');
+            }
+        }
+
+        window.addEventListener('beforeunload', () => {
+            cancelSpeechSynthesis();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeMobileNav();
+                closeSavedShelf();
+            }
+        });
+
+        /* ================= STRICT SECURITY ================= */
+        (function enforceStrictSecurity() {
+            document.addEventListener('contextmenu', function (e) {
+                e.preventDefault();
+                return false;
+            }, { capture: true });
+
+            ['copy', 'cut', 'dragstart', 'drop', 'dragover', 'selectstart'].forEach(function (evt) {
+                document.addEventListener(evt, function (e) {
+                    e.preventDefault();
+                    return false;
+                }, { capture: true });
+            });
+
+            document.addEventListener('keydown', function (e) {
+                const key = (e.key || '').toLowerCase();
+                const ctrlOrMeta = e.ctrlKey || e.metaKey;
+
+                if (e.key === 'F12' || e.keyCode === 123) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && e.shiftKey && ['i', 'j', 'c', 'k', 'm'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && ['u', 's', 'p', 'c', 'x', 'a', '+', '-', '=', '_', '0'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+            }, { capture: true });
+
+            window.addEventListener('wheel', function (e) {
+                if (e.ctrlKey || e.metaKey) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+
+            ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (gEvt) {
+                document.addEventListener(gEvt, function (e) {
+                    e.preventDefault();
+                }, { passive: false, capture: true });
+            });
+
+            document.addEventListener('touchmove', function (e) {
+                if (e.touches && e.touches.length > 1) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+        })();
+    </script>
+</body>
+</html>
