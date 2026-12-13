@@ -6,12 +6,12 @@
     <meta name="description" content="Mani E-Book — Official Free Digital Library to read Hindi & English stories, courtroom thrillers, emotional dramas, and inspirational e-books online.">
     <meta name="keywords" content="Mani E-Book, Hindi E-Books, English E-Books, Free Online Reading, Courtroom 302, Indian Authors, Digital Library">
     <meta name="author" content="Mani E-Book">
-    <link rel="canonical" href="https://www.manie-book.online/">
+    <link rel="canonical" href="https://manie-book.online/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Mani E-Book">
     <meta property="og:title" content="Mani E-Book | Official Digital Library & Free Online Reading Platform">
     <meta property="og:description" content="Explore original Hindi & English e-books, courtroom thrillers, and emotional stories completely free on Mani E-Book.">
-    <meta property="og:url" content="https://www.manie-book.online/">
+    <meta property="og:url" content="https://manie-book.online/">
     <meta property="og:image" content="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
     <meta name="twitter:card" content="summary_large_image">
     <title>Mani E-Book | Official Digital Library & Free Online Reading Platform</title>
@@ -2948,6 +2948,209 @@ img, svg {
     }
 }
 
+
+/* ================= CUSTOM USER VISUAL & CONTROL OVERRIDES ================= */
+:root {
+    /* Hero / WhatsApp Community Section Background Image & Opacity Control (0.0 to 1.0) */
+    --hero-bg-image: url('https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjel1RMy7ZHZZsNjxrJ30gmmGQQxaA-NE04iGx4KPj5S-Z5JSLztXVz-7vUsSzmEMP0I32bkDMGcgzRGAlOAS9fclrwTv0iiU5wvxVLNyJMajQrg4vEs2AdpM5OU14kwh-E5gXoQnLXs6jyrsY5l8iA1z2MYHAcM7HMsRslv8MQ1hFCsdQ2oktedKU4DSg4/s1600/bookcover.png');
+    --hero-bg-opacity: 0.14;
+}
+
+/* Main Hero Section */
+.publish-hero {
+  position: relative;
+  z-index: 1;
+  
+  /* Aapki image aur 0.5 opacity */
+  --hero-bg-image: url('https://plus.unsplash.com/premium_photo-1695942301094-472c4dbf9130?q=80&w=1134&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D');
+  --hero-bg-opacity: 0.1;
+}
+
+/* 1. Hero Section Background Image with adjustable opacity */
+.publish-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: var(--hero-bg-image);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: var(--hero-bg-opacity);
+  z-index: -1;
+  pointer-events: none;
+}
+
+
+/* 2. Join WhatsApp Community Left Image: Simple image without border, rounded corners, or shadow */
+.story-portrait-wrap {
+    border: none !important;
+    outline: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    overflow: visible !important;
+}
+.story-portrait-wrap img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    border: none !important;
+    outline: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+/* 3. New Book Release Left Portrait Image: Properly fitted with Golden Border */
+.new-release-cover {
+    height: 256px !important;
+    flex: 0 0 174px !important;
+    width: 174px !important;
+    padding: 0 !important;
+    border: 2.5px solid #e6b84c !important;
+    outline: 1px solid rgba(255, 240, 181, 0.45) !important;
+    outline-offset: -5px !important;
+    border-radius: 10px !important;
+    background: #1a120b !important;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45), 0 0 14px rgba(230, 184, 76, 0.25) !important;
+    overflow: hidden !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+.new-release-cover img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center !important;
+    border-radius: 7px !important;
+    display: block !important;
+}
+
+/* 4. Featured Collections Book Covers: Properly fitted with Golden Border */
+.collection-cover-wrap {
+    position: relative !important;
+    width: 100% !important;
+    aspect-ratio: 2 / 3 !important;
+    border: 2.5px solid #d9a13b !important;
+    border-radius: 10px !important;
+    background: #1a120b !important;
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.14), 0 0 0 1px rgba(255, 236, 179, 0.5) inset !important;
+    overflow: hidden !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+.collection-cover-image {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center !important;
+    border-radius: 7px !important;
+    display: block !important;
+}
+
+/* 5. Most Read Portrait Image & All Books Catalog Cover Frames: Full book cover properly fitted without cutting or oversizing */
+.mebook-cover-wrapper {
+    width: 220px !important;
+    flex: 0 0 220px !important;
+    border-radius: 12px !important;
+    border: 2px solid #e6b84c !important;
+    background: var(--cream-bg) !important;
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.1) !important;
+    overflow: hidden !important;
+}
+.mebook-cover-wrapper .book-3d-frame {
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 2 / 3 !important;
+    padding: 10px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+.mebook-cover-wrapper .book-3d-book {
+    width: 100% !important;
+    height: 100% !important;
+}
+.mebook-cover-wrapper .book-cover-front {
+    width: 100% !important;
+    height: 100% !important;
+    background: #fffdf8 !important;
+}
+.mebook-cover-wrapper .book-cover-front img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    object-position: center !important;
+}
+
+.book-card .book-3d-frame {
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 2 / 3 !important;
+    padding: 12px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    background: var(--cream-bg) !important;
+}
+.book-card .book-3d-book {
+    width: 100% !important;
+    height: 100% !important;
+}
+.book-card .book-cover-front {
+    width: 100% !important;
+    height: 100% !important;
+    background: #fffdf8 !important;
+}
+.book-card .book-cover-front img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    object-position: center !important;
+}
+
+@media (max-width: 768px) {
+    .new-release-cover {
+        flex: 0 0 112px !important;
+        width: 112px !important;
+        height: 166px !important;
+        border-width: 2px !important;
+        border-radius: 8px !important;
+    }
+    .new-release-cover img {
+        border-radius: 6px !important;
+    }
+    .collection-cover-wrap {
+        border-width: 2px !important;
+        border-radius: 8px !important;
+    }
+    .collection-cover-image {
+        border-radius: 6px !important;
+    }
+    .mebook-cover-wrapper {
+        width: 145px !important;
+        flex: 0 0 145px !important;
+    }
+    .mebook-cover-wrapper .book-3d-frame {
+        padding: 6px !important;
+    }
+    .book-card .book-3d-frame {
+        padding: 8px !important;
+    }
+}
+@media (max-width: 390px) {
+    .new-release-cover {
+        flex: 0 0 96px !important;
+        width: 96px !important;
+        height: 144px !important;
+    }
+    .mebook-cover-wrapper {
+        width: 118px !important;
+        flex: 0 0 118px !important;
+    }
+}
+
 </style>
 </head>
 <body>
@@ -2967,7 +3170,7 @@ img, svg {
     <!-- 2. MAIN STICKY HEADER -->
     <header class="main-header">
         <div class="header-inner">
-            <a href="https://www.manie-book.online/" class="site-logo">
+            <a href="https://manie-book.online/" class="site-logo">
                 <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipa2JUqgSdfGTpJvsbhv3CLA1a_r4ReqpLK3Np6aKsQIePitUtvcLnunyfpVeOg5Enuu9LiVwHsuX4hWeq_bokbSE3aB5SHxcWEId95mIul4-Rn_daTv7aInRcR-PP3eKcbnjeDM3qR5OOVAnHp2hX47ZmYfr3kgPd7CEjSyf6DGUb17pVWpPy7i7JLxQ3/s1600/Add%20a%20heading.png" alt="Mani E-Book Logo">
             </a>
 
@@ -2975,12 +3178,12 @@ img, svg {
                 <nav>
                     <ul class="navbar-links" id="navbarLinks" aria-label="Main navigation">
                         <li class="mobile-nav-close-row"><button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close navigation"><i class="fa-solid fa-xmark"></i></button></li>
-                        <li><a href="https://www.maniebook.online/">Home</a></li>
-                        <li><a href="#featured-book">About Us</a></li>
-                        <li><a href="#videos-section">Authors</a></li>
-                        <li><a href="#collections-section">Our Team</a></li>
-                        <li><a href="#all-books-section">Become A Author</a></li>
-                        <li><a href="ww.gla.cao">Disclamier</a></li>
+                        <li><a href="https://manie-book.online/index.html">Home</a></li>
+                        <li><a href="https://www.manie-book.online/about.html">About Us</a></li>
+                        <li><a href="https://www.manie-book.online/authors.html">Authors</a></li>
+                        <li><a href="https://www.manie-book.online/team.html">Our Team</a></li>
+                        <li><a href="https://www.manie-book.online/upload.html">Become A Author</a></li>
+                        <li><a href="https://manie-book.online/disclaimer.html">Disclaimer</a></li>
                     </ul>
                 </nav>
 
@@ -3005,7 +3208,7 @@ img, svg {
                 <img class="publish-portrait" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjel1RMy7ZHZZsNjxrJ30gmmGQQxaA-NE04iGx4KPj5S-Z5JSLztXVz-7vUsSzmEMP0I32bkDMGcgzRGAlOAS9fclrwTv0iiU5wvxVLNyJMajQrg4vEs2AdpM5OU14kwh-E5gXoQnLXs6jyrsY5l8iA1z2MYHAcM7HMsRslv8MQ1hFCsdQ2oktedKU4DSg4/s1600/bookcover.png" alt="Featured e-book cover">
                 <!-- Slide 2 Instagram Story (9:16) Portrait -->
                 <div class="story-portrait-wrap">
-                    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEie5EbpsagOFxYAcI23qWS0TpD-mZLAuRuqNa6TcK3PW_MEoT_yFIqk7TRtT0ae3BIm-qIma9PZ2uPpzCLi5YPFwWbt4D3urshOzZ5-llzQ729UqpYv7q3T6kExpJaW0vddD_woUGHpdoVHGsY1eZbot-egZxNNWiC7XtRl5sIu_6RsemP5Zs3QKxBSzHY1/s1600/Chaneel.jpg" alt="Mani E-Book Story Feature">
+                    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgoWvEhvd_du0Dlk-xZ1YgRoImI9X4YO4DAIYJtEO_dEP3wCKPX_VmfJmGmgYi_-1IoIKCQTwkcrZBY_c4TtTd-HgC-cZ8FtqtR2tZUwgF4PB64GhCejjJjIIZXlmtN3g31N4zsrqm63LaDUhJCCVBi4MdugqwIzDsrcokUSkCHCu1VLsD10RuXD34wJw2X/s1600/_Main%20Hero%20Section%20%20.publish-hero%20%7B%20position%20relative;%20z-index%201;%20%20Aapki%20image%20aur%200.5%20opacity%20%20--hero-bg-image%20(1).png" alt="Mani E-Book Story Feature">
                 </div>
             </div>
 
@@ -3142,7 +3345,7 @@ img, svg {
                         माँ सिर्फ़ एक रिश्ता नहीं होती, वो बच्चे की पूरी दुनिया होती है। एक माँ अपनी खुशियाँ, अपने सपने और अपनी पूरी जिंदगी अपने बच्चों के लिए समर्पित कर देती है, लेकिन बदले में सिर्फ़ थोड़ा सा प्यार और सम्मान चाहती है। यह कहानी हमें सिखाती है कि जब तक माँ हमारे साथ है, तब तक हमें उसकी कदर करनी चाहिए, क्योंकि माँ के जाने के बाद उसकी कमी कभी पूरी नहीं होती।
                     </p>
                     <div class="mebook-cta-group">
-                        <a class="mebook-button" href="https://www.maniebook.online/2026/05/maa-jab-tu-thi-tab-sab-tha.html?m=1" onclick="trackBookRead(4)">
+                        <a class="mebook-button" href="https://manie-book.online/maa.html" onclick="trackBookRead(4)">
                             <span>Read Full Book</span>
                             <i class="fa-solid fa-arrow-right"></i>
                         </a>
@@ -3206,7 +3409,7 @@ img, svg {
                 <p class="new-release-author"><i class="fa-solid fa-user-pen"></i> Author: अनन्या श्रीवास्तव</p>
                 <p class="new-release-date"><i class="fa-regular fa-calendar-days"></i> Release: November 2026</p>
                 <p class="new-release-description">रहस्य, धोखे और एक भव्य काँच के महल के भीतर छिपे गहरे राज़ों की एक रोमांचक हिंदी दास्तान।</p>
-                <a id="newReleaseReadButton" class="new-release-button" data-active="true" href="https://www.maniebook.online/2026/11/blog-post.html" target="_blank" rel="noopener"><i class="fa-solid fa-book-open-reader"></i> READ BOOK</a>
+                <a id="newReleaseReadButton" class="new-release-button" data-active="true" href="https://manie-book.online/khoon-ke.html" target="_blank" rel="noopener"><i class="fa-solid fa-book-open-reader"></i> READ BOOK</a>
             </div>
         </section>
 
@@ -3496,8 +3699,8 @@ img, svg {
     <div class="popup-overlay" id="autoPopup">
         <div class="popup-content">
             <button class="close-btn" id="closePopupBtn">&times;</button>
-            <a href="https://www.maniebook.online/2026/11/blog-post.html" target="_blank">
-                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5zjlvmy6grHWv3y1Vkc9fOD9w09z42cvczDaDcf7udIxM-PWQMH0WJLa39Tu-Y7YUIzh143c9MdvkdfHbrNKSc2xeFH6O6x1QZKFBIuKE3PVhH4KGX45BxQEOIZSNPPmq0xtF84hKjJEaTRG4vWbqKPqEchexZpEvEkHzVJg_-z0A-jLvYFlNQCKQShH8/s1600/Copy%20of%20SGMC%20NEW%20(7).jpg" alt="Offer Banner">
+            <a id="autoPopupLink" href="https://manie-book.online/khoon-ke.html" target="_blank">
+                <img id="autoPopupImage" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5zjlvmy6grHWv3y1Vkc9fOD9w09z42cvczDaDcf7udIxM-PWQMH0WJLa39Tu-Y7YUIzh143c9MdvkdfHbrNKSc2xeFH6O6x1QZKFBIuKE3PVhH4KGX45BxQEOIZSNPPmq0xtF84hKjJEaTRG4vWbqKPqEchexZpEvEkHzVJg_-z0A-jLvYFlNQCKQShH8/s1600/Copy%20of%20SGMC%20NEW%20(7).jpg" alt="Offer Banner">
             </a>
         </div>
     </div>
@@ -3514,17 +3717,17 @@ img, svg {
                 <div class="lib-item">
                     <div class="lib-img-box"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4eNwAMkfWMDb1zM1z12d4pWzJIqGxUOvtLp2-3U8ki9wK4EdHZhK1H8rh8PD-ErMnxZ1fx83atoJ-8eaGeFWmPBYtK0Gd0bOhrnfbGS_iktd8chD_0G0gb_te_66c3v-x0jkn-KLoBKOKmse9TRCbZnBdamong4Wxm9bZtTEO8HqBSdyGNRsmkab_s61j/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg" alt="Book 1"></div>
                     <div class="lib-title book-title">माँ जब तू थी, तब सब था</div>
-                    <a class="trend-read-btn" href="https://www.maniebook.online/2026/05/maa-jab-tu-thi-tab-sab-tha.html?m=1"><i class="fa-solid fa-book-open"></i><span>Read Now</span></a>
+                    <a class="trend-read-btn" href="https://manie-book.online/maa.html"><i class="fa-solid fa-book-open"></i><span>Read Now</span></a>
                 </div>
                 <div class="lib-item">
                     <div class="lib-img-box"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4kUGF8Mg2sFEy4yIzFtaNwfS4BZstvsqbTvYSSjc7pwBJ35AWuYaC1gggDfgzyV2Bo7dXEPnfaTPldmxtmkL3Z0qokqnz5j_sQj6cdWni-LnBc3wxYDCTssSoqXBm4UjNu5cun6ik-RGt6fhY8sVcvKvlPNPlOoKKwsJYCpuWKdMk2sCwt_1N_VSKduhC/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg" alt="Book 2"></div>
                     <div class="lib-title book-title">Courtroom 302</div>
-                    <a class="trend-read-btn" href="https://www.maniebook.online/2026/03/courtroom-302.html?m=1"><i class="fa-solid fa-book-open"></i><span>Read Now</span></a>
+                    <a class="trend-read-btn" href="https://manie-book.online/courtroom.html"><i class="fa-solid fa-book-open"></i><span>Read Now</span></a>
                 </div>
                 <div class="lib-item">
                     <div class="lib-img-box"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFxYZW-ckBylySi1rlqLUBryJhN_RfTBOTYMeICvcmJ4J-sn-LpczN-scYlYZBfkDMUJibK3EkRcF0wOBA02ciwrsAm-F2wihxjWFBkt6CtoJymD8BN8olHQsFc_QiXxQAM67W8lVbusJu85mt6Bkd1JRCakzyPKcmfeBSow8vSPAERwG5gP0XPTttfNKK/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg" alt="Book 3"></div>
                     <div class="lib-title book-title">शहर सो रहा था</div>
-                    <a class="trend-read-btn" href="https://www.maniebook.online/2026/04/sahar-soraha-tha.html?m=1"><i class="fa-solid fa-book-open"></i><span>Read Now</span></a>
+                    <a class="trend-read-btn" href="https://manie-book.online/sahar.html"><i class="fa-solid fa-book-open"></i><span>Read Now</span></a>
                 </div>
             </div>
             <div id="libLoader" style="display:none; padding: 20px; text-align:center;">
@@ -3544,7 +3747,7 @@ img, svg {
     <div id="whats-new-container">
         <div class="wn-trigger-btn" onclick="toggleWhatsNew()">What's New</div>
         <div class="wn-image-panel">
-            <a href="https://www.maniebook.online/2026/11/blog-post.html" target="_blank">
+            <a href="https://manie-book.online/khoon-ke.html" target="_blank">
                 <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5zjlvmy6grHWv3y1Vkc9fOD9w09z42cvczDaDcf7udIxM-PWQMH0WJLa39Tu-Y7YUIzh143c9MdvkdfHbrNKSc2xeFH6O6x1QZKFBIuKE3PVhH4KGX45BxQEOIZSNPPmq0xtF84hKjJEaTRG4vWbqKPqEchexZpEvEkHzVJg_-z0A-jLvYFlNQCKQShH8/s1600/Copy%20of%20SGMC%20NEW%20(7).jpg" alt="Update">
             </a>
         </div>
@@ -3555,6 +3758,26 @@ img, svg {
 
 
     <script>
+        /* =====================================================================
+           EASY CONTROL PANEL (YAHAN SE POPUP & BACKGROUND CONTROL KAREIN)
+           ===================================================================== */
+        const SITE_EASY_CONFIG = {
+            // 1. POPUP ACTIVE / OFFLINE SWITCH:
+            //    true  = Popup OFF (Website khulne par dikhega)
+            //    false = Popup OFF / Offline (Bilkul nahi dikhega)
+            popupActive: false,
+
+            // 2. POPUP IMAGE URL (Yahan naya image link paste karein):
+            popupImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5zjlvmy6grHWv3y1Vkc9fOD9w09z42cvczDaDcf7udIxM-PWQMH0WJLa39Tu-Y7YUIzh143c9MdvkdfHbrNKSc2xeFH6O6x1QZKFBIuKE3PVhH4KGX45BxQEOIZSNPPmq0xtF84hKjJEaTRG4vWbqKPqEchexZpEvEkHzVJg_-z0A-jLvYFlNQCKQShH8/s1600/Copy%20of%20SGMC%20NEW%20(7).jpg",
+
+            // 3. POPUP CLICK LINK (Popup par click karne par jis book/page par jana ho):
+            popupTargetUrl: "https://manie-book.online/khoon-ke.html",
+
+            // 4. WHATSAPP HERO SECTION BACKGROUND IMAGE & OPACITY (0.05 se 1.0 tak):
+            heroBackgroundImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjel1RMy7ZHZZsNjxrJ30gmmGQQxaA-NE04iGx4KPj5S-Z5JSLztXVz-7vUsSzmEMP0I32bkDMGcgzRGAlOAS9fclrwTv0iiU5wvxVLNyJMajQrg4vEs2AdpM5OU14kwh-E5gXoQnLXs6jyrsY5l8iA1z2MYHAcM7HMsRslv8MQ1hFCsdQ2oktedKU4DSg4/s1600/bookcover.png",
+            heroBackgroundOpacity: 0.14
+        };
+
         /* ================= CONFIGURABLE TOTAL VISITORS ================= */
         const TOTAL_VISITORS = 5000;
 
@@ -3579,47 +3802,47 @@ img, svg {
         const allBooksData = [
             
             
-            { title: "खून के आँसू और काँच का महल", author: "By अनन्या श्रीवास्तव", lang: "Hindi", genre: "Thriller", readTime: "25 Mins", url: "https://www.maniebook.online/2026/11/blog-post.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNr5383ulUBhDpqRe_LAgxXpgpsrvOD2XsC2kS3RwwnTREI0f_fuKrWhyeuuUpcs1DSUCY5M011NMAd_NojYjN0DzSJq7OoXJ86FncYv_Y197UlPd-sku6ltVrQEbZh49DVr6gD4WkkdXnFaEcnF1muxKbi66akjcVwnh1arjkX-jJBGPs8XECLkAkkpH5/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", badge: true, synopsis: "रहस्य, धोखे और एक भव्य काँच के महल के भीतर छिपे गहरे राज़ों की एक रोमांचक हिंदी दास्तान।" },
+            { title: "खून के आँसू और काँच का महल", author: "By अनन्या श्रीवास्तव", lang: "Hindi", genre: "Thriller", readTime: "25 Mins", url: "https://manie-book.online/khoon-ke.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNr5383ulUBhDpqRe_LAgxXpgpsrvOD2XsC2kS3RwwnTREI0f_fuKrWhyeuuUpcs1DSUCY5M011NMAd_NojYjN0DzSJq7OoXJ86FncYv_Y197UlPd-sku6ltVrQEbZh49DVr6gD4WkkdXnFaEcnF1muxKbi66akjcVwnh1arjkX-jJBGPs8XECLkAkkpH5/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", badge: true, synopsis: "रहस्य, धोखे और एक भव्य काँच के महल के भीतर छिपे गहरे राज़ों की एक रोमांचक हिंदी दास्तान।" },
             
             
             
             
             
-            { title: "अभेद्य: अमेज़न का कांच घर", author: "By विशाल सोलंकी", lang: "Hindi", genre: "Thriller", readTime: "22 Mins", url: "https://www.maniebook.online/2026/09/blog-post.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgo794bq3uv-iDAkti0-vDOZKxk2qH0hljeTnYNxt6WjiZ3ybuUlRAmrNaJlAvF11wWvH7RC3DX9eXbbamsKklvW4_sHlzylWBYdOjSYv49dkcTBqe7BKORO9lOjhMeu1kq3bL6g65-lneuDR2O5vfdf7btwq2iPlBDTwFCiLDMvJgSdLcTg2Jk_MdRhQLr/s1600/91cde9d1-149f-485e-9cd7-5306b84cd4f4.jpg", synopsis: "अमेज़न के घने जंगलों के बीच स्थित एक अभेद्य कांच के घर में घटने वाली रहस्यमयी घटनाओं पर आधारित एडवेंचर थ्रिलर।" },
-            { title: "Courtroom 302 (II)", author: "By Manish Chaudhary", lang: "Hindi", genre: "Thriller", readTime: "30 Mins", url: "https://www.maniebook.online/2026/08/courtroom-302-final-verdict.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFM0HidE-LVJmERpe8__VMimxk9GpOYUYGRrD3sLr1yD1HnVGqCJ1yQI22cuo5DaLqA-GiVWk3uuggBr7KyUXmshSJ0SjRL6nwgZEvIP9KzYtsojTTV4HatGJBohFwK0LWoeIkajvEH8VW7EQCr2jf8gzWSZyEj1IWwtwEOXWlyHI8LYm4e-BGq5X-U8ib/s1748/CHAPTER%201%20—%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "सच, खाकी और बदले की अंतिम सुनवाई — कोर्ट रूम 302 की बहुचर्चित कानूनी थ्रिलर श्रृंखला का निर्णायक भाग।" },
-            { title: "बो बचपन", author: "By विक्रम पवार", lang: "Hindi", genre: "Emotional", readTime: "18 Mins", url: "https://www.maniebook.online/2026/06/blog-post.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3hphACv-e8uxehBy4MtEw_NHli4UvTiJh30aiQ_SrA9z5d130iFcCoJ6mRwrbTM71BJY3nU-Z4MltTyoaPGT-M6Bp3Fs5KxZvFE2ivu-ssTI75Vs0gA6svBRoj_DTMyx9IqhScBQa0Q-ra2z26ZymR2llqd8uet3voUdppbMHTWSIcGFusNgHltmiYWaw/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.png", synopsis: "बेफ़िक्र गलियों, मिट्टी के खिलौनों और उन सुनहरी यादों का सफ़र जो हर इंसान के दिल में हमेशा ज़िंदा रहती हैं।" },
-            { title: "माँ जब तू थी, तब सब था", author: "By विद्या शर्मा", lang: "Hindi", genre: "Emotional", readTime: "20 Mins", url: "https://www.maniebook.online/2026/05/maa-jab-tu-thi-tab-sab-tha.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4eNwAMkfWMDb1zM1z12d4pWzJIqGxUOvtLp2-3U8ki9wK4EdHZhK1H8rh8PD-ErMnxZ1fx83atoJ-8eaGeFWmPBYtK0Gd0bOhrnfbGS_iktd8chD_0G0gb_te_66c3v-x0jkn-KLoBKOKmse9TRCbZnBdamong4Wxm9bZtTEO8HqBSdyGNRsmkab_s61j/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", badge: true, synopsis: "माँ सिर्फ़ एक रिश्ता नहीं होती, वो बच्चे की पूरी दुनिया होती है। भावनाओं से भरी एक मार्मिक पारिवारिक कहानी।" },
-            { title: "शहर सो रहा था", author: "By Yamini Pandey", lang: "Hindi", genre: "Emotional", readTime: "18 Mins", url: "https://www.maniebook.online/2026/04/sahar-soraha-tha.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilsckGjT9DsgZPnYdhF2eE41MsI_cHNWETI8KXsMqQCC3sySnDhXXKOvMoCoyp1fdLfuT5lAuADYZGW_sm7Rr3nMJBxwFre-YAiuMIQHb7iIQSJ-Q4avN9ZMfs_4VrHHpZTd37f365jDGPO7cgYBLQZw0XL_xW0QyC3pH6j6jaMsrDttgvl5-PgraZh_sC/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", badge: true, synopsis: "जब पूरा शहर गहरी नींद में सो रहा था, तब खामोश सड़कों पर कुछ अनकही कहानियाँ करवट ले रही थीं।" },
-            { title: "खामोशी का बोज", author: "By Pratibha Saraswat", lang: "Hindi", genre: "Emotional", readTime: "16 Mins", url: "https://www.maniebook.online/2026/04/khaamoshi-ka-bojh.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLxn6c_Ho34qNWoZjTwn5jWXc2qo-09yCF-EpmykBELY081su7rndskWls98LzYVwavqVuRJ3o-ZAMTeDeVXZpH-E7gaEg6jmjUB1VxjAsmZclsXMm_OU_I5aWWTDVbWjmgspzR8wqcbjIIBDqQNZeUjx-A1nHW7KKwYp5Gc_W9S8BOeRrcbINRddaRImh/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "अनकहे शब्दों और रिश्तों की उलझनों के बीच दबे जज़्बातों की एक संवेदनशील कथा।" },
-            { title: "कल की साज़िश", author: "By Dr. Ram Mohan Singh", lang: "Hindi", genre: "Thriller", readTime: "24 Mins", url: "https://www.maniebook.online/2026/04/blog-post_11.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEsnDW4KnzW6YLYZwFirjqu3I7dM17grjhrshTHdsKb6JJXlCOuAVLVJoHoQZuv645HsLAFS02lTrtNcqaWI_VgERSVNfi_fBZ0T7Ap8QLNd0l0zTkUyf6edZr8CZJrWt2TfIoY4rBovxv4V1x-xR_ak0N4jfKOEPE58wL-RrVkUHVXEs-vnRjPeagxVcP/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "सत्ता, रहस्य और आने वाले कल की बिसात पर रची गई एक गहराती साज़िश का पर्दाफ़ाश।" },
-            { title: "क्यो करते है हम पूजा?", author: "By Mahima Srivastav", lang: "Hindi", genre: "Inspirational", readTime: "15 Mins", url: "https://www.maniebook.online/2026/04/blog-post.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaKovyz9UYkQ3xzLE7U8MIuq2btLseD1aXQwOeoKG9VRCQNazWuFZ0ics0M2shNO8W2CHnlPzE9FEemKRoaeSegj6JT7RZLM8fFqNpmJpppbw8KYvl_BGkSacZvlJ12PJD1lOG-08u1CkzxoeVuvfuX9a_fkqrATRWiekkNKbyhPh46bOKY7TPfu2GUFHK/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "आस्था, विज्ञान और भारतीय परंपराओं के पीछे छिपे आध्यात्मिक और मानसिक महत्व की सरल व्याख्या।" },
-            { title: "COURTROOM 302", author: "By Manish Chaudhary", lang: "Hindi", genre: "Thriller", readTime: "28 Mins", url: "https://www.maniebook.online/2026/03/courtroom-302.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4kUGF8Mg2sFEy4yIzFtaNwfS4BZstvsqbTvYSSjc7pwBJ35AWuYaC1gggDfgzyV2Bo7dXEPnfaTPldmxtmkL3Z0qokqnz5j_sQj6cdWni-LnBc3wxYDCTssSoqXBm4UjNu5cun6ik-RGt6fhY8sVcvKvlPNPlOoKKwsJYCpuWKdMk2sCwt_1N_VSKduhC/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", badge: true, synopsis: "एक पेचीदा केस, गवाहों के बदलते बयान और अदालत के भीतर सच की तलाश की रोमांचक कहानी।" },
-            { title: "Still I Rise Again", author: "By Neelam Singh", lang: "English", genre: "Inspirational", readTime: "20 Mins", url: "https://www.maniebook.online/2026/03/still-i-rise-again.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmlLBWl_4wWe0eGbNM_HX2q_2LFUMNdL5dLg7WiZPKhyDYaVeA6ix0FLVRsDeB7wIpezrDmkVLGti1ukplFHMwCyTDRSq0a7kPYa-PZxyF6zaxY-csZ30obiJ680Z4CCgVId2RtWCAiKeStxfqE4ES16xQGUX8C5xIIFJtMcIpPMcAVWs1USagy_YLnNwW/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "An inspiring journey of resilience, self-discovery, and finding strength after life's toughest storms." },
-            { title: "इश्क़ अधूरा सा", author: "By रचना चौधरी", lang: "Hindi", genre: "Emotional", readTime: "17 Mins", url: "https://www.maniebook.online/2026/03/blog-post_25.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEig7m10kdXu-whz5BrLid5_xK6q5U0KYfhcyWcM7T-YOUW4__jDx2X6vQkxxrFZtOYCZj3t7zGVIB-XSIm-ykZX9jV-mLx962A9L3faYpFWdCgCwjVRrwPjcIvtxKkCB4YjIRR6BS7MX66wKNMwikPADxiVXien1XH7vK55_dnDIxg7H2MUerHBUdtefE13/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.png", synopsis: "कुछ मोहब्बतें मुकम्मल न होकर भी पूरी ज़िंदगी की सबसे खूबसूरत याद बन जाती हैं।" },
-            { title: "बदलती दुनिया, बदलते हम", author: "By अरविंद शिदें", lang: "Hindi", genre: "Inspirational", readTime: "19 Mins", url: "https://www.maniebook.online/2026/03/blog-post.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIujDZG088MOVFt2gjpGityYVR4HDBrPVxFCX06XctN6aEU1VqCuJyg6zVI-XmThVpOkQwC12Tosf_m3QECus1ZDx8XIodr30m4EsYsUq7FVCS_4DaxjZEuEKH4tDKYvAeYx-tqrUKpLEddvr_rWhsuDRGeOlu-9HhyphenhyphenwOJetge_lhI2jnoTkQkMhEGuhQF/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "आधुनिक दौर की तेज़ रफ़्तार ज़िंदगी और बदलते मानवीय मूल्यों का सटीक विश्लेषण।" },
-            { title: "Think Like A Thinker", author: "By Manish Chaudhary", lang: "English", genre: "Inspirational", readTime: "22 Mins", url: "https://www.maniebook.online/2026/03/think-like-thinker.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbTG4o4HaUFd4Rh9sXMCHTYKKhvY4exlxqoevvRiVYJmZti7q_ChsrF40jganvZ_TLAlMqXenulioO4HwMlhM3iF1ZrPBXNfv-vgAwI2rZCNJNrYoL9tvLe8NeAe5Fj9VpjF4Nu8glkAeWnIExNk2C6rVkiVd0yZwHApFmBJZ6uM4uGdwIr2-ZqKb2brZP/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "Practical mental models and clarity frameworks to help you make sharper decisions in work and life." },
-            { title: "आईने से आगे", author: "By अनुजा गुप्ता", lang: "Hindi", genre: "Inspirational", readTime: "16 Mins", url: "https://www.maniebook.online/2026/02/maniebookhindi.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiYOsK1lCRVzmM0YVKdROuEEbMqB9DygHRxrz2bGGeSsqX6Jo3Yc7WdX2K7QHOX3Vvr2BZkjmYk3dLu9-HRDxAyYFvUdcbUQmYTTmJHBgU6kXex9R4oXzhYX3BFy4aYYnpQuxd-ZbfRj0jXLcUgiCV-GTmryHzOQE5ROVVhoe2UjoTodjbGy1H8eEZg6bkl/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "बाहरी दिखावे से परे अपने असली वजूद को पहचानने की एक प्रेरणादायक यात्रा।" },
-            { title: "भगवान और मनुष्य", author: "By योगेश सारस्वत", lang: "Hindi", genre: "Inspirational", readTime: "21 Mins", url: "https://www.maniebook.online/2026/02/blog-post.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8kbhxLRR96nCHnYB5DS9HKnzCjs8rbEk9LVgQzll6A0dOtqIFpJMMqMpCqUodUWSOszca3sR2-IaWYiQwbNMDjtqbM_ZnMQb3J4s1zRgwla_F56zM_XF_IBwCO99NREYSKBtMROSMKz2PalTb5vNN233sCRKSiftH68lwDWie4kriF37GsVMM3LjGDCgC/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "ईश्वर, कर्म और इंसान के भीतर की अच्छाई के बीच के गहरे संबंध पर आधारित दार्शनिक रचना।" },
-            { title: "Thinking Machines", author: "By Anurag K Reddy", lang: "English", genre: "Inspirational", readTime: "24 Mins", url: "https://www.maniebook.online/2026/01/thinking-machines.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbKeDfujxGJ_ytuM_wOk75J5tgGwcznTy8D7UwnR6cHX7HEFp0BOBh1pomOG_vXRZXokdRVCHHEGFB1spQU4cwGtGU-1A7ZEbldAmS9NQeFviHcJPPYlIn1WKOjgzmmhGd9VsaQVsGQS-oQfQPoUZ9QhbGrKgEogkUrbqGNz8xbTWOO4_xOcJ38Rl_oG0p/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "A clear and engaging look into how Artificial Intelligence is reshaping human creativity and the future." },
-            { title: "When Love Stayed…", author: "By Neelam Singh", lang: "English", genre: "Emotional", readTime: "19 Mins", url: "https://www.maniebook.online/2026/01/when-love-stayed-till-end.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJkUsWNmR9x4YGieTaD1be7w5dEURkNv-CeVkUip95HXLd3LDj01Hn6dtfP5LfHzWQ8V9K968EwcGiqYqfRcXbF58SmoSMfwsFJuprrGWxZsGRtinITwI6zL0OJ_-IuiT6-0yKYvOGo5E4A-uN447_PvIPVtE7y2ubqyhMM7MNtg-DATHWSyGg2jyrK6oR/s16000/F38677D8-9B1F-4FC5-81BB-6A5D4BB27A78.png", synopsis: "A heartwarming tale of devotion, patience, and unconditional love that endures every test of time." },
-            { title: "She Has Returned…", author: "By Pankaj Kumar", lang: "English", genre: "Thriller", readTime: "23 Mins", url: "https://www.maniebook.online/2026/01/she-has-returned.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMVVVuy0z93xEXSI-wPQHCyUu7wGVc48e7lHaGraFmAE_Zm9YVP6ABgWzu0OnZXPcHuaCOa5wlGo3nQrsIaYCmR1MP26xbJELE6NEyirGQ1cZaKRNZ8WtFirpu2HTa0kcpAkDVlONISe-C7voNV8Uw9geEg90DFlemDIi2VmO6mRCqvxrFD1RfUmxkAgUd/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "A suspenseful mystery about an unexpected return that turns quiet lives upside down." },
-            { title: "रिश्तेदार ख़बरदार", author: "By श्रुति तोमर", lang: "Hindi", genre: "Emotional", readTime: "15 Mins", url: "https://www.maniebook.online/2026/01/blog-post_17.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBZfLJxIaoSKv5D1IMXIE2QTwvlo-SiibZn7Q0anm4KnAQ2Qmm1qPc0Fxpo8Ct5X5t8-mhnbbdeyro1OEQ-L_Wj_MzMEaw6IU-zEsBoYMnZDa3ys1wGVNmyxKyT97qVEfaKVnZtJd16Uuc58P7aFN7yfrXGcYdjUgUhXh6UBGSFoxwn_TXW1ELJ3ErBq0H/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "रिश्तेदारों की मीठी बातों और नोकझोंक पर आधारित एक मज़ेदार और गुदगुदाने वाली व्यंग्य रचना।" },
-            { title: "दो रास्ते", author: "By उन्नति शर्मा", lang: "Hindi", genre: "Emotional", readTime: "16 Mins", url: "https://www.maniebook.online/2026/01/blog-post_79.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizpMlugCOtwNBMUHxdft72zVoLiH7gBEbaQ2iJOyDW5RxtEnc5GDkgP81Kcb1X5eaQZRzeUIw1ZZD0iUdxh4I3LCCx3WCipUqBcm1xnjI6LO6E06LMdP6WmkJa6ySs9xh4dFMOvd2LT3Oq1KLIteQg6tCaLCl5RAV9_bunxjXlnMlzSSKtOTI1KfgdLo9c/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "ज़िंदगी के उस मोड़ की कहानी जहाँ एक सही फ़ैसला पूरी तक़दीर बदल देता है।" },
-            { title: "अमरता की कीमत", author: "By Vijender Singh", lang: "Hindi", genre: "Thriller", readTime: "24 Mins", url: "https://www.maniebook.online/2026/01/maniebookhindi.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIsRL_5rjeCdKy-Vq46neXC5wA1nyOpqnGYG5eF4Kmikj21ObvSU6GKfZbHsuoSUN1Ctd52lAuQK_xUDCVpvwxfFtN46nB-26rh7iLxJIRbiEiGtv8OZOpGDxoQxqKN_9VMXRF1U5VdS-Tfzv_21lA9I4Gl1toerGpq5eZatAkpUzD60hUC22kI9BqzhdP/s2622/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%204.jpeg", synopsis: "अगर इंसान को अमरता मिल जाए, तो क्या वह वरदान होगी या सबसे बड़ा अभिशाप?" },
-            { title: "वर्दी के उस पार", author: "By Manish Chaudhary", lang: "Hindi", genre: "Emotional", readTime: "22 Mins", url: "https://www.maniebook.online/2026/01/blog-post_15.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNClR3ODYJRzVNmjVfRONyB9eW5KusWWjUuupfIV_O2K_00ZpYnJpzU5EoGV8aIS6WcBaQfEI4ZMOm4ztNntD2y70LJBWxqXSDtJimIYVGGCtNjAlPqVTTovfGJeqkE6USLf3HIv1H32IVpA0lOqsuta_8bh4NZV6a5ZHrxp3D1_-8s-iZr0h_4GK3hJQr/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%205.jpeg", synopsis: "खाकी और फ़ौजी वर्दी के पीछे धड़कते एक संवेदनशील इंसान और उसके परिवार के त्याग की कहानी।" },
-            { title: "Silent Eyes", author: "By Monika Sharma", lang: "English", genre: "Emotional", readTime: "18 Mins", url: "https://www.maniebook.online/2026/01/silent-eyes-khamosh-nazrein.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjn7LnnloKIVV8ccthkzilMm7CK8bpMSqw2YUUnbeJ4gDN2SSLbifUlW5Oq3edI43mxbH1zhQd9t74Wtz291_Ay5Jvc5tRlIN5QQfuQq0QCvijf328M4FJikTdwT6YkZVpuWqfuLASCFC3zwvtTN9T13Nhwtg33UTAFODlheBmUKzrZD5kuUV1Q9_3KW302/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "When words fall silent, eyes speak the deepest truths hidden inside the human heart." },
-            { title: "वक्त की धार", author: "By नवनीत गुप्ता", lang: "Hindi", genre: "Inspirational", readTime: "19 Mins", url: "https://www.maniebook.online/2026/01/hindistory_0679415169.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjqVPwXuFAVU8RAqH6qukWu_XifCXB5kZkElVDsGiedudyeyLVZhyjxxEEIT1GZu2xo9wgACGjLGPa21ExV5J2hI0f_XECSItLk6wcWIkudefcVuk1CSd4VRZpAye84gy3vaQ3EndsM27L_VwqCz7TwgvOZ-W_wxeGkWg4ffisBOEGCKcDR18Fh4VnttM9g/s16000/CHAPTER%201%20—%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "समय के साथ बदलते हालातों और संघर्ष से जीतकर निकलने की एक सशक्त गाथा।" },
-            { title: "EMOTION EK HAWA KI TARAH", author: "By Manish Chaudhary", lang: "Hindi", genre: "Inspirational", readTime: "16 Mins", url: "https://www.maniebook.online/2025/12/emotion-ek-hawa-ki-tarah-science-of.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuKb9WGwm3BOHt2qDZSEyD_Z3InCBKsPndBbuoUV1xjksZFxp18_XHrGKDXBbUFBWXX8ttKeyC9y2Ovk32nDz2b_MQfv9Gn4rvdk-k-AVC_elGAiTvKCl2mWdDGiR90S_GuYs9uK99OOH5z3-tjPKZNXY_NUji2ewIb5QLLydCG-lgVzrvpc8fTXfyQrZV/s2622/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%201.jpeg", synopsis: "हमारी भावनाएँ हवा के झोंके की तरह होती हैं — उन्हें समझने और संतुलित रखने का सरल विज्ञान।" },
-            { title: "जंगल की परछाई", author: "By विवेक अवस्थी", lang: "Hindi", genre: "Thriller", readTime: "21 Mins", url: "https://www.maniebook.online/2026/01/blog-post_4.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiR1tOO2r_muhHC2u4bA133NO_VTFVGFpYpl56OrrIXq7YHVAeuYFM4F3pG9E_rgVkWfvnMio2iKpGeENQ4jDitQAaAVp-A7jDIaDsXZdGM4RGDb9W2Xf2H5JO0lhwK0VGjeNNsNqcre3ma-DlZweq0jObDxfzQKb0ufFBRH4OfEh9TgJY7sPaAFWQCHu5A/s2622/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%203.jpeg", synopsis: "घने जंगल की रहस्यमयी रातों में छिपे डर और रोमांच की एक रोंगटे खड़े कर देने वाली कहानी।" },
-            { title: "लाल बर्फ की रात", author: "By एंथनी डिसूजा", lang: "Hindi", genre: "Thriller", readTime: "23 Mins", url: "https://www.maniebook.online/2026/01/hindistory.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZG_-oOFl6D-LPvI_sAtp8EpBm5SKxyf-9ABePe7IiDnbYVRMyi8uIwZJ7hRx3-jqdq8NDbH4nzj8jsx2BPe4OyV-jM-KQnQJe3lgtELefm0Vxl554ChURmSDYQIi04N9GXOXUNlXSxQNWXk5VDHR7mARkBejkNNq7HzLQzO5cwGLi9N1ZOzWvRjoASbXm/s2622/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%206.jpeg", synopsis: "बर्फीली वादियों में एक तूफ़ानी रात और एक अनसुलझे रहस्य की जांच।" },
-            { title: "खुद से जीत", author: "By विवेक अवस्थी", lang: "Hindi", genre: "Inspirational", readTime: "17 Mins", url: "https://www.maniebook.online/2026/01/blog-post_9.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYEvExd11yP_9Wr9PyZT-cClMllgu3_xy2mSsbqlIeAb1fIJG65vNSCbWA51DlmaheNvy6UqklaEo1OzNIdl6FBqUcN1Mh-f6B15Eyzdy0-QohG2kt6FVMi06CRJBk-gptjBfcP_XvB4N2X-jj9YIp8jnRNa-gjdQbM_HLD1zZsn8XE3REsSk7lEpBJRkV/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "दुनिया जीतने से पहले अपने भीतर के डर और आलस्य को हराने की प्रेरक कहानी।" },
-            { title: "ख़ामोश दीवारें", author: "By विकास दुबे", lang: "Hindi", genre: "Thriller", readTime: "20 Mins", url: "https://www.maniebook.online/2026/01/blog-post.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4oGUfBK3BaCJM070taC74gIfCygJgp39jGyuT2k8cwLeHRiEerDdPFgDQFm41BCRzrUJbzMiiZhLllnxvHlIwfqF8sM88vcuC0IurorQ_-CvcY-WrdPQX2BsZ3VzjNnq2gXdl-1UkBfnUHJOtm2rbh1Izf8J-uxu7jFAhuTwkFW9rIFv_6EfthupVpm1c/s2622/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%208.jpeg", synopsis: "एक पुराने घर की दीवारों में दफ़न राज़ और पारिवारिक रिश्तों की अनकही दास्तान।" },
-            { title: "TWO LIVES, ONE PERSON", author: "By Manish Chaudhary", lang: "English", genre: "Emotional", readTime: "24 Mins", url: "https://www.maniebook.online/2026/01/two-lives-one-person_9.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAdwVanqCKjxoSSTIiHpn1kcJm5f58N4maIpq35VZppyHlncwjBCMLjsamQrl0TTyBEk2XzLTR180dAdvnowbFPCYEjd2DSwvKnP6Eq5o1hofkaTOVTiatNOD6hgwzE1IX9Z_4v_5irVjTG9JY1snT764baXGtoLo-pok14rM8cEESA98nAtzZNUhjPhsR/s2622/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%209.jpeg", synopsis: "A psychological drama exploring dual identities, hidden responsibilities, and the search for one's true self." },
-            { title: "THE TASTE OF STRUGGLE", author: "By Manish Chaudhary", lang: "English", genre: "Inspirational", readTime: "20 Mins", url: "https://www.maniebook.online/2025/12/the-taste-of-struggle-story-of-struggle.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNvVaOKeBpgiCg2bKPRwEekpNMeJmIQJehjAHdJsHK94TH1PbJ2bx3zrBns0G0V6RZidO2q18hrRSAgcDAC2DiSOM5KeDCQIwsPj3BhqBgZS5Bu2BpZ1H8V6agRmbTrBf7FiTqyU2iIqhZZoZXNlecAf7AqhlTZSS-xCx06Q_al-s-RjB8ww1DoxL5pTIB/s2622/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%2013.jpeg", synopsis: "Every success story begins with silent hard work. An inspiring account of turning setbacks into stepping stones." },
-            { title: "बीते कल की क़ीमत", author: "By मनीष चौधरी", lang: "Hindi", genre: "Emotional", readTime: "19 Mins", url: "https://www.maniebook.online/2025/12/blog-post_20.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgh_cIH65hMi_Pwm5gt2pmcgn2lFzPjsbiAC0t3QaLGikzUwcVeUd0Jqqob4hyphenhyphen6hi1GNMZCFudhYsyD7WaMmG5NzukDMvMIXYMeiKF33_ovVGIodPpd9j_YXMcCzoqYzyPBF1KZtrpqgrr3vcqypKAZfCkejP6htarY2LTh4FruzvyaZlRDq72rhyphenhyphenT3nbrf/s2622/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%2014.jpeg", synopsis: "अतीत में लिए गए फ़ैसले जब वर्तमान के सामने आकर खड़े होते हैं, तो उनकी क़ीमत चुकानी ही पड़ती है।" },
-            { title: "त्रिलोकनाथ शंभूः", author: "By मनीष चौधरी", lang: "Hindi", genre: "Inspirational", readTime: "15 Mins", url: "https://www.maniebook.online/2025/12/blog-post.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWgMU8myn9LbMfqjRvAIbQb-IjTc0NoESeYsRw7GrcDF5RmdBQv_6dBzhtgCcmkReOe-XS34qr9Wl-o3V0D8rtdmI8ryXLY5JD7_TcGbNnr8YVdAZIlPIP6f8m_1MEllgaS6dyeGLatvJyCU9pxaZ7V83aPDk0dllYQfBxrVSidUIxQ1ZfZnJfg9447mbe/s2622/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%2015.jpeg", synopsis: "देवाधिदेव महादेव की महिमा, भक्ति और आध्यात्मिक ऊर्जा से ओतप्रोत एक पवित्र रचना।" },
-            { title: "HASTE HASTE SOCHNE LAGE", author: "By Aditya Reddy", lang: "Hindi", genre: "Inspirational", readTime: "16 Mins", url: "https://www.maniebook.online/2025/12/haste-haste-sochne-lage-subtitle-lifes.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6sg15pEmWWgyUAMQpPFs3eYomr2GtfCMG2WEIWyE7wkTp-kLZwadxhG_e8G_85lN1DEWNctvVGxwtagRrE_-x_DnaWxM2BtSn3B-iCUyqjYaqF1EkIRF__9Cqt9kC1i_v91m1DaSamPqUQsyzRqndjPRfj-TmAMnU2KpOAZvxuKt8LxwPizA0VODZpZNF/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "हँसी-मज़ाक के अंदाज़ में ज़िंदगी के गहरे सबक सिखाने वाली एक हल्की-फुल्की मगर असरदार किताब।" },
-            { title: "THE CHILD WHO WASN’T MINE", author: "By Manish Chaudhary", lang: "English", genre: "Emotional", readTime: "22 Mins", url: "https://www.maniebook.online/2025/12/the-child-who-wasnt-mine_27.html?m=1", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEht8BwvoHsfW6sJ21SXY9P7x3hjYDUtI_b1Tv-_TFMZe4ZZS5WUmVVQ1rlb954QDkMLDP_BXKJ1OSdu8M9RtsdlQg-mwS5v7W4xTnHKYsrWiaxMhbT5k6AeoMyKup6KUjTR0tLjZyOoT4793ibQrloVW2Psi8xw6KLwkMOlZBfDvkF1YibfBPMfT5CoykjU/s2622/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%2011.jpeg", synopsis: "An emotional story proving that parenthood is defined not by blood, but by unconditional love and sacrifice." }
+            { title: "अभेद्य: अमेज़न का कांच घर", author: "By विशाल सोलंकी", lang: "Hindi", genre: "Thriller", readTime: "22 Mins", url: "https://manie-book.online/abhedya-amazon-ka-kaanch-ghar.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgo794bq3uv-iDAkti0-vDOZKxk2qH0hljeTnYNxt6WjiZ3ybuUlRAmrNaJlAvF11wWvH7RC3DX9eXbbamsKklvW4_sHlzylWBYdOjSYv49dkcTBqe7BKORO9lOjhMeu1kq3bL6g65-lneuDR2O5vfdf7btwq2iPlBDTwFCiLDMvJgSdLcTg2Jk_MdRhQLr/s1600/91cde9d1-149f-485e-9cd7-5306b84cd4f4.jpg", synopsis: "अमेज़न के घने जंगलों के बीच स्थित एक अभेद्य कांच के घर में घटने वाली रहस्यमयी घटनाओं पर आधारित एडवेंचर थ्रिलर।" },
+            { title: "Courtroom 302 (II)", author: "By Manish Chaudhary", lang: "Hindi", genre: "Thriller", readTime: "30 Mins", url: "https://manie-book.online/Courtroom-302-The-Final-Verdict.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFM0HidE-LVJmERpe8__VMimxk9GpOYUYGRrD3sLr1yD1HnVGqCJ1yQI22cuo5DaLqA-GiVWk3uuggBr7KyUXmshSJ0SjRL6nwgZEvIP9KzYtsojTTV4HatGJBohFwK0LWoeIkajvEH8VW7EQCr2jf8gzWSZyEj1IWwtwEOXWlyHI8LYm4e-BGq5X-U8ib/s1748/CHAPTER%201%20—%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "सच, खाकी और बदले की अंतिम सुनवाई — कोर्ट रूम 302 की बहुचर्चित कानूनी थ्रिलर श्रृंखला का निर्णायक भाग।" },
+            { title: "बो बचपन", author: "By विक्रम पवार", lang: "Hindi", genre: "Emotional", readTime: "18 Mins", url: "https://manie-book.online/bachpan.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3hphACv-e8uxehBy4MtEw_NHli4UvTiJh30aiQ_SrA9z5d130iFcCoJ6mRwrbTM71BJY3nU-Z4MltTyoaPGT-M6Bp3Fs5KxZvFE2ivu-ssTI75Vs0gA6svBRoj_DTMyx9IqhScBQa0Q-ra2z26ZymR2llqd8uet3voUdppbMHTWSIcGFusNgHltmiYWaw/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.png", synopsis: "बेफ़िक्र गलियों, मिट्टी के खिलौनों और उन सुनहरी यादों का सफ़र जो हर इंसान के दिल में हमेशा ज़िंदा रहती हैं।" },
+            { title: "माँ जब तू थी, तब सब था", author: "By विद्या शर्मा", lang: "Hindi", genre: "Emotional", readTime: "20 Mins", url: "https://manie-book.online/maa.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4eNwAMkfWMDb1zM1z12d4pWzJIqGxUOvtLp2-3U8ki9wK4EdHZhK1H8rh8PD-ErMnxZ1fx83atoJ-8eaGeFWmPBYtK0Gd0bOhrnfbGS_iktd8chD_0G0gb_te_66c3v-x0jkn-KLoBKOKmse9TRCbZnBdamong4Wxm9bZtTEO8HqBSdyGNRsmkab_s61j/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", badge: true, synopsis: "माँ सिर्फ़ एक रिश्ता नहीं होती, वो बच्चे की पूरी दुनिया होती है। भावनाओं से भरी एक मार्मिक पारिवारिक कहानी।" },
+            { title: "शहर सो रहा था", author: "By Yamini Pandey", lang: "Hindi", genre: "Emotional", readTime: "18 Mins", url: "https://manie-book.online/sahar.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilsckGjT9DsgZPnYdhF2eE41MsI_cHNWETI8KXsMqQCC3sySnDhXXKOvMoCoyp1fdLfuT5lAuADYZGW_sm7Rr3nMJBxwFre-YAiuMIQHb7iIQSJ-Q4avN9ZMfs_4VrHHpZTd37f365jDGPO7cgYBLQZw0XL_xW0QyC3pH6j6jaMsrDttgvl5-PgraZh_sC/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", badge: true, synopsis: "जब पूरा शहर गहरी नींद में सो रहा था, तब खामोश सड़कों पर कुछ अनकही कहानियाँ करवट ले रही थीं।" },
+            { title: "खामोशी का बोज", author: "By Pratibha Saraswat", lang: "Hindi", genre: "Emotional", readTime: "16 Mins", url: "https://manie-book.online/khamoshi.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLxn6c_Ho34qNWoZjTwn5jWXc2qo-09yCF-EpmykBELY081su7rndskWls98LzYVwavqVuRJ3o-ZAMTeDeVXZpH-E7gaEg6jmjUB1VxjAsmZclsXMm_OU_I5aWWTDVbWjmgspzR8wqcbjIIBDqQNZeUjx-A1nHW7KKwYp5Gc_W9S8BOeRrcbINRddaRImh/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "अनकहे शब्दों और रिश्तों की उलझनों के बीच दबे जज़्बातों की एक संवेदनशील कथा।" },
+            { title: "कल की साज़िश", author: "By Dr. Ram Mohan Singh", lang: "Hindi", genre: "Thriller", readTime: "24 Mins", url: "https://manie-book.online/sajish.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEsnDW4KnzW6YLYZwFirjqu3I7dM17grjhrshTHdsKb6JJXlCOuAVLVJoHoQZuv645HsLAFS02lTrtNcqaWI_VgERSVNfi_fBZ0T7Ap8QLNd0l0zTkUyf6edZr8CZJrWt2TfIoY4rBovxv4V1x-xR_ak0N4jfKOEPE58wL-RrVkUHVXEs-vnRjPeagxVcP/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "सत्ता, रहस्य और आने वाले कल की बिसात पर रची गई एक गहराती साज़िश का पर्दाफ़ाश।" },
+            { title: "क्यो करते है हम पूजा?", author: "By Mahima Srivastav", lang: "Hindi", genre: "Inspirational", readTime: "15 Mins", url: "https://manie-book.online/why-puja.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaKovyz9UYkQ3xzLE7U8MIuq2btLseD1aXQwOeoKG9VRCQNazWuFZ0ics0M2shNO8W2CHnlPzE9FEemKRoaeSegj6JT7RZLM8fFqNpmJpppbw8KYvl_BGkSacZvlJ12PJD1lOG-08u1CkzxoeVuvfuX9a_fkqrATRWiekkNKbyhPh46bOKY7TPfu2GUFHK/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "आस्था, विज्ञान और भारतीय परंपराओं के पीछे छिपे आध्यात्मिक और मानसिक महत्व की सरल व्याख्या।" },
+            { title: "COURTROOM 302", author: "By Manish Chaudhary", lang: "Hindi", genre: "Thriller", readTime: "28 Mins", url: "https://manie-book.online/courtroom.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4kUGF8Mg2sFEy4yIzFtaNwfS4BZstvsqbTvYSSjc7pwBJ35AWuYaC1gggDfgzyV2Bo7dXEPnfaTPldmxtmkL3Z0qokqnz5j_sQj6cdWni-LnBc3wxYDCTssSoqXBm4UjNu5cun6ik-RGt6fhY8sVcvKvlPNPlOoKKwsJYCpuWKdMk2sCwt_1N_VSKduhC/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", badge: true, synopsis: "एक पेचीदा केस, गवाहों के बदलते बयान और अदालत के भीतर सच की तलाश की रोमांचक कहानी।" },
+            { title: "Still I Rise Again", author: "By Neelam Singh", lang: "English", genre: "Inspirational", readTime: "20 Mins", url: "https://manie-book.online/rise-again.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmlLBWl_4wWe0eGbNM_HX2q_2LFUMNdL5dLg7WiZPKhyDYaVeA6ix0FLVRsDeB7wIpezrDmkVLGti1ukplFHMwCyTDRSq0a7kPYa-PZxyF6zaxY-csZ30obiJ680Z4CCgVId2RtWCAiKeStxfqE4ES16xQGUX8C5xIIFJtMcIpPMcAVWs1USagy_YLnNwW/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "An inspiring journey of resilience, self-discovery, and finding strength after life's toughest storms." },
+            { title: "इश्क़ अधूरा सा", author: "By रचना चौधरी", lang: "Hindi", genre: "Emotional", readTime: "17 Mins", url: "https://manie-book.online/ishq.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEig7m10kdXu-whz5BrLid5_xK6q5U0KYfhcyWcM7T-YOUW4__jDx2X6vQkxxrFZtOYCZj3t7zGVIB-XSIm-ykZX9jV-mLx962A9L3faYpFWdCgCwjVRrwPjcIvtxKkCB4YjIRR6BS7MX66wKNMwikPADxiVXien1XH7vK55_dnDIxg7H2MUerHBUdtefE13/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.png", synopsis: "कुछ मोहब्बतें मुकम्मल न होकर भी पूरी ज़िंदगी की सबसे खूबसूरत याद बन जाती हैं।" },
+            { title: "बदलती दुनिया, बदलते हम", author: "By अरविंद शिदें", lang: "Hindi", genre: "Inspirational", readTime: "19 Mins", url: "https://manie-book.online/badlti-duniya.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIujDZG088MOVFt2gjpGityYVR4HDBrPVxFCX06XctN6aEU1VqCuJyg6zVI-XmThVpOkQwC12Tosf_m3QECus1ZDx8XIodr30m4EsYsUq7FVCS_4DaxjZEuEKH4tDKYvAeYx-tqrUKpLEddvr_rWhsuDRGeOlu-9HhyphenhyphenwOJetge_lhI2jnoTkQkMhEGuhQF/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "आधुनिक दौर की तेज़ रफ़्तार ज़िंदगी और बदलते मानवीय मूल्यों का सटीक विश्लेषण।" },
+            { title: "Think Like A Thinker", author: "By Manish Chaudhary", lang: "English", genre: "Inspirational", readTime: "22 Mins", url: "https://manie-book.online/think-like-thinker.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbTG4o4HaUFd4Rh9sXMCHTYKKhvY4exlxqoevvRiVYJmZti7q_ChsrF40jganvZ_TLAlMqXenulioO4HwMlhM3iF1ZrPBXNfv-vgAwI2rZCNJNrYoL9tvLe8NeAe5Fj9VpjF4Nu8glkAeWnIExNk2C6rVkiVd0yZwHApFmBJZ6uM4uGdwIr2-ZqKb2brZP/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "Practical mental models and clarity frameworks to help you make sharper decisions in work and life." },
+            { title: "आईने से आगे", author: "By अनुजा गुप्ता", lang: "Hindi", genre: "Inspirational", readTime: "16 Mins", url: "https://manie-book.online/aaina.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiYOsK1lCRVzmM0YVKdROuEEbMqB9DygHRxrz2bGGeSsqX6Jo3Yc7WdX2K7QHOX3Vvr2BZkjmYk3dLu9-HRDxAyYFvUdcbUQmYTTmJHBgU6kXex9R4oXzhYX3BFy4aYYnpQuxd-ZbfRj0jXLcUgiCV-GTmryHzOQE5ROVVhoe2UjoTodjbGy1H8eEZg6bkl/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "बाहरी दिखावे से परे अपने असली वजूद को पहचानने की एक प्रेरणादायक यात्रा।" },
+            { title: "भगवान और मनुष्य", author: "By योगेश सारस्वत", lang: "Hindi", genre: "Inspirational", readTime: "21 Mins", url: "https://manie-book.online/bhgwan.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8kbhxLRR96nCHnYB5DS9HKnzCjs8rbEk9LVgQzll6A0dOtqIFpJMMqMpCqUodUWSOszca3sR2-IaWYiQwbNMDjtqbM_ZnMQb3J4s1zRgwla_F56zM_XF_IBwCO99NREYSKBtMROSMKz2PalTb5vNN233sCRKSiftH68lwDWie4kriF37GsVMM3LjGDCgC/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "ईश्वर, कर्म और इंसान के भीतर की अच्छाई के बीच के गहरे संबंध पर आधारित दार्शनिक रचना।" },
+            { title: "Thinking Machines", author: "By Anurag K Reddy", lang: "English", genre: "Inspirational", readTime: "24 Mins", url: "https://manie-book.online/thinking.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbKeDfujxGJ_ytuM_wOk75J5tgGwcznTy8D7UwnR6cHX7HEFp0BOBh1pomOG_vXRZXokdRVCHHEGFB1spQU4cwGtGU-1A7ZEbldAmS9NQeFviHcJPPYlIn1WKOjgzmmhGd9VsaQVsGQS-oQfQPoUZ9QhbGrKgEogkUrbqGNz8xbTWOO4_xOcJ38Rl_oG0p/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "A clear and engaging look into how Artificial Intelligence is reshaping human creativity and the future." },
+            { title: "When Love Stayed…", author: "By Neelam Singh", lang: "English", genre: "Emotional", readTime: "19 Mins", url: "https://manie-book.online/till-the-end.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJkUsWNmR9x4YGieTaD1be7w5dEURkNv-CeVkUip95HXLd3LDj01Hn6dtfP5LfHzWQ8V9K968EwcGiqYqfRcXbF58SmoSMfwsFJuprrGWxZsGRtinITwI6zL0OJ_-IuiT6-0yKYvOGo5E4A-uN447_PvIPVtE7y2ubqyhMM7MNtg-DATHWSyGg2jyrK6oR/s16000/F38677D8-9B1F-4FC5-81BB-6A5D4BB27A78.png", synopsis: "A heartwarming tale of devotion, patience, and unconditional love that endures every test of time." },
+            { title: "She Has Returned…", author: "By Pankaj Kumar", lang: "English", genre: "Thriller", readTime: "23 Mins", url: "https://manie-book.online/Returned.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMVVVuy0z93xEXSI-wPQHCyUu7wGVc48e7lHaGraFmAE_Zm9YVP6ABgWzu0OnZXPcHuaCOa5wlGo3nQrsIaYCmR1MP26xbJELE6NEyirGQ1cZaKRNZ8WtFirpu2HTa0kcpAkDVlONISe-C7voNV8Uw9geEg90DFlemDIi2VmO6mRCqvxrFD1RfUmxkAgUd/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "A suspenseful mystery about an unexpected return that turns quiet lives upside down." },
+            { title: "रिश्तेदार ख़बरदार", author: "By श्रुति तोमर", lang: "Hindi", genre: "Emotional", readTime: "15 Mins", url: "https://manie-book.online/ristedar.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBZfLJxIaoSKv5D1IMXIE2QTwvlo-SiibZn7Q0anm4KnAQ2Qmm1qPc0Fxpo8Ct5X5t8-mhnbbdeyro1OEQ-L_Wj_MzMEaw6IU-zEsBoYMnZDa3ys1wGVNmyxKyT97qVEfaKVnZtJd16Uuc58P7aFN7yfrXGcYdjUgUhXh6UBGSFoxwn_TXW1ELJ3ErBq0H/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "रिश्तेदारों की मीठी बातों और नोकझोंक पर आधारित एक मज़ेदार और गुदगुदाने वाली व्यंग्य रचना।" },
+            { title: "दो रास्ते", author: "By उन्नति शर्मा", lang: "Hindi", genre: "Emotional", readTime: "16 Mins", url: "https://manie-book.online/do-raste.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizpMlugCOtwNBMUHxdft72zVoLiH7gBEbaQ2iJOyDW5RxtEnc5GDkgP81Kcb1X5eaQZRzeUIw1ZZD0iUdxh4I3LCCx3WCipUqBcm1xnjI6LO6E06LMdP6WmkJa6ySs9xh4dFMOvd2LT3Oq1KLIteQg6tCaLCl5RAV9_bunxjXlnMlzSSKtOTI1KfgdLo9c/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "ज़िंदगी के उस मोड़ की कहानी जहाँ एक सही फ़ैसला पूरी तक़दीर बदल देता है।" },
+            { title: "अमरता की कीमत", author: "By Vijender Singh", lang: "Hindi", genre: "Thriller", readTime: "24 Mins", url: "https://manie-book.online/amrata.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIsRL_5rjeCdKy-Vq46neXC5wA1nyOpqnGYG5eF4Kmikj21ObvSU6GKfZbHsuoSUN1Ctd52lAuQK_xUDCVpvwxfFtN46nB-26rh7iLxJIRbiEiGtv8OZOpGDxoQxqKN_9VMXRF1U5VdS-Tfzv_21lA9I4Gl1toerGpq5eZatAkpUzD60hUC22kI9BqzhdP/s2622/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%204.jpeg", synopsis: "अगर इंसान को अमरता मिल जाए, तो क्या वह वरदान होगी या सबसे बड़ा अभिशाप?" },
+            { title: "वर्दी के उस पार", author: "By Manish Chaudhary", lang: "Hindi", genre: "Emotional", readTime: "22 Mins", url: "https://manie-book.online/vardi.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNClR3ODYJRzVNmjVfRONyB9eW5KusWWjUuupfIV_O2K_00ZpYnJpzU5EoGV8aIS6WcBaQfEI4ZMOm4ztNntD2y70LJBWxqXSDtJimIYVGGCtNjAlPqVTTovfGJeqkE6USLf3HIv1H32IVpA0lOqsuta_8bh4NZV6a5ZHrxp3D1_-8s-iZr0h_4GK3hJQr/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%205.jpeg", synopsis: "खाकी और फ़ौजी वर्दी के पीछे धड़कते एक संवेदनशील इंसान और उसके परिवार के त्याग की कहानी।" },
+            { title: "Silent Eyes", author: "By Monika Sharma", lang: "English", genre: "Emotional", readTime: "18 Mins", url: "https://manie-book.online/silent-eyes.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjn7LnnloKIVV8ccthkzilMm7CK8bpMSqw2YUUnbeJ4gDN2SSLbifUlW5Oq3edI43mxbH1zhQd9t74Wtz291_Ay5Jvc5tRlIN5QQfuQq0QCvijf328M4FJikTdwT6YkZVpuWqfuLASCFC3zwvtTN9T13Nhwtg33UTAFODlheBmUKzrZD5kuUV1Q9_3KW302/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "When words fall silent, eyes speak the deepest truths hidden inside the human heart." },
+            { title: "वक्त की धार", author: "By नवनीत गुप्ता", lang: "Hindi", genre: "Inspirational", readTime: "19 Mins", url: "https://manie-book.online/waqt.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjqVPwXuFAVU8RAqH6qukWu_XifCXB5kZkElVDsGiedudyeyLVZhyjxxEEIT1GZu2xo9wgACGjLGPa21ExV5J2hI0f_XECSItLk6wcWIkudefcVuk1CSd4VRZpAye84gy3vaQ3EndsM27L_VwqCz7TwgvOZ-W_wxeGkWg4ffisBOEGCKcDR18Fh4VnttM9g/s16000/CHAPTER%201%20—%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "समय के साथ बदलते हालातों और संघर्ष से जीतकर निकलने की एक सशक्त गाथा।" },
+            { title: "EMOTION EK HAWA KI TARAH", author: "By Manish Chaudhary", lang: "Hindi", genre: "Inspirational", readTime: "16 Mins", url: "https://manie-book.online/emotion.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuKb9WGwm3BOHt2qDZSEyD_Z3InCBKsPndBbuoUV1xjksZFxp18_XHrGKDXBbUFBWXX8ttKeyC9y2Ovk32nDz2b_MQfv9Gn4rvdk-k-AVC_elGAiTvKCl2mWdDGiR90S_GuYs9uK99OOH5z3-tjPKZNXY_NUji2ewIb5QLLydCG-lgVzrvpc8fTXfyQrZV/s2622/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%201.jpeg", synopsis: "हमारी भावनाएँ हवा के झोंके की तरह होती हैं — उन्हें समझने और संतुलित रखने का सरल विज्ञान।" },
+            { title: "जंगल की परछाई", author: "By विवेक अवस्थी", lang: "Hindi", genre: "Thriller", readTime: "21 Mins", url: "https://manie-book.online/jungle.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiR1tOO2r_muhHC2u4bA133NO_VTFVGFpYpl56OrrIXq7YHVAeuYFM4F3pG9E_rgVkWfvnMio2iKpGeENQ4jDitQAaAVp-A7jDIaDsXZdGM4RGDb9W2Xf2H5JO0lhwK0VGjeNNsNqcre3ma-DlZweq0jObDxfzQKb0ufFBRH4OfEh9TgJY7sPaAFWQCHu5A/s2622/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%203.jpeg", synopsis: "घने जंगल की रहस्यमयी रातों में छिपे डर और रोमांच की एक रोंगटे खड़े कर देने वाली कहानी।" },
+            { title: "लाल बर्फ की रात", author: "By एंथनी डिसूजा", lang: "Hindi", genre: "Thriller", readTime: "23 Mins", url: "https://manie-book.online/lalbarf.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZG_-oOFl6D-LPvI_sAtp8EpBm5SKxyf-9ABePe7IiDnbYVRMyi8uIwZJ7hRx3-jqdq8NDbH4nzj8jsx2BPe4OyV-jM-KQnQJe3lgtELefm0Vxl554ChURmSDYQIi04N9GXOXUNlXSxQNWXk5VDHR7mARkBejkNNq7HzLQzO5cwGLi9N1ZOzWvRjoASbXm/s2622/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%206.jpeg", synopsis: "बर्फीली वादियों में एक तूफ़ानी रात और एक अनसुलझे रहस्य की जांच।" },
+            { title: "खुद से जीत", author: "By विवेक अवस्थी", lang: "Hindi", genre: "Inspirational", readTime: "17 Mins", url: "https://manie-book.online/jeet.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYEvExd11yP_9Wr9PyZT-cClMllgu3_xy2mSsbqlIeAb1fIJG65vNSCbWA51DlmaheNvy6UqklaEo1OzNIdl6FBqUcN1Mh-f6B15Eyzdy0-QohG2kt6FVMi06CRJBk-gptjBfcP_XvB4N2X-jj9YIp8jnRNa-gjdQbM_HLD1zZsn8XE3REsSk7lEpBJRkV/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "दुनिया जीतने से पहले अपने भीतर के डर और आलस्य को हराने की प्रेरक कहानी।" },
+            { title: "ख़ामोश दीवारें", author: "By विकास दुबे", lang: "Hindi", genre: "Thriller", readTime: "20 Mins", url: "https://manie-book.online/khamosh.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4oGUfBK3BaCJM070taC74gIfCygJgp39jGyuT2k8cwLeHRiEerDdPFgDQFm41BCRzrUJbzMiiZhLllnxvHlIwfqF8sM88vcuC0IurorQ_-CvcY-WrdPQX2BsZ3VzjNnq2gXdl-1UkBfnUHJOtm2rbh1Izf8J-uxu7jFAhuTwkFW9rIFv_6EfthupVpm1c/s2622/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%208.jpeg", synopsis: "एक पुराने घर की दीवारों में दफ़न राज़ और पारिवारिक रिश्तों की अनकही दास्तान।" },
+            { title: "TWO LIVES, ONE PERSON", author: "By Manish Chaudhary", lang: "English", genre: "Emotional", readTime: "24 Mins", url: "https://manie-book.online/two-person.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAdwVanqCKjxoSSTIiHpn1kcJm5f58N4maIpq35VZppyHlncwjBCMLjsamQrl0TTyBEk2XzLTR180dAdvnowbFPCYEjd2DSwvKnP6Eq5o1hofkaTOVTiatNOD6hgwzE1IX9Z_4v_5irVjTG9JY1snT764baXGtoLo-pok14rM8cEESA98nAtzZNUhjPhsR/s2622/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%209.jpeg", synopsis: "A psychological drama exploring dual identities, hidden responsibilities, and the search for one's true self." },
+            { title: "THE TASTE OF STRUGGLE", author: "By Manish Chaudhary", lang: "English", genre: "Inspirational", readTime: "20 Mins", url: "https://manie-book.online/taste.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNvVaOKeBpgiCg2bKPRwEekpNMeJmIQJehjAHdJsHK94TH1PbJ2bx3zrBns0G0V6RZidO2q18hrRSAgcDAC2DiSOM5KeDCQIwsPj3BhqBgZS5Bu2BpZ1H8V6agRmbTrBf7FiTqyU2iIqhZZoZXNlecAf7AqhlTZSS-xCx06Q_al-s-RjB8ww1DoxL5pTIB/s2622/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%2013.jpeg", synopsis: "Every success story begins with silent hard work. An inspiring account of turning setbacks into stepping stones." },
+            { title: "बीते कल की क़ीमत", author: "By मनीष चौधरी", lang: "Hindi", genre: "Emotional", readTime: "19 Mins", url: "https://manie-book.online/beete-kal.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgh_cIH65hMi_Pwm5gt2pmcgn2lFzPjsbiAC0t3QaLGikzUwcVeUd0Jqqob4hyphenhyphen6hi1GNMZCFudhYsyD7WaMmG5NzukDMvMIXYMeiKF33_ovVGIodPpd9j_YXMcCzoqYzyPBF1KZtrpqgrr3vcqypKAZfCkejP6htarY2LTh4FruzvyaZlRDq72rhyphenhyphenT3nbrf/s2622/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%2014.jpeg", synopsis: "अतीत में लिए गए फ़ैसले जब वर्तमान के सामने आकर खड़े होते हैं, तो उनकी क़ीमत चुकानी ही पड़ती है।" },
+            { title: "त्रिलोकनाथ शंभूः", author: "By मनीष चौधरी", lang: "Hindi", genre: "Inspirational", readTime: "15 Mins", url: "https://manie-book.online/triloknath-shambhu.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWgMU8myn9LbMfqjRvAIbQb-IjTc0NoESeYsRw7GrcDF5RmdBQv_6dBzhtgCcmkReOe-XS34qr9Wl-o3V0D8rtdmI8ryXLY5JD7_TcGbNnr8YVdAZIlPIP6f8m_1MEllgaS6dyeGLatvJyCU9pxaZ7V83aPDk0dllYQfBxrVSidUIxQ1ZfZnJfg9447mbe/s2622/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%2015.jpeg", synopsis: "देवाधिदेव महादेव की महिमा, भक्ति और आध्यात्मिक ऊर्जा से ओतप्रोत एक पवित्र रचना।" },
+            { title: "HASTE HASTE SOCHNE LAGE", author: "By Aditya Reddy", lang: "Hindi", genre: "Inspirational", readTime: "16 Mins", url: "https://manie-book.online/haste.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6sg15pEmWWgyUAMQpPFs3eYomr2GtfCMG2WEIWyE7wkTp-kLZwadxhG_e8G_85lN1DEWNctvVGxwtagRrE_-x_DnaWxM2BtSn3B-iCUyqjYaqF1EkIRF__9Cqt9kC1i_v91m1DaSamPqUQsyzRqndjPRfj-TmAMnU2KpOAZvxuKt8LxwPizA0VODZpZNF/s16000/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg", synopsis: "हँसी-मज़ाक के अंदाज़ में ज़िंदगी के गहरे सबक सिखाने वाली एक हल्की-फुल्की मगर असरदार किताब।" },
+            { title: "THE CHILD WHO WASN’T MINE", author: "By Manish Chaudhary", lang: "English", genre: "Emotional", readTime: "22 Mins", url: "https://manie-book.online/thechild.html", img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEht8BwvoHsfW6sJ21SXY9P7x3hjYDUtI_b1Tv-_TFMZe4ZZS5WUmVVQ1rlb954QDkMLDP_BXKJ1OSdu8M9RtsdlQg-mwS5v7W4xTnHKYsrWiaxMhbT5k6AeoMyKup6KUjTR0tLjZyOoT4793ibQrloVW2Psi8xw6KLwkMOlZBfDvkF1YibfBPMfT5CoykjU/s2622/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart%20-%2011.jpeg", synopsis: "An emotional story proving that parenthood is defined not by blood, but by unconditional love and sacrifice." }
         ];
 
         /* ================= BOOKMARK / MY SHELF STATE ================= */
@@ -4033,8 +4256,26 @@ img, svg {
 
             revealItems.forEach(item => observer.observe(item));
 
+            // Apply Hero Background Image & Opacity from SITE_EASY_CONFIG
+            if (SITE_EASY_CONFIG.heroBackgroundImageUrl) {
+                document.documentElement.style.setProperty('--hero-bg-image', `url('${SITE_EASY_CONFIG.heroBackgroundImageUrl}')`);
+            }
+            if (typeof SITE_EASY_CONFIG.heroBackgroundOpacity !== 'undefined') {
+                document.documentElement.style.setProperty('--hero-bg-opacity', String(SITE_EASY_CONFIG.heroBackgroundOpacity));
+            }
+
+            // Apply Popup Active/Offline & Image/Link from SITE_EASY_CONFIG
             const popup = document.getElementById('autoPopup');
-            popup.style.display = 'flex';
+            const popupImg = document.getElementById('autoPopupImage');
+            const popupLink = document.getElementById('autoPopupLink');
+            if (popupImg && SITE_EASY_CONFIG.popupImageUrl) popupImg.src = SITE_EASY_CONFIG.popupImageUrl;
+            if (popupLink && SITE_EASY_CONFIG.popupTargetUrl) popupLink.href = SITE_EASY_CONFIG.popupTargetUrl;
+
+            if (SITE_EASY_CONFIG.popupActive) {
+                popup.style.display = 'flex';
+            } else {
+                popup.style.display = 'none';
+            }
             document.getElementById('closePopupBtn').onclick = () => popup.style.display = 'none';
             popup.onclick = (e) => { if (e.target === popup) popup.style.display = 'none'; };
 
