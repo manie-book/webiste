@@ -1,0 +1,3152 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Mani E-Book — Read Full Digital Book Online">
+    <meta name="author" content="Mani E-Book">
+    <title>Mani E-Book</title>
+
+    <!-- Website Favicon Icon -->
+    <link rel="icon" type="image/jpeg" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+    <link rel="apple-touch-icon" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- =========================================================================
+         YAHAN SE EK HI JAGAH PAR BOOK TITLE AUR VIEWS BADLEIN (SIRF YAHI EDIT KAREIN)
+         ========================================================================= -->
+    <script>
+        const BOOK_SETTINGS = {
+            bookTitle: "The Child Who Wasn’t Mine",   // <-- Book Title yahan badlein
+            bookViews: "15K",                        // <-- Views yahan badlein (jaise "250K" ya "1.2M")
+            coverImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNr5383ulUBhDpqRe_LAgxXpgpsrvOD2XsC2kS3RwwnTREI0f_fuKrWhyeuuUpcs1DSUCY5M011NMAd_NojYjN0DzSJq7OoXJ86FncYv_Y197UlPd-sku6ltVrQEbZh49DVr6gD4WkkdXnFaEcnF1muxKbi66akjcVwnh1arjkX-jJBGPs8XECLkAkkpH5/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg",
+            headerBannerUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0abkHZK3GUaez6mw3pOI7LBx62_3ygUasiWWg0lxcjqzSXCwqlXwflBcPvo30bzIJTX5slboY2LFtcqW-0b6vrvIDlBSsFSlT8nuTpf11u7GK_uFqx1KYzcAEK0aFC9FxOb95j6EwrfuAvOkFyep_OWRGWJLyCjosEfK89LzK9_wuZvbx1t00-aeXtiRm/s1600/start.jpg",
+            siteLogoUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipa2JUqgSdfGTpJvsbhv3CLA1a_r4ReqpLK3Np6aKsQIePitUtvcLnunyfpVeOg5Enuu9LiVwHsuX4hWeq_bokbSE3aB5SHxcWEId95mIul4-Rn_daTv7aInRcR-PP3eKcbnjeDM3qR5OOVAnHp2hX47ZmYfr3kgPd7CEjSyf6DGUb17pVWpPy7i7JLxQ3/s1600/Add%20a%20heading.png"
+        };
+    </script>
+
+    <style>
+        /* ================= GLOBAL RESET & STRICT SECURITY LOCK ================= */
+        :root {
+            --primary-navy: #1e3a8a;
+            --primary-blue: #2563eb;
+            --accent-orange: #f17329;
+            --accent-gold: #d97706;
+            --surface-bg: #f1f5f9;
+            --text-dark: #0f172a;
+            --text-muted: #475569;
+            --footer-red: #d32f2f;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Segoe UI', sans-serif;
+            background-color: var(--surface-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+            touch-action: pan-x pan-y !important;
+            -ms-touch-action: pan-x pan-y !important;
+            -webkit-text-size-adjust: 100% !important;
+            -webkit-user-select: none !important;
+            -moz-user-select: none !important;
+            -ms-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+        }
+
+        img, svg {
+            max-width: 100%;
+            display: block;
+            -webkit-user-drag: none !important;
+            user-drag: none !important;
+            -webkit-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+            pointer-events: none !important;
+        }
+
+        /* ================= 1. TOP UTILITY BAR (DATE & TIME) ================= */
+        .top-utility-bar {
+            width: 100%;
+            background: linear-gradient(90deg, #0f172a 0%, #1e3a8a 100%);
+            color: #ffffff;
+            padding: 8px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12.5px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .utility-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #e2e8f0;
+        }
+
+        .utility-badge {
+            background: rgba(241, 115, 41, 0.22);
+            border: 1px solid rgba(241, 115, 41, 0.55);
+            color: #fdba74;
+            padding: 2px 10px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 11px;
+        }
+
+        .top-utility-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 600;
+        }
+
+        /* ================= 2. MAIN STICKY HEADER ================= */
+        .main-header {
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+            position: sticky;
+            top: 0;
+            z-index: 9990;
+        }
+
+        .header-inner {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 8px 22px;
+            min-height: 64px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .site-logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .site-logo img {
+            height: 46px;
+            width: auto;
+            border-radius: 6px;
+            object-fit: contain;
+        }
+
+        .nav-right-group {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-left: auto;
+        }
+
+        .navbar-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            list-style: none;
+        }
+
+        .navbar-links a {
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 600;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+
+        .navbar-links a:hover {
+            color: var(--accent-orange);
+        }
+
+        .saved-shelf-btn {
+            background: #eff6ff;
+            color: var(--primary-navy);
+            border: 1px solid #bfdbfe;
+            padding: 8px 13px;
+            border-radius: 999px;
+            font-size: 12.5px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            white-space: nowrap;
+            transition: all 0.2s;
+        }
+
+        .saved-shelf-btn:hover {
+            background: var(--primary-navy);
+            color: #ffffff;
+        }
+
+        .saved-count-pill {
+            background: var(--accent-orange);
+            color: #fff;
+            font-size: 11px;
+            padding: 1px 7px;
+            border-radius: 999px;
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 23px;
+            color: #1e293b;
+            cursor: pointer;
+        }
+
+        .mobile-nav-close-row { display: none; }
+
+        /* ================= 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE ================= */
+        .full-bleed-header-banner {
+            width: 100vw;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: linear-gradient(90deg, #1b100a 0%, #2d1a10 50%, #1b100a 100%);
+            line-height: 0;
+            position: relative;
+        }
+
+        .full-bleed-header-banner img {
+            width: 100%;
+            height: clamp(82px, 21vw, 300px);
+            max-height: 300px;
+            object-fit: fill;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .full-bleed-header-banner img {
+                width: 100%;
+                height: clamp(78px, 21vw, 155px);
+                max-height: 155px;
+                object-fit: fill;
+                display: block;
+            }
+        }
+
+        /* ================= 4. FULL-SCREEN BORDERED CONTENT READER CONTAINER ================= */
+        .reader-main-wrapper {
+            width: 100%;
+            padding: 18px 18px 28px 18px;
+        }
+
+        .reader-border-box {
+            width: 100%;
+            background: #ffffff;
+            color: #0f172a;
+            border: 2px solid #cbd5e1;
+            border-radius: 14px;
+            box-shadow: 0 10px 32px rgba(15, 23, 42, 0.08);
+            overflow: hidden;
+            transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+        }
+
+        .reader-border-box.theme-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .reader-border-box.theme-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .reader-border-box.theme-dark {
+            background-color: #0f172a;
+            color: #f1f5f9;
+            border-color: #334155;
+        }
+
+        /* ================= TOP BAR ABOVE TEXT: AI VOICE + THEME BOXES ================= */
+        .reader-controls-bar {
+            width: 100%;
+            padding: 14px 24px;
+            background: rgba(15, 23, 42, 0.04);
+            border-bottom: 1.5px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .reader-border-box.theme-cream .reader-controls-bar {
+            background: rgba(180, 145, 85, 0.12);
+            border-bottom-color: rgba(180, 145, 85, 0.35);
+        }
+
+        .reader-border-box.theme-dark .reader-controls-bar {
+            background: #1e293b;
+            border-bottom-color: #334155;
+        }
+
+        .ai-voice-toolbar {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .ai-voice-btn {
+            background: linear-gradient(135deg, #f17329 0%, #ea580c 100%);
+            color: #ffffff;
+            border: none;
+            padding: 9px 18px;
+            border-radius: 8px;
+            font-size: 13.5px;
+            font-weight: 800;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(234, 88, 12, 0.28);
+            transition: transform 0.15s ease, background 0.2s ease;
+        }
+
+        .ai-voice-btn:hover { transform: translateY(-1px); }
+
+        .ai-voice-btn.playing {
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            box-shadow: 0 4px 12px rgba(22, 163, 74, 0.32);
+        }
+
+        .ai-voice-btn.paused {
+            background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.32);
+        }
+
+        .ai-voice-stop-btn {
+            background: #dc2626;
+            color: #ffffff;
+            border: none;
+            padding: 9px 13px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .ai-voice-stop-btn:hover { background: #b91c1c; }
+
+        .ai-speed-select {
+            background: #ffffff;
+            color: #0f172a;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .ai-speed-select {
+            background: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        .ai-audio-wave {
+            display: none;
+            align-items: flex-end;
+            gap: 3px;
+            height: 16px;
+            padding: 0 4px;
+        }
+
+        .ai-audio-wave.active { display: inline-flex; }
+
+        .ai-audio-wave span {
+            width: 3px;
+            height: 100%;
+            background: #16a34a;
+            border-radius: 2px;
+            animation: audioWaveBounce 0.7s ease-in-out infinite;
+        }
+
+        .ai-audio-wave span:nth-child(2) { animation-delay: 0.15s; }
+        .ai-audio-wave span:nth-child(3) { animation-delay: 0.3s; }
+
+        @keyframes audioWaveBounce {
+            0%, 100% { height: 4px; }
+            50% { height: 16px; }
+        }
+
+        .ai-voice-status-text {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #475569;
+        }
+
+        .reader-border-box.theme-dark .ai-voice-status-text { color: #cbd5e1; }
+
+        .theme-switcher-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .desktop-theme-boxes {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .theme-box-btn {
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+            border: 2px solid transparent;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+        }
+
+        .theme-box-btn:hover { transform: translateY(-1px); }
+
+        .theme-box-btn.box-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .theme-box-btn.box-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .theme-box-btn.box-dark {
+            background-color: #0f172a;
+            color: #ffffff;
+            border-color: #475569;
+        }
+
+        .theme-box-btn.active-theme {
+            border-color: var(--accent-orange) !important;
+            box-shadow: 0 0 0 2px rgba(241, 115, 41, 0.28);
+        }
+
+        .mobile-theme-dropdown {
+            display: none;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            border: 1.5px solid #cbd5e1;
+            background-color: #ffffff;
+            color: #0f172a;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .mobile-theme-dropdown {
+            background-color: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        /* ================= FORMATTED STORY CONTENT AREA ================= */
+        .story-content-area {
+            width: 100%;
+            padding: 28px 34px 36px 34px;
+            text-align: left !important;
+            font-size: 18.5px;
+            line-height: 1.85;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        .story-book-header {
+            text-align: left;
+            padding-bottom: 18px;
+            margin-bottom: 24px;
+            border-bottom: 2px solid rgba(148, 163, 184, 0.35);
+        }
+
+        .story-book-title {
+            font-size: clamp(24px, 3vw, 34px);
+            font-weight: 800;
+            color: var(--primary-navy);
+            line-height: 1.3;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-book-title { color: #fde68a; }
+
+        .story-book-meta {
+            margin-top: 6px;
+            font-size: 13.5px;
+            font-weight: 700;
+            opacity: 0.78;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .story-chapter-heading {
+            font-size: clamp(20px, 2.4vw, 25px);
+            font-weight: 800;
+            color: #b45309;
+            margin-top: 34px;
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 1.5px solid rgba(217, 119, 6, 0.35);
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-chapter-heading {
+            color: #fbbf24;
+            border-bottom-color: rgba(251, 191, 36, 0.35);
+        }
+
+        .story-sub-heading {
+            font-size: clamp(17.5px, 2vw, 20.5px);
+            font-weight: 800;
+            color: #1e3a8a;
+            margin-top: 24px;
+            margin-bottom: 10px;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-sub-heading { color: #93c5fd; }
+
+        .story-divider {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(148, 163, 184, 0.6), rgba(148, 163, 184, 0.1));
+            margin: 26px 0;
+        }
+
+        .story-paragraph {
+            margin-bottom: 14px;
+            text-align: left !important;
+            font-weight: 400;
+            padding: 3px 6px;
+            border-radius: 6px;
+            transition: background-color 0.2s ease;
+        }
+
+        .story-paragraph.dialogue-line { font-weight: 400; }
+
+        .story-paragraph.speaking-now,
+        .story-chapter-heading.speaking-now,
+        .story-sub-heading.speaking-now {
+            background-color: rgba(241, 115, 41, 0.16);
+            box-shadow: -3px 0 0 #f17329;
+        }
+
+        .reader-border-box.theme-dark .story-paragraph.speaking-now,
+        .reader-border-box.theme-dark .story-chapter-heading.speaking-now,
+        .reader-border-box.theme-dark .story-sub-heading.speaking-now {
+            background-color: rgba(251, 191, 36, 0.18);
+            box-shadow: -3px 0 0 #fbbf24;
+        }
+
+        .story-end-bar {
+            margin-top: 32px;
+            padding-top: 20px;
+            border-top: 2px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            text-align: left;
+        }
+
+        .story-share-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 11px 22px;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(22, 163, 74, 0.28);
+        }
+
+        .story-share-btn:hover { opacity: 0.94; }
+
+        /* ================= SAVED SHELF MODAL ================= */
+        .lib-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.82);
+            backdrop-filter: blur(6px);
+            z-index: 99995;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+        }
+
+        .lib-popup {
+            background: #ffffff;
+            width: 95%;
+            max-width: 520px;
+            padding: 24px;
+            border-radius: 16px;
+            position: relative;
+            text-align: center;
+            max-height: 82vh;
+            overflow-y: auto;
+        }
+
+        .lib-close {
+            position: absolute;
+            top: 10px;
+            right: 16px;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* ================= FOOTER ================= */
+        .site-footer {
+            width: 100%;
+            background-color: var(--footer-red);
+            color: #ffffff;
+            text-align: center;
+            padding: 26px 16px;
+            margin-top: 20px;
+            font-size: 14.5px;
+            font-weight: 600;
+        }
+
+        .site-footer p {
+            margin: 4px 0;
+            color: #ffffff;
+        }
+
+        .mani-toast {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%) translateY(90px);
+            background: #0f172a;
+            color: #ffffff;
+            padding: 11px 20px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 700;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+            z-index: 999999;
+            opacity: 0;
+            transition: transform 0.35s ease, opacity 0.35s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .mani-toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+
+        @media (max-width: 768px) {
+            .utility-left { display: none; }
+            .top-utility-bar { justify-content: center; padding: 7px 12px; }
+            .header-inner { padding: 7px 12px; min-height: 56px; }
+            .site-logo img { height: 38px; }
+            .mobile-menu-toggle { display: inline-flex; position: relative; z-index: 10051; }
+
+            .navbar-links {
+                display: none;
+                position: fixed !important;
+                inset: 0 !important;
+                width: 100vw !important;
+                height: 100dvh !important;
+                background: rgba(5, 8, 15, 0.96) !important;
+                backdrop-filter: blur(14px);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 22px;
+                z-index: 10050 !important;
+            }
+            .navbar-links.open { display: flex !important; }
+            .navbar-links li a { color: #ffffff !important; font-size: 22px !important; font-weight: 800; }
+            .mobile-nav-close-row {
+                display: block !important;
+                position: absolute;
+                top: 16px;
+                right: 20px;
+            }
+            .mobile-nav-close {
+                background: none;
+                border: none;
+                color: #ffffff;
+                font-size: 34px;
+                cursor: pointer;
+            }
+
+            .reader-main-wrapper { padding: 10px 10px 20px 10px; }
+            .reader-border-box { border-radius: 10px; }
+            .reader-controls-bar { padding: 10px 12px; gap: 8px; }
+            .desktop-theme-boxes { display: none !important; }
+            .mobile-theme-dropdown { display: inline-block !important; }
+            .ai-voice-btn { padding: 8px 12px; font-size: 12.5px; }
+            .ai-speed-select { padding: 7px 8px; font-size: 12px; }
+            .story-content-area { padding: 18px 16px 26px 16px; font-size: 16.5px; line-height: 1.78; }
+        }
+    </style>
+</head>
+<body>
+
+    <script type="text/plain" id="rawBookStoryText">
+
+
+
+
+
+
+Introduction
+
+Life often presents us with moments we cannot plan, people we do not expect, and responsibilities that arrive silently, without warning. The Child Who Wasn’t Mine is one such story—a story about love that transcends bloodlines, about devotion that defies societal expectations, and about a man who chose to give his entire life to a child not born to him.
+
+
+
+
+This book is not just about fatherhood. It is about choice, sacrifice, and the quiet courage required to stand firm in the face of convention. It explores the bond between a father and a daughter built purely on trust, care, and unwavering presence. It examines the beauty of raising someone freely, allowing them to grow into their own person, while also finding meaning in a life dedicated to another.
+
+
+
+Through these chapters, you will witness the extraordinary in the ordinary: the life of a man who never married, yet lived fully; a life where love became action, patience became strength, and silence became sanctuary. It is a story of mountains, solitude, and freedom—but above all, it is a story of human connection, and how one small act of compassion can shape a lifetime.
+
+
+
+As you turn these pages, I invite you to step into a world where love is deliberate, selfless, and transformative—a world where a child can truly belong, and where a father becomes more than a protector; he becomes a home.
+
+_______________________________________
+
+
+
+Author’s Note
+
+Every story has a beginning, but some begin in silence, in moments that seem ordinary yet change lives forever. The Child Who Wasn’t Mine is inspired by the quiet, transformative power of love—love that is chosen, not given by fate; love that grows not from obligation, but from the heart.
+
+
+
+
+Writing this book has been a journey of reflection, imagination, and deep emotion. Through these pages, I have tried to capture the bond between a father and a child—one that transcends blood, tradition, and societal expectations. It is a tribute to all those who give selflessly, who nurture without conditions, and who find meaning in the lives of others.
+
+
+
+To my readers, I hope this story reminds you that family is not always defined by birth, that love can be radical in its simplicity, and that the smallest acts of compassion can leave the most lasting imprints.
+
+
+
+Thank you for taking this journey with me. May this story inspire patience, understanding, and the courage to love without boundaries.
+
+
+
+— Manish Chaudhary
+
+
+
+_______________________________________
+
+
+
+Chapter 1 – The Child Who Wasn’t Mine
+
+
+
+The train had been running late since morning.
+
+Not the kind of delay that caused panic, but the slow, dragging kind that stretched time until every minute felt heavier than the last. The platform smelled of rust, tea, sweat, and something unnamed—perhaps the residue of thousands of journeys that had begun and ended there. People moved with practiced impatience, dragging bags, children, and expectations behind them. Voices overlapped: vendors calling out, porters arguing, passengers asking the same questions no one ever answered clearly.
+
+
+
+He stood near the edge of the platform, not too close, not too far—exactly where someone stands when they have nowhere urgent to be. He was not old, not young either. The kind of man whose face didn’t demand attention. Ordinary clothes, ordinary posture, ordinary silence. If someone were to describe him later, they would struggle to recall anything specific. And yet, he was the kind of man life had quietly been shaping for something extraordinary, without ever informing him.
+
+
+
+He was traveling alone.
+
+He always did.
+
+
+
+When the train finally arrived, it came in with a tired screech, metal protesting against metal, as if even it was exhausted from carrying so many untold stories. Doors opened. People poured out. Others rushed in. Chaos moved with a rhythm that only regular travelers understood. He waited. He always waited. Let the crowd thin, let the noise settle, let the urgency pass.
+
+
+
+That was when he noticed her.
+
+
+
+At first, she was just a shape near the compartment door—small, still, misplaced. A child, sitting on the floor, her back pressed against the cold metal wall of the train. She couldn’t have been more than four or five years old. Her hair was messy, tied loosely with a faded ribbon that had lost its color long ago. Her clothes were clean enough to suggest she had once belonged somewhere, but worn enough to tell a different story.
+
+
+
+She was crying.
+
+
+
+Not loudly. Not the kind of cry that demands immediate attention. It was softer, broken, as though she had been crying for a long time and was running out of strength. Tears slid down her cheeks silently. Her eyes were red, swollen, searching. She looked at every passing pair of legs as if hoping one of them would stop and turn back.
+
+
+
+He noticed her, and then—like most people—he looked away.
+
+
+
+Not because he was cruel.
+
+Not because he didn’t care.
+
+But because caring often leads to responsibility, and responsibility changes lives.
+
+
+
+He told himself what everyone tells themselves in such moments: Someone else will help.
+
+The railway staff would notice.
+
+A woman would stop.
+
+A family would take charge.
+
+Children get separated all the time.
+
+There must be a reason.
+
+
+
+He adjusted the strap of his bag and stepped into the compartment.
+
+
+
+Inside, the train felt no different from the platform—crowded, loud, indifferent. He found a seat by the window and placed his bag on his lap. The train hadn’t started yet. People were still settling in, still arguing over seats, still claiming spaces that didn’t belong to them.
+
+
+
+He stared out of the window.
+
+
+
+The platform slid into his view again.
+
+
+
+And there she was.
+
+
+
+Still sitting there.
+
+Still crying.
+
+Still alone.
+
+
+
+No one had stopped.
+
+
+
+People walked past her as if she were part of the station itself—another forgotten object, another inconvenience that didn’t belong to them. Some glanced at her briefly, curiosity flickering and dying in the same moment. Others didn’t look at all.
+
+
+
+Something tightened in his chest.
+
+
+
+He looked away again, forcing his eyes to focus on the tracks, on the electric poles, on anything that wasn’t a small child crying on a railway platform. He told himself not to interfere. He had his own life, his own limits, his own silence. Getting involved would mean questions, complications, consequences.
+
+
+
+The train whistle blew.
+
+
+
+A sharp, final sound.
+
+
+
+Passengers leaned out of windows, shouting goodbyes. Porters jumped off. Doors began to close.
+
+
+
+He looked again.
+
+
+
+The child stood up now, frightened by the movement. She stumbled toward the train, her small hand reaching out instinctively, as if the train itself were someone she trusted. Her mouth opened wider. Her cry grew louder—not screaming, but desperate.
+
+
+
+That was when he stood up.
+
+
+
+He didn’t think.
+
+He didn’t plan.
+
+He didn’t weigh the consequences.
+
+
+
+He simply moved.
+
+
+
+He pushed past knees and bags, murmured apologies no one heard, and reached the door just as the train began to move. He jumped down onto the platform, the suddenness of the action surprising even himself.
+
+
+
+The train pulled away without him.
+
+
+
+He didn’t care.
+
+
+
+He walked toward the child slowly, careful not to scare her. She looked up at him, eyes wide, fear and hope tangled together. She stepped back once, unsure, then stopped. There was nowhere else to go.
+
+
+
+He knelt in front of her, lowering himself to her level.
+
+
+
+“Where is your mother?” he asked gently.
+
+
+
+She didn’t answer.
+
+
+
+“Your father?” he tried again.
+
+
+
+She shook her head, barely perceptible.
+
+
+
+Her crying slowed, replaced by short, uneven breaths. She stared at him, studying his face, as if trying to decide whether he was safe.
+
+
+
+He had no training for this. No experience. No script. He simply held out his hand, palm open, not touching her.
+
+
+
+“It’s okay,” he said, though he wasn’t sure it was. “You’re not alone.”
+
+
+
+That was when she did something unexpected.
+
+
+
+She reached out and grabbed his finger.
+
+
+
+Not his hand.
+
+Just one finger.
+
+
+
+Her grip was tight, urgent, as if letting go might cause her entire world to disappear.
+
+
+
+Something inside him shifted permanently in that moment.
+
+
+
+He took her to the station office. That seemed like the logical thing to do. The right thing. The thing that absolved him of further responsibility. He explained what little he knew. The officials nodded, wrote notes, made phone calls that went nowhere. They asked the child questions she couldn’t answer. They waited.
+
+
+
+Time passed.
+
+
+
+No one came.
+
+
+
+Hours later, when it became clear that no frantic parent was racing through the station, the tone changed. Procedures were mentioned. Forms. Shelters. NGOs. Places where children went when they didn’t belong anywhere else.
+
+
+
+He listened quietly.
+
+
+
+When they tried to take the child from him, she screamed.
+
+
+
+Not a small cry this time.
+
+A full, terrified scream.
+
+
+
+She wrapped both arms around his leg, clinging to him with a strength that didn’t match her size. Her face pressed against his knee. Her body shook.
+
+
+
+“I don’t know why,” he would later say, “but I couldn’t let them pull her away like that.”
+
+
+
+He asked to take her himself.
+
+
+
+Just for a while, he said.
+
+Until things were sorted out.
+
+
+
+The officials hesitated. People like him didn’t usually ask for such things. He didn’t look dangerous, but he didn’t look prepared either. After hours of discussion, paperwork, and reluctant consent, they agreed—with conditions.
+
+
+
+He didn’t fully understand what he was agreeing to.
+
+
+
+He only knew one thing: when he picked her up in his arms, she stopped crying.
+
+
+
+She rested her head against his shoulder as if she had always belonged there.
+
+
+
+That night, he sat awake on a bench outside the station, the child asleep against his chest. He didn’t know her name. He didn’t know her past. He didn’t know her future.
+
+
+
+All he knew was that she was warm, breathing softly, and trusting him completely.
+
+
+
+Fear crept in slowly.
+
+
+
+What had he done?
+
+What was he going to do?
+
+How do you return to a life that no longer fits?
+
+
+
+When morning came, he tried to do the responsible thing again. He took her to an NGO on the outskirts of the city. The building was clean, the staff kind, the walls painted with bright colors meant to comfort children.
+
+
+
+The moment he stepped back, the child panicked.
+
+
+
+She cried, screamed, refused to be comforted by anyone else. She ran back to him every time they tried to distract her. It was as if some invisible thread tied her to him, and stretching it hurt her deeply.
+
+
+
+“She’s attached,” one of the workers said gently. “It happens sometimes.”
+
+
+
+He nodded.
+
+
+
+Attachment.
+
+
+
+Such a simple word for something so powerful.
+
+
+
+He visited again the next day. And the day after that. Each time, she clung to him harder. Each time, leaving became more painful—for both of them.
+
+
+
+Eventually, he stopped leaving.
+
+
+
+He took her with him when he left the city.
+
+
+
+They went where questions were fewer, where life moved slower, where the world didn’t insist on explanations. Toward the mountains. Toward silence. Toward a place where a man and a child could exist without being defined.
+
+
+
+He built a small house there. Nothing fancy. Just enough.
+
+
+
+He learned how to cook simple meals, how to tie her hair, how to tell stories he made up on the spot. He learned how to listen—to her laughter, to her fears, to the unspoken understanding that grew between them.
+
+
+
+Years passed quietly.
+
+
+
+He never married.
+
+He never explained himself.
+
+
+
+When people asked, he simply said, “She’s my daughter.”
+
+
+
+And no one questioned it.
+
+
+
+Because sometimes, the truth doesn’t need proof.
+
+
+
+That child was not born to him.
+
+She did not carry his blood.
+
+She did not share his name at first.
+
+
+
+But she carried his heart.
+
+
+
+And from the moment she held his finger on that railway platform, his life was no longer his alone.
+
+
+
+It belonged to her.
+
+
+
+_________________________________________
+
+
+Chapter 2 – Learning to Stay
+
+
+
+The mountains did not welcome him the way cities welcome newcomers—with noise, curiosity, and questions.
+
+They welcomed him with silence.
+
+
+
+The road that led away from the city narrowed slowly, as if the world itself was deciding how much of him it was willing to accept. Concrete turned into broken tar, then into dust and stone. Buildings gave way to trees, and trees to wide, open spaces where the sky felt closer than it ever had before. The child slept through most of the journey, her head resting against his chest, her small hand still gripping his shirt as if she feared waking up alone.
+
+
+
+He did not know why he had chosen the mountains.
+
+Perhaps because mountains do not ask.
+
+They do not interrupt.
+
+They do not demand explanations.
+
+
+
+In the city, people looked too closely. Even kindness came with curiosity. Here, distance itself acted like a shield.
+
+
+
+The house he found was barely a house at all—four walls, a slanted roof, a door that protested every time it opened. It stood slightly apart from the others, close enough that help was not impossible, far enough that privacy was respected. The land around it was uneven, dotted with stones and stubborn grass that refused to grow evenly.
+
+
+
+“This will do,” he told himself.
+
+
+
+The child looked around with wide eyes when he set her down. She didn’t smile, didn’t cry. She simply observed, absorbing this new place the way children do—without judgment, without fear, trusting the adult beside her to decide what was safe.
+
+
+
+The first night was difficult.
+
+
+
+He laid out a thin mattress on the floor for her, unsure if she would sleep alone. She didn’t. She crawled onto his mattress without asking, curled against his side, and fell asleep as if she had done this all her life. He lay stiff and awake, afraid to move, afraid to wake her, afraid of how natural it felt.
+
+
+
+He stared at the ceiling for hours.
+
+
+
+This is temporary, he told himself.
+
+It has to be.
+
+
+
+But days turned into weeks, and weeks into something that felt dangerously permanent.
+
+
+
+He learned quickly—out of necessity. How to wake up before sunrise to fetch water. How to light the stove without filling the room with smoke. How to make simple meals that a child would eat without complaint. How to wash clothes in cold water until his hands burned and went numb.
+
+
+
+The child followed him everywhere.
+
+
+
+She didn’t speak much at first. Words came slowly, cautiously, like guests unsure if they were welcome. But her presence was constant. If he stepped outside, she stood at the door. If he walked toward the stream, she walked beside him. If he sat down, she leaned against him, grounding herself in his stillness.
+
+
+
+Villagers noticed.
+
+
+
+They always do.
+
+
+
+At first, it was only glances—curious, measuring, silent. Then came the polite nods, the cautious greetings. Someone asked, casually, “Your daughter?”
+
+
+
+He paused for half a second.
+
+
+
+“Yes,” he said.
+
+
+
+The word settled into the air between them, solid and unquestioned.
+
+
+
+That night, as the child slept, he repeated it quietly to himself.
+
+My daughter.
+
+
+
+The fear did not leave him. It simply changed shape.
+
+
+
+He worried about things he had never worried about before. Fevers that came suddenly in the night. Scraped knees. Nightmares that made her cry out in her sleep. He worried about money, about schooling, about the future—an abstract concept that now felt uncomfortably real.
+
+
+
+When she fell sick for the first time, he panicked.
+
+
+
+A simple fever, the doctor said later. Nothing serious. But as the child lay limp in his arms, her skin too warm, her breathing shallow, something inside him broke open. He realized then how deeply entangled his life had become with hers. Losing her was no longer imaginable.
+
+
+
+He sat by her side all night, wiping her forehead, whispering reassurances she could not hear.
+
+
+
+“Stay,” he said, not knowing whether he was speaking to her or to fate.
+
+
+
+She stayed.
+
+
+
+As she grew stronger, she grew braver. Laughter returned to her voice. She chased butterflies, collected stones, asked endless questions about the world beyond the hills. He answered what he could and invented the rest.
+
+
+
+Sometimes she asked about her mother.
+
+
+
+He never lied.
+
+He simply said, “I don’t know.”
+
+
+
+She accepted that more easily than he expected.
+
+
+
+Children, he learned, do not always need answers. They need honesty.
+
+
+
+School came next.
+
+
+
+The village school was small, understaffed, imperfect—but it was a beginning. On her first day, she clung to his hand the way she had clung to his finger on the railway platform years ago. The teacher smiled kindly, promised to take care of her.
+
+
+
+When he turned to leave, she hesitated.
+
+
+
+He knelt in front of her, meeting her eyes. “I’ll be right here,” he said. “I always come back.”
+
+
+
+She studied his face carefully, then nodded.
+
+
+
+That promise became sacred.
+
+
+
+He never broke it.
+
+
+
+Life settled into a rhythm. Mornings were busy, afternoons quiet, evenings filled with stories and shared meals. The mountains watched silently as a man learned how to be a father without ever having planned to be one.
+
+
+
+He never spoke about sacrifice.
+
+
+
+Because to him, it didn’t feel like one.
+
+
+
+He did not miss the life he might have had. The marriage he never pursued. The freedom he willingly let go of. In her presence, those things seemed distant, almost irrelevant.
+
+
+
+What he gained was heavier, deeper, truer.
+
+
+
+Years passed like this—softly, without announcement.
+
+
+
+And somewhere along the way, the thought of leaving stopped appearing at all.
+
+
+
+He was no longer staying temporarily.
+
+
+
+He was staying because this was home.
+
+
+
+And she was the reason.
+
+_______________________________________________
+
+
+Chapter 3 – Becoming a Father Without a Name
+
+
+
+He did not wake up one morning and decide to become a father.
+
+There was no ceremony, no declaration, no moment where the world paused and acknowledged the change. It happened quietly, the way most irreversible things do—through repetition, responsibility, and the slow erosion of choice.
+
+
+
+By the time he realized it, the role had already settled into him.
+
+
+
+The child had begun to speak more freely now. Her words were no longer cautious fragments but full sentences, filled with curiosity and an innocence that felt almost fragile against the weight of the world. She asked about the mountains, about the birds that nested near the roof, about the scars on his hands. She asked why the moon followed them when they walked at night, and why some people had parents while others did not.
+
+
+
+He answered what he could.
+
+
+
+For the rest, he listened.
+
+
+
+Listening, he learned, was the first lesson of fatherhood.
+
+
+
+She never called him Papa at first.
+
+Not because she refused, but because she did not know how. Titles mattered less to her than presence. She followed him, trusted him, depended on him, but the word remained unspoken, hovering between them like a door neither dared to open.
+
+
+
+And he did not push.
+
+
+
+Names, he felt, should arrive naturally. Forced words carry weight they are not ready for.
+
+
+
+The villagers accepted them in their own quiet way. The mountains had a rhythm that discouraged interference. People noticed the details—the man who walked his daughter to school every morning, who waited outside during parent meetings even when other fathers went to work, who learned to braid hair awkwardly but with great concentration.
+
+
+
+Some admired him silently.
+
+Some pitied him.
+
+Some disapproved.
+
+
+
+No one said anything openly.
+
+
+
+He was grateful for that.
+
+
+
+The first real test of his resolve came during a school function. Parents gathered in the courtyard, mothers adjusting uniforms, fathers discussing work. He stood slightly apart, holding a small packet of sweets he had bought for her after the event.
+
+
+
+The teacher approached him with a smile. “She’s very bright,” she said. “But we’ll need some documents. Birth certificate. Mother’s name.”
+
+
+
+The words landed heavily.
+
+
+
+He had known this moment would come.
+
+
+
+He nodded calmly, as if this were a simple request, and promised to bring what he could. That night, after the child fell asleep, he sat by the window and stared into the darkness. The mountains were quiet, but his thoughts were loud.
+
+
+
+What am I to her, officially?
+
+A guardian? A caretaker? A temporary solution?
+
+
+
+He had never wanted to claim ownership over her life. And yet, the world demanded definitions. It always did.
+
+
+
+He filled out the forms with steady hands. His name. His address. Under “Father,” he wrote his own name again. Under “Mother,” he left the space blank.
+
+
+
+No one questioned it.
+
+
+
+Perhaps some things were easier than he feared.
+
+
+
+As years passed, the bond between them deepened into something unmistakable. She grew taller, stronger, more independent. Her laughter changed. Her questions became sharper, more thoughtful. She learned to read, and soon she read everything she could find—old books, newspapers, even the labels on grocery packets.
+
+
+
+At night, she read aloud to him, her voice stumbling over difficult words, proud when she succeeded. He listened with the same attention he once reserved for silence.
+
+
+
+He attended every school meeting. He learned the names of her friends. He memorized her schedule without effort. Her world slowly became the center around which his own revolved.
+
+
+
+And somewhere along the way, she began to call him Baba.
+
+
+
+It happened without announcement, slipped into a sentence one evening as naturally as breathing.
+
+
+
+“Baba, will you tell me a story?”
+
+
+
+The word stopped him cold.
+
+
+
+He did not correct her.
+
+He did not respond immediately.
+
+He simply nodded and began the story, his voice steady despite the sudden tightening in his chest.
+
+
+
+That night, after she slept, he sat alone for a long time.
+
+
+
+The word had changed something.
+
+Not in responsibility—that had already been there.
+
+But in recognition.
+
+
+
+He was no longer just choosing to stay.
+
+
+
+He belonged.
+
+
+
+He began to understand the quiet costs of fatherhood—the constant vigilance, the fear that never fully disappears, the weight of being someone’s safe place. Every decision now carried an echo of consequence. Every risk felt doubled.
+
+
+
+He turned down opportunities that would have taken him away for long periods. He avoided situations that could bring trouble. He became careful in ways he had never been before.
+
+
+
+Not because he feared for himself.
+
+
+
+Because he feared for her.
+
+
+
+When people asked why he never remarried, he answered simply, “My life is full.”
+
+
+
+It was the truth.
+
+
+
+He watched her grow with a mixture of pride and melancholy. Each milestone brought joy, and with it, a quiet grief for the stages that slipped away. Childhood, he learned, was not something you hold onto. It passed through you, leaving traces behind.
+
+
+
+Sometimes, late at night, he wondered about her future. About the day she might leave. About the inevitable distance time would create.
+
+
+
+He did not voice these fears.
+
+
+
+Love, he had learned, was not about holding on.
+
+It was about preparing to let go.
+
+
+
+For now, though, she was still there—curled up with a book, laughing at her own jokes, calling out to him from the next room.
+
+
+
+And he remained what he had become without ever asking to be named:
+
+
+
+A father in every way that mattered.
+
+_________________________________________________
+
+Chapter 4 – Questions the World Asks
+
+
+
+The mountains protected them, but they could not silence the world forever.
+
+
+
+At first, questions arrived softly, disguised as concern. A neighbor would ask how old the girl was now, how quickly she was growing. A teacher would comment on how responsible he seemed, raising a child alone. A shopkeeper would joke about how daughters grow up faster than fathers expect.
+
+
+
+He smiled, nodded, kept his answers brief.
+
+
+
+He had learned that explanations invite more explanations.
+
+
+
+But as the child grew older, curiosity sharpened into something less gentle. People began to notice patterns—the absence of a woman in the house, the way he structured his life entirely around the girl, the fact that he never spoke about marriage. In places where traditions are strong, silence itself becomes suspicious.
+
+
+
+One afternoon, during a village gathering, an elderly man asked him directly, “Why didn’t you ever marry?”
+
+
+
+The question was not cruel. It was practical, almost polite. But it carried the weight of generations behind it.
+
+
+
+He considered several answers. Fate. Circumstances. Choice.
+
+
+
+Instead, he said, “It didn’t happen.”
+
+
+
+The conversation moved on.
+
+
+
+The child noticed more than he realized. She had begun to understand the language of pauses, the way adults changed tone when speaking about certain things. She sensed the invisible walls around their life, even if she didn’t yet know their shape.
+
+
+
+One evening, as they sat outside watching the sky fade into darkness, she asked, “Baba, why don’t I have a mother?”
+
+
+
+The question came without accusation. Without drama. Just curiosity.
+
+
+
+He had known this day would come.
+
+
+
+He took his time before answering. The mountains did not rush him. Crickets filled the silence, steady and patient.
+
+
+
+“I don’t know where your mother is,” he said finally. “And I don’t know why she isn’t here.”
+
+
+
+She absorbed this quietly.
+
+
+
+“Did she leave me?” she asked.
+
+
+
+He met her eyes. “I don’t know.”
+
+
+
+She nodded slowly, accepting the honesty. After a moment, she asked, “But you didn’t leave me.”
+
+
+
+“No,” he said. “I didn’t.”
+
+
+
+That seemed to be enough.
+
+
+
+From that day on, she did not ask again for a long time. Children carry their questions carefully, returning to them when they are ready.
+
+
+
+As she grew into adolescence, the world’s expectations grew louder. Relatives he barely acknowledged began to visit. Well-meaning acquaintances suggested schools in cities, hostels, opportunities that required distance. Some hinted at marriage—not for him, but for her, someday.
+
+
+
+“She’ll need a family,” they said. “A proper one.”
+
+
+
+He listened without arguing.
+
+
+
+He had learned that defending love against ignorance was a battle with no finish line.
+
+
+
+He focused instead on what he could control—her education, her safety, her sense of self. He encouraged her to speak her mind, to question what felt unfair, to value kindness over approval.
+
+
+
+When she came home upset after someone at school asked why her father was “different,” he did not dismiss her feelings. He sat with her, listening as she untangled her confusion.
+
+
+
+“Different doesn’t mean wrong,” he told her. “It just means not common.”
+
+
+
+She carried that lesson with her.
+
+
+
+There were moments when doubt crept in, usually late at night. He wondered if he was depriving her of something essential. If his choice had narrowed her world instead of protecting it. These thoughts arrived uninvited, stayed briefly, then faded.
+
+
+
+In the morning, she would greet him with a smile, and the doubts would lose their strength.
+
+
+
+The world continued to ask its questions.
+
+
+
+He continued to answer with his life.
+
+_________________________________________________
+
+Chapter 5 – The Life He Never Lived
+
+
+
+There are lives we live, and lives we quietly set aside.
+
+
+
+For a long time, he did not think of the second kind. He told himself that nothing had been lost, only rearranged. That the path he walked now was simply different, not smaller. And most days, that was true. His life felt full—busy with routines, warmed by shared meals, shaped by a child’s laughter and questions.
+
+
+
+Yet, as the years moved forward, the shadows of unrealized possibilities began to appear.
+
+
+
+They came unexpectedly.
+
+
+
+In the form of an old friend who visited the village one summer, speaking of a wife, two children, and a home filled with noise. In the form of wedding invitations he received and quietly declined. In the form of conversations overheard at the market—people discussing futures he would never step into.
+
+
+
+He never envied them.
+
+
+
+But he noticed.
+
+
+
+At night, when the child slept and the mountains held their breath, he sometimes allowed himself to imagine a different version of his life. A house with another adult presence. Shared decisions. Someone to share the weight of responsibility.
+
+
+
+The thought never lasted long.
+
+
+
+Because every imagined version of that life felt incomplete.
+
+
+
+He had not chosen this path out of duty or guilt. He had chosen it because it felt necessary. And necessity, once accepted, becomes purpose.
+
+
+
+The village women often looked at him with a mixture of curiosity and sympathy. Some offered unsolicited advice. Some hinted that it was not too late for him to marry, that the child would benefit from a mother’s presence.
+
+
+
+He thanked them politely and changed the subject.
+
+
+
+What he never said was that marriage, to him, was not an absence—it was a deliberate refusal. He feared not companionship, but division. He feared bringing someone into a life already devoted to another, where priorities were fixed and non-negotiable.
+
+
+
+He had seen how easily children became secondary.
+
+
+
+That would never happen to her.
+
+
+
+The child, now growing into a young girl, sensed his constancy even if she did not fully understand it. She watched him carefully, the way children watch adults when they are learning what love looks like. She noticed that he never stayed out late, never disappeared without explanation, never broke a promise.
+
+
+
+Once, during a school assignment about families, she asked him, “Baba, are you lonely?”
+
+
+
+The question startled him.
+
+
+
+He considered the word carefully before answering. “No,” he said. “I’m alone sometimes. That’s different.”
+
+
+
+She seemed satisfied with that distinction.
+
+
+
+In truth, there were moments of loneliness—quiet, manageable, familiar. But loneliness was not the same as emptiness. His days were filled with purpose, and his nights with peace.
+
+
+
+He watched her grow more confident, more thoughtful. She developed opinions, boundaries, a sense of justice that surprised him. She questioned traditions that felt unfair. She spoke openly, without fear, knowing her voice mattered.
+
+
+
+He realized then that the life he never lived had given birth to something else—an environment where she could become herself without compromise.
+
+
+
+And that, he knew, was worth everything.
+
+
+
+When people asked him if he ever regretted his choices, he answered truthfully, “No.”
+
+
+
+Not because the road had been easy.
+
+
+
+But because it had been right.
+
+
+
+The life he never lived no longer felt like a loss.
+
+
+
+It felt like a gift he had willingly given.
+
+______________________________________
+
+
+
+Chapter 6 – When She Began to Belong to Herself
+
+
+
+Time does not announce its intentions.
+
+It simply moves, quietly reshaping everything in its path.
+
+
+
+He noticed the change not in one sudden moment, but in fragments. The way she no longer ran toward him every time she returned from school. The way her laughter began to belong more to her friends than to their small home. The way she stood straighter, spoke firmer, and looked at the world with a confidence that no longer needed constant reassurance.
+
+
+
+She was growing.
+
+
+
+And with that growth came a subtle distance—not of love, but of independence.
+
+
+
+He welcomed it, even when it hurt.
+
+
+
+She had begun to belong to herself now. Her thoughts stretched beyond the mountains. She spoke of books, of ideas, of places she wanted to see. Sometimes she mentioned cities with a kind of wonder that made his chest tighten. He encouraged her anyway.
+
+
+
+“Curiosity is not disloyalty,” he told her once. “It’s courage.”
+
+
+
+Her education became his quiet mission. He worked harder, saved more, planned carefully. He chose schools that challenged her, teachers who listened, environments that allowed her to question rather than obey blindly. When she doubted herself, he reminded her of how far she had already come.
+
+
+
+He never reminded her of what he had given up.
+
+
+
+She never needed to know.
+
+
+
+The village, however, noticed everything.
+
+
+
+Whispers followed her now—about how quickly she was growing, about how beautiful she was becoming, about how long it would be before “decisions” needed to be made. He heard these comments the way one hears distant thunder—aware, alert, unwilling to react prematurely.
+
+
+
+One evening, she came home quieter than usual.
+
+
+
+He noticed immediately.
+
+
+
+She sat across from him, tracing invisible patterns on the wooden table, avoiding his eyes. He waited. He had learned that silence, when respected, eventually speaks.
+
+
+
+“Baba,” she said finally, “do I have to live my life the way everyone expects?”
+
+
+
+The question was heavier than it sounded.
+
+
+
+“No,” he answered without hesitation. “You have to live it the way you can respect yourself.”
+
+
+
+She looked up then, searching his face for doubt. There was none.
+
+
+
+That night, he realized something important: his role was changing. He was no longer shaping her world. He was standing beside her as she shaped her own.
+
+
+
+That realization brought pride—and fear.
+
+
+
+Because loving someone enough to let them grow also means accepting the possibility of being left behind.
+
+
+
+He prepared for that future quietly. Not by hardening himself, but by loosening his grip. He encouraged her friendships, her ambitions, her independence. He resisted the urge to protect her from every discomfort.
+
+
+
+Strength, he knew, was built through experience, not shelter.
+
+
+
+And yet, every night, he still listened for her footsteps. Still waited until her light went out. Still found peace only after knowing she was safe.
+
+
+
+Some bonds do not weaken with distance.
+
+They transform.
+
+
+
+He watched her becoming—not his child alone, but her own person. And in that transformation, he found a deeper meaning to fatherhood.
+
+
+
+To raise someone not to need you—
+
+and still be loved.
+
+
+
+That, he understood now, was the truest success.
+
+_________________________________________________
+
+Chapter 7 – The Question of Marriage
+
+
+
+The question did not arrive suddenly.
+
+It had been circling their lives for years, like a season everyone knows is coming but pretends not to see.
+
+
+
+In the village, time was measured not by calendars but by expectations. A child grew, studied, learned the ways of the world—and then, inevitably, the conversation turned toward marriage. It was spoken of as a destination rather than a choice, as if life itself remained incomplete without it.
+
+
+
+He heard the whispers long before they reached her.
+
+
+
+They came in fragments. Half-sentences at the market. Meaningful looks during gatherings. Casual remarks wrapped in false concern. She is of age now. He should start thinking. A girl needs security.
+
+
+
+He did not respond.
+
+
+
+Silence, he had learned, was sometimes the strongest boundary.
+
+
+
+She, however, noticed everything.
+
+
+
+One evening, as the mountains stood dark and unmoving around them, she spoke the words he had been carefully avoiding.
+
+
+
+“Baba,” she said, “people are talking about my marriage.”
+
+
+
+He did not pretend to be surprised.
+
+
+
+“Yes,” he said calmly. “They will.”
+
+
+
+She waited, watching him closely, as if preparing herself for resistance. When none came, her shoulders relaxed slightly.
+
+
+
+“What do you think?” she asked.
+
+
+
+He looked at her—not as the child he had carried in his arms, not as the girl who once clung to his finger on a railway platform, but as the young woman she had become.
+
+
+
+“I think,” he said slowly, “that your life belongs to you.”
+
+
+
+She swallowed. “What if I don’t want to get married?”
+
+
+
+The question hung between them, fragile and dangerous.
+
+
+
+He answered without raising his voice. “Then you don’t.”
+
+
+
+She blinked, as if she had expected an argument.
+
+
+
+“There is no rule,” he continued, “that says happiness comes in only one form. Marriage is a choice, not an obligation.”
+
+
+
+Her eyes filled—not with tears, but with relief.
+
+
+
+“But people will say things,” she said.
+
+
+
+“They always do,” he replied. “They will speak whether you are happy or unhappy. So choose what lets you sleep in peace.”
+
+
+
+She nodded slowly.
+
+
+
+In that moment, he realized something profound: the world could not pressure her through him. The usual path—convincing the father, controlling the daughter—would not work here.
+
+
+
+He was not an obstacle to her freedom.
+
+
+
+He was its foundation.
+
+
+
+Over the next few months, suggestions became more direct. Proposals arrived through distant relatives, acquaintances, even strangers who had heard of her education and character. Each came with promises of security, respect, and tradition.
+
+
+
+He declined them all.
+
+
+
+Politely. Firmly. Without explanation.
+
+
+
+Some people were confused. Some were offended. Some accused him of being selfish, of denying her a future.
+
+
+
+He listened without defending himself.
+
+
+
+Because he knew the truth: forcing her into a life she did not choose would be the greatest betrayal of everything he had taught her.
+
+
+
+One night, she thanked him.
+
+
+
+“For what?” he asked.
+
+
+
+“For not turning into someone else,” she said.
+
+
+
+He understood.
+
+
+
+Love, he had learned, was not about control disguised as care. It was about trust—the kind that gives someone the courage to say no.
+
+
+
+The mountains remained silent witnesses.
+
+
+
+And within that silence, a rare thing existed:
+
+
+
+A father who did not fear his daughter’s independence.
+
+_________________________________________________
+
+Chapter 8 – A World Without Witnesses
+
+
+
+They moved deeper into the mountains after that.
+
+Not because they were running away, but because they were choosing distance.
+
+
+
+The village had grown too loud with opinions. Too crowded with expectations that did not belong to them. Even kindness had begun to feel intrusive, shaped by advice they never asked for. Every visit to the market carried questions. Every gathering carried glances that lingered a moment too long.
+
+
+
+So they left.
+
+
+
+The new place was quieter, more remote. Fewer houses. Longer silences. The kind of land where paths were made by walking, not by planning. Their home there was smaller than the one before—stone walls, a wooden door, windows that opened directly to the sky. From the doorway, the mountains stretched endlessly, indifferent and steady.
+
+
+
+Here, there were no witnesses.
+
+
+
+No one to ask why a grown daughter lived with her father.
+
+No one to suggest what her life should look like.
+
+No one to measure time by milestones they refused to accept.
+
+
+
+Life simplified itself.
+
+
+
+Days began with light filtering through the windows, the sound of wind moving through trees. They worked together—repairing the house, tending a small garden, fetching water from a nearby stream. Conversations flowed easily, without caution or defense.
+
+
+
+She had grown into herself fully now. Thoughtful, composed, quietly strong. She read often, wrote sometimes, and spent long hours walking alone without fear. He watched her from a distance, careful not to intrude on the independence he had worked so hard to protect.
+
+
+
+Their relationship had shifted again.
+
+
+
+He was no longer her guide.
+
+
+
+He was her constant.
+
+
+
+They spoke less than they once had, but the silence between them was never empty. It was filled with understanding, with shared history, with the kind of trust that does not need reassurance.
+
+
+
+Sometimes, sitting outside at dusk, he wondered how their life looked from the outside. Strange, perhaps. Incomplete by society’s standards. But the thought never lingered.
+
+
+
+Inside their small world, nothing felt missing.
+
+
+
+She never married. Not because she feared commitment, but because she refused to accept a life designed by others. He never questioned her choice. He never reminded her of the freedom he had given her.
+
+
+
+Freedom, after all, loses its meaning when it is claimed as a favor.
+
+
+
+Years passed.
+
+
+
+They aged quietly. His hair turned grey. Her voice grew steadier, more assured. Time marked them gently, without drama.
+
+
+
+And in that quiet corner of the world, they lived without explanation.
+
+
+
+Not hiding.
+
+
+
+Just existing—
+
+without witnesses,
+
+without judgment,
+
+without compromise.
+
+_________________________________________________
+
+Chapter 9 – The Gift That Was Never Asked For
+
+
+
+Age arrived in him the way dusk arrives in the mountains—slowly, almost politely.
+
+There was no single morning when he woke up feeling old. Instead, his body began to speak in quieter warnings. A stiffness that took longer to leave. A breath that shortened on uphill paths. A fatigue that settled deeper than before.
+
+
+
+He did not complain.
+
+
+
+He had learned long ago that time does not bargain.
+
+
+
+She noticed, of course. She always did. She began insisting on carrying heavier loads, walking slightly ahead of him on narrow trails, waiting patiently when he needed to rest. Her concern was gentle, never loud enough to wound his pride.
+
+
+
+“Sit for a moment,” she would say.
+
+And he would.
+
+
+
+Their roles were shifting again.
+
+
+
+He found peace in that.
+
+
+
+One afternoon, as they sat outside their home watching clouds drift lazily across the sky, she spoke in a voice steadier than he remembered from her childhood.
+
+
+
+“Baba,” she said, “do you ever think about what you gave up for me?”
+
+
+
+The question surprised him.
+
+
+
+He turned to look at her, at the woman she had become—self-contained, thoughtful, grounded.
+
+
+
+“I didn’t give anything up,” he said.
+
+
+
+She frowned slightly. “That’s not true.”
+
+
+
+He smiled, not unkindly. “It is. I chose.”
+
+
+
+There was a long pause.
+
+
+
+“You never asked me for anything in return,” she said quietly.
+
+
+
+He shook his head. “Love isn’t a transaction.”
+
+
+
+She looked down at her hands, as if arranging her thoughts carefully. “Then let me say this,” she said. “If I am strong, if I am free, if I am not afraid of being alone—it is because you showed me how.”
+
+
+
+His throat tightened.
+
+
+
+He had never expected gratitude. Never needed recognition. But hearing her name the gift he had given—without obligation, without demand—touched something fragile inside him.
+
+
+
+She continued, “You gave me a life where I was never made to feel unwanted. That matters more than you know.”
+
+
+
+He said nothing.
+
+
+
+Some words are too heavy to answer.
+
+
+
+That night, as he lay awake listening to the wind move through the trees, he thought back to the railway platform. To the child clutching his finger. To the moment his life turned quietly, permanently.
+
+
+
+He realized then that the greatest gift he had received was not gratitude, or companionship, or even love.
+
+
+
+It was meaning.
+
+
+
+A life anchored to another human being—not by blood, but by choice.
+
+
+
+And that, he knew, was enough.
+
+
+
+When morning came, he felt lighter.
+
+
+
+Not because time had stopped.
+
+
+
+But because he finally understood the full weight of what he had been given in return.
+
+
+
+
+
+    </script>
+
+    <!-- 1. TOP UTILITY BAR (DATE & TIME) -->
+    <div class="top-utility-bar">
+        <div class="utility-left">
+            <span class="utility-badge">100% FREE DIGITAL LIBRARY</span>
+            <span>Read & Listen Hindi & English E-Books Online Anytime</span>
+        </div>
+        <div class="top-utility-item">
+            <i class="fa-regular fa-clock"></i>
+            <span id="liveDateTime">Loading Date & Time...</span>
+        </div>
+    </div>
+
+    <!-- 2. MAIN STICKY HEADER -->
+    <header class="main-header">
+        <div class="header-inner">
+            <a href="https://www.manie-book.online/" id="headerLogoLink" class="site-logo">
+                <img id="siteLogoImg" src="" alt="Mani E-Book Logo">
+            </a>
+
+            <div class="nav-right-group">
+                <nav>
+                    <ul class="navbar-links" id="navbarLinks" aria-label="Main navigation">
+                        <li class="mobile-nav-close-row">
+                            <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close navigation">
+                                <i class="fa-solid fa-xmark"></i>
+                            </button>
+                        </li>
+                        <li><a href="https://www.manie-book.online/">Home</a></li>
+                        <li><a href="https://www.manie-book.online/about.html">About Us</a></li>
+                        <li><a href="https://www.manie-book.online/authors.html">Authors</a></li>
+                        <li><a href="https://www.manie-book.online/team.html">Our Team</a></li>
+                        <li><a href="https://www.manie-book.online/upload.html">Become A Author</a></li>
+                        <li><a href="https://www.manie-book.online/disclaimer.html">Disclaimer</a></li>
+                    </ul>
+                </nav>
+
+                <button class="saved-shelf-btn" onclick="openSavedShelf()" title="Your Saved Books">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span>My Shelf</span>
+                    <span class="saved-count-pill" id="savedCountBadge">0</span>
+                </button>
+
+                <button class="mobile-menu-toggle" onclick="toggleMobileNav()" aria-label="Toggle Menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE -->
+    <section class="full-bleed-header-banner" aria-label="Book Header Banner">
+        <img id="topHeaderBannerImg" src="" alt="Mani E-Book Header Banner">
+    </section>
+
+    <!-- 4. FULL-SCREEN BORDERED CONTENT SECTION -->
+    <main class="reader-main-wrapper">
+        <div class="reader-border-box theme-white" id="readerBorderBox">
+            <div class="reader-controls-bar">
+                <div class="ai-voice-toolbar" title="Listen Full Content in Clear AI Voice (Hindi & English)">
+                    <button type="button" class="ai-voice-btn" id="aiVoiceToggleBtn" onclick="toggleAIVoice()">
+                        <i class="fa-solid fa-volume-high" id="aiVoiceIcon"></i>
+                        <span id="aiVoiceLabel">Listen E-Book</span>
+                    </button>
+
+                    <div class="ai-audio-wave" id="aiAudioWave" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                    </div>
+
+                    <select id="aiVoiceRateSelect" class="ai-speed-select" onchange="changeAIVoiceSpeed()" title="Voice Speed">
+                        <option value="0.85">0.85x</option>
+                        <option value="1" selected>1.0x</option>
+                        <option value="1.15">1.15x</option>
+                        <option value="1.3">1.3x</option>
+                    </select>
+
+                    <button type="button" class="ai-voice-stop-btn" id="aiVoiceStopBtn" onclick="stopAIVoice(true)" title="Stop Voice">
+                        <i class="fa-solid fa-stop"></i> Stop
+                    </button>
+
+                    <span class="ai-voice-status-text" id="aiVoiceStatus">Listen Hindi &amp; English Voice</span>
+                </div>
+
+                <div class="theme-switcher-wrapper">
+                    <div class="desktop-theme-boxes" role="group" aria-label="Reading Theme">
+                        <button type="button" class="theme-box-btn box-white active-theme" id="themeBtnWhite" onclick="setReaderTheme('white')">
+                            <i class="fa-regular fa-sun"></i> White
+                        </button>
+                        <button type="button" class="theme-box-btn box-cream" id="themeBtnCream" onclick="setReaderTheme('cream')">
+                            <i class="fa-solid fa-book-open"></i> Cream
+                        </button>
+                        <button type="button" class="theme-box-btn box-dark" id="themeBtnDark" onclick="setReaderTheme('dark')">
+                            <i class="fa-solid fa-moon"></i> Dark
+                        </button>
+                    </div>
+
+                    <select id="mobileThemeDropdown" class="mobile-theme-dropdown" onchange="setReaderTheme(this.value)" aria-label="Select Reading Theme">
+                        <option value="white" selected>Theme: White</option>
+                        <option value="cream">Theme: Cream</option>
+                        <option value="dark">Theme: Dark</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- AUTO-FORMATTED LEFT-ALIGNED CONTENT AREA -->
+            <article class="story-content-area" id="storyContentArea">
+                <div class="story-book-header">
+                    <!-- Title & Views automatic BOOK_SETTINGS se load honge -->
+                    <h1 class="story-book-title" data-book-title></h1>
+                    <div class="story-book-meta">
+                        <span><i class="fa-solid fa-eye" style="color:#f17329;"></i> <span data-book-views></span> Views</span>
+                        <span><i class="fa-solid fa-language" style="color:#2563eb;"></i> Listen Hindi &amp; English Voice</span>
+                    </div>
+                </div>
+
+                <div id="formattedStoryBody"></div>
+
+                <div class="story-end-bar">
+                    <div style="font-weight:700; font-size:14px;">&copy; Mani E-Book Digital Edition</div>
+                    <button type="button" class="story-share-btn" onclick="shareThisBook()">
+                        <i class="fa-solid fa-share-nodes"></i> Share This Book
+                    </button>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- SAVED SHELF MODAL -->
+    <div class="lib-overlay" id="savedShelfOverlay" onclick="closeSavedShelf()">
+        <div class="lib-popup" onclick="event.stopPropagation()">
+            <span class="lib-close" onclick="closeSavedShelf()">&times;</span>
+            <h3 style="margin-bottom: 8px; color: #1e3a8a;"><i class="fa-solid fa-bookmark" style="color:#f17329;"></i> My Saved Reading Shelf</h3>
+            <p style="font-size:13px; color:#64748b; margin-bottom:14px;">Click below to bookmark this book anytime.</p>
+            <div id="savedShelfBody" style="padding:14px; border:1px solid #e2e8f0; border-radius:12px;"></div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Mani E-Book. All Rights Reserved.</p>
+        <p>Read Free Books Anytime, Anywhere</p>
+    </footer>
+
+    <div id="maniToast" class="mani-toast" role="status" aria-live="polite"></div>
+
+    <script>
+        /* ================= SINGLE-SOURCE SYNC FOR BOOK TITLE & VIEWS ================= */
+        function syncBookSettings() {
+            const title = (BOOK_SETTINGS.bookTitle || "").trim();
+            const views = (BOOK_SETTINGS.bookViews || "").trim();
+
+            document.querySelectorAll('[data-book-title]').forEach(el => {
+                el.textContent = title;
+            });
+
+            document.querySelectorAll('[data-book-views]').forEach(el => {
+                el.textContent = views;
+            });
+
+            const bannerEl = document.getElementById('topHeaderBannerImg');
+            if (bannerEl && BOOK_SETTINGS.headerBannerUrl) bannerEl.src = BOOK_SETTINGS.headerBannerUrl;
+
+            const logoEl = document.getElementById('siteLogoImg');
+            if (logoEl && BOOK_SETTINGS.siteLogoUrl) logoEl.src = BOOK_SETTINGS.siteLogoUrl;
+
+            document.title = title ? `${title} | Mani E-Book` : "Mani E-Book | Digital Reader";
+        }
+        syncBookSettings();
+
+        /* ================= LIVE DATE & TIME ================= */
+        function updateLiveClock() {
+            const now = new Date();
+            const clockEl = document.getElementById('liveDateTime');
+            if (clockEl) {
+                clockEl.textContent = now.toLocaleString('en-IN', {
+                    weekday: 'short',
+                    day: '2-digit',
+                    month: 'short',
+                    year: 'numeric',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                    second: '2-digit',
+                    hour12: true
+                });
+            }
+        }
+        setInterval(updateLiveClock, 1000);
+        updateLiveClock();
+
+        /* ================= MOBILE NAVIGATION ================= */
+        function toggleMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            const isOpen = nav.classList.toggle('open');
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', String(isOpen));
+        }
+
+        function closeMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            if (nav) nav.classList.remove('open');
+            document.body.style.overflow = '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', 'false');
+        }
+
+        /* ================= TOAST NOTIFICATION ================= */
+        let toastTimer = null;
+        function showManiToast(message) {
+            const toast = document.getElementById('maniToast');
+            if (!toast) return;
+            toast.innerHTML = `<i class="fa-solid fa-circle-check" style="color:#4ade80;"></i> <span>${message}</span>`;
+            toast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove('show'), 2800);
+        }
+
+        /* ================= THEME SWITCHER ================= */
+        function setReaderTheme(themeName) {
+            const box = document.getElementById('readerBorderBox');
+            if (!box) return;
+
+            box.classList.remove('theme-white', 'theme-cream', 'theme-dark');
+            if (themeName === 'cream') box.classList.add('theme-cream');
+            else if (themeName === 'dark') box.classList.add('theme-dark');
+            else {
+                themeName = 'white';
+                box.classList.add('theme-white');
+            }
+
+            const btnWhite = document.getElementById('themeBtnWhite');
+            const btnCream = document.getElementById('themeBtnCream');
+            const btnDark = document.getElementById('themeBtnDark');
+            if (btnWhite) btnWhite.classList.toggle('active-theme', themeName === 'white');
+            if (btnCream) btnCream.classList.toggle('active-theme', themeName === 'cream');
+            if (btnDark) btnDark.classList.toggle('active-theme', themeName === 'dark');
+
+            const mobileSelect = document.getElementById('mobileThemeDropdown');
+            if (mobileSelect && mobileSelect.value !== themeName) {
+                mobileSelect.value = themeName;
+            }
+        }
+
+        /* ================= MY SHELF BOOKMARK SYSTEM ================= */
+        function isCurrentBookSaved() {
+            try {
+                const list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                return list.includes(BOOK_SETTINGS.bookTitle);
+            } catch (e) {
+                return false;
+            }
+        }
+
+        function updateSavedBadge() {
+            const badge = document.getElementById('savedCountBadge');
+            if (badge) badge.textContent = isCurrentBookSaved() ? '1' : '0';
+        }
+
+        function toggleCurrentBookSave() {
+            try {
+                let list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                if (list.includes(BOOK_SETTINGS.bookTitle)) {
+                    list = list.filter(t => t !== BOOK_SETTINGS.bookTitle);
+                    showManiToast('Removed from My Shelf');
+                } else {
+                    list.push(BOOK_SETTINGS.bookTitle);
+                    showManiToast('Saved to My Shelf!');
+                }
+                localStorage.setItem('maniEbookSingleSaved', JSON.stringify(list));
+            } catch (e) {}
+            updateSavedBadge();
+            openSavedShelf();
+        }
+
+        function openSavedShelf() {
+            const body = document.getElementById('savedShelfBody');
+            const saved = isCurrentBookSaved();
+            body.innerHTML = `
+                <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; text-align:left;">
+                    <img src="${BOOK_SETTINGS.coverImageUrl}" alt="${BOOK_SETTINGS.bookTitle}" style="width:52px; height:76px; object-fit:cover; border-radius:6px;">
+                    <div style="flex:1;">
+                        <div style="font-weight:800; color:#0f172a; font-size:14px;">${BOOK_SETTINGS.bookTitle}</div>
+                        <div style="font-size:12px; color:#64748b; margin-top:2px;"><i class="fa-solid fa-eye" style="color:#f17329;"></i> ${BOOK_SETTINGS.bookViews} Views</div>
+                    </div>
+                    <button type="button" onclick="toggleCurrentBookSave()" style="padding:8px 14px; border-radius:8px; border:none; background:${saved ? '#dc2626' : '#1e3a8a'}; color:#fff; font-weight:700; font-size:12px; cursor:pointer;">
+                        ${saved ? 'Remove' : 'Save Book'}
+                    </button>
+                </div>
+            `;
+            document.getElementById('savedShelfOverlay').style.display = 'flex';
+        }
+
+        function closeSavedShelf() {
+            document.getElementById('savedShelfOverlay').style.display = 'none';
+        }
+        updateSavedBadge();
+
+        /* ================= AUTO-FORMATTER FOR RAW SIMPLE CONTENT ================= */
+        let formattedBlocks = [];
+
+        function escapeHTML(str) {
+            return str
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function buildFormattedStoryContent() {
+            const rawScript = document.getElementById('rawBookStoryText');
+            const container = document.getElementById('formattedStoryBody');
+            if (!rawScript || !container) return;
+
+            const rawText = rawScript.textContent || '';
+            const lines = rawText
+                .split(/\r?\n/)
+                .map(line => line.trim())
+                .filter(line => line.length > 0);
+
+            container.innerHTML = '';
+            formattedBlocks = [];
+
+            lines.forEach((line, index) => {
+                if (index === 0 && /^\d+[kKmM]?\s*Views$/i.test(line)) {
+                    return;
+                }
+
+                if (/^[_\-*=]{5,}$/.test(line)) {
+                    const hr = document.createElement('hr');
+                    hr.className = 'story-divider';
+                    container.appendChild(hr);
+                    return;
+                }
+
+                const isChapterHeading = /^(अध्याय\s*[-–—:.\d]*|chapter\s*[-–—:.\d]*)/i.test(line);
+
+                let el;
+                if (isChapterHeading) {
+                    el = document.createElement('h2');
+                    el.className = 'story-chapter-heading';
+                    el.innerHTML = escapeHTML(line);
+                } else {
+                    el = document.createElement('p');
+                    el.className = 'story-paragraph';
+                    el.innerHTML = escapeHTML(line);
+                }
+
+                const blockIndex = formattedBlocks.length;
+                el.setAttribute('data-block-index', String(blockIndex));
+                container.appendChild(el);
+
+                formattedBlocks.push({
+                    index: blockIndex,
+                    text: line,
+                    element: el
+                });
+            });
+        }
+
+        buildFormattedStoryContent();
+
+        function shareThisBook() {
+            const pageUrl = window.location.href;
+            const shareText = `पढ़ें "${BOOK_SETTINGS.bookTitle}" पूरी किताब मुफ्त में Mani E-Book पर: ${pageUrl}`;
+            if (navigator.share) {
+                navigator.share({
+                    title: BOOK_SETTINGS.bookTitle,
+                    text: shareText,
+                    url: pageUrl
+                }).catch(() => {});
+            } else if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(shareText).then(() => {
+                    showManiToast('Book link copied! Share with your friends.');
+                });
+            } else {
+                showManiToast('Share link ready: ' + pageUrl);
+            }
+        }
+
+        /* ================= ZERO-ERROR AI VOICE ENGINE ================= */
+        const voiceEngine = {
+            isPlaying: false,
+            isPaused: false,
+            sentenceQueue: [],
+            currentIndex: 0,
+            sessionToken: 0,
+            keepAliveTimer: null,
+            voices: []
+        };
+
+        function loadSystemVoices() {
+            if (!('speechSynthesis' in window)) return;
+            const list = window.speechSynthesis.getVoices();
+            if (list && list.length > 0) {
+                voiceEngine.voices = list;
+            }
+        }
+
+        if ('speechSynthesis' in window) {
+            loadSystemVoices();
+            window.speechSynthesis.onvoiceschanged = loadSystemVoices;
+        }
+
+        function detectTextLanguage(text) {
+            const hindiChars = text.match(/[\u0900-\u097F]/g) || [];
+            const englishChars = text.match(/[A-Za-z]/g) || [];
+            return hindiChars.length >= englishChars.length ? 'hi-IN' : 'en-IN';
+        }
+
+        function getBestVoiceForLang(langCode) {
+            if (!voiceEngine.voices || voiceEngine.voices.length === 0) {
+                loadSystemVoices();
+            }
+            const voices = voiceEngine.voices || [];
+            if (voices.length === 0) return null;
+
+            const isHindi = langCode.startsWith('hi');
+            const preferredNames = isHindi
+                ? ['natural', 'neural', 'swara', 'madhur', 'google हिन्दी', 'google hindi', 'hindi', 'hi-in', 'lekha', 'hemant', 'kalpana']
+                : ['natural', 'neural', 'aria', 'jenny', 'guy', 'neerja', 'prabhat', 'google uk english', 'google us english', 'samantha', 'daniel', 'en-in', 'en-us', 'en-gb'];
+
+            for (const kw of preferredNames) {
+                const match = voices.find(v => {
+                    const nameLow = (v.name || '').toLowerCase();
+                    const langLow = (v.lang || '').toLowerCase();
+                    const langOk = isHindi ? langLow.startsWith('hi') : langLow.startsWith('en');
+                    return langOk && nameLow.includes(kw);
+                });
+                if (match) return match;
+            }
+
+            const fallback = voices.find(v => (v.lang || '').toLowerCase().startsWith(isHindi ? 'hi' : 'en'));
+            return fallback || voices[0];
+        }
+
+        function buildSentenceQueue() {
+            const queue = [];
+            for (const block of formattedBlocks) {
+                const cleaned = block.text
+                    .replace(/[—–]+/g, ', ')
+                    .replace(/\s+/g, ' ')
+                    .trim();
+                if (!cleaned) continue;
+
+                const sentences = cleaned.match(/[^।.!?]+[।.!?]*|[^।.!?]+$/g) || [cleaned];
+                for (let s of sentences) {
+                    s = s.trim();
+                    if (!s) continue;
+                    if (s.length <= 155) {
+                        queue.push({ text: s, blockIndex: block.index });
+                    } else {
+                        const parts = s.split(/([,;:])/);
+                        let buf = '';
+                        for (const p of parts) {
+                            if ((buf + p).length > 155 && buf.trim().length > 0) {
+                                queue.push({ text: buf.trim(), blockIndex: block.index });
+                                buf = p;
+                            } else {
+                                buf += p;
+                            }
+                        }
+                        if (buf.trim()) {
+                            queue.push({ text: buf.trim(), blockIndex: block.index });
+                        }
+                    }
+                }
+            }
+            return queue;
+        }
+
+        function highlightCurrentBlock(blockIndex) {
+            document.querySelectorAll('.speaking-now').forEach(el => el.classList.remove('speaking-now'));
+            if (blockIndex === null || blockIndex === undefined) return;
+            const block = formattedBlocks[blockIndex];
+            if (block && block.element) {
+                block.element.classList.add('speaking-now');
+                const rect = block.element.getBoundingClientRect();
+                const inView = rect.top >= 90 && rect.bottom <= (window.innerHeight - 60);
+                if (!inView) {
+                    block.element.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+            }
+        }
+
+        function updateAIVoiceUI() {
+            const btn = document.getElementById('aiVoiceToggleBtn');
+            const icon = document.getElementById('aiVoiceIcon');
+            const label = document.getElementById('aiVoiceLabel');
+            const wave = document.getElementById('aiAudioWave');
+            const stopBtn = document.getElementById('aiVoiceStopBtn');
+            const statusText = document.getElementById('aiVoiceStatus');
+
+            if (!btn) return;
+
+            btn.classList.remove('playing', 'paused');
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                btn.classList.add('playing');
+                icon.className = 'fa-solid fa-pause';
+                label.textContent = 'Pause Voice';
+                wave.classList.add('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Reading aloud...';
+            } else if (voiceEngine.isPlaying && voiceEngine.isPaused) {
+                btn.classList.add('paused');
+                icon.className = 'fa-solid fa-play';
+                label.textContent = 'Resume Voice';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Paused (Click Resume to continue)';
+            } else {
+                icon.className = 'fa-solid fa-volume-high';
+                label.textContent = 'Listen E-Book';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'none';
+                if (statusText) statusText.textContent = 'Listen Hindi & English Voice';
+            }
+        }
+
+        function startKeepAlive() {
+            stopKeepAlive();
+            voiceEngine.keepAliveTimer = setInterval(() => {
+                if (voiceEngine.isPlaying && !voiceEngine.isPaused && 'speechSynthesis' in window) {
+                    if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+                        window.speechSynthesis.pause();
+                        window.speechSynthesis.resume();
+                    }
+                }
+            }, 8500);
+        }
+
+        function stopKeepAlive() {
+            if (voiceEngine.keepAliveTimer) {
+                clearInterval(voiceEngine.keepAliveTimer);
+                voiceEngine.keepAliveTimer = null;
+            }
+        }
+
+        function cancelSpeechSynthesis() {
+            voiceEngine.sessionToken++;
+            stopKeepAlive();
+            if ('speechSynthesis' in window) {
+                try {
+                    window.speechSynthesis.cancel();
+                } catch (e) {}
+            }
+        }
+
+        function speakFromCurrentIndex(token) {
+            if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+
+            if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                stopAIVoice(false);
+                showManiToast('Complete E-Book Audio Finished');
+                return;
+            }
+
+            const item = voiceEngine.sentenceQueue[voiceEngine.currentIndex];
+            highlightCurrentBlock(item.blockIndex);
+
+            const langCode = detectTextLanguage(item.text);
+            const utterance = new SpeechSynthesisUtterance(item.text);
+            const selectedVoice = getBestVoiceForLang(langCode);
+
+            if (selectedVoice) {
+                utterance.voice = selectedVoice;
+                utterance.lang = selectedVoice.lang || langCode;
+            } else {
+                utterance.lang = langCode;
+            }
+
+            const rateSelect = document.getElementById('aiVoiceRateSelect');
+            utterance.rate = rateSelect ? parseFloat(rateSelect.value) || 1.0 : 1.0;
+            utterance.pitch = 1.0;
+            utterance.volume = 1.0;
+
+            utterance.onend = function () {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                voiceEngine.currentIndex++;
+                speakFromCurrentIndex(token);
+            };
+
+            utterance.onerror = function (event) {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                if (event && (event.error === 'interrupted' || event.error === 'canceled')) return;
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 120);
+            };
+
+            try {
+                window.speechSynthesis.speak(utterance);
+            } catch (e) {
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 150);
+            }
+        }
+
+        function toggleAIVoice() {
+            if (!('speechSynthesis' in window)) {
+                showManiToast('आपके ब्राउज़र में AI Voice उपलब्ध नहीं है।');
+                return;
+            }
+
+            if (!voiceEngine.isPlaying) {
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    voiceEngine.sentenceQueue = buildSentenceQueue();
+                }
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    showManiToast('पढ़ने के लिए कोई कंटेंट नहीं मिला।');
+                    return;
+                }
+                if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                    voiceEngine.currentIndex = 0;
+                }
+
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                voiceEngine.isPlaying = true;
+                voiceEngine.isPaused = false;
+                updateAIVoiceUI();
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+                showManiToast('Start Reading');
+                return;
+            }
+
+            if (!voiceEngine.isPaused) {
+                voiceEngine.isPaused = true;
+                cancelSpeechSynthesis();
+                updateAIVoiceUI();
+                showManiToast('Pause Reading');
+                return;
+            }
+
+            voiceEngine.isPaused = false;
+            const token = ++voiceEngine.sessionToken;
+            updateAIVoiceUI();
+            startKeepAlive();
+            speakFromCurrentIndex(token);
+            showManiToast('Start Again Reading');
+        }
+
+        function changeAIVoiceSpeed() {
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+            }
+        }
+
+        function stopAIVoice(showMsg) {
+            cancelSpeechSynthesis();
+            voiceEngine.isPlaying = false;
+            voiceEngine.isPaused = false;
+            voiceEngine.currentIndex = 0;
+            highlightCurrentBlock(null);
+            updateAIVoiceUI();
+            if (showMsg) {
+                showManiToast('Stop Reading');
+            }
+        }
+
+        window.addEventListener('beforeunload', () => {
+            cancelSpeechSynthesis();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeMobileNav();
+                closeSavedShelf();
+            }
+        });
+
+        /* ================= STRICT SECURITY ================= */
+        (function enforceStrictSecurity() {
+            document.addEventListener('contextmenu', function (e) {
+                e.preventDefault();
+                return false;
+            }, { capture: true });
+
+            ['copy', 'cut', 'dragstart', 'drop', 'dragover', 'selectstart'].forEach(function (evt) {
+                document.addEventListener(evt, function (e) {
+                    e.preventDefault();
+                    return false;
+                }, { capture: true });
+            });
+
+            document.addEventListener('keydown', function (e) {
+                const key = (e.key || '').toLowerCase();
+                const ctrlOrMeta = e.ctrlKey || e.metaKey;
+
+                if (e.key === 'F12' || e.keyCode === 123) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && e.shiftKey && ['i', 'j', 'c', 'k', 'm'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && ['u', 's', 'p', 'c', 'x', 'a', '+', '-', '=', '_', '0'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+            }, { capture: true });
+
+            window.addEventListener('wheel', function (e) {
+                if (e.ctrlKey || e.metaKey) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+
+            ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (gEvt) {
+                document.addEventListener(gEvt, function (e) {
+                    e.preventDefault();
+                }, { passive: false, capture: true });
+            });
+
+            document.addEventListener('touchmove', function (e) {
+                if (e.touches && e.touches.length > 1) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+        })();
+    </script>
+</body>
+</html>
