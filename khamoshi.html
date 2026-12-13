@@ -1,0 +1,3990 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Mani E-Book — Read Full Digital Book Online">
+    <meta name="author" content="Mani E-Book">
+    <title>Mani E-Book</title>
+
+    <!-- Website Favicon Icon -->
+    <link rel="icon" type="image/jpeg" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+    <link rel="apple-touch-icon" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- =========================================================================
+         YAHAN SE EK HI JAGAH PAR BOOK TITLE AUR VIEWS BADLEIN (SIRF YAHI EDIT KAREIN)
+         ========================================================================= -->
+    <script>
+        const BOOK_SETTINGS = {
+            bookTitle: "खामोशी का बोझ",   // <-- Book Title yahan badlein
+            bookViews: "247K",                        // <-- Views yahan badlein (jaise "250K" ya "1.2M")
+            coverImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNr5383ulUBhDpqRe_LAgxXpgpsrvOD2XsC2kS3RwwnTREI0f_fuKrWhyeuuUpcs1DSUCY5M011NMAd_NojYjN0DzSJq7OoXJ86FncYv_Y197UlPd-sku6ltVrQEbZh49DVr6gD4WkkdXnFaEcnF1muxKbi66akjcVwnh1arjkX-jJBGPs8XECLkAkkpH5/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg",
+            headerBannerUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0abkHZK3GUaez6mw3pOI7LBx62_3ygUasiWWg0lxcjqzSXCwqlXwflBcPvo30bzIJTX5slboY2LFtcqW-0b6vrvIDlBSsFSlT8nuTpf11u7GK_uFqx1KYzcAEK0aFC9FxOb95j6EwrfuAvOkFyep_OWRGWJLyCjosEfK89LzK9_wuZvbx1t00-aeXtiRm/s1600/start.jpg",
+            siteLogoUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipa2JUqgSdfGTpJvsbhv3CLA1a_r4ReqpLK3Np6aKsQIePitUtvcLnunyfpVeOg5Enuu9LiVwHsuX4hWeq_bokbSE3aB5SHxcWEId95mIul4-Rn_daTv7aInRcR-PP3eKcbnjeDM3qR5OOVAnHp2hX47ZmYfr3kgPd7CEjSyf6DGUb17pVWpPy7i7JLxQ3/s1600/Add%20a%20heading.png"
+        };
+    </script>
+
+    <style>
+        /* ================= GLOBAL RESET & STRICT SECURITY LOCK ================= */
+        :root {
+            --primary-navy: #1e3a8a;
+            --primary-blue: #2563eb;
+            --accent-orange: #f17329;
+            --accent-gold: #d97706;
+            --surface-bg: #f1f5f9;
+            --text-dark: #0f172a;
+            --text-muted: #475569;
+            --footer-red: #d32f2f;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Segoe UI', sans-serif;
+            background-color: var(--surface-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+            touch-action: pan-x pan-y !important;
+            -ms-touch-action: pan-x pan-y !important;
+            -webkit-text-size-adjust: 100% !important;
+            -webkit-user-select: none !important;
+            -moz-user-select: none !important;
+            -ms-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+        }
+
+        img, svg {
+            max-width: 100%;
+            display: block;
+            -webkit-user-drag: none !important;
+            user-drag: none !important;
+            -webkit-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+            pointer-events: none !important;
+        }
+
+        /* ================= 1. TOP UTILITY BAR (DATE & TIME) ================= */
+        .top-utility-bar {
+            width: 100%;
+            background: linear-gradient(90deg, #0f172a 0%, #1e3a8a 100%);
+            color: #ffffff;
+            padding: 8px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12.5px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .utility-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #e2e8f0;
+        }
+
+        .utility-badge {
+            background: rgba(241, 115, 41, 0.22);
+            border: 1px solid rgba(241, 115, 41, 0.55);
+            color: #fdba74;
+            padding: 2px 10px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 11px;
+        }
+
+        .top-utility-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 600;
+        }
+
+        /* ================= 2. MAIN STICKY HEADER ================= */
+        .main-header {
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+            position: sticky;
+            top: 0;
+            z-index: 9990;
+        }
+
+        .header-inner {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 8px 22px;
+            min-height: 64px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .site-logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .site-logo img {
+            height: 46px;
+            width: auto;
+            border-radius: 6px;
+            object-fit: contain;
+        }
+
+        .nav-right-group {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-left: auto;
+        }
+
+        .navbar-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            list-style: none;
+        }
+
+        .navbar-links a {
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 600;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+
+        .navbar-links a:hover {
+            color: var(--accent-orange);
+        }
+
+        .saved-shelf-btn {
+            background: #eff6ff;
+            color: var(--primary-navy);
+            border: 1px solid #bfdbfe;
+            padding: 8px 13px;
+            border-radius: 999px;
+            font-size: 12.5px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            white-space: nowrap;
+            transition: all 0.2s;
+        }
+
+        .saved-shelf-btn:hover {
+            background: var(--primary-navy);
+            color: #ffffff;
+        }
+
+        .saved-count-pill {
+            background: var(--accent-orange);
+            color: #fff;
+            font-size: 11px;
+            padding: 1px 7px;
+            border-radius: 999px;
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 23px;
+            color: #1e293b;
+            cursor: pointer;
+        }
+
+        .mobile-nav-close-row { display: none; }
+
+        /* ================= 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE ================= */
+        .full-bleed-header-banner {
+            width: 100vw;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: linear-gradient(90deg, #1b100a 0%, #2d1a10 50%, #1b100a 100%);
+            line-height: 0;
+            position: relative;
+        }
+
+        .full-bleed-header-banner img {
+            width: 100%;
+            height: clamp(82px, 21vw, 300px);
+            max-height: 300px;
+            object-fit: fill;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .full-bleed-header-banner img {
+                width: 100%;
+                height: clamp(78px, 21vw, 155px);
+                max-height: 155px;
+                object-fit: fill;
+                display: block;
+            }
+        }
+
+        /* ================= 4. FULL-SCREEN BORDERED CONTENT READER CONTAINER ================= */
+        .reader-main-wrapper {
+            width: 100%;
+            padding: 18px 18px 28px 18px;
+        }
+
+        .reader-border-box {
+            width: 100%;
+            background: #ffffff;
+            color: #0f172a;
+            border: 2px solid #cbd5e1;
+            border-radius: 14px;
+            box-shadow: 0 10px 32px rgba(15, 23, 42, 0.08);
+            overflow: hidden;
+            transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+        }
+
+        .reader-border-box.theme-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .reader-border-box.theme-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .reader-border-box.theme-dark {
+            background-color: #0f172a;
+            color: #f1f5f9;
+            border-color: #334155;
+        }
+
+        /* ================= TOP BAR ABOVE TEXT: AI VOICE + THEME BOXES ================= */
+        .reader-controls-bar {
+            width: 100%;
+            padding: 14px 24px;
+            background: rgba(15, 23, 42, 0.04);
+            border-bottom: 1.5px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .reader-border-box.theme-cream .reader-controls-bar {
+            background: rgba(180, 145, 85, 0.12);
+            border-bottom-color: rgba(180, 145, 85, 0.35);
+        }
+
+        .reader-border-box.theme-dark .reader-controls-bar {
+            background: #1e293b;
+            border-bottom-color: #334155;
+        }
+
+        .ai-voice-toolbar {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .ai-voice-btn {
+            background: linear-gradient(135deg, #f17329 0%, #ea580c 100%);
+            color: #ffffff;
+            border: none;
+            padding: 9px 18px;
+            border-radius: 8px;
+            font-size: 13.5px;
+            font-weight: 800;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(234, 88, 12, 0.28);
+            transition: transform 0.15s ease, background 0.2s ease;
+        }
+
+        .ai-voice-btn:hover { transform: translateY(-1px); }
+
+        .ai-voice-btn.playing {
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            box-shadow: 0 4px 12px rgba(22, 163, 74, 0.32);
+        }
+
+        .ai-voice-btn.paused {
+            background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.32);
+        }
+
+        .ai-voice-stop-btn {
+            background: #dc2626;
+            color: #ffffff;
+            border: none;
+            padding: 9px 13px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .ai-voice-stop-btn:hover { background: #b91c1c; }
+
+        .ai-speed-select {
+            background: #ffffff;
+            color: #0f172a;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .ai-speed-select {
+            background: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        .ai-audio-wave {
+            display: none;
+            align-items: flex-end;
+            gap: 3px;
+            height: 16px;
+            padding: 0 4px;
+        }
+
+        .ai-audio-wave.active { display: inline-flex; }
+
+        .ai-audio-wave span {
+            width: 3px;
+            height: 100%;
+            background: #16a34a;
+            border-radius: 2px;
+            animation: audioWaveBounce 0.7s ease-in-out infinite;
+        }
+
+        .ai-audio-wave span:nth-child(2) { animation-delay: 0.15s; }
+        .ai-audio-wave span:nth-child(3) { animation-delay: 0.3s; }
+
+        @keyframes audioWaveBounce {
+            0%, 100% { height: 4px; }
+            50% { height: 16px; }
+        }
+
+        .ai-voice-status-text {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #475569;
+        }
+
+        .reader-border-box.theme-dark .ai-voice-status-text { color: #cbd5e1; }
+
+        .theme-switcher-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .desktop-theme-boxes {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .theme-box-btn {
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+            border: 2px solid transparent;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+        }
+
+        .theme-box-btn:hover { transform: translateY(-1px); }
+
+        .theme-box-btn.box-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .theme-box-btn.box-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .theme-box-btn.box-dark {
+            background-color: #0f172a;
+            color: #ffffff;
+            border-color: #475569;
+        }
+
+        .theme-box-btn.active-theme {
+            border-color: var(--accent-orange) !important;
+            box-shadow: 0 0 0 2px rgba(241, 115, 41, 0.28);
+        }
+
+        .mobile-theme-dropdown {
+            display: none;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            border: 1.5px solid #cbd5e1;
+            background-color: #ffffff;
+            color: #0f172a;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .mobile-theme-dropdown {
+            background-color: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        /* ================= FORMATTED STORY CONTENT AREA ================= */
+        .story-content-area {
+            width: 100%;
+            padding: 28px 34px 36px 34px;
+            text-align: left !important;
+            font-size: 18.5px;
+            line-height: 1.85;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        .story-book-header {
+            text-align: left;
+            padding-bottom: 18px;
+            margin-bottom: 24px;
+            border-bottom: 2px solid rgba(148, 163, 184, 0.35);
+        }
+
+        .story-book-title {
+            font-size: clamp(24px, 3vw, 34px);
+            font-weight: 800;
+            color: var(--primary-navy);
+            line-height: 1.3;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-book-title { color: #fde68a; }
+
+        .story-book-meta {
+            margin-top: 6px;
+            font-size: 13.5px;
+            font-weight: 700;
+            opacity: 0.78;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .story-chapter-heading {
+            font-size: clamp(20px, 2.4vw, 25px);
+            font-weight: 800;
+            color: #b45309;
+            margin-top: 34px;
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 1.5px solid rgba(217, 119, 6, 0.35);
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-chapter-heading {
+            color: #fbbf24;
+            border-bottom-color: rgba(251, 191, 36, 0.35);
+        }
+
+        .story-sub-heading {
+            font-size: clamp(17.5px, 2vw, 20.5px);
+            font-weight: 800;
+            color: #1e3a8a;
+            margin-top: 24px;
+            margin-bottom: 10px;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-sub-heading { color: #93c5fd; }
+
+        .story-divider {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(148, 163, 184, 0.6), rgba(148, 163, 184, 0.1));
+            margin: 26px 0;
+        }
+
+        .story-paragraph {
+            margin-bottom: 14px;
+            text-align: left !important;
+            font-weight: 400;
+            padding: 3px 6px;
+            border-radius: 6px;
+            transition: background-color 0.2s ease;
+        }
+
+        .story-paragraph.dialogue-line { font-weight: 400; }
+
+        .story-paragraph.speaking-now,
+        .story-chapter-heading.speaking-now,
+        .story-sub-heading.speaking-now {
+            background-color: rgba(241, 115, 41, 0.16);
+            box-shadow: -3px 0 0 #f17329;
+        }
+
+        .reader-border-box.theme-dark .story-paragraph.speaking-now,
+        .reader-border-box.theme-dark .story-chapter-heading.speaking-now,
+        .reader-border-box.theme-dark .story-sub-heading.speaking-now {
+            background-color: rgba(251, 191, 36, 0.18);
+            box-shadow: -3px 0 0 #fbbf24;
+        }
+
+        .story-end-bar {
+            margin-top: 32px;
+            padding-top: 20px;
+            border-top: 2px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            text-align: left;
+        }
+
+        .story-share-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 11px 22px;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(22, 163, 74, 0.28);
+        }
+
+        .story-share-btn:hover { opacity: 0.94; }
+
+        /* ================= SAVED SHELF MODAL ================= */
+        .lib-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.82);
+            backdrop-filter: blur(6px);
+            z-index: 99995;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+        }
+
+        .lib-popup {
+            background: #ffffff;
+            width: 95%;
+            max-width: 520px;
+            padding: 24px;
+            border-radius: 16px;
+            position: relative;
+            text-align: center;
+            max-height: 82vh;
+            overflow-y: auto;
+        }
+
+        .lib-close {
+            position: absolute;
+            top: 10px;
+            right: 16px;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* ================= FOOTER ================= */
+        .site-footer {
+            width: 100%;
+            background-color: var(--footer-red);
+            color: #ffffff;
+            text-align: center;
+            padding: 26px 16px;
+            margin-top: 20px;
+            font-size: 14.5px;
+            font-weight: 600;
+        }
+
+        .site-footer p {
+            margin: 4px 0;
+            color: #ffffff;
+        }
+
+        .mani-toast {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%) translateY(90px);
+            background: #0f172a;
+            color: #ffffff;
+            padding: 11px 20px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 700;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+            z-index: 999999;
+            opacity: 0;
+            transition: transform 0.35s ease, opacity 0.35s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .mani-toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+
+        @media (max-width: 768px) {
+            .utility-left { display: none; }
+            .top-utility-bar { justify-content: center; padding: 7px 12px; }
+            .header-inner { padding: 7px 12px; min-height: 56px; }
+            .site-logo img { height: 38px; }
+            .mobile-menu-toggle { display: inline-flex; position: relative; z-index: 10051; }
+
+            .navbar-links {
+                display: none;
+                position: fixed !important;
+                inset: 0 !important;
+                width: 100vw !important;
+                height: 100dvh !important;
+                background: rgba(5, 8, 15, 0.96) !important;
+                backdrop-filter: blur(14px);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 22px;
+                z-index: 10050 !important;
+            }
+            .navbar-links.open { display: flex !important; }
+            .navbar-links li a { color: #ffffff !important; font-size: 22px !important; font-weight: 800; }
+            .mobile-nav-close-row {
+                display: block !important;
+                position: absolute;
+                top: 16px;
+                right: 20px;
+            }
+            .mobile-nav-close {
+                background: none;
+                border: none;
+                color: #ffffff;
+                font-size: 34px;
+                cursor: pointer;
+            }
+
+            .reader-main-wrapper { padding: 10px 10px 20px 10px; }
+            .reader-border-box { border-radius: 10px; }
+            .reader-controls-bar { padding: 10px 12px; gap: 8px; }
+            .desktop-theme-boxes { display: none !important; }
+            .mobile-theme-dropdown { display: inline-block !important; }
+            .ai-voice-btn { padding: 8px 12px; font-size: 12.5px; }
+            .ai-speed-select { padding: 7px 8px; font-size: 12px; }
+            .story-content-area { padding: 18px 16px 26px 16px; font-size: 16.5px; line-height: 1.78; }
+        }
+    </style>
+</head>
+<body>
+
+    <script type="text/plain" id="rawBookStoryText">
+
+
+
+
+
+
+
+
+
+परिचय
+
+
+“खामोशी का बोझ” सिर्फ़ एक कहानी नहीं है, यह उन अनगिनत अनकही कहानियों की परछाईं है, जो हर दिन हमारे आसपास जीती हैं—लेकिन कभी पूरी तरह सुनाई नहीं देतीं।
+
+
+
+यह पुस्तक एक ऐसी शिक्षिका की यात्रा है, जो अपने कर्तव्यों के बीच धीरे-धीरे खुद से दूर होती चली जाती है। एक ऐसी स्त्री, जो सुबह से रात तक कई भूमिकाएँ निभाती है—एक माँ, एक पत्नी, एक बहू, और एक शिक्षिका—लेकिन इन सभी भूमिकाओं के बीच कहीं उसकी अपनी पहचान, उसकी अपनी आवाज़, और उसका अपना अस्तित्व खोने लगता है।
+
+
+
+हम अक्सर शिक्षकों को ज्ञान देने वाले, प्रेरणा का स्रोत और समाज का आधार मानते हैं। हम उनकी मुस्कान देखते हैं, उनका समर्पण देखते हैं, लेकिन उनके भीतर छिपे संघर्ष, उनकी थकान, उनकी चुप्पी… उन्हें शायद ही कभी महसूस करते हैं।
+
+
+
+यह कहानी उसी चुप्पी को शब्द देने की एक कोशिश है।
+
+
+
+इस पुस्तक में आपको कोई असाधारण घटना नहीं मिलेगी, न ही कोई काल्पनिक दुनिया। यहाँ हर पंक्ति सच्चाई के करीब है—वो सच्चाई, जिसे कई लोग हर दिन जीते हैं, लेकिन कभी कह नहीं पाते।
+
+
+
+यह कहानी किसी एक व्यक्ति की नहीं है—यह हर उस स्त्री की कहानी है, जो अपने कर्तव्यों के बोझ तले दबकर भी मुस्कुराना नहीं भूलती। यह हर उस शिक्षिका की कहानी है, जो अपने छात्रों के लिए प्रेरणा बनती है, लेकिन खुद के लिए समय नहीं निकाल पाती।
+
+
+
+“खामोशी का बोझ” आपको एक ऐसी यात्रा पर ले जाएगी, जहाँ भावनाएँ धीरे-धीरे खुलेंगी, दर्द शब्दों में ढलेगा, और एक ऐसी सच्चाई सामने आएगी, जिसे अक्सर हम अनदेखा कर देते हैं।
+
+
+
+यह पुस्तक आपको सोचने पर मजबूर करेगी—
+
+क्या हम सच में अपने आसपास के लोगों को समझते हैं?
+
+क्या हम उनकी खामोशी को सुन पाते हैं?
+
+या फिर हम भी उन अनसुनी आवाज़ों का हिस्सा बन जाते हैं?
+
+
+
+इस कहानी को पढ़ते समय, शायद आपको कहीं न कहीं खुद की झलक भी दिखाई दे—या किसी ऐसे व्यक्ति की, जो आपके बहुत करीब है, लेकिन जिसकी खामोशी को आपने कभी समझने की कोशिश नहीं की।
+
+
+
+अगर इस पुस्तक की कोई एक छोटी-सी भी पंक्ति आपके दिल को छू जाए, आपको सोचने पर मजबूर कर दे, या किसी की खामोशी को सुनने की प्रेरणा दे…
+
+तो यही इस कहानी की सबसे बड़ी सफलता होगी।
+
+
+
+क्योंकि कुछ कहानियाँ सिर्फ़ पढ़ने के लिए नहीं होतीं…
+
+उन्हें महसूस करना पड़ता है।
+
+_________________________________________________
+
+अध्याय  1: खामोशी की शुरुआत – मुस्कान के पीछे छुपा पहला दर्द
+
+
+
+सुबह का समय था। घड़ी की सुइयाँ पाँच बजने का इशारा कर रही थीं, लेकिन उसकी आँखें उससे पहले ही खुल चुकी थीं। अलार्म बजने से पहले ही उठ जाना अब उसकी आदत बन चुकी थी—या यूँ कहें कि ज़रूरत। कमरे में हल्की-सी ठंडक थी, बाहर अँधेरा अब भी बाकी था, और खिड़की के पास खड़े पेड़ की परछाईं दीवार पर ऐसे हिल रही थी, जैसे कोई चुपचाप उसे पुकार रहा हो।
+
+
+
+वो कुछ पल वैसे ही लेटी रही, छत को देखते हुए। मन में जैसे बहुत कुछ था, लेकिन शब्दों में कुछ भी नहीं। आँखें खुली थीं, पर अंदर जैसे कोई सपना टूटा पड़ा था। धीरे-धीरे उसने खुद को उठाया, बिना किसी आवाज़ के, ताकि घर में बाकी लोगों की नींद न टूटे। ये खामोशी ही उसकी पहली साथी थी—हर दिन, हर सुबह।
+
+
+
+रसोई में कदम रखते ही उसकी दुनिया अपने आप बदल जाती थी। गैस जलाने की हल्की-सी आवाज़, बर्तनों की खनखनाहट, और चाय की उबलती हुई खुशबू—ये सब मिलकर एक ऐसा संगीत बनाते थे, जिसे सुनकर शायद कोई और सुकून महसूस करता, लेकिन उसके लिए ये एक जिम्मेदारी का अलार्म था, जो हर दिन उसे याद दिलाता था कि उसकी ज़िंदगी अब सिर्फ़ उसकी नहीं रही।
+
+
+
+चाय बनाते-बनाते उसकी नज़र दीवार पर टंगी घड़ी पर पड़ी। हर मिनट जैसे उसे दौड़ने के लिए कह रहा था। एक के बाद एक काम—नाश्ता तैयार करना, बच्चों का टिफिन पैक करना, पति के कपड़े निकालना, घर को समेटना—सब कुछ एक तय समय में। उसमें कहीं भी उसके लिए कोई जगह नहीं थी। उसकी अपनी कोई सुबह नहीं थी।
+
+
+
+उसने आईने में खुद को देखा। चेहरे पर वही मुस्कान, जो अब आदत बन चुकी थी। आँखों के नीचे हल्के-हल्के काले घेरे थे, जो उसकी थकान की गवाही दे रहे थे। लेकिन ये सब किसी को दिखाना मना था। क्योंकि वो एक शिक्षिका थी—और शिक्षिका के चेहरे पर थकान नहीं, प्रेरणा दिखनी चाहिए।
+
+
+
+वो तैयार होकर स्कूल के लिए निकली। रास्ते में हर रोज़ की तरह वही लोग, वही दुकानें, वही आवाज़ें—सब कुछ वैसा ही था, लेकिन उसके अंदर कुछ भी वैसा नहीं था। ऑटो में बैठते हुए उसने बाहर देखा—लोग अपनी-अपनी ज़िंदगी में व्यस्त थे, जैसे हर किसी के पास अपनी कहानी थी। लेकिन उसकी कहानी… वो जैसे कहीं दब गई थी।
+
+
+
+स्कूल के गेट पर कदम रखते ही उसने अपने चेहरे पर एक नई मुस्कान सजा ली। ये मुस्कान असली नहीं थी, लेकिन जरूरी थी। बच्चों के सामने वो अपनी सारी थकान, अपना सारा दर्द भूल जाती थी। या यूँ कहें कि भूलने का नाटक करती थी।
+
+
+
+“गुड मॉर्निंग मैम!” बच्चों की एक साथ आती आवाज़ ने उसका स्वागत किया। उसने भी उसी उत्साह से जवाब दिया, “गुड मॉर्निंग, बच्चों!” उसकी आवाज़ में वही मिठास थी, वही अपनापन—जिसे सुनकर कोई भी ये नहीं कह सकता था कि इस आवाज़ के पीछे कितनी थकान छुपी है।
+
+
+
+क्लास में पढ़ाते समय वो पूरी तरह बदल जाती थी। बोर्ड पर लिखते हुए, बच्चों के सवालों का जवाब देते हुए, उनकी शरारतों पर हल्का-सा मुस्कुराते हुए—वो एक आदर्श शिक्षिका बन जाती थी। लेकिन जैसे ही क्लास खत्म होती, और वो कुछ पल के लिए अकेली होती, उसकी आँखों की चमक थोड़ी-सी कम हो जाती।
+
+
+
+स्टाफ रूम में बैठकर वो चुपचाप अपना काम करती रही। बाकी शिक्षिकाएँ हँस-हँसकर बातें कर रही थीं, कोई अपनी छुट्टी की योजना बना रहा था, कोई अपने बच्चों की बातें कर रहा था। वो भी उनके बीच बैठी थी, लेकिन जैसे उस दुनिया का हिस्सा नहीं थी। उसकी खामोशी वहाँ भी उसका पीछा नहीं छोड़ती थी।
+
+
+
+किसी ने उससे पूछा, “मैम, आप इतनी चुप क्यों रहती हैं आजकल?”
+
+उसने हल्की-सी मुस्कान के साथ जवाब दिया, “कुछ नहीं, बस थोड़ा थक गई हूँ।”
+
+ये ‘थकान’ शब्द उसके लिए एक ढाल बन चुका था—जिसके पीछे वो अपने सारे दर्द छुपा लेती थी।
+
+
+
+स्कूल खत्म हुआ। बच्चे अपने-अपने घरों को लौट गए, लेकिन उसकी ड्यूटी खत्म नहीं हुई थी। घर लौटते ही उसे फिर एक नई भूमिका निभानी थी—एक पत्नी, एक बहू, एक माँ की भूमिका।
+
+
+
+घर में कदम रखते ही उसने फिर से अपने चेहरे पर वही मुस्कान ओढ़ ली। बच्चों ने आकर उसे गले लगाया, पति ने दिन भर की थकान के साथ कुछ सामान्य-सी बातें कीं। सब कुछ सामान्य था—या यूँ कहें कि सब कुछ सामान्य दिख रहा था।
+
+
+
+रात का खाना बनाते हुए उसकी आँखों में हल्की-सी नमी आ गई। शायद ये थकान थी, या शायद कुछ और। उसने जल्दी से अपनी आँखें पोंछ लीं, ताकि कोई देख न ले। क्योंकि उसके आँसू भी अब उसकी निजी चीज़ बन चुके थे—जिन्हें वो किसी के साथ साझा नहीं कर सकती थी।
+
+
+
+रात को जब सब सो गए, तब वो कुछ देर के लिए अकेली बैठी रही। कमरे में सन्नाटा था, और उस सन्नाटे में उसकी साँसों की आवाज़ साफ़ सुनाई दे रही थी। उसने खिड़की खोली, बाहर देखा—आसमान में कुछ तारे टिमटिमा रहे थे।
+
+
+
+उसने मन ही मन सोचा, “क्या मेरी ज़िंदगी भी कभी ऐसे ही चमकेगी?”
+
+लेकिन इस सवाल का जवाब उसके पास नहीं था।
+
+
+
+धीरे-धीरे उसकी आँखों से आँसू बहने लगे। ये आँसू किसी एक वजह से नहीं थे—ये उन सभी अनकहे दर्दों का नतीजा थे, जिन्हें वो हर दिन अपने अंदर दबा रही थी।
+
+
+
+उसने अपने आँसुओं को पोंछा, और खुद से कहा, “कल फिर एक नया दिन होगा… और मुझे फिर वही सब करना होगा।”
+
+
+
+वो बिस्तर पर लेट गई, लेकिन नींद उसकी आँखों से कोसों दूर थी। उसके मन में सिर्फ़ एक ही ख्याल बार-बार आ रहा था—“क्या कोई है, जो मुझे समझ सके?”
+
+
+
+लेकिन इस सवाल का जवाब भी खामोशी ही थी।
+
+
+
+और यही खामोशी धीरे-धीरे उसके जीवन का हिस्सा बनती जा रही थी—एक ऐसा हिस्सा, जिसे वो चाहकर भी अलग नहीं कर सकती थी।
+
+
+
+उसकी मुस्कान अब भी वैसी ही थी, उसकी जिम्मेदारियाँ अब भी वैसी ही थीं, लेकिन उसके अंदर कुछ बदल रहा था—धीरे-धीरे, चुपचाप।
+
+
+
+शायद ये बदलाव ही उस खामोशी की शुरुआत था, जो आगे चलकर उसके जीवन का सबसे बड़ा बोझ बनने वाला था।
+
+_________________________________________________
+
+
+अध्याय 2: सुबह की भागदौड़ – अपने लिए कभी वक्त न होना
+
+
+
+अलार्म इस बार बजा था। तेज़, लगातार, जैसे किसी को जगाने की ज़िद पर अड़ा हो। उसने आँखें खोलीं, लेकिन शरीर उठने को तैयार नहीं था। रात भर ठीक से नींद नहीं आई थी। आँखों में जलन थी, सिर भारी था, और दिल… वो तो जैसे हर सुबह थोड़ा और थक जाता था।
+
+
+
+लेकिन समय किसी का इंतज़ार नहीं करता।
+
+
+
+उसने एक लंबी साँस ली और खुद को उठने के लिए मजबूर किया। बिस्तर से उठते ही पैरों में जैसे भारीपन था, जैसे किसी ने रात भर उसकी ताकत खींच ली हो। फिर भी, उसने बिना कुछ कहे, बिना किसी शिकायत के, अपने दिन की शुरुआत कर दी।
+
+
+
+रसोई तक पहुँचते-पहुँचते ही उसके दिमाग में कामों की एक लंबी सूची घूमने लगी—आज बच्चों के टिफिन में क्या बनाना है, पति के लिए नाश्ता क्या रहेगा, दूध उबालना है, सब्ज़ी काटनी है, घर थोड़ा साफ़ करना है, और फिर समय पर स्कूल भी पहुँचना है।
+
+
+
+उसकी सुबह किसी घड़ी की तरह सेट थी—हर मिनट का हिसाब था, हर सेकंड की कीमत थी।
+
+
+
+गैस जलाते ही उसने चाय चढ़ा दी। चाय की भाप उसके चेहरे से टकराई, लेकिन उस गर्माहट में भी उसे सुकून नहीं मिला। वो बस एक मशीन की तरह काम करती जा रही थी—बिना रुके, बिना थके दिखे।
+
+
+
+कभी-कभी उसका मन करता कि बस पाँच मिनट के लिए बैठ जाए, आँखें बंद कर ले, कुछ भी न सोचे… लेकिन वो पाँच मिनट भी उसके पास नहीं थे।
+
+
+
+चाय बन चुकी थी। उसने कप में डाली, एक कप पति के लिए, एक अपने लिए। लेकिन उसका अपना कप अक्सर वैसे ही ठंडा हो जाता था, क्योंकि उसे पीने का समय ही नहीं मिलता था।
+
+
+
+उसने जल्दी-जल्दी नाश्ता बनाना शुरू किया। आटे को गूंथते हुए उसके हाथ चल रहे थे, लेकिन दिमाग कहीं और था। कभी वो सोचती—क्या यही ज़िंदगी है? क्या हर दिन ऐसे ही भागते रहना है? क्या कभी ऐसा दिन आएगा, जब उसे भी अपने लिए कुछ समय मिलेगा?
+
+
+
+लेकिन ये सवाल जैसे हर बार अधूरे ही रह जाते थे।
+
+
+
+“मम्मी, मेरी यूनिफॉर्म कहाँ है?”
+
+“मम्मी, आज टिफिन में क्या है?”
+
+“सुनो, मेरी फाइल कहाँ रखी है?”
+
+
+
+एक साथ कई आवाज़ें उसके कानों में गूंजने लगीं। वो हर आवाज़ का जवाब दे रही थी, हर सवाल का हल ढूंढ रही थी, लेकिन कोई ये नहीं पूछ रहा था कि वो कैसी है।
+
+
+
+उसने बच्चों को तैयार किया, उनके बाल संवारे, उनके जूते साफ़ किए, और उनके बैग में टिफिन रख दिया। बच्चों के चेहरे पर मुस्कान थी, उनकी दुनिया अभी भी सरल थी। उन्हें ये नहीं पता था कि उनकी माँ हर दिन कितनी लड़ाइयाँ लड़ती है—अपने अंदर, अपने बाहर।
+
+
+
+पति ने जल्दी-जल्दी नाश्ता किया और ऑफिस के लिए निकल गए। जाते-जाते बस इतना कहा, “थोड़ा जल्दी किया करो, रोज़ देर हो जाती है।”
+
+
+
+उसने सिर्फ़ सिर हिला दिया। कुछ कहना चाहती थी, लेकिन शब्द उसके गले में ही अटक गए। वो जानती थी—उसकी बात शायद कोई समझेगा नहीं।
+
+
+
+घर अब थोड़ी देर के लिए शांत था। लेकिन ये शांति भी ज्यादा देर टिकने वाली नहीं थी। उसे खुद भी स्कूल के लिए निकलना था।
+
+
+
+उसने जल्दी-जल्दी अपने कपड़े बदले, बाल बांधे, और आईने के सामने खड़ी हो गई। आईने में वही चेहरा था—थका हुआ, लेकिन मजबूर। उसने हल्की-सी मुस्कान दी, जैसे खुद को दिलासा दे रही हो—“सब ठीक है।”
+
+
+
+लेकिन अंदर से वो जानती थी—सब ठीक नहीं है।
+
+
+
+वो घर से निकली। रास्ते में वही सुबह की भीड़, वही हॉर्न की आवाज़ें, वही भागती हुई दुनिया। हर कोई जल्दी में था, हर कोई कहीं पहुँचने की दौड़ में था। और वो भी उन्हीं में शामिल थी।
+
+
+
+ऑटो में बैठकर उसने बाहर देखा। सूरज धीरे-धीरे निकल रहा था, उसकी रोशनी हर चीज़ को छू रही थी। लेकिन उसके अंदर जैसे कोई अंधेरा था, जो हर रोशनी को अपने अंदर समेट लेता था।
+
+
+
+उसने सोचा—कितना अच्छा होता अगर ज़िंदगी भी इस सूरज की तरह होती… हर दिन एक नई शुरुआत, एक नई उम्मीद। लेकिन उसकी ज़िंदगी में हर दिन बस वही पुरानी थकान लेकर आता था।
+
+
+
+स्कूल पहुँचते ही फिर वही दिनचर्या शुरू हो गई। क्लास में जाना, बच्चों को पढ़ाना, उनकी कॉपियाँ चेक करना, मीटिंग में बैठना—सब कुछ एक तय ढर्रे पर चल रहा था।
+
+
+
+लेकिन आज कुछ अलग था। आज उसकी थकान थोड़ी ज़्यादा थी। आज उसकी आँखों में नींद की कमी साफ़ दिख रही थी। आज उसकी मुस्कान थोड़ी कमज़ोर थी।
+
+
+
+एक बच्चा उसके पास आया और बोला, “मैम, आप आज थोड़ा उदास लग रही हैं।”
+
+
+
+उसने तुरंत मुस्कुराकर कहा, “नहीं बेटा, मैं बिल्कुल ठीक हूँ।”
+
+
+
+लेकिन उस छोटे से बच्चे की नज़र जैसे उसके अंदर तक देख गई थी। उसने कुछ नहीं कहा, बस चुपचाप अपनी सीट पर चला गया।
+
+
+
+उस पल उसे लगा—शायद बच्चे ही सबसे ज़्यादा समझते हैं, बिना कुछ कहे।
+
+
+
+दिन बीतता गया। हर पीरियड, हर क्लास, हर काम—सब कुछ करते हुए वो बस यही सोच रही थी कि कब ये दिन खत्म होगा। कब उसे कुछ देर के लिए आराम मिलेगा।
+
+
+
+लेकिन उसे पता था—घर पहुँचते ही एक नई ड्यूटी उसका इंतज़ार कर रही होगी।
+
+
+
+शाम को जब वो घर लौटी, तो शरीर पूरी तरह थक चुका था। लेकिन फिर भी, उसने खुद को संभाला और रसोई में चली गई। खाना बनाना था, घर संभालना था, बच्चों का होमवर्क देखना था।
+
+
+
+कभी-कभी उसे लगता था—क्या वो इंसान है या एक जिम्मेदारियों का पुतला, जो बस चलता ही जा रहा है, बिना रुके?
+
+
+
+रात को जब सब काम खत्म हो गए, तब वो कुछ देर के लिए सोफे पर बैठी। उसकी आँखें बंद हो रही थीं, लेकिन मन अब भी जाग रहा था।
+
+
+
+उसने सोचा—आज पूरे दिन में उसने अपने लिए क्या किया?
+
+
+
+जवाब था—कुछ भी नहीं।
+
+
+
+उसने पूरे दिन सबके लिए जिया—बच्चों के लिए, पति के लिए, स्कूल के लिए—लेकिन अपने लिए एक पल भी नहीं निकाला।
+
+
+
+उसके दिल में एक हल्की-सी टीस उठी। ये टीस नई नहीं थी, लेकिन हर दिन थोड़ी और गहरी हो जाती थी।
+
+
+
+वो उठी, अपने कमरे में गई, और बिस्तर पर लेट गई। शरीर थक चुका था, लेकिन मन अब भी भटक रहा था।
+
+
+
+उसने आँखें बंद कीं, और मन ही मन कहा—“क्या कभी ऐसा दिन आएगा, जब मैं अपने लिए जी पाऊँगी?”
+
+
+
+लेकिन इस सवाल का जवाब भी वही था—खामोशी।
+
+
+
+और यही खामोशी धीरे-धीरे उसकी सबसे बड़ी साथी बनती जा रही थी।
+
+
+
+हर सुबह की ये भागदौड़, हर दिन की ये थकान—अब उसकी ज़िंदगी का हिस्सा बन चुकी थी।
+
+और इस भागदौड़ में, वो कहीं खोती जा रही थी—धीरे-धीरे, बिना किसी शोर के।
+
+_________________________________________________
+
+अध्याय 3: स्कूल की दीवारें – जहाँ मेहनत दिखती है, दर्द नहीं
+
+
+
+स्कूल की घंटी जैसे ही बजी, गलियारों में बच्चों की आवाज़ें एक साथ गूंज उठीं। हर तरफ़ हलचल थी—कहीं हँसी, कहीं भागते कदम, कहीं मासूम शरारतें। लेकिन इन सबके बीच, वो एक कोने से दूसरे कोने तक चलती हुई, अपने भीतर की चुप्पी को संभाले आगे बढ़ रही थी।
+
+
+
+स्कूल उसके लिए सिर्फ़ एक कार्यस्थल नहीं था—वो एक ऐसी दुनिया थी जहाँ उसे हर दिन खुद को एक किरदार में ढालना पड़ता था। एक ऐसा किरदार, जो हमेशा धैर्यवान हो, हमेशा मुस्कुराता हो, और कभी थकता न हो।
+
+
+
+उसने अपनी क्लास का दरवाज़ा खोला। बच्चे पहले से बैठे थे, कुछ बातें कर रहे थे, कुछ अपनी कॉपियाँ निकाल रहे थे। उसे देखते ही सब खड़े हो गए—“गुड मॉर्निंग मैम!”
+
+
+
+उसने मुस्कुराकर जवाब दिया—“गुड मॉर्निंग, बैठ जाओ।”
+
+
+
+उसकी मुस्कान आज भी वैसी ही थी—सजी हुई, सधी हुई, लेकिन दिल से नहीं। वो बोर्ड के पास गई, चॉक उठाया, और पढ़ाना शुरू किया। शब्द उसके होंठों से निकल रहे थे, लेकिन मन कहीं और भटक रहा था।
+
+
+
+वो बच्चों को समझा रही थी—व्याकरण के नियम, शब्दों के अर्थ, वाक्यों की संरचना… लेकिन खुद के जीवन के बिखरे हुए वाक्यों को जोड़ने का कोई नियम उसे नहीं आता था।
+
+
+
+कभी-कभी कोई बच्चा सवाल पूछता, और वो पूरी तन्मयता से उसे समझाने लगती। उस पल वो सच में एक अच्छी शिक्षिका बन जाती थी—धैर्यवान, स्नेही, और पूरी तरह समर्पित।
+
+लेकिन जैसे ही वो बच्चा अपनी सीट पर लौटता, उसकी आँखों की चमक थोड़ी-सी कम हो जाती।
+
+
+
+क्लास के बीच-बीच में वो खिड़की की ओर देख लेती थी। बाहर पेड़ों की पत्तियाँ हवा में हिल रही थीं, जैसे आज़ाद हों। उसे लगता—काश वो भी ऐसे ही थोड़ी देर के लिए आज़ाद हो पाती… बिना किसी जिम्मेदारी के, बिना किसी भूमिका के।
+
+
+
+लेकिन ये सोच भी ज्यादा देर टिकती नहीं थी।
+
+“मैम, ये होमवर्क आज ही जमा करना है?”
+
+“मैम, ये लाइन सही है क्या?”
+
+
+
+वो फिर से वर्तमान में लौट आती थी—जहाँ हर सवाल का जवाब देना था, हर बच्चे को सही रास्ता दिखाना था।
+
+
+
+क्लास खत्म हुई। वो बाहर निकली, लेकिन उसके कदम भारी थे। जैसे हर कदम पर कोई अदृश्य बोझ लदा हो।
+
+
+
+स्टाफ रूम में पहुँचकर उसने अपना बैग कुर्सी पर रखा और चुपचाप बैठ गई। बाकी शिक्षिकाएँ हँस रही थीं, किसी ने चाय मंगवाई थी, कोई मोबाइल पर वीडियो देख रहा था।
+
+वो भी वहीं थी, लेकिन उसकी दुनिया अलग थी—खामोश, थकी हुई, और अंदर ही अंदर टूटी हुई।
+
+
+
+“आप आजकल बहुत शांत रहती हैं,” एक सहकर्मी ने कहा।
+
+उसने हल्की-सी मुस्कान के साथ जवाब दिया—“बस, थोड़ा काम ज्यादा है।”
+
+
+
+वो जानती थी—ये जवाब अधूरा है, लेकिन सच बताने की हिम्मत उसमें नहीं थी।
+
+क्योंकि यहाँ, इस जगह पर, दर्द की कोई जगह नहीं थी। यहाँ सिर्फ़ प्रदर्शन था—काम का, व्यवहार का, और मजबूती का।
+
+
+
+कुछ देर बाद मीटिंग शुरू हुई। सब अपने-अपने सुझाव दे रहे थे, नई योजनाओं पर चर्चा हो रही थी।
+
+वो भी वहाँ बैठी थी, लेकिन उसका मन उन शब्दों से कहीं दूर था।
+
+
+
+उसे लग रहा था—क्या कोई यहाँ ये समझ सकता है कि एक शिक्षिका के पीछे एक औरत भी होती है, जिसकी अपनी थकान होती है, अपनी परेशानियाँ होती हैं?
+
+
+
+लेकिन इस सवाल का जवाब उसे हर दिन की तरह आज भी नहीं मिला।
+
+
+
+मीटिंग खत्म हुई। वो फिर से अपनी कॉपियों में लग गई। लाल पेन से गलतियाँ सुधारते-सुधारते, उसे अपने जीवन की गलतियाँ याद आने लगीं—या शायद वो गलतियाँ नहीं थीं, बस परिस्थितियाँ थीं।
+
+
+
+उसने एक कॉपी बंद की और कुछ पल के लिए आँखें बंद कर लीं।
+
+मन में एक ही ख्याल आया—“क्या मैं ठीक हूँ?”
+
+
+
+लेकिन इस सवाल का जवाब भी उसे खुद से नहीं मिला।
+
+
+
+लंच ब्रेक हुआ। सबने अपने-अपने टिफिन खोले। हँसी-मज़ाक का माहौल था।
+
+उसने भी टिफिन खोला, लेकिन भूख जैसे कहीं गायब हो गई थी।
+
+
+
+उसने एक निवाला लिया, लेकिन वो गले से नीचे नहीं उतरा।
+
+उसने चुपचाप टिफिन बंद कर दिया।
+
+
+
+“कुछ नहीं खाया आपने?” किसी ने पूछा।
+
+उसने मुस्कुराकर कहा—“बस, मन नहीं है।”
+
+
+
+असल में, उसका मन अब कहीं भी नहीं लगता था—न खाने में, न बातों में, न हँसी में।
+
+
+
+दिन धीरे-धीरे बीत रहा था। हर पीरियड, हर काम—सब कुछ जैसे एक मशीन की तरह चल रहा था।
+
+वो कर रही थी, क्योंकि करना जरूरी था।
+
+वो मुस्कुरा रही थी, क्योंकि मुस्कुराना जरूरी था।
+
+
+
+आखिरी पीरियड में उसकी आवाज़ थोड़ी धीमी पड़ गई।
+
+एक बच्ची ने धीरे से कहा—“मैम, आप थक गई हैं क्या?”
+
+
+
+उसने उसकी ओर देखा। उस मासूम सवाल में एक सच्चाई थी, एक चिंता थी।
+
+वो मुस्कुरा दी—“नहीं, मैं ठीक हूँ।”
+
+
+
+लेकिन उस बच्ची की आँखों में उसे अपना सच दिख गया था।
+
+
+
+स्कूल की छुट्टी हुई। बच्चे भागते हुए बाहर निकले।
+
+वो धीरे-धीरे अपनी चीज़ें समेट रही थी।
+
+
+
+स्टाफ रूम अब लगभग खाली हो चुका था।
+
+उसने चारों ओर देखा—ये वही जगह थी, जहाँ वो हर दिन घंटों बिताती थी, जहाँ उसकी पहचान थी।
+
+
+
+लेकिन क्या ये जगह उसे जानती थी?
+
+
+
+क्या ये दीवारें कभी उसकी चुप्पी को समझ पाईं?
+
+
+
+नहीं।
+
+
+
+इन दीवारों ने उसकी मेहनत देखी, उसकी आवाज़ सुनी, उसकी उपस्थिति महसूस की—लेकिन उसके अंदर के दर्द को कभी नहीं जाना।
+
+
+
+वो उठी, बैग कंधे पर डाला, और बाहर निकल गई।
+
+
+
+स्कूल के गेट से बाहर आते ही उसने एक बार पीछे मुड़कर देखा।
+
+वो इमारत वैसे ही खड़ी थी—मजबूत, स्थिर, और अनजान।
+
+
+
+उसे लगा—जैसे उसने आज भी अपने दिल का एक हिस्सा वहीं छोड़ दिया है… उन दीवारों के बीच, जहाँ उसे हर दिन खुद को साबित करना पड़ता है।
+
+
+
+रास्ते में चलते हुए उसकी चाल धीमी थी।
+
+मन में एक ही सवाल बार-बार आ रहा था—“क्या कोई है, जो मुझे सच में देख सके?”
+
+
+
+लेकिन जवाब… आज भी वही था।
+
+
+
+खामोशी।
+
+
+
+और इस खामोशी में, वो हर दिन थोड़ा और डूबती जा रही थी—बिना किसी आवाज़ के, बिना किसी सहारे के।
+
+
+
+स्कूल की दीवारों के भीतर उसकी मेहनत चमकती थी, लेकिन उसका दर्द… हमेशा की तरह, अदृश्य ही रह जाता था।
+
+_________________________________________________
+
+अध्याय 4: कर्तव्य बनाम थकान – जब शरीर हार जाए, पर मन ना माने
+
+
+
+दिन जैसे-तैसे बीत गया था, लेकिन उसकी थकान अभी भी वहीं थी—उतनी ही भारी, उतनी ही गहरी। स्कूल से घर लौटते समय उसके कदम पहले से भी ज्यादा धीमे हो गए थे। हर कदम पर ऐसा लगता था जैसे ज़मीन उसे रोक रही हो, जैसे उसका शरीर अब और चलने से इनकार कर रहा हो।
+
+
+
+लेकिन रुकना… वो उसके हिस्से में कभी था ही नहीं।
+
+
+
+घर का दरवाज़ा खोलते ही एक नई दुनिया उसका इंतज़ार कर रही थी। बच्चों की आवाज़ें, रसोई का अधूरा काम, बिखरा हुआ घर—सब कुछ जैसे उसे देख कर कह रहा हो, “अब तुम्हारी दूसरी ड्यूटी शुरू होती है।”
+
+
+
+उसने एक पल के लिए दरवाज़े के पास ही खुद को थाम लिया। बैग कंधे से उतारते हुए उसकी उंगलियाँ हल्की-सी काँपीं। शायद ये सिर्फ़ थकान नहीं थी… ये कुछ और था, जो धीरे-धीरे उसे अंदर से कमजोर कर रहा था।
+
+
+
+“मम्मी आ गई!” बच्चों की आवाज़ आई, और वो तुरंत संभल गई।
+
+उसने मुस्कुराकर उन्हें गले लगाया—जैसे सारी थकान उसी पल कहीं गायब हो गई हो।
+
+
+
+लेकिन ये मुस्कान भी अब एक आदत बन चुकी थी—ज़रूरी, लेकिन अधूरी।
+
+
+
+उसने बैग एक तरफ रखा और बिना कुछ सोचे रसोई में चली गई। गैस जलाई, बर्तन उठाए, और खाना बनाने में लग गई। हाथ अपने आप चल रहे थे, लेकिन शरीर जैसे हर हरकत पर विरोध कर रहा था।
+
+
+
+आज उसकी कमर में दर्द थोड़ा ज़्यादा था। सिर भी भारी था। आँखों में जलन थी।
+
+लेकिन उसने खुद से कहा—“बस थोड़ा सा और… फिर आराम कर लूंगी।”
+
+
+
+ये “थोड़ा सा और” उसकी ज़िंदगी का सबसे लंबा हिस्सा बन चुका था—जो कभी खत्म ही नहीं होता था।
+
+
+
+बच्चे होमवर्क लेकर उसके पास आ गए।
+
+“मम्मी, ये सवाल समझ नहीं आ रहा…”
+
+“मम्मी, ये देखो मैंने क्या बनाया…”
+
+
+
+वो सब कुछ सुन रही थी, सब कुछ समझा रही थी, लेकिन उसकी आवाज़ में अब पहले जैसा उत्साह नहीं था।
+
+फिर भी, उसने खुद को मजबूर किया—क्योंकि उसके बच्चों को एक थकी हुई माँ नहीं, एक मजबूत माँ चाहिए थी।
+
+
+
+कुछ देर बाद पति भी घर आ गए।
+
+“आज खाना थोड़ा जल्दी बना लेना, बहुत थक गया हूँ,” उन्होंने कहा।
+
+
+
+वो एक पल के लिए उन्हें देखती रही। उसके मन में आया कि वो भी कह दे—“मैं भी थक गई हूँ…”
+
+लेकिन उसने कुछ नहीं कहा।
+
+
+
+उसने बस सिर हिलाया और अपने काम में लग गई।
+
+
+
+शाम धीरे-धीरे रात में बदल रही थी। रसोई की गर्मी, दिन भर की थकान, और जिम्मेदारियों का बोझ—सब मिलकर उसे अंदर से तोड़ रहे थे।
+
+
+
+उसके हाथों की गति धीमी हो गई थी।
+
+एक पल ऐसा आया, जब उसने चाकू को मेज़ पर रख दिया और दीवार का सहारा लेकर खड़ी हो गई।
+
+
+
+आँखें बंद करते ही उसे लगा—जैसे शरीर अब जवाब दे रहा है।
+
+
+
+दिल ज़ोर-ज़ोर से धड़क रहा था, साँसें थोड़ी तेज़ हो गई थीं।
+
+उसने खुद को संभालने की कोशिश की, लेकिन कुछ पल के लिए उसे लगा—वो गिर जाएगी।
+
+
+
+लेकिन अगले ही पल, उसने खुद को फिर से सीधा किया।
+
+
+
+“नहीं… अभी नहीं,” उसने मन ही मन कहा।
+
+
+
+क्योंकि उसके लिए गिरना भी एक विकल्प नहीं था।
+
+
+
+उसने फिर से काम शुरू किया। खाना तैयार किया, सबको परोसा, खुद सबसे बाद में बैठी।
+
+
+
+लेकिन आज उसका मन खाने में बिल्कुल नहीं था।
+
+
+
+उसने बस दो-चार कौर खाए और उठ गई।
+
+
+
+“इतना कम क्यों खाती हो?” पति ने पूछा।
+
+उसने वही पुराना जवाब दिया—“बस, भूख नहीं है।”
+
+
+
+असल में, उसकी भूख सिर्फ़ खाने की नहीं थी—वो तो कहीं और ही खत्म हो गई थी।
+
+
+
+रात के सारे काम निपटाने के बाद जब वो अपने कमरे में पहुँची, तो उसके शरीर में अब बिल्कुल भी ताकत नहीं बची थी।
+
+
+
+वो बिस्तर पर बैठ गई।
+
+कुछ पल के लिए उसने अपनी हथेलियों को देखा—ये वही हाथ थे, जो पूरे दिन सबके लिए काम करते रहे, बिना रुके, बिना शिकायत के।
+
+
+
+लेकिन क्या किसी ने कभी इन हाथों की थकान को महसूस किया?
+
+
+
+शायद नहीं।
+
+
+
+वो धीरे-धीरे लेट गई। आँखें बंद कीं, लेकिन नींद अभी भी दूर थी।
+
+
+
+उसका मन जैसे दो हिस्सों में बँट गया था—एक हिस्सा कह रहा था, “अब बस… अब और नहीं होता…”
+
+और दूसरा हिस्सा कह रहा था, “तुम्हें करना ही होगा… तुम्हारे बिना सब रुक जाएगा…”
+
+
+
+यही उसका संघर्ष था—कर्तव्य और थकान के बीच।
+
+
+
+शरीर हर दिन हार मानने को तैयार रहता था, लेकिन मन… वो हर बार उसे फिर से खड़ा कर देता था।
+
+
+
+क्योंकि उसे पता था—अगर वो रुक गई, तो बहुत कुछ रुक जाएगा।
+
+
+
+लेकिन इस लगातार चलने की कीमत… वो धीरे-धीरे चुका रही थी।
+
+
+
+उसकी सेहत, उसकी नींद, उसका सुकून—सब कुछ इस कर्तव्य की भेंट चढ़ता जा रहा था।
+
+
+
+उसने करवट बदली। आँखों के कोनों में हल्की-सी नमी थी।
+
+
+
+उसने खुद से पूछा—“क्या कोई है, जो ये सब देख रहा है?”
+
+
+
+लेकिन जवाब… फिर वही खामोशी थी।
+
+
+
+उस खामोशी में एक अजीब-सी सच्चाई थी—कि उसे ये सब अकेले ही सहना होगा।
+
+
+
+कोई नहीं आएगा, कोई नहीं पूछेगा, कोई नहीं समझेगा।
+
+
+
+और शायद यही सोच उसे सबसे ज़्यादा तोड़ती थी।
+
+
+
+उसका शरीर हर दिन थोड़ा और कमजोर हो रहा था, लेकिन उसका मन अब भी लड़ रहा था—हर हाल में, हर दिन।
+
+
+
+क्योंकि उसने खुद को यही सिखाया था—कि हार मानना उसके हिस्से में नहीं है।
+
+
+
+लेकिन इस जीत में भी एक हार छुपी थी—एक ऐसी हार, जिसमें वो खुद को खोती जा रही थी।
+
+
+
+धीरे-धीरे उसकी साँसें सामान्य होने लगीं। थकान ने आखिरकार उसे अपनी बाँहों में ले लिया।
+
+
+
+लेकिन ये नींद भी सुकून वाली नहीं थी—ये सिर्फ़ एक विराम था, अगले दिन की वही कहानी दोहराने से पहले।
+
+
+
+और इसी तरह, हर दिन, हर रात—वो कर्तव्य और थकान के बीच झूलती रही…
+
+
+
+जहाँ उसका शरीर हार मान चुका था, लेकिन उसका मन अब भी उसे चलाए जा रहा था।
+
+_________________________________________________
+
+अध्याय 5: घर की जिम्मेदारियाँ – एक और भूमिका, बिना छुट्टी के
+
+
+
+सुबह फिर आ गई थी—वैसी ही, बिना किसी बदलाव के। रात की अधूरी नींद आँखों में अभी भी भारीपन बनकर ठहरी हुई थी, लेकिन दिन को इससे कोई फर्क नहीं पड़ता था। घड़ी की सुइयाँ अपने समय पर थीं, और उसे भी अपने समय पर होना था।
+
+
+
+उसने धीरे-धीरे आँखें खोलीं। कुछ पल के लिए वो वैसे ही लेटी रही, जैसे शरीर खुद से पूछ रहा हो—“क्या आज थोड़ा और आराम मिल सकता है?”
+
+लेकिन जवाब पहले से तय था—“नहीं।”
+
+
+
+वो उठी, बिना किसी शिकायत के, बिना किसी उम्मीद के। अब ये सब उसके लिए नया नहीं था। हर दिन एक जैसा था, और हर दिन उसे वैसे ही निभाना था।
+
+
+
+रसोई में पहुँचते ही फिर वही क्रम शुरू हो गया। गैस जली, बर्तन खनके, चाय चढ़ी।
+
+लेकिन आज उसके हाथों की गति थोड़ी धीमी थी। हर हरकत में थकान साफ़ झलक रही थी।
+
+
+
+घर में हर चीज़ उसे पुकार रही थी—साफ़ करने के लिए, सँभालने के लिए, व्यवस्थित करने के लिए।
+
+और वो हर पुकार का जवाब दे रही थी—चुपचाप, बिना रुके।
+
+
+
+बच्चों को उठाना, उन्हें तैयार करना, उनके बाल बनाना, टिफिन पैक करना—हर काम में उसका एक हिस्सा जुड़ा था।
+
+लेकिन उस हिस्से में अब पहले जैसी ऊर्जा नहीं थी।
+
+
+
+“मम्मी, जल्दी करो ना…”
+
+“मम्मी, ये नहीं मिल रहा…”
+
+
+
+हर आवाज़ के साथ वो और तेज़ चलने लगती थी, जैसे खुद को भूलकर बस दूसरों के लिए जी रही हो।
+
+
+
+पति भी तैयार होकर बाहर आने लगे।
+
+“चाय बनी?”
+
+“नाश्ता तैयार है?”
+
+
+
+उसने हर सवाल का जवाब दिया—समय पर, सही तरीके से।
+
+लेकिन किसी ने ये नहीं पूछा—“तुम ठीक हो?”
+
+
+
+घर की जिम्मेदारियाँ कभी खत्म नहीं होती थीं।
+
+वो एक ऐसी डोर थी, जो उसे हर पल बाँधकर रखती थी—एक ऐसी डोर, जिसमें न कोई ढील थी, न कोई विराम।
+
+
+
+सबको विदा करने के बाद घर में कुछ देर के लिए सन्नाटा छा गया।
+
+लेकिन ये सन्नाटा भी आराम नहीं था—ये सिर्फ़ अगले काम की तैयारी थी।
+
+
+
+उसने झाड़ू उठाई, फर्श साफ़ किया, बिखरी चीज़ों को समेटा।
+
+हर कोना जैसे उससे कुछ माँग रहा था, और वो हर माँग को पूरा कर रही थी।
+
+
+
+उसने एक पल के लिए सोचा—“क्या ये घर कभी खुद से चल सकता है?”
+
+लेकिन फिर खुद ही मुस्कुरा दी—ये सवाल भी कितना अजीब था।
+
+
+
+घर कभी खुद से नहीं चलता… उसे चलाने वाला कोई होता है।
+
+और उसके घर में वो “कोई” वही थी।
+
+
+
+काम करते-करते उसकी साँसें तेज़ हो गई थीं। पसीना माथे पर आ गया था।
+
+लेकिन उसने रुकना जरूरी नहीं समझा।
+
+
+
+क्योंकि उसके लिए रुकना एक गलती थी—एक ऐसी गलती, जिसकी इजाज़त उसे नहीं थी।
+
+
+
+कभी-कभी उसे लगता था—क्या वो इस घर की सदस्य है या सिर्फ़ एक जिम्मेदारी निभाने वाली छाया?
+
+जो हर जगह मौजूद है, लेकिन कहीं दिखती नहीं।
+
+
+
+उसने जल्दी-जल्दी अपने कपड़े बदले और स्कूल के लिए निकलने की तैयारी करने लगी।
+
+लेकिन जाते-जाते भी उसकी नज़र घर पर ही थी—सब कुछ ठीक है या नहीं।
+
+
+
+दरवाज़ा बंद करते समय उसने एक बार पीछे मुड़कर देखा।
+
+घर वैसे ही शांत खड़ा था, जैसे कुछ हुआ ही न हो।
+
+
+
+लेकिन वो जानती थी—इस शांति के पीछे उसकी सुबह की मेहनत छुपी है।
+
+
+
+स्कूल में उसने फिर वही भूमिका निभाई—एक शिक्षिका की।
+
+लेकिन घर की जिम्मेदारियाँ उसके साथ ही आई थीं—मन में, थकान में, हर एक विचार में।
+
+
+
+दिन भर काम करने के बाद जब वो शाम को घर लौटी, तो उसे लगा—शायद अब थोड़ा आराम मिलेगा।
+
+
+
+लेकिन घर ने उसे फिर से पुकारा।
+
+
+
+रसोई उसका इंतज़ार कर रही थी।
+
+बच्चों के बैग खुले पड़े थे, उनका होमवर्क अधूरा था।
+
+कपड़े धोने थे, बर्तन साफ़ करने थे, सब्ज़ी बनानी थी।
+
+
+
+उसने एक गहरी साँस ली और फिर से काम में लग गई।
+
+
+
+उसके लिए दिन और रात का फर्क अब सिर्फ़ रोशनी का रह गया था।
+
+जिम्मेदारियाँ दोनों समय एक जैसी ही थीं—लगातार, बिना रुके।
+
+
+
+बच्चे उसके पास बैठकर होमवर्क कर रहे थे।
+
+वो उन्हें समझा रही थी, उनके सवालों का जवाब दे रही थी, लेकिन उसकी आवाज़ में अब थकान साफ़ सुनाई दे रही थी।
+
+
+
+“मम्मी, आप थक गई हो क्या?” एक बच्चे ने पूछा।
+
+
+
+उसने मुस्कुराकर कहा—“नहीं बेटा, मैं ठीक हूँ।”
+
+
+
+लेकिन ये जवाब अब उसके लिए भी अजनबी हो गया था।
+
+
+
+रात को खाना बनाते-बनाते उसके हाथ एक पल के लिए रुक गए।
+
+उसने दीवार का सहारा लिया और आँखें बंद कर लीं।
+
+
+
+उसके अंदर एक अजीब-सी खालीपन था—जैसे सब कुछ करते-करते वो खुद कहीं खो गई हो।
+
+
+
+उसने सोचा—“मैंने आज अपने लिए क्या किया?”
+
+
+
+जवाब फिर वही था—कुछ भी नहीं।
+
+
+
+उसकी पूरी दिनचर्या दूसरों के इर्द-गिर्द घूमती थी।
+
+उसकी अपनी कोई जगह नहीं थी, कोई समय नहीं था।
+
+
+
+वो एक ऐसी किताब बन गई थी, जिसे हर कोई पढ़ता था, लेकिन कोई समझता नहीं था।
+
+
+
+रात को जब सब सो गए, तब वो कुछ देर के लिए अकेली बैठी।
+
+कमरे में सन्नाटा था, और उस सन्नाटे में उसका मन और भी भारी हो गया।
+
+
+
+उसने खिड़की से बाहर देखा—अँधेरा फैल चुका था।
+
+दूर कहीं एक हल्की-सी रोशनी दिख रही थी।
+
+
+
+उसने सोचा—“क्या मेरी ज़िंदगी में भी कभी ऐसी रोशनी आएगी?”
+
+
+
+लेकिन ये सोच भी धीरे-धीरे धुंधली हो गई।
+
+
+
+क्योंकि हकीकत ये थी—उसकी ज़िंदगी अब जिम्मेदारियों का एक सिलसिला बन चुकी थी, जिसमें उसके लिए कोई मोड़ नहीं था।
+
+
+
+वो उठी, बिस्तर पर गई, और चुपचाप लेट गई।
+
+
+
+उसकी आँखें बंद थीं, लेकिन मन अब भी जाग रहा था—उलझा हुआ, थका हुआ, और कहीं न कहीं… अकेला।
+
+
+
+घर की जिम्मेदारियाँ उसे हर दिन एक नई भूमिका देती थीं—एक पत्नी, एक माँ, एक बहू।
+
+
+
+लेकिन इन सभी भूमिकाओं के बीच…
+
+वो खुद कहाँ थी?
+
+
+
+शायद कहीं नहीं।
+
+
+
+और यही सबसे बड़ा सच था—एक ऐसा सच, जिसे वो हर दिन जी रही थी, बिना किसी छुट्टी के, बिना किसी राहत के।
+
+
+
+घर उसका था, लेकिन उसमें उसका कोई कोना नहीं था—जहाँ वो बस खुद बनकर जी सके।
+
+
+
+और इसी तरह, वो हर दिन एक नई शुरुआत करती रही…
+
+एक ऐसी शुरुआत, जिसमें अंत का कोई वादा नहीं था।
+
+_________________________________________________
+
+अध्याय 6: अनसुनी आवाज़ें – जब कोई सुनने वाला ही न हो
+
+
+
+उस रात नींद फिर अधूरी रह गई थी। आँखें बंद थीं, लेकिन मन जैसे लगातार कुछ कह रहा था—धीरे-धीरे, टूटे हुए शब्दों में, बिना आवाज़ के। उसने करवट बदली, तकिये में चेहरा छुपा लिया, जैसे खुद से ही बचना चाहती हो।
+
+
+
+सुबह जब उठी, तो सब कुछ पहले जैसा ही था—घड़ी, काम, भागदौड़, जिम्मेदारियाँ। फर्क बस इतना था कि आज उसके भीतर की आवाज़ थोड़ी और तेज़ हो गई थी।
+
+
+
+वो आवाज़ जो कई दिनों से, शायद कई महीनों से दबाई जा रही थी।
+
+
+
+रसोई में काम करते हुए अचानक उसका हाथ रुक गया। गैस पर रखी चाय उबल रही थी, लेकिन उसका ध्यान कहीं और था। उसके मन में जैसे कुछ शब्द बार-बार आ रहे थे—“बस… अब और नहीं…”
+
+
+
+लेकिन उसने तुरंत सिर झटका, जैसे उन विचारों को खुद से दूर करना चाहती हो।
+
+
+
+क्योंकि वो जानती थी—ये आवाज़ अगर बाहर आ गई, तो शायद वो खुद को संभाल नहीं पाएगी।
+
+
+
+उसने जल्दी-जल्दी काम खत्म किया, बच्चों को तैयार किया, और फिर खुद भी स्कूल के लिए निकल गई। लेकिन आज रास्ते में चलते हुए उसे सब कुछ थोड़ा धुंधला लग रहा था—जैसे वो बाहर की दुनिया में होते हुए भी कहीं अंदर खो गई हो।
+
+
+
+स्कूल पहुँची, बच्चों ने वही “गुड मॉर्निंग मैम” कहा, उसने भी जवाब दिया। सब कुछ सामान्य था—कम से कम दिखने में।
+
+
+
+लेकिन आज उसके अंदर कुछ टूट रहा था।
+
+
+
+क्लास में पढ़ाते-पढ़ाते अचानक उसकी आवाज़ धीमी हो गई। एक पल के लिए वो चुप हो गई। बच्चे उसकी ओर देखने लगे।
+
+
+
+“मैम?” एक बच्चे ने धीरे से कहा।
+
+
+
+वो जैसे एक झटके से वापस आई।
+
+“हाँ… हाँ, बताओ,” उसने खुद को संभालते हुए कहा।
+
+
+
+लेकिन उस पल उसे एहसास हुआ—वो सिर्फ़ थक नहीं रही है, वो अंदर से खाली होती जा रही है।
+
+
+
+स्टाफ रूम में आकर वो चुपचाप बैठ गई। आज उसने किसी से बात करने की कोशिश भी नहीं की।
+
+उसके मन में बहुत कुछ था—बहुत सारी बातें, बहुत सारे सवाल, बहुत सारी तकलीफें।
+
+
+
+लेकिन वो सब अंदर ही अंदर घूम रहे थे, जैसे कोई रास्ता ही न मिल रहा हो बाहर आने का।
+
+
+
+उसने सोचा—क्या वो किसी से बात कर सकती है?
+
+
+
+क्या कोई है, जो उसे बिना जज किए सुन सके?
+
+
+
+उसने एक सहकर्मी की ओर देखा। वो हँस रही थी, किसी बात पर चर्चा कर रही थी।
+
+वो चाहती थी कि उसके पास जाकर कहे—“मुझे अच्छा नहीं लग रहा… मैं थक गई हूँ… मैं टूट रही हूँ…”
+
+
+
+लेकिन उसके पैर जैसे जमे रहे।
+
+
+
+शब्द उसके गले तक आए, लेकिन बाहर नहीं निकल पाए।
+
+
+
+क्योंकि उसे डर था—कहीं उसकी बात को हल्के में न लिया जाए… कहीं उसे कमजोर न समझ लिया जाए… कहीं कोई ये न कह दे—“सबके साथ ऐसा होता है, तुम ही क्यों परेशान हो?”
+
+
+
+और ये डर ही उसे हर बार चुप करा देता था।
+
+
+
+दिन भर उसने वही किया, जो हर दिन करती थी—पढ़ाया, समझाया, मुस्कुराई, जिम्मेदारियाँ निभाईं।
+
+
+
+लेकिन आज उसके अंदर एक अजीब-सी बेचैनी थी—जैसे कुछ बाहर आना चाहता हो, लेकिन रास्ता नहीं मिल रहा हो।
+
+
+
+शाम को घर लौटी, तो वहाँ भी वही दिनचर्या उसका इंतज़ार कर रही थी।
+
+
+
+रसोई, बच्चे, काम, आवाज़ें… सब कुछ पहले जैसा था।
+
+
+
+लेकिन आज उसने एक पल के लिए खुद को रोका।
+
+
+
+वो कमरे में गई, दरवाज़ा बंद किया, और बिस्तर पर बैठ गई।
+
+
+
+उसने अपने चेहरे को हाथों में छुपा लिया।
+
+
+
+और फिर… वो रो पड़ी।
+
+
+
+धीरे-धीरे, बिना आवाज़ के, लेकिन बहुत गहराई से।
+
+
+
+ये आँसू सिर्फ़ थकान के नहीं थे—ये उन सारी अनकही बातों के थे, जो वो इतने दिनों से अपने अंदर दबाए हुए थी।
+
+
+
+उसने खुद से कहा—“मैं ठीक नहीं हूँ…”
+
+
+
+ये पहली बार था, जब उसने खुद से सच बोला।
+
+
+
+लेकिन इस सच को सुनने वाला कोई और नहीं था।
+
+
+
+कुछ देर बाद उसने अपने आँसू पोंछे, चेहरा धोया, और फिर से बाहर आ गई।
+
+
+
+जैसे कुछ हुआ ही न हो।
+
+
+
+बच्चों ने कुछ पूछा, उसने जवाब दिया।
+
+पति ने कुछ कहा, उसने सुना।
+
+
+
+सब कुछ सामान्य था।
+
+
+
+लेकिन उसके अंदर अब भी वो आवाज़ गूंज रही थी—“मुझे किसी से बात करनी है…”
+
+
+
+रात को जब सब सो गए, तो वो फिर से अकेली थी।
+
+
+
+इस बार उसने मोबाइल उठाया। किसी का नंबर देखने लगी।
+
+शायद वो किसी को कॉल करना चाहती थी… किसी से बात करना चाहती थी।
+
+
+
+लेकिन उंगलियाँ स्क्रीन पर ही रुक गईं।
+
+
+
+वो सोचने लगी—क्या कहूँगी? कैसे शुरू करूँगी? क्या वो समझेगा?
+
+
+
+और फिर उसने मोबाइल रख दिया।
+
+
+
+क्योंकि उसे जवाब पहले से पता था—शायद कोई नहीं समझेगा।
+
+
+
+वो खिड़की के पास गई। बाहर अँधेरा था, पूरी तरह।
+
+
+
+उसने धीरे से कहा—“क्या कोई है, जो मुझे सुन सके?”
+
+
+
+लेकिन बाहर भी सन्नाटा था… और अंदर भी।
+
+
+
+उसकी आवाज़ कहीं नहीं गई—वो उसी के भीतर गूंजती रह गई।
+
+
+
+और यही उसकी सबसे बड़ी तकलीफ थी—उसके पास कहने के लिए बहुत कुछ था, लेकिन सुनने वाला कोई नहीं था।
+
+
+
+धीरे-धीरे उसकी आवाज़ें भी कमजोर पड़ने लगीं।
+
+वो खुद से बात करना भी कम करने लगी।
+
+
+
+क्योंकि जब जवाब ही न मिले, तो सवाल भी थक जाते हैं।
+
+
+
+वो बिस्तर पर लेट गई, आँखें बंद कर लीं।
+
+
+
+लेकिन आज नींद नहीं आई।
+
+
+
+उसका मन अब भी जाग रहा था—अपनी ही आवाज़ों के साथ।
+
+
+
+और उन आवाज़ों में एक गूंज बार-बार सुनाई दे रही थी—
+
+
+
+“क्या मैं सच में इतनी अकेली हूँ?”
+
+
+
+और इस सवाल का जवाब… आज भी वही था।
+
+
+
+खामोशी।
+
+
+
+एक ऐसी खामोशी, जो सिर्फ़ बाहर नहीं, उसके अंदर भी बस चुकी थी।
+
+
+
+जहाँ उसकी हर आवाज़, हर पुकार, हर दर्द—अनसुना रह जाता था।
+
+
+
+और इसी तरह, वो हर दिन जीती रही—अपनी ही आवाज़ों के बीच,
+
+जहाँ कोई सुनने वाला नहीं था… सिवाय उसके खुद के।
+
+_________________________________________________
+
+अध्याय 7: ताने और अपेक्षाएँ – हर तरफ़ से बढ़ता बोझ
+
+
+
+दिन अब पहले जैसे नहीं रहे थे। या शायद वो खुद पहले जैसी नहीं रही थी। हर सुबह, हर शाम, हर पल—अब उसे थोड़ा और भारी लगने लगा था। लेकिन ज़िंदगी की रफ्तार में कोई कमी नहीं आई थी। वही काम, वही जिम्मेदारियाँ, वही चेहरे… बस उसके अंदर कुछ बदल रहा था।
+
+
+
+धीरे-धीरे, एक और चीज़ उसकी ज़िंदगी में बढ़ने लगी थी—ताने।
+
+
+
+शुरुआत छोटी-छोटी बातों से हुई थी।
+
+
+
+“तुम पहले जैसी एक्टिव नहीं रही…”
+
+“इतनी थकी-थकी क्यों लगती हो हर समय?”
+
+“बाकी लोग भी तो काम करते हैं, तुम ही क्यों इतना महसूस करती हो?”
+
+
+
+ये बातें सुनने में साधारण लगती थीं, लेकिन हर शब्द उसके दिल में कहीं गहराई तक उतर जाता था। वो कुछ कहना चाहती थी—अपने मन की बात, अपनी थकान, अपनी परेशानियाँ… लेकिन हर बार शब्द गले में ही अटक जाते थे।
+
+
+
+क्योंकि सामने वाले को समझाने से पहले ही वो खुद को समझाने लगती थी—“शायद मैं ही ज़्यादा सोच रही हूँ…”
+
+
+
+लेकिन सच ये था—वो सिर्फ़ सोच नहीं रही थी, वो जी रही थी… हर उस दर्द को, जिसे कोई देख नहीं पा रहा था।
+
+
+
+स्कूल में भी अब चीज़ें बदलने लगी थीं।
+
+
+
+पहले जहाँ उसकी मेहनत की तारीफ होती थी, अब वहाँ उम्मीदें बढ़ गई थीं।
+
+
+
+“आपसे और बेहतर रिजल्ट की उम्मीद है…”
+
+“थोड़ा और ध्यान देना होगा बच्चों पर…”
+
+“आप तो सीनियर हैं, आपको तो और ज्यादा एक्टिव रहना चाहिए…”
+
+
+
+हर वाक्य में एक दबाव छुपा था—एक ऐसा दबाव, जो उसे हर दिन थोड़ा और झुका रहा था।
+
+
+
+वो पूरी कोशिश करती थी—हर क्लास में अपना बेस्ट देने की, हर बच्चे को समझाने की, हर जिम्मेदारी को निभाने की।
+
+लेकिन फिर भी, कहीं न कहीं उसे लगता था—वो कम पड़ रही है।
+
+
+
+और यही एहसास उसे सबसे ज्यादा तोड़ता था।
+
+
+
+घर में भी हालात कुछ अलग नहीं थे।
+
+
+
+“तुम्हें घर का भी ध्यान रखना चाहिए…”
+
+“बच्चों की पढ़ाई पर और फोकस करो…”
+
+“इतनी चुप-चुप क्यों रहती हो आजकल?”
+
+
+
+हर बात में एक सवाल था, एक अपेक्षा थी।
+
+
+
+लेकिन किसी के पास ये जानने का समय नहीं था कि वो चुप क्यों है।
+
+
+
+एक दिन ऐसा भी आया, जब वो खुद को रोक नहीं पाई।
+
+
+
+रात का समय था। सब खाना खा चुके थे।
+
+वो बर्तन साफ़ कर रही थी, तभी पति ने कहा—“तुम पहले जैसी नहीं रही हो… हर समय थकी हुई, चुप-चुप… ये सब क्या है?”
+
+
+
+उसने हाथ रोक दिए।
+
+
+
+कुछ पल के लिए सब कुछ शांत हो गया।
+
+
+
+उसने धीरे से कहा—“मैं बस… थोड़ा थक गई हूँ…”
+
+
+
+लेकिन ये जवाब भी अधूरा था।
+
+
+
+“सब थकते हैं,” उन्होंने तुरंत कहा, “लेकिन इसका मतलब ये नहीं कि तुम हर समय ऐसे रहो।”
+
+
+
+उसने कुछ नहीं कहा।
+
+
+
+क्योंकि वो जानती थी—ये बात समझाने से नहीं समझाई जा सकती।
+
+
+
+उसके अंदर जैसे कुछ टूट गया था उस पल।
+
+
+
+उसे एहसास हुआ—उसकी थकान, उसका दर्द, उसकी खामोशी… सब कुछ उसके अपने ही हिस्से में है।
+
+
+
+कोई उसे बाँटने वाला नहीं है।
+
+
+
+वो चुपचाप अपना काम करती रही।
+
+
+
+लेकिन अब उसकी आँखों में नमी आ गई थी—जिसे उसने किसी तरह रोक लिया।
+
+
+
+क्योंकि अब रोना भी उसे कमजोरी लगने लगा था।
+
+
+
+दिन बीतते गए, और तानों का सिलसिला भी।
+
+
+
+कभी सीधे, कभी इशारों में, कभी मज़ाक में—लेकिन हर बार वही असर।
+
+
+
+वो हर बार खुद को समझाने की कोशिश करती—“ये सब सामान्य है… ये सब हर किसी के साथ होता है…”
+
+
+
+लेकिन अंदर कहीं एक आवाज़ कहती—“नहीं… ये सब तुम्हें तोड़ रहा है…”
+
+
+
+वो आवाज़ अब पहले से थोड़ी तेज़ हो गई थी।
+
+
+
+लेकिन फिर भी, वो उसे दबा देती थी।
+
+
+
+क्योंकि उसे डर था—अगर वो आवाज़ बाहर आ गई, तो शायद वो खुद को संभाल नहीं पाएगी।
+
+
+
+स्कूल में एक दिन एक सहकर्मी ने हँसते हुए कहा—“आप तो अब बहुत सीरियस हो गई हैं, पहले जैसी नहीं रही…”
+
+
+
+वो भी हल्का-सा मुस्कुरा दी।
+
+
+
+लेकिन उस मुस्कान के पीछे एक सवाल था—“क्या मैं सच में बदल गई हूँ?”
+
+
+
+और जवाब था—हाँ।
+
+
+
+वो बदल गई थी।
+
+
+
+लेकिन ये बदलाव उसकी पसंद नहीं था—ये परिस्थितियों का असर था।
+
+
+
+हर ताना, हर अपेक्षा, हर अनकही बात—सब मिलकर उसे धीरे-धीरे बदल रहे थे।
+
+
+
+वो अब पहले जैसी खुलकर हँस नहीं पाती थी, खुलकर बात नहीं कर पाती थी।
+
+
+
+उसकी आवाज़ अब धीमी हो गई थी, उसके शब्द कम हो गए थे।
+
+
+
+वो अब सिर्फ़ ज़रूरत भर बोलती थी—बस उतना ही, जितना जरूरी हो।
+
+
+
+क्योंकि उसे लगा—ज्यादा बोलने से कुछ बदलता नहीं, बस गलतफहमियाँ बढ़ती हैं।
+
+
+
+एक दिन, वो आईने के सामने खड़ी थी।
+
+
+
+उसने खुद को ध्यान से देखा।
+
+
+
+चेहरा वही था, आँखें वही थीं, लेकिन उनमें कुछ कमी थी—चमक की कमी, सुकून की कमी।
+
+
+
+उसने धीरे से खुद से पूछा—“क्या मैं वही हूँ, जो पहले थी?”
+
+
+
+और इस बार, उसे जवाब मिल गया—“नहीं।”
+
+
+
+वो बदल चुकी थी।
+
+
+
+और ये बदलाव उसे अंदर से तोड़ रहा था।
+
+
+
+लेकिन फिर भी, वो हर दिन उठती थी, मुस्कुराती थी, काम करती थी—जैसे सब ठीक हो।
+
+
+
+क्योंकि दुनिया को वही दिखाना था।
+
+
+
+लेकिन उसके अंदर…
+
+हर ताना, हर अपेक्षा, हर अनसुनी बात—एक बोझ बन चुकी थी।
+
+
+
+एक ऐसा बोझ, जिसे वो हर दिन उठाती थी—चुपचाप, बिना किसी सहारे के।
+
+
+
+और यही बोझ अब उसे धीरे-धीरे झुका रहा था—अंदर से, बाहर से, हर तरफ़ से।
+
+
+
+उसकी खामोशी अब सिर्फ़ आदत नहीं रही थी…
+
+वो उसकी मजबूरी बन चुकी थी।
+
+
+
+जहाँ बोलने से ज्यादा आसान था—चुप रहना।
+
+
+
+क्योंकि बोलने पर सवाल उठते थे…
+
+और चुप रहने पर सिर्फ़ दर्द बढ़ता था।
+
+
+
+और वो अब उसी दर्द के साथ जीना सीख रही थी—हर दिन, हर पल…
+
+बिना किसी आवाज़ के।
+
+_________________________________________________
+
+अध्याय 8: खुद से दूरी – अपनी पहचान कहीं खो जाना
+
+
+
+अब उसे आईने के सामने खड़े होने से डर लगने लगा था।
+
+
+
+पहले ऐसा नहीं था। पहले जब वो आईने में खुद को देखती थी, तो उसे अपने चेहरे पर एक आत्मविश्वास दिखता था—एक पहचान, एक चमक, जो सिर्फ़ उसकी थी। लेकिन अब… आईना जैसे सवाल पूछता था, और उसके पास जवाब नहीं होते थे।
+
+
+
+एक सुबह, तैयार होते समय उसने फिर खुद को देखा। बाल ठीक थे, कपड़े सलीके से पहने हुए थे, चेहरा भी ठीक ही लग रहा था। बाहर से सब सामान्य था।
+
+
+
+लेकिन अंदर… कुछ भी सामान्य नहीं था।
+
+
+
+उसने अपनी आँखों में झाँका—गहराई तक।
+
+
+
+और अचानक उसे लगा, जैसे वो खुद को पहचान ही नहीं पा रही।
+
+
+
+“ये मैं हूँ?” उसने मन ही मन पूछा।
+
+
+
+लेकिन उस सवाल के साथ ही एक अजीब-सी बेचैनी उसके भीतर फैल गई।
+
+
+
+वो जल्दी से आईने से हट गई, जैसे उससे दूर भागना चाहती हो।
+
+
+
+दिन की शुरुआत फिर उसी भागदौड़ से हुई। वही काम, वही जिम्मेदारियाँ, वही आवाज़ें।
+
+
+
+लेकिन आज उसे हर चीज़ थोड़ी अलग लग रही थी—जैसे वो खुद उस सबका हिस्सा होते हुए भी उससे दूर हो गई हो।
+
+
+
+वो काम कर रही थी, लेकिन दिल से नहीं।
+
+
+
+वो बोल रही थी, लेकिन शब्दों में पहले जैसी गर्माहट नहीं थी।
+
+
+
+वो मुस्कुरा रही थी, लेकिन मुस्कान अब सिर्फ़ चेहरे तक सीमित रह गई थी।
+
+
+
+स्कूल में भी आज उसका मन नहीं लग रहा था।
+
+
+
+क्लास में खड़ी होकर वो बच्चों को पढ़ा रही थी, लेकिन ध्यान बार-बार भटक रहा था।
+
+
+
+एक बच्चा कुछ पूछ रहा था, लेकिन उसे दो बार सुनना पड़ा।
+
+
+
+उसने खुद को झिड़का—“ध्यान दो…”
+
+
+
+लेकिन ध्यान जैसे कहीं खो गया था।
+
+
+
+उसे महसूस होने लगा था कि वो सिर्फ़ काम कर रही है—जैसे कोई मशीन हो, जिसमें भावनाएँ धीरे-धीरे खत्म हो रही हों।
+
+
+
+स्टाफ रूम में बैठकर उसने अपने हाथों को देखा।
+
+
+
+ये वही हाथ थे, जो पहले कितनी ऊर्जा से भरे रहते थे—जो हर काम में जान डाल देते थे।
+
+
+
+लेकिन अब… ये हाथ भी जैसे थक गए थे।
+
+
+
+उसने सोचा—“मैं पहले कैसी थी?”
+
+
+
+और फिर एक-एक करके उसे अपने पुराने दिन याद आने लगे।
+
+
+
+वो दिन जब वो हँसती थी—खुलकर, बिना सोचे।
+
+
+
+वो दिन जब वो गाने गुनगुनाती थी, काम करते हुए भी।
+
+
+
+वो दिन जब उसे अपने काम से प्यार था—और खुद से भी।
+
+
+
+लेकिन अब… वो सब कहीं पीछे छूट गया था।
+
+
+
+वो अब सिर्फ़ जिम्मेदारियों का हिस्सा बनकर रह गई थी।
+
+
+
+उसकी अपनी कोई पहचान नहीं बची थी—सिवाय उन भूमिकाओं के, जो उसे निभानी थीं।
+
+
+
+एक शिक्षिका, एक पत्नी, एक माँ…
+
+
+
+लेकिन “वो” कहाँ थी?
+
+
+
+इस सवाल ने उसे अंदर तक हिला दिया।
+
+
+
+शाम को जब वो घर लौटी, तो उसने महसूस किया—वो हर चीज़ को जैसे दूरी से देख रही है।
+
+
+
+बच्चे बात कर रहे थे, हँस रहे थे, कुछ दिखा रहे थे…
+
+
+
+वो सुन रही थी, देख रही थी, लेकिन महसूस नहीं कर पा रही थी।
+
+
+
+उसने कोशिश की—खुद को उस पल में लाने की।
+
+
+
+लेकिन वो जैसे खुद से ही दूर हो गई थी।
+
+
+
+रात को खाना बनाते समय अचानक उसका हाथ रुक गया।
+
+
+
+उसने गैस बंद की और कुछ पल के लिए वहीं खड़ी रह गई।
+
+
+
+उसके मन में एक ही ख्याल आया—“मैं खुश कब थी आखिरी बार?”
+
+
+
+उसने बहुत सोचा।
+
+
+
+लेकिन उसे याद नहीं आया।
+
+
+
+और यही बात उसे सबसे ज्यादा डरा गई।
+
+
+
+क्या वो सच में इतनी दूर आ गई है… खुद से?
+
+
+
+उसने धीरे-धीरे खाना पूरा किया, सबको परोसा, सब कुछ सामान्य रखा।
+
+
+
+लेकिन अंदर एक खालीपन था—एक गहरा, चुपचाप फैलता हुआ खालीपन।
+
+
+
+रात को जब वो अकेली हुई, तो उसने फिर आईने के सामने जाकर खड़ा होना चुना।
+
+
+
+इस बार वो भागी नहीं।
+
+
+
+उसने खुद को ध्यान से देखा।
+
+
+
+और इस बार… उसकी आँखों में आँसू आ गए।
+
+
+
+क्योंकि उसे पहली बार साफ़ दिखा—वो अब वैसी नहीं रही।
+
+
+
+उसकी आँखों में वो चमक नहीं थी, उसकी मुस्कान में वो सच्चाई नहीं थी।
+
+
+
+उसने धीरे से कहा—“मैं कहाँ खो गई?”
+
+
+
+ये सवाल सिर्फ़ शब्द नहीं था—ये एक दर्द था, जो उसके भीतर बहुत गहराई तक फैला हुआ था।
+
+
+
+उसे एहसास हुआ—वो दूसरों के लिए जीते-जीते, खुद को भूल गई है।
+
+
+
+उसने अपनी पसंद, अपनी खुशी, अपने छोटे-छोटे सपने—सब कुछ पीछे छोड़ दिया।
+
+
+
+और अब… वो उन्हें ढूंढ भी नहीं पा रही थी।
+
+
+
+उसने अपने आँसू पोंछे, लेकिन इस बार आँसू रुक नहीं रहे थे।
+
+
+
+ये सिर्फ़ दुख के आँसू नहीं थे—ये पहचान खोने का दर्द था।
+
+
+
+उसने खुद से वादा करने की कोशिश की—“मैं खुद को फिर से ढूंढूंगी…”
+
+
+
+लेकिन ये वादा भी उसे अधूरा लगा।
+
+
+
+क्योंकि उसे रास्ता नहीं पता था।
+
+
+
+कैसे लौटे वो वहाँ, जहाँ से वो खो गई थी?
+
+
+
+कैसे फिर से वही बने, जो कभी थी?
+
+
+
+इन सवालों का कोई जवाब नहीं था।
+
+
+
+और यही उसकी सबसे बड़ी परेशानी थी।
+
+
+
+वो बिस्तर पर लेट गई, लेकिन आज नींद और भी दूर थी।
+
+
+
+उसका मन बार-बार उसी बात पर अटक रहा था—“मैं कौन हूँ?”
+
+
+
+एक ऐसा सवाल, जिसका जवाब उसे पहले बिना सोचे मिल जाता था…
+
+
+
+लेकिन अब, वो जवाब कहीं खो गया था।
+
+
+
+और इस खो जाने में…
+
+उसने सिर्फ़ अपनी पहचान नहीं खोई थी—उसने खुद को खो दिया था।
+
+
+
+धीरे-धीरे, उसकी साँसें शांत हो गईं।
+
+
+
+लेकिन अंदर का खालीपन अब भी वैसा ही था—गहरा, भारी, और चुप।
+
+
+
+और इसी चुप्पी में, वो हर दिन थोड़ा और खुद से दूर होती जा रही थी…
+
+बिना किसी शोर के, बिना किसी निशान के।
+
+_________________________________________________
+
+अध्याय 9: टूटन की हद – जब आँसू भी साथ छोड़ दें
+
+
+
+अब उसे रोना भी मुश्किल लगने लगा था।
+
+पहले जब दिल भारी होता था, तो आँसू अपने आप आँखों से बह जाते थे—धीरे-धीरे, चुपचाप, लेकिन राहत दे जाते थे। जैसे दर्द बाहर आकर हल्का हो जाता था।
+
+लेकिन अब… आँसू भी जैसे थक गए थे।
+
+
+
+वो कई बार आईने के सामने खड़ी होती, खुद को देखती, और महसूस करती कि अंदर बहुत कुछ भरा हुआ है—दर्द, थकान, अकेलापन, सवाल… सब कुछ।
+
+लेकिन आँखें सूखी रहती थीं।
+
+
+
+जैसे दर्द अब इतना गहरा हो गया था कि वो बाहर आने का रास्ता ही भूल गया हो।
+
+
+
+उस दिन भी कुछ ऐसा ही हुआ।
+
+
+
+सुबह उठते ही उसने महसूस किया कि उसका शरीर अब पहले जैसा जवाब नहीं दे रहा।
+
+कमर में दर्द था, सिर भारी था, और दिल में एक अजीब-सी घबराहट।
+
+
+
+लेकिन फिर भी… वो उठी।
+
+
+
+क्योंकि अब ये आदत नहीं, मजबूरी बन चुकी थी।
+
+
+
+रसोई में जाते हुए उसके कदम लड़खड़ाए।
+
+उसने दीवार का सहारा लिया, कुछ पल के लिए आँखें बंद कर लीं।
+
+
+
+मन में एक आवाज़ आई—“बस… आज नहीं…”
+
+
+
+लेकिन दूसरी आवाज़ तुरंत आई—“नहीं, तुम्हें करना होगा…”
+
+
+
+और वो फिर चल पड़ी।
+
+
+
+हर काम करते हुए उसे लग रहा था—जैसे वो खुद को खींच रही है।
+
+जैसे उसका शरीर साथ नहीं दे रहा, लेकिन वो उसे मजबूर कर रही है।
+
+
+
+बच्चों की आवाज़ें, घर के काम, स्कूल की तैयारी—सब कुछ वैसे ही चल रहा था।
+
+
+
+लेकिन उसके अंदर कुछ रुक गया था।
+
+
+
+स्कूल पहुँची, तो आज उसकी चाल में वो स्थिरता नहीं थी।
+
+बच्चों ने “गुड मॉर्निंग मैम” कहा, लेकिन आज उसकी आवाज़ थोड़ी धीमी थी।
+
+
+
+क्लास में पढ़ाते-पढ़ाते अचानक उसका ध्यान भटक गया।
+
+बोर्ड पर लिखते हुए उसका हाथ रुक गया।
+
+
+
+कुछ पल के लिए वो वहीं खड़ी रह गई—चुप, स्थिर, जैसे समय रुक गया हो।
+
+
+
+“मैम?” एक बच्चे की आवाज़ आई।
+
+
+
+वो चौंकी, जैसे नींद से जागी हो।
+
+“हाँ… हाँ,” उसने खुद को संभालते हुए कहा।
+
+
+
+लेकिन उस पल उसे एहसास हुआ—वो अब सिर्फ़ थकी नहीं है… वो टूट रही है।
+
+
+
+दिन जैसे-तैसे बीता।
+
+
+
+हर पीरियड में उसने खुद को संभाला, हर काम पूरा किया—लेकिन अब ये सब करना एक संघर्ष बन चुका था।
+
+
+
+स्टाफ रूम में बैठते ही उसने अपना सिर टेबल पर रख दिया।
+
+
+
+कुछ देर के लिए उसने आँखें बंद कर लीं।
+
+
+
+उसके अंदर एक अजीब-सी खालीपन था—जैसे सब कुछ खत्म हो रहा हो।
+
+
+
+कोई उसके पास आया—“आप ठीक हैं?”
+
+
+
+उसने बिना सिर उठाए कहा—“हाँ, बस थोड़ा सिर दर्द है…”
+
+
+
+ये झूठ अब उसकी आदत बन चुका था।
+
+
+
+वो सच नहीं बोल सकती थी—क्योंकि उसे खुद नहीं पता था कि सच क्या है।
+
+
+
+शाम को जब वो घर लौटी, तो उसके अंदर अब बिल्कुल भी ताकत नहीं बची थी।
+
+
+
+लेकिन घर ने उसे फिर बुलाया—जैसे हर दिन बुलाता था।
+
+
+
+उसने एक पल के लिए दरवाज़े पर ही खुद को रोक लिया।
+
+
+
+उसने सोचा—“क्या मैं आज कुछ देर बैठ सकती हूँ?”
+
+
+
+लेकिन जवाब खुद ही दे दिया—“नहीं…”
+
+
+
+और वो फिर से काम में लग गई।
+
+
+
+रसोई में खड़ी-खड़ी उसका सिर चकराने लगा।
+
+उसने एक हाथ से स्लैब को पकड़ा, खुद को संभालने की कोशिश की।
+
+
+
+उसकी साँसें तेज़ हो गई थीं।
+
+
+
+कुछ पल के लिए उसे लगा—वो गिर जाएगी।
+
+
+
+और इस बार… उसने खुद को रोकने की कोशिश नहीं की।
+
+
+
+वो धीरे से नीचे बैठ गई।
+
+
+
+फर्श पर, चुपचाप।
+
+
+
+उसकी आँखें खुली थीं, लेकिन उनमें कोई भाव नहीं था।
+
+
+
+ना आँसू, ना घबराहट, ना कोई आवाज़।
+
+
+
+बस एक खालीपन।
+
+
+
+कुछ देर तक वो वहीं बैठी रही।
+
+
+
+समय जैसे रुक गया था।
+
+
+
+उसके मन में कोई विचार नहीं आ रहा था।
+
+
+
+पहली बार… उसका मन भी शांत था।
+
+
+
+लेकिन ये शांति सुकून की नहीं थी—ये हार की थी।
+
+
+
+एक ऐसी हार, जहाँ इंसान लड़ते-लड़ते थक जाता है… और फिर कुछ महसूस करना भी छोड़ देता है।
+
+
+
+कुछ देर बाद उसने खुद को उठाया।
+
+
+
+धीरे-धीरे, बिना किसी ऊर्जा के।
+
+
+
+उसने फिर से काम शुरू किया—जैसे कुछ हुआ ही न हो।
+
+
+
+लेकिन अब वो पहले जैसी नहीं रही थी।
+
+
+
+उसकी हर हरकत में एक खालीपन था—जैसे वो खुद को दूर से देख रही हो।
+
+
+
+रात को जब सब सो गए, तो वो फिर से अकेली थी।
+
+
+
+इस बार उसने रोने की कोशिश की।
+
+
+
+उसने आँखें बंद कीं, अपने सारे दर्द को याद किया, अपने सारे सवालों को महसूस किया…
+
+
+
+लेकिन आँसू नहीं आए।
+
+
+
+एक भी नहीं।
+
+
+
+उसने खुद से कहा—“रो लो… शायद हल्का लगे…”
+
+
+
+लेकिन कुछ नहीं हुआ।
+
+
+
+और उस पल… उसे सबसे ज्यादा डर लगा।
+
+
+
+क्योंकि जब इंसान रो भी नहीं पाता… तो समझ जाना चाहिए कि वो कितना टूट चुका है।
+
+
+
+उसने महसूस किया—उसके अंदर अब कुछ बचा ही नहीं है, जो बाहर आ सके।
+
+
+
+उसका दर्द अब शब्दों में नहीं था, आँसुओं में नहीं था—वो अब सिर्फ़ एक एहसास था… एक भारी, चुपचाप फैला हुआ एहसास।
+
+
+
+वो बिस्तर पर लेट गई।
+
+
+
+छत को देखते हुए उसने सोचा—“क्या मैं सच में इतनी दूर आ गई हूँ?”
+
+
+
+और इस बार… उसके पास कोई जवाब नहीं था।
+
+
+
+ना सवाल, ना आँसू, ना आवाज़।
+
+
+
+बस एक खामोशी।
+
+
+
+गहरी, ठंडी, और स्थिर।
+
+
+
+और इसी खामोशी में…
+
+वो अपनी टूटन की उस हद तक पहुँच चुकी थी,
+
+जहाँ से लौटना आसान नहीं होता।
+
+
+
+जहाँ दर्द भी साथ छोड़ देता है…
+
+और इंसान बस जीता रहता है—बिना महसूस किए, बिना कुछ कहे।
+
+
+
+एक ऐसी ज़िंदगी, जिसमें सब कुछ है…
+
+लेकिन कुछ भी नहीं।
+
+_________________________________________________
+
+अध्याय 10: खामोशी का बोझ – एक अधूरी पुकार, जो कोई सुन न पाया
+
+
+
+रात गहरी थी, लेकिन उसके भीतर का सन्नाटा उससे भी गहरा था। कमरे में हल्की-सी हवा चल रही थी, पर्दे धीरे-धीरे हिल रहे थे, लेकिन उस हिलती हुई हवा में भी उसे कोई हलचल महसूस नहीं हो रही थी। जैसे सब कुछ चल रहा था… बस वो ही कहीं रुक गई थी।
+
+
+
+वो बिस्तर पर सीधी लेटी हुई थी, आँखें खुली थीं, और छत पर टिकी हुई थीं। कई रातों से नींद उसका साथ छोड़ चुकी थी, लेकिन अब उसे इसकी आदत हो गई थी। अब जागना भी एक सामान्य स्थिति बन चुकी थी।
+
+
+
+उसने एक गहरी साँस ली।
+
+
+
+उस साँस में थकान थी… हार थी… और एक अजीब-सी खालीपन।
+
+
+
+अब उसे कुछ महसूस करने की कोशिश भी नहीं करनी पड़ती थी—क्योंकि महसूस करने के लिए उसके पास कुछ बचा ही नहीं था।
+
+
+
+दिनों से, महीनों से, वो एक ही चक्र में घूम रही थी—सुबह उठना, काम करना, मुस्कुराना, सब निभाना… और रात को चुपचाप खुद में सिमट जाना।
+
+
+
+लेकिन इस चक्र में कहीं भी “वो” नहीं थी।
+
+
+
+वो सिर्फ़ एक भूमिका बनकर रह गई थी—एक चेहरा, जो हर जगह मौजूद था… लेकिन कहीं भी उसका अपना अस्तित्व नहीं था।
+
+
+
+उस रात, उसने पहली बार अपने भीतर झाँकने की कोशिश नहीं की।
+
+
+
+क्योंकि अब उसे पता था—वहाँ कुछ भी नहीं मिलेगा।
+
+
+
+सिर्फ़ एक गहरी खामोशी।
+
+
+
+वो धीरे-धीरे उठी और खिड़की के पास जाकर खड़ी हो गई।
+
+
+
+बाहर आसमान पूरी तरह अँधेरा था। कहीं दूर एक-दो तारे दिख रहे थे—हल्के, फीके, जैसे अपनी ही रोशनी से थके हुए।
+
+
+
+उसने उन तारों को देखा… और मन ही मन सोचा—“क्या मैं भी ऐसी ही हो गई हूँ?”
+
+
+
+एक हल्की-सी मुस्कान उसके होंठों पर आई… लेकिन इस बार वो मुस्कान दर्द से भरी थी।
+
+
+
+अब उसे अपनी हालत पर हैरानी नहीं होती थी।
+
+
+
+अब उसे ये सब सामान्य लगने लगा था।
+
+
+
+वो खामोशी, जो कभी उसे डराती थी… अब उसका हिस्सा बन चुकी थी।
+
+
+
+वो पुकार, जो कभी उसके अंदर गूंजती थी—“कोई तो सुन ले…”
+
+अब वो भी धीरे-धीरे खत्म हो गई थी।
+
+
+
+क्योंकि जब कोई बार-बार पुकारे… और हर बार जवाब में सिर्फ़ सन्नाटा मिले… तो एक दिन वो पुकार खुद ही चुप हो जाती है।
+
+
+
+और उसकी पुकार भी अब चुप हो चुकी थी।
+
+
+
+उसने खिड़की बंद की, और धीरे-धीरे कमरे में वापस आ गई।
+
+
+
+कमरे में सब कुछ वैसा ही था—सामान अपनी जगह पर, बिस्तर ठीक से लगा हुआ, दीवारें स्थिर।
+
+
+
+लेकिन उसके भीतर सब कुछ बिखरा हुआ था।
+
+
+
+वो बिस्तर पर बैठ गई।
+
+
+
+कुछ देर तक उसने अपने हाथों को देखा।
+
+
+
+ये वही हाथ थे, जो हर दिन सबके लिए काम करते थे, सबको संभालते थे।
+
+
+
+लेकिन आज… उसे लगा, जैसे ये हाथ खुद को थामने में भी सक्षम नहीं हैं।
+
+
+
+उसने अपनी आँखें बंद कीं।
+
+
+
+कुछ पल के लिए… उसने कोशिश की कि कुछ महसूस करे।
+
+
+
+कोई याद, कोई भावना, कोई आवाज़…
+
+
+
+लेकिन कुछ नहीं आया।
+
+
+
+सिर्फ़ एक गहरा अँधेरा।
+
+
+
+और उस अँधेरे में… एक अजीब-सी शांति।
+
+
+
+एक ऐसी शांति, जिसमें कोई हलचल नहीं थी, कोई सवाल नहीं था, कोई उम्मीद नहीं थी।
+
+
+
+पहले वो उम्मीद करती थी—कि कोई समझेगा, कोई पूछेगा, कोई उसका हाथ थामेगा।
+
+
+
+लेकिन अब… उसने उम्मीद करना छोड़ दिया था।
+
+
+
+और जब उम्मीद खत्म हो जाती है…
+
+तो दर्द भी अपना असर खो देता है।
+
+
+
+उसने धीरे से आँखें खोलीं।
+
+
+
+अब उसकी आँखों में आँसू नहीं थे।
+
+
+
+सिर्फ़ एक ठहराव था।
+
+
+
+एक स्वीकार्यता।
+
+
+
+उसने मन ही मन कहा—“शायद यही मेरी ज़िंदगी है…”
+
+
+
+और इस बार, इस वाक्य में कोई सवाल नहीं था…
+
+कोई विरोध नहीं था…
+
+
+
+बस एक स्वीकार था।
+
+
+
+वो लेट गई।
+
+
+
+छत की ओर देखते हुए उसने आखिरी बार सोचा—
+
+
+
+“क्या सच में कोई नहीं है… जो मुझे सुन सके?”
+
+
+
+लेकिन इस बार… उसे जवाब का इंतज़ार नहीं था।
+
+
+
+क्योंकि अब वो जान चुकी थी—
+
+कुछ पुकारें कभी सुनी नहीं जातीं।
+
+
+
+कुछ आवाज़ें हमेशा खामोशी में ही खो जाती हैं।
+
+
+
+और कुछ ज़िंदगियाँ…
+
+बिना किसी शोर के, बिना किसी गवाही के…
+
+धीरे-धीरे भीतर ही भीतर खत्म हो जाती हैं।
+
+
+
+उसकी आँखें धीरे-धीरे बंद होने लगीं।
+
+
+
+लेकिन ये नींद अलग थी।
+
+
+
+ये सिर्फ़ शरीर की थकान की नींद नहीं थी…
+
+ये एक लंबे संघर्ष के बाद की थकावट थी।
+
+
+
+एक ऐसी थकावट, जहाँ इंसान अब लड़ना नहीं चाहता…
+
+बस रुक जाना चाहता है।
+
+
+
+कमरे में सन्नाटा था।
+
+
+
+बाहर भी… अंदर भी।
+
+
+
+और उसी सन्नाटे में…
+
+एक कहानी खत्म हो रही थी—
+
+बिना किसी शोर के, बिना किसी आखिरी शब्द के।
+
+
+
+खामोशी का बोझ…
+
+आखिरकार इतना भारी हो गया था,
+
+कि उसने उसकी हर आवाज़, हर एहसास, हर उम्मीद को अपने नीचे दबा दिया।
+
+
+
+और अब…
+
+वो सिर्फ़ खामोशी बनकर रह गई थी—
+
+एक अधूरी पुकार,
+
+जो कभी सुनी ही नहीं गई।
+
+_________________________________________________
+
+प्रतिभा सारस्वत, लखनऊ उत्तर प्रदेश
+
+
+
+
+
+
+    </script>
+
+    <!-- 1. TOP UTILITY BAR (DATE & TIME) -->
+    <div class="top-utility-bar">
+        <div class="utility-left">
+            <span class="utility-badge">100% FREE DIGITAL LIBRARY</span>
+            <span>Read & Listen Hindi & English E-Books Online Anytime</span>
+        </div>
+        <div class="top-utility-item">
+            <i class="fa-regular fa-clock"></i>
+            <span id="liveDateTime">Loading Date & Time...</span>
+        </div>
+    </div>
+
+    <!-- 2. MAIN STICKY HEADER -->
+    <header class="main-header">
+        <div class="header-inner">
+            <a href="https://www.manie-book.online/" id="headerLogoLink" class="site-logo">
+                <img id="siteLogoImg" src="" alt="Mani E-Book Logo">
+            </a>
+
+            <div class="nav-right-group">
+                <nav>
+                    <ul class="navbar-links" id="navbarLinks" aria-label="Main navigation">
+                        <li class="mobile-nav-close-row">
+                            <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close navigation">
+                                <i class="fa-solid fa-xmark"></i>
+                            </button>
+                        </li>
+                        <li><a href="https://www.manie-book.online/">Home</a></li>
+                        <li><a href="https://www.manie-book.online/about.html">About Us</a></li>
+                        <li><a href="https://www.manie-book.online/authors.html">Authors</a></li>
+                        <li><a href="https://www.manie-book.online/team.html">Our Team</a></li>
+                        <li><a href="https://www.manie-book.online/upload.html">Become A Author</a></li>
+                        <li><a href="https://www.manie-book.online/disclaimer.html">Disclaimer</a></li>
+                    </ul>
+                </nav>
+
+                <button class="saved-shelf-btn" onclick="openSavedShelf()" title="Your Saved Books">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span>My Shelf</span>
+                    <span class="saved-count-pill" id="savedCountBadge">0</span>
+                </button>
+
+                <button class="mobile-menu-toggle" onclick="toggleMobileNav()" aria-label="Toggle Menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE -->
+    <section class="full-bleed-header-banner" aria-label="Book Header Banner">
+        <img id="topHeaderBannerImg" src="" alt="Mani E-Book Header Banner">
+    </section>
+
+    <!-- 4. FULL-SCREEN BORDERED CONTENT SECTION -->
+    <main class="reader-main-wrapper">
+        <div class="reader-border-box theme-white" id="readerBorderBox">
+            <div class="reader-controls-bar">
+                <div class="ai-voice-toolbar" title="Listen Full Content in Clear AI Voice (Hindi & English)">
+                    <button type="button" class="ai-voice-btn" id="aiVoiceToggleBtn" onclick="toggleAIVoice()">
+                        <i class="fa-solid fa-volume-high" id="aiVoiceIcon"></i>
+                        <span id="aiVoiceLabel">Listen E-Book</span>
+                    </button>
+
+                    <div class="ai-audio-wave" id="aiAudioWave" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                    </div>
+
+                    <select id="aiVoiceRateSelect" class="ai-speed-select" onchange="changeAIVoiceSpeed()" title="Voice Speed">
+                        <option value="0.85">0.85x</option>
+                        <option value="1" selected>1.0x</option>
+                        <option value="1.15">1.15x</option>
+                        <option value="1.3">1.3x</option>
+                    </select>
+
+                    <button type="button" class="ai-voice-stop-btn" id="aiVoiceStopBtn" onclick="stopAIVoice(true)" title="Stop Voice">
+                        <i class="fa-solid fa-stop"></i> Stop
+                    </button>
+
+                    <span class="ai-voice-status-text" id="aiVoiceStatus">Listen Hindi &amp; English Voice</span>
+                </div>
+
+                <div class="theme-switcher-wrapper">
+                    <div class="desktop-theme-boxes" role="group" aria-label="Reading Theme">
+                        <button type="button" class="theme-box-btn box-white active-theme" id="themeBtnWhite" onclick="setReaderTheme('white')">
+                            <i class="fa-regular fa-sun"></i> White
+                        </button>
+                        <button type="button" class="theme-box-btn box-cream" id="themeBtnCream" onclick="setReaderTheme('cream')">
+                            <i class="fa-solid fa-book-open"></i> Cream
+                        </button>
+                        <button type="button" class="theme-box-btn box-dark" id="themeBtnDark" onclick="setReaderTheme('dark')">
+                            <i class="fa-solid fa-moon"></i> Dark
+                        </button>
+                    </div>
+
+                    <select id="mobileThemeDropdown" class="mobile-theme-dropdown" onchange="setReaderTheme(this.value)" aria-label="Select Reading Theme">
+                        <option value="white" selected>Theme: White</option>
+                        <option value="cream">Theme: Cream</option>
+                        <option value="dark">Theme: Dark</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- AUTO-FORMATTED LEFT-ALIGNED CONTENT AREA -->
+            <article class="story-content-area" id="storyContentArea">
+                <div class="story-book-header">
+                    <!-- Title & Views automatic BOOK_SETTINGS se load honge -->
+                    <h1 class="story-book-title" data-book-title></h1>
+                    <div class="story-book-meta">
+                        <span><i class="fa-solid fa-eye" style="color:#f17329;"></i> <span data-book-views></span> Views</span>
+                        <span><i class="fa-solid fa-language" style="color:#2563eb;"></i> Listen Hindi &amp; English Voice</span>
+                    </div>
+                </div>
+
+                <div id="formattedStoryBody"></div>
+
+                <div class="story-end-bar">
+                    <div style="font-weight:700; font-size:14px;">&copy; Mani E-Book Digital Edition</div>
+                    <button type="button" class="story-share-btn" onclick="shareThisBook()">
+                        <i class="fa-solid fa-share-nodes"></i> Share This Book
+                    </button>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- SAVED SHELF MODAL -->
+    <div class="lib-overlay" id="savedShelfOverlay" onclick="closeSavedShelf()">
+        <div class="lib-popup" onclick="event.stopPropagation()">
+            <span class="lib-close" onclick="closeSavedShelf()">&times;</span>
+            <h3 style="margin-bottom: 8px; color: #1e3a8a;"><i class="fa-solid fa-bookmark" style="color:#f17329;"></i> My Saved Reading Shelf</h3>
+            <p style="font-size:13px; color:#64748b; margin-bottom:14px;">Click below to bookmark this book anytime.</p>
+            <div id="savedShelfBody" style="padding:14px; border:1px solid #e2e8f0; border-radius:12px;"></div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Mani E-Book. All Rights Reserved.</p>
+        <p>Read Free Books Anytime, Anywhere</p>
+    </footer>
+
+    <div id="maniToast" class="mani-toast" role="status" aria-live="polite"></div>
+
+    <script>
+        /* ================= SINGLE-SOURCE SYNC FOR BOOK TITLE & VIEWS ================= */
+        function syncBookSettings() {
+            const title = (BOOK_SETTINGS.bookTitle || "").trim();
+            const views = (BOOK_SETTINGS.bookViews || "").trim();
+
+            document.querySelectorAll('[data-book-title]').forEach(el => {
+                el.textContent = title;
+            });
+
+            document.querySelectorAll('[data-book-views]').forEach(el => {
+                el.textContent = views;
+            });
+
+            const bannerEl = document.getElementById('topHeaderBannerImg');
+            if (bannerEl && BOOK_SETTINGS.headerBannerUrl) bannerEl.src = BOOK_SETTINGS.headerBannerUrl;
+
+            const logoEl = document.getElementById('siteLogoImg');
+            if (logoEl && BOOK_SETTINGS.siteLogoUrl) logoEl.src = BOOK_SETTINGS.siteLogoUrl;
+
+            document.title = title ? `${title} | Mani E-Book` : "Mani E-Book | Digital Reader";
+        }
+        syncBookSettings();
+
+        /* ================= LIVE DATE & TIME ================= */
+        function updateLiveClock() {
+            const now = new Date();
+            const clockEl = document.getElementById('liveDateTime');
+            if (clockEl) {
+                clockEl.textContent = now.toLocaleString('en-IN', {
+                    weekday: 'short',
+                    day: '2-digit',
+                    month: 'short',
+                    year: 'numeric',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                    second: '2-digit',
+                    hour12: true
+                });
+            }
+        }
+        setInterval(updateLiveClock, 1000);
+        updateLiveClock();
+
+        /* ================= MOBILE NAVIGATION ================= */
+        function toggleMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            const isOpen = nav.classList.toggle('open');
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', String(isOpen));
+        }
+
+        function closeMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            if (nav) nav.classList.remove('open');
+            document.body.style.overflow = '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', 'false');
+        }
+
+        /* ================= TOAST NOTIFICATION ================= */
+        let toastTimer = null;
+        function showManiToast(message) {
+            const toast = document.getElementById('maniToast');
+            if (!toast) return;
+            toast.innerHTML = `<i class="fa-solid fa-circle-check" style="color:#4ade80;"></i> <span>${message}</span>`;
+            toast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove('show'), 2800);
+        }
+
+        /* ================= THEME SWITCHER ================= */
+        function setReaderTheme(themeName) {
+            const box = document.getElementById('readerBorderBox');
+            if (!box) return;
+
+            box.classList.remove('theme-white', 'theme-cream', 'theme-dark');
+            if (themeName === 'cream') box.classList.add('theme-cream');
+            else if (themeName === 'dark') box.classList.add('theme-dark');
+            else {
+                themeName = 'white';
+                box.classList.add('theme-white');
+            }
+
+            const btnWhite = document.getElementById('themeBtnWhite');
+            const btnCream = document.getElementById('themeBtnCream');
+            const btnDark = document.getElementById('themeBtnDark');
+            if (btnWhite) btnWhite.classList.toggle('active-theme', themeName === 'white');
+            if (btnCream) btnCream.classList.toggle('active-theme', themeName === 'cream');
+            if (btnDark) btnDark.classList.toggle('active-theme', themeName === 'dark');
+
+            const mobileSelect = document.getElementById('mobileThemeDropdown');
+            if (mobileSelect && mobileSelect.value !== themeName) {
+                mobileSelect.value = themeName;
+            }
+        }
+
+        /* ================= MY SHELF BOOKMARK SYSTEM ================= */
+        function isCurrentBookSaved() {
+            try {
+                const list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                return list.includes(BOOK_SETTINGS.bookTitle);
+            } catch (e) {
+                return false;
+            }
+        }
+
+        function updateSavedBadge() {
+            const badge = document.getElementById('savedCountBadge');
+            if (badge) badge.textContent = isCurrentBookSaved() ? '1' : '0';
+        }
+
+        function toggleCurrentBookSave() {
+            try {
+                let list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                if (list.includes(BOOK_SETTINGS.bookTitle)) {
+                    list = list.filter(t => t !== BOOK_SETTINGS.bookTitle);
+                    showManiToast('Removed from My Shelf');
+                } else {
+                    list.push(BOOK_SETTINGS.bookTitle);
+                    showManiToast('Saved to My Shelf!');
+                }
+                localStorage.setItem('maniEbookSingleSaved', JSON.stringify(list));
+            } catch (e) {}
+            updateSavedBadge();
+            openSavedShelf();
+        }
+
+        function openSavedShelf() {
+            const body = document.getElementById('savedShelfBody');
+            const saved = isCurrentBookSaved();
+            body.innerHTML = `
+                <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; text-align:left;">
+                    <img src="${BOOK_SETTINGS.coverImageUrl}" alt="${BOOK_SETTINGS.bookTitle}" style="width:52px; height:76px; object-fit:cover; border-radius:6px;">
+                    <div style="flex:1;">
+                        <div style="font-weight:800; color:#0f172a; font-size:14px;">${BOOK_SETTINGS.bookTitle}</div>
+                        <div style="font-size:12px; color:#64748b; margin-top:2px;"><i class="fa-solid fa-eye" style="color:#f17329;"></i> ${BOOK_SETTINGS.bookViews} Views</div>
+                    </div>
+                    <button type="button" onclick="toggleCurrentBookSave()" style="padding:8px 14px; border-radius:8px; border:none; background:${saved ? '#dc2626' : '#1e3a8a'}; color:#fff; font-weight:700; font-size:12px; cursor:pointer;">
+                        ${saved ? 'Remove' : 'Save Book'}
+                    </button>
+                </div>
+            `;
+            document.getElementById('savedShelfOverlay').style.display = 'flex';
+        }
+
+        function closeSavedShelf() {
+            document.getElementById('savedShelfOverlay').style.display = 'none';
+        }
+        updateSavedBadge();
+
+        /* ================= AUTO-FORMATTER FOR RAW SIMPLE CONTENT ================= */
+        let formattedBlocks = [];
+
+        function escapeHTML(str) {
+            return str
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function buildFormattedStoryContent() {
+            const rawScript = document.getElementById('rawBookStoryText');
+            const container = document.getElementById('formattedStoryBody');
+            if (!rawScript || !container) return;
+
+            const rawText = rawScript.textContent || '';
+            const lines = rawText
+                .split(/\r?\n/)
+                .map(line => line.trim())
+                .filter(line => line.length > 0);
+
+            container.innerHTML = '';
+            formattedBlocks = [];
+
+            lines.forEach((line, index) => {
+                if (index === 0 && /^\d+[kKmM]?\s*Views$/i.test(line)) {
+                    return;
+                }
+
+                if (/^[_\-*=]{5,}$/.test(line)) {
+                    const hr = document.createElement('hr');
+                    hr.className = 'story-divider';
+                    container.appendChild(hr);
+                    return;
+                }
+
+                const isChapterHeading = /^(अध्याय\s*[-–—:.\d]*|chapter\s*[-–—:.\d]*)/i.test(line);
+
+                let el;
+                if (isChapterHeading) {
+                    el = document.createElement('h2');
+                    el.className = 'story-chapter-heading';
+                    el.innerHTML = escapeHTML(line);
+                } else {
+                    el = document.createElement('p');
+                    el.className = 'story-paragraph';
+                    el.innerHTML = escapeHTML(line);
+                }
+
+                const blockIndex = formattedBlocks.length;
+                el.setAttribute('data-block-index', String(blockIndex));
+                container.appendChild(el);
+
+                formattedBlocks.push({
+                    index: blockIndex,
+                    text: line,
+                    element: el
+                });
+            });
+        }
+
+        buildFormattedStoryContent();
+
+        function shareThisBook() {
+            const pageUrl = window.location.href;
+            const shareText = `पढ़ें "${BOOK_SETTINGS.bookTitle}" पूरी किताब मुफ्त में Mani E-Book पर: ${pageUrl}`;
+            if (navigator.share) {
+                navigator.share({
+                    title: BOOK_SETTINGS.bookTitle,
+                    text: shareText,
+                    url: pageUrl
+                }).catch(() => {});
+            } else if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(shareText).then(() => {
+                    showManiToast('Book link copied! Share with your friends.');
+                });
+            } else {
+                showManiToast('Share link ready: ' + pageUrl);
+            }
+        }
+
+        /* ================= ZERO-ERROR AI VOICE ENGINE ================= */
+        const voiceEngine = {
+            isPlaying: false,
+            isPaused: false,
+            sentenceQueue: [],
+            currentIndex: 0,
+            sessionToken: 0,
+            keepAliveTimer: null,
+            voices: []
+        };
+
+        function loadSystemVoices() {
+            if (!('speechSynthesis' in window)) return;
+            const list = window.speechSynthesis.getVoices();
+            if (list && list.length > 0) {
+                voiceEngine.voices = list;
+            }
+        }
+
+        if ('speechSynthesis' in window) {
+            loadSystemVoices();
+            window.speechSynthesis.onvoiceschanged = loadSystemVoices;
+        }
+
+        function detectTextLanguage(text) {
+            const hindiChars = text.match(/[\u0900-\u097F]/g) || [];
+            const englishChars = text.match(/[A-Za-z]/g) || [];
+            return hindiChars.length >= englishChars.length ? 'hi-IN' : 'en-IN';
+        }
+
+        function getBestVoiceForLang(langCode) {
+            if (!voiceEngine.voices || voiceEngine.voices.length === 0) {
+                loadSystemVoices();
+            }
+            const voices = voiceEngine.voices || [];
+            if (voices.length === 0) return null;
+
+            const isHindi = langCode.startsWith('hi');
+            const preferredNames = isHindi
+                ? ['natural', 'neural', 'swara', 'madhur', 'google हिन्दी', 'google hindi', 'hindi', 'hi-in', 'lekha', 'hemant', 'kalpana']
+                : ['natural', 'neural', 'aria', 'jenny', 'guy', 'neerja', 'prabhat', 'google uk english', 'google us english', 'samantha', 'daniel', 'en-in', 'en-us', 'en-gb'];
+
+            for (const kw of preferredNames) {
+                const match = voices.find(v => {
+                    const nameLow = (v.name || '').toLowerCase();
+                    const langLow = (v.lang || '').toLowerCase();
+                    const langOk = isHindi ? langLow.startsWith('hi') : langLow.startsWith('en');
+                    return langOk && nameLow.includes(kw);
+                });
+                if (match) return match;
+            }
+
+            const fallback = voices.find(v => (v.lang || '').toLowerCase().startsWith(isHindi ? 'hi' : 'en'));
+            return fallback || voices[0];
+        }
+
+        function buildSentenceQueue() {
+            const queue = [];
+            for (const block of formattedBlocks) {
+                const cleaned = block.text
+                    .replace(/[—–]+/g, ', ')
+                    .replace(/\s+/g, ' ')
+                    .trim();
+                if (!cleaned) continue;
+
+                const sentences = cleaned.match(/[^।.!?]+[।.!?]*|[^।.!?]+$/g) || [cleaned];
+                for (let s of sentences) {
+                    s = s.trim();
+                    if (!s) continue;
+                    if (s.length <= 155) {
+                        queue.push({ text: s, blockIndex: block.index });
+                    } else {
+                        const parts = s.split(/([,;:])/);
+                        let buf = '';
+                        for (const p of parts) {
+                            if ((buf + p).length > 155 && buf.trim().length > 0) {
+                                queue.push({ text: buf.trim(), blockIndex: block.index });
+                                buf = p;
+                            } else {
+                                buf += p;
+                            }
+                        }
+                        if (buf.trim()) {
+                            queue.push({ text: buf.trim(), blockIndex: block.index });
+                        }
+                    }
+                }
+            }
+            return queue;
+        }
+
+        function highlightCurrentBlock(blockIndex) {
+            document.querySelectorAll('.speaking-now').forEach(el => el.classList.remove('speaking-now'));
+            if (blockIndex === null || blockIndex === undefined) return;
+            const block = formattedBlocks[blockIndex];
+            if (block && block.element) {
+                block.element.classList.add('speaking-now');
+                const rect = block.element.getBoundingClientRect();
+                const inView = rect.top >= 90 && rect.bottom <= (window.innerHeight - 60);
+                if (!inView) {
+                    block.element.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+            }
+        }
+
+        function updateAIVoiceUI() {
+            const btn = document.getElementById('aiVoiceToggleBtn');
+            const icon = document.getElementById('aiVoiceIcon');
+            const label = document.getElementById('aiVoiceLabel');
+            const wave = document.getElementById('aiAudioWave');
+            const stopBtn = document.getElementById('aiVoiceStopBtn');
+            const statusText = document.getElementById('aiVoiceStatus');
+
+            if (!btn) return;
+
+            btn.classList.remove('playing', 'paused');
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                btn.classList.add('playing');
+                icon.className = 'fa-solid fa-pause';
+                label.textContent = 'Pause Voice';
+                wave.classList.add('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Reading aloud...';
+            } else if (voiceEngine.isPlaying && voiceEngine.isPaused) {
+                btn.classList.add('paused');
+                icon.className = 'fa-solid fa-play';
+                label.textContent = 'Resume Voice';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Paused (Click Resume to continue)';
+            } else {
+                icon.className = 'fa-solid fa-volume-high';
+                label.textContent = 'Listen E-Book';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'none';
+                if (statusText) statusText.textContent = 'Listen Hindi & English Voice';
+            }
+        }
+
+        function startKeepAlive() {
+            stopKeepAlive();
+            voiceEngine.keepAliveTimer = setInterval(() => {
+                if (voiceEngine.isPlaying && !voiceEngine.isPaused && 'speechSynthesis' in window) {
+                    if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+                        window.speechSynthesis.pause();
+                        window.speechSynthesis.resume();
+                    }
+                }
+            }, 8500);
+        }
+
+        function stopKeepAlive() {
+            if (voiceEngine.keepAliveTimer) {
+                clearInterval(voiceEngine.keepAliveTimer);
+                voiceEngine.keepAliveTimer = null;
+            }
+        }
+
+        function cancelSpeechSynthesis() {
+            voiceEngine.sessionToken++;
+            stopKeepAlive();
+            if ('speechSynthesis' in window) {
+                try {
+                    window.speechSynthesis.cancel();
+                } catch (e) {}
+            }
+        }
+
+        function speakFromCurrentIndex(token) {
+            if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+
+            if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                stopAIVoice(false);
+                showManiToast('Complete E-Book Audio Finished');
+                return;
+            }
+
+            const item = voiceEngine.sentenceQueue[voiceEngine.currentIndex];
+            highlightCurrentBlock(item.blockIndex);
+
+            const langCode = detectTextLanguage(item.text);
+            const utterance = new SpeechSynthesisUtterance(item.text);
+            const selectedVoice = getBestVoiceForLang(langCode);
+
+            if (selectedVoice) {
+                utterance.voice = selectedVoice;
+                utterance.lang = selectedVoice.lang || langCode;
+            } else {
+                utterance.lang = langCode;
+            }
+
+            const rateSelect = document.getElementById('aiVoiceRateSelect');
+            utterance.rate = rateSelect ? parseFloat(rateSelect.value) || 1.0 : 1.0;
+            utterance.pitch = 1.0;
+            utterance.volume = 1.0;
+
+            utterance.onend = function () {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                voiceEngine.currentIndex++;
+                speakFromCurrentIndex(token);
+            };
+
+            utterance.onerror = function (event) {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                if (event && (event.error === 'interrupted' || event.error === 'canceled')) return;
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 120);
+            };
+
+            try {
+                window.speechSynthesis.speak(utterance);
+            } catch (e) {
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 150);
+            }
+        }
+
+        function toggleAIVoice() {
+            if (!('speechSynthesis' in window)) {
+                showManiToast('आपके ब्राउज़र में AI Voice उपलब्ध नहीं है।');
+                return;
+            }
+
+            if (!voiceEngine.isPlaying) {
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    voiceEngine.sentenceQueue = buildSentenceQueue();
+                }
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    showManiToast('पढ़ने के लिए कोई कंटेंट नहीं मिला।');
+                    return;
+                }
+                if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                    voiceEngine.currentIndex = 0;
+                }
+
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                voiceEngine.isPlaying = true;
+                voiceEngine.isPaused = false;
+                updateAIVoiceUI();
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+                showManiToast('Start Reading');
+                return;
+            }
+
+            if (!voiceEngine.isPaused) {
+                voiceEngine.isPaused = true;
+                cancelSpeechSynthesis();
+                updateAIVoiceUI();
+                showManiToast('Pause Reading');
+                return;
+            }
+
+            voiceEngine.isPaused = false;
+            const token = ++voiceEngine.sessionToken;
+            updateAIVoiceUI();
+            startKeepAlive();
+            speakFromCurrentIndex(token);
+            showManiToast('Start Again Reading');
+        }
+
+        function changeAIVoiceSpeed() {
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+            }
+        }
+
+        function stopAIVoice(showMsg) {
+            cancelSpeechSynthesis();
+            voiceEngine.isPlaying = false;
+            voiceEngine.isPaused = false;
+            voiceEngine.currentIndex = 0;
+            highlightCurrentBlock(null);
+            updateAIVoiceUI();
+            if (showMsg) {
+                showManiToast('Stop Reading');
+            }
+        }
+
+        window.addEventListener('beforeunload', () => {
+            cancelSpeechSynthesis();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeMobileNav();
+                closeSavedShelf();
+            }
+        });
+
+        /* ================= STRICT SECURITY ================= */
+        (function enforceStrictSecurity() {
+            document.addEventListener('contextmenu', function (e) {
+                e.preventDefault();
+                return false;
+            }, { capture: true });
+
+            ['copy', 'cut', 'dragstart', 'drop', 'dragover', 'selectstart'].forEach(function (evt) {
+                document.addEventListener(evt, function (e) {
+                    e.preventDefault();
+                    return false;
+                }, { capture: true });
+            });
+
+            document.addEventListener('keydown', function (e) {
+                const key = (e.key || '').toLowerCase();
+                const ctrlOrMeta = e.ctrlKey || e.metaKey;
+
+                if (e.key === 'F12' || e.keyCode === 123) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && e.shiftKey && ['i', 'j', 'c', 'k', 'm'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && ['u', 's', 'p', 'c', 'x', 'a', '+', '-', '=', '_', '0'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+            }, { capture: true });
+
+            window.addEventListener('wheel', function (e) {
+                if (e.ctrlKey || e.metaKey) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+
+            ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (gEvt) {
+                document.addEventListener(gEvt, function (e) {
+                    e.preventDefault();
+                }, { passive: false, capture: true });
+            });
+
+            document.addEventListener('touchmove', function (e) {
+                if (e.touches && e.touches.length > 1) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+        })();
+    </script>
+</body>
+</html>
