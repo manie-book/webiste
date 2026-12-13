@@ -1,0 +1,2239 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Mani E-Book — Read Full Digital Book Online">
+    <meta name="author" content="Mani E-Book">
+    <title>Mani E-Book</title>
+
+    <!-- Website Favicon Icon -->
+    <link rel="icon" type="image/jpeg" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+    <link rel="apple-touch-icon" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- =========================================================================
+         YAHAN SE EK HI JAGAH PAR BOOK TITLE AUR VIEWS BADLEIN (SIRF YAHI EDIT KAREIN)
+         ========================================================================= -->
+    <script>
+        const BOOK_SETTINGS = {
+            bookTitle: "Haste Haste Sochne Lage",   // <-- Book Title yahan badlein
+            bookViews: "83K",                        // <-- Views yahan badlein (jaise "250K" ya "1.2M")
+            coverImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNr5383ulUBhDpqRe_LAgxXpgpsrvOD2XsC2kS3RwwnTREI0f_fuKrWhyeuuUpcs1DSUCY5M011NMAd_NojYjN0DzSJq7OoXJ86FncYv_Y197UlPd-sku6ltVrQEbZh49DVr6gD4WkkdXnFaEcnF1muxKbi66akjcVwnh1arjkX-jJBGPs8XECLkAkkpH5/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg",
+            headerBannerUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0abkHZK3GUaez6mw3pOI7LBx62_3ygUasiWWg0lxcjqzSXCwqlXwflBcPvo30bzIJTX5slboY2LFtcqW-0b6vrvIDlBSsFSlT8nuTpf11u7GK_uFqx1KYzcAEK0aFC9FxOb95j6EwrfuAvOkFyep_OWRGWJLyCjosEfK89LzK9_wuZvbx1t00-aeXtiRm/s1600/start.jpg",
+            siteLogoUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipa2JUqgSdfGTpJvsbhv3CLA1a_r4ReqpLK3Np6aKsQIePitUtvcLnunyfpVeOg5Enuu9LiVwHsuX4hWeq_bokbSE3aB5SHxcWEId95mIul4-Rn_daTv7aInRcR-PP3eKcbnjeDM3qR5OOVAnHp2hX47ZmYfr3kgPd7CEjSyf6DGUb17pVWpPy7i7JLxQ3/s1600/Add%20a%20heading.png"
+        };
+    </script>
+
+    <style>
+        /* ================= GLOBAL RESET & STRICT SECURITY LOCK ================= */
+        :root {
+            --primary-navy: #1e3a8a;
+            --primary-blue: #2563eb;
+            --accent-orange: #f17329;
+            --accent-gold: #d97706;
+            --surface-bg: #f1f5f9;
+            --text-dark: #0f172a;
+            --text-muted: #475569;
+            --footer-red: #d32f2f;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Segoe UI', sans-serif;
+            background-color: var(--surface-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+            touch-action: pan-x pan-y !important;
+            -ms-touch-action: pan-x pan-y !important;
+            -webkit-text-size-adjust: 100% !important;
+            -webkit-user-select: none !important;
+            -moz-user-select: none !important;
+            -ms-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+        }
+
+        img, svg {
+            max-width: 100%;
+            display: block;
+            -webkit-user-drag: none !important;
+            user-drag: none !important;
+            -webkit-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+            pointer-events: none !important;
+        }
+
+        /* ================= 1. TOP UTILITY BAR (DATE & TIME) ================= */
+        .top-utility-bar {
+            width: 100%;
+            background: linear-gradient(90deg, #0f172a 0%, #1e3a8a 100%);
+            color: #ffffff;
+            padding: 8px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12.5px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .utility-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #e2e8f0;
+        }
+
+        .utility-badge {
+            background: rgba(241, 115, 41, 0.22);
+            border: 1px solid rgba(241, 115, 41, 0.55);
+            color: #fdba74;
+            padding: 2px 10px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 11px;
+        }
+
+        .top-utility-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 600;
+        }
+
+        /* ================= 2. MAIN STICKY HEADER ================= */
+        .main-header {
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+            position: sticky;
+            top: 0;
+            z-index: 9990;
+        }
+
+        .header-inner {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 8px 22px;
+            min-height: 64px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .site-logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .site-logo img {
+            height: 46px;
+            width: auto;
+            border-radius: 6px;
+            object-fit: contain;
+        }
+
+        .nav-right-group {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-left: auto;
+        }
+
+        .navbar-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            list-style: none;
+        }
+
+        .navbar-links a {
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 600;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+
+        .navbar-links a:hover {
+            color: var(--accent-orange);
+        }
+
+        .saved-shelf-btn {
+            background: #eff6ff;
+            color: var(--primary-navy);
+            border: 1px solid #bfdbfe;
+            padding: 8px 13px;
+            border-radius: 999px;
+            font-size: 12.5px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            white-space: nowrap;
+            transition: all 0.2s;
+        }
+
+        .saved-shelf-btn:hover {
+            background: var(--primary-navy);
+            color: #ffffff;
+        }
+
+        .saved-count-pill {
+            background: var(--accent-orange);
+            color: #fff;
+            font-size: 11px;
+            padding: 1px 7px;
+            border-radius: 999px;
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 23px;
+            color: #1e293b;
+            cursor: pointer;
+        }
+
+        .mobile-nav-close-row { display: none; }
+
+        /* ================= 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE ================= */
+        .full-bleed-header-banner {
+            width: 100vw;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: linear-gradient(90deg, #1b100a 0%, #2d1a10 50%, #1b100a 100%);
+            line-height: 0;
+            position: relative;
+        }
+
+        .full-bleed-header-banner img {
+            width: 100%;
+            height: clamp(82px, 21vw, 300px);
+            max-height: 300px;
+            object-fit: fill;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .full-bleed-header-banner img {
+                width: 100%;
+                height: clamp(78px, 21vw, 155px);
+                max-height: 155px;
+                object-fit: fill;
+                display: block;
+            }
+        }
+
+        /* ================= 4. FULL-SCREEN BORDERED CONTENT READER CONTAINER ================= */
+        .reader-main-wrapper {
+            width: 100%;
+            padding: 18px 18px 28px 18px;
+        }
+
+        .reader-border-box {
+            width: 100%;
+            background: #ffffff;
+            color: #0f172a;
+            border: 2px solid #cbd5e1;
+            border-radius: 14px;
+            box-shadow: 0 10px 32px rgba(15, 23, 42, 0.08);
+            overflow: hidden;
+            transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+        }
+
+        .reader-border-box.theme-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .reader-border-box.theme-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .reader-border-box.theme-dark {
+            background-color: #0f172a;
+            color: #f1f5f9;
+            border-color: #334155;
+        }
+
+        /* ================= TOP BAR ABOVE TEXT: AI VOICE + THEME BOXES ================= */
+        .reader-controls-bar {
+            width: 100%;
+            padding: 14px 24px;
+            background: rgba(15, 23, 42, 0.04);
+            border-bottom: 1.5px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .reader-border-box.theme-cream .reader-controls-bar {
+            background: rgba(180, 145, 85, 0.12);
+            border-bottom-color: rgba(180, 145, 85, 0.35);
+        }
+
+        .reader-border-box.theme-dark .reader-controls-bar {
+            background: #1e293b;
+            border-bottom-color: #334155;
+        }
+
+        .ai-voice-toolbar {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .ai-voice-btn {
+            background: linear-gradient(135deg, #f17329 0%, #ea580c 100%);
+            color: #ffffff;
+            border: none;
+            padding: 9px 18px;
+            border-radius: 8px;
+            font-size: 13.5px;
+            font-weight: 800;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(234, 88, 12, 0.28);
+            transition: transform 0.15s ease, background 0.2s ease;
+        }
+
+        .ai-voice-btn:hover { transform: translateY(-1px); }
+
+        .ai-voice-btn.playing {
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            box-shadow: 0 4px 12px rgba(22, 163, 74, 0.32);
+        }
+
+        .ai-voice-btn.paused {
+            background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.32);
+        }
+
+        .ai-voice-stop-btn {
+            background: #dc2626;
+            color: #ffffff;
+            border: none;
+            padding: 9px 13px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .ai-voice-stop-btn:hover { background: #b91c1c; }
+
+        .ai-speed-select {
+            background: #ffffff;
+            color: #0f172a;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .ai-speed-select {
+            background: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        .ai-audio-wave {
+            display: none;
+            align-items: flex-end;
+            gap: 3px;
+            height: 16px;
+            padding: 0 4px;
+        }
+
+        .ai-audio-wave.active { display: inline-flex; }
+
+        .ai-audio-wave span {
+            width: 3px;
+            height: 100%;
+            background: #16a34a;
+            border-radius: 2px;
+            animation: audioWaveBounce 0.7s ease-in-out infinite;
+        }
+
+        .ai-audio-wave span:nth-child(2) { animation-delay: 0.15s; }
+        .ai-audio-wave span:nth-child(3) { animation-delay: 0.3s; }
+
+        @keyframes audioWaveBounce {
+            0%, 100% { height: 4px; }
+            50% { height: 16px; }
+        }
+
+        .ai-voice-status-text {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #475569;
+        }
+
+        .reader-border-box.theme-dark .ai-voice-status-text { color: #cbd5e1; }
+
+        .theme-switcher-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .desktop-theme-boxes {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .theme-box-btn {
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+            border: 2px solid transparent;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+        }
+
+        .theme-box-btn:hover { transform: translateY(-1px); }
+
+        .theme-box-btn.box-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .theme-box-btn.box-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .theme-box-btn.box-dark {
+            background-color: #0f172a;
+            color: #ffffff;
+            border-color: #475569;
+        }
+
+        .theme-box-btn.active-theme {
+            border-color: var(--accent-orange) !important;
+            box-shadow: 0 0 0 2px rgba(241, 115, 41, 0.28);
+        }
+
+        .mobile-theme-dropdown {
+            display: none;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            border: 1.5px solid #cbd5e1;
+            background-color: #ffffff;
+            color: #0f172a;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .mobile-theme-dropdown {
+            background-color: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        /* ================= FORMATTED STORY CONTENT AREA ================= */
+        .story-content-area {
+            width: 100%;
+            padding: 28px 34px 36px 34px;
+            text-align: left !important;
+            font-size: 18.5px;
+            line-height: 1.85;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        .story-book-header {
+            text-align: left;
+            padding-bottom: 18px;
+            margin-bottom: 24px;
+            border-bottom: 2px solid rgba(148, 163, 184, 0.35);
+        }
+
+        .story-book-title {
+            font-size: clamp(24px, 3vw, 34px);
+            font-weight: 800;
+            color: var(--primary-navy);
+            line-height: 1.3;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-book-title { color: #fde68a; }
+
+        .story-book-meta {
+            margin-top: 6px;
+            font-size: 13.5px;
+            font-weight: 700;
+            opacity: 0.78;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .story-chapter-heading {
+            font-size: clamp(20px, 2.4vw, 25px);
+            font-weight: 800;
+            color: #b45309;
+            margin-top: 34px;
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 1.5px solid rgba(217, 119, 6, 0.35);
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-chapter-heading {
+            color: #fbbf24;
+            border-bottom-color: rgba(251, 191, 36, 0.35);
+        }
+
+        .story-sub-heading {
+            font-size: clamp(17.5px, 2vw, 20.5px);
+            font-weight: 800;
+            color: #1e3a8a;
+            margin-top: 24px;
+            margin-bottom: 10px;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-sub-heading { color: #93c5fd; }
+
+        .story-divider {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(148, 163, 184, 0.6), rgba(148, 163, 184, 0.1));
+            margin: 26px 0;
+        }
+
+        .story-paragraph {
+            margin-bottom: 14px;
+            text-align: left !important;
+            font-weight: 400;
+            padding: 3px 6px;
+            border-radius: 6px;
+            transition: background-color 0.2s ease;
+        }
+
+        .story-paragraph.dialogue-line { font-weight: 400; }
+
+        .story-paragraph.speaking-now,
+        .story-chapter-heading.speaking-now,
+        .story-sub-heading.speaking-now {
+            background-color: rgba(241, 115, 41, 0.16);
+            box-shadow: -3px 0 0 #f17329;
+        }
+
+        .reader-border-box.theme-dark .story-paragraph.speaking-now,
+        .reader-border-box.theme-dark .story-chapter-heading.speaking-now,
+        .reader-border-box.theme-dark .story-sub-heading.speaking-now {
+            background-color: rgba(251, 191, 36, 0.18);
+            box-shadow: -3px 0 0 #fbbf24;
+        }
+
+        .story-end-bar {
+            margin-top: 32px;
+            padding-top: 20px;
+            border-top: 2px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            text-align: left;
+        }
+
+        .story-share-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 11px 22px;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(22, 163, 74, 0.28);
+        }
+
+        .story-share-btn:hover { opacity: 0.94; }
+
+        /* ================= SAVED SHELF MODAL ================= */
+        .lib-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.82);
+            backdrop-filter: blur(6px);
+            z-index: 99995;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+        }
+
+        .lib-popup {
+            background: #ffffff;
+            width: 95%;
+            max-width: 520px;
+            padding: 24px;
+            border-radius: 16px;
+            position: relative;
+            text-align: center;
+            max-height: 82vh;
+            overflow-y: auto;
+        }
+
+        .lib-close {
+            position: absolute;
+            top: 10px;
+            right: 16px;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* ================= FOOTER ================= */
+        .site-footer {
+            width: 100%;
+            background-color: var(--footer-red);
+            color: #ffffff;
+            text-align: center;
+            padding: 26px 16px;
+            margin-top: 20px;
+            font-size: 14.5px;
+            font-weight: 600;
+        }
+
+        .site-footer p {
+            margin: 4px 0;
+            color: #ffffff;
+        }
+
+        .mani-toast {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%) translateY(90px);
+            background: #0f172a;
+            color: #ffffff;
+            padding: 11px 20px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 700;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+            z-index: 999999;
+            opacity: 0;
+            transition: transform 0.35s ease, opacity 0.35s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .mani-toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+
+        @media (max-width: 768px) {
+            .utility-left { display: none; }
+            .top-utility-bar { justify-content: center; padding: 7px 12px; }
+            .header-inner { padding: 7px 12px; min-height: 56px; }
+            .site-logo img { height: 38px; }
+            .mobile-menu-toggle { display: inline-flex; position: relative; z-index: 10051; }
+
+            .navbar-links {
+                display: none;
+                position: fixed !important;
+                inset: 0 !important;
+                width: 100vw !important;
+                height: 100dvh !important;
+                background: rgba(5, 8, 15, 0.96) !important;
+                backdrop-filter: blur(14px);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 22px;
+                z-index: 10050 !important;
+            }
+            .navbar-links.open { display: flex !important; }
+            .navbar-links li a { color: #ffffff !important; font-size: 22px !important; font-weight: 800; }
+            .mobile-nav-close-row {
+                display: block !important;
+                position: absolute;
+                top: 16px;
+                right: 20px;
+            }
+            .mobile-nav-close {
+                background: none;
+                border: none;
+                color: #ffffff;
+                font-size: 34px;
+                cursor: pointer;
+            }
+
+            .reader-main-wrapper { padding: 10px 10px 20px 10px; }
+            .reader-border-box { border-radius: 10px; }
+            .reader-controls-bar { padding: 10px 12px; gap: 8px; }
+            .desktop-theme-boxes { display: none !important; }
+            .mobile-theme-dropdown { display: inline-block !important; }
+            .ai-voice-btn { padding: 8px 12px; font-size: 12.5px; }
+            .ai-speed-select { padding: 7px 8px; font-size: 12px; }
+            .story-content-area { padding: 18px 16px 26px 16px; font-size: 16.5px; line-height: 1.78; }
+        }
+    </style>
+</head>
+<body>
+
+    <script type="text/plain" id="rawBookStoryText">
+
+
+
+
+
+
+
+
+Introduction
+
+
+
+Welcome to Haste Haste Sochne Lage: Life’s Small but Big Stupidities—a journey through the wonderfully chaotic, hilariously absurd, and strangely insightful moments of everyday life. This is a book about all the times we overthink, procrastinate, misinterpret, and generally make decisions that our future selves will sigh at—and maybe laugh about too.
+
+
+
+Life is full of contradictions. We plan meticulously, only to ignore our own plans. We give advice freely, yet rarely follow it ourselves. We dream of wisdom, yet find ourselves repeatedly tripping over the simplest mistakes. This book doesn’t promise to fix your life. Instead, it invites you to laugh at it, and perhaps, at yourself a little too.
+
+
+
+Through ten chapters, you will explore scenarios you probably recognize all too well—overthinking that never ends, procrastination dressed as “tomorrow,” decisions fueled by money or emotion, and relationships complicated by misunderstandings. Along the way, the common thread is human nature: perfectly imperfect, endlessly entertaining, and always worth observing.
+
+
+
+If there is one takeaway from this book, it’s this: the ability to laugh at ourselves is not weakness. It is wisdom. It is grace. It is the secret superpower that makes mistakes bearable, challenges manageable, and life infinitely more enjoyable.
+
+
+
+So, buckle up, relax, and prepare to smile at the ridiculousness of being human. This isn’t a self-help book. It’s a mirror—a slightly warped, funhouse mirror—that reflects the messy, amusing, and unforgettable journey we all share.
+
+
+
+Welcome to the laughter, the insight, and the adventure of your own small but big stupidities.
+
+_______________________________________
+
+Author Note
+
+
+
+Hello, dear reader!
+
+First of all, thank you for picking up this book—or perhaps just glancing at it while looking for something to read. Either way, I’m glad you’re here. Haste Haste Sochne Lage is not just a collection of observations, jokes, or anecdotes—it’s my little attempt to capture the quirky, unpredictable, and hilariously frustrating sides of human life.
+
+
+
+
+
+I have always believed that we take ourselves a little too seriously. We overthink, worry, plan, and stress… often about things that, in hindsight, are laughably small. Writing this book was my way of stepping back, reflecting, and finding humor in my own missteps. And I hope it gives you permission to do the same.
+
+
+
+This book is for the overthinkers, the procrastinators, the advice-givers, the money-spenders, and everyone who has ever realized that life has a funny way of teaching lessons—usually the hard way. If even one chapter makes you smile, chuckle, or say, “Yes! That’s me!”, then I have done my job.
+
+
+
+Life is messy, imperfect, and unpredictable—but it’s also beautiful, entertaining, and worth laughing at. So, turn the page, enjoy the journey, and don’t forget to laugh at yourself along the way.
+
+
+
+With a little humor and a lot of honesty,
+
+ADITYA (AADI)
+
+__________________________________________________________________
+
+
+
+Chapter 1: When Common Sense Took a Day Off
+
+
+
+There are days in life when everything goes wrong—not because life is cruel, not because fate is dramatic, but simply because common sense decided to take a day off without informing anyone. These are the days when we confidently walk into trouble, wave at it politely, and then act shocked when it slaps us back. If common sense were an employee, it would be the most inconsistent one: highly expected, rarely present, and always missing at the exact moment it is needed the most.
+
+
+
+
+The funniest part is that common sense doesn’t disappear forever. It only vanishes temporarily, usually right before we make a decision that we will regret for the next ten years or at least for the rest of the day. It returns later, very calmly, usually while we are lying in bed at night, replaying the incident in our head and thinking, “I knew it. I KNEW it.” Yes, you knew it—but at the time, common sense was busy elsewhere, perhaps attending a secret meeting with overconfidence and impatience.
+
+
+
+Most life problems don’t start with bad intentions. They start with confidence. Dangerous confidence. The kind that makes you say, “Relax, I know what I’m doing,” even when you absolutely do not. This confidence often arrives uninvited and leaves behind a mess. It convinces us to skip instructions, ignore warnings, and underestimate consequences. And when things go wrong, we don’t blame our decision—we blame circumstances, people, timing, weather, destiny, and sometimes even gravity.
+
+
+
+Think about how many times you ignored a simple rule because you felt “experienced enough.” The rule was there for a reason, but you felt special. Different. Smarter. Five minutes later, you were proven wrong, and suddenly that rule made perfect sense. Common sense has a strange sense of humor: it teaches lessons only after the damage is done.
+
+
+
+One of the clearest signs that common sense is absent is when we choose comfort over logic. Logic says wake up early; comfort says five more minutes. Logic says save money; comfort says you deserve this. Logic says think before speaking; comfort says just say it, it will be fine. Comfort is persuasive. It speaks softly and promises happiness. Logic, on the other hand, sounds boring and strict. Naturally, we choose comfort and then spend the rest of the time dealing with logic’s consequences.
+
+
+
+Another moment when common sense quietly exits the room is during emotional situations. Anger, excitement, fear, love—these emotions don’t just affect common sense; they temporarily evict it. In anger, we say things we would never say calmly. In excitement, we agree to things we will later regret. In fear, we assume the worst. And in love, common sense doesn’t just leave—it blocks our number entirely. We call it “following the heart,” but the heart has no experience in decision-making. It’s emotional, dramatic, and terrible with long-term planning.
+
+
+
+Ironically, common sense is strongest when we are giving advice to others. We can clearly see their mistakes, predict outcomes, and offer brilliant solutions. We become philosophers, life coaches, and problem-solving experts. But when it comes to our own life, the same common sense suddenly goes blind. The advice we give others feels “too simple” for our own complicated situation. We believe our problems are unique, special, and immune to basic logic. They are not.
+
+
+
+There is also a strong relationship between urgency and stupidity. The more rushed we feel, the worse our decisions become. When time pressure enters the scene, common sense slowly backs away. We forget basics, overlook details, and make choices just to “get it over with.” Later, we realize that slowing down for five minutes could have saved hours—or sometimes years—of regret. But at the moment, urgency feels powerful, convincing us that speed matters more than sense.
+
+
+
+Technology has made this situation even more interesting. With access to unlimited information, common sense should have improved. Instead, we often replace thinking with searching. We scroll instead of reflecting, copy instead of understanding, and react instead of analyzing. Having answers available doesn’t mean we know which answer applies to us. Common sense is about judgment, not information—and judgment cannot be downloaded.
+
+
+
+Another classic scenario is optimism without preparation. We believe things will “work out somehow.” And sometimes they do—but sometimes they don’t, and that’s when we realize that hope is not a plan. Common sense doesn’t kill optimism; it balances it. It asks uncomfortable questions. It demands backup plans. When common sense is absent, we mistake blind hope for bravery and poor planning for confidence.
+
+
+
+What makes all of this truly funny—and slightly tragic—is that common sense is actually very simple. It doesn’t require intelligence, education, or experience. It requires honesty with oneself. And that is where we struggle the most. We lie to ourselves gently, convincingly, and repeatedly. We justify bad decisions with good excuses. We confuse desire with logic and convenience with wisdom. Common sense doesn’t argue loudly; it whispers. And whispers are easy to ignore when noise is more attractive.
+
+
+
+The real problem is not that we lack common sense. The problem is that we selectively apply it. We use it when it supports what we already want to do and ignore it when it doesn’t. We call this “following instinct,” but instincts without awareness are just habits in disguise. Common sense challenges us. It asks us to pause. And pausing feels uncomfortable in a world that rewards speed and confidence.
+
+
+
+Yet, despite everything, common sense always returns. It shows up quietly after mistakes, offering clarity wrapped in embarrassment. It helps us laugh at ourselves, learn something valuable, and promise to do better next time. Of course, next time comes, and common sense again takes a short break—but that’s life. A cycle of confidence, mistakes, realization, and growth.
+
+
+
+Perhaps the goal is not to always have common sense present—that may be unrealistic. Perhaps the goal is to recognize when it has left the building. To notice that moment when decisions feel rushed, emotions feel loud, and logic feels optional. That awareness alone can save us from many “small but big stupidities” that make up everyday life.
+
+
+
+Because in the end, life doesn’t punish us for not being perfect. It gently mocks us for not being attentive. And when we finally laugh at ourselves, that’s usually when common sense smiles and decides to come back—at least until the next decision.
+
+_________________________________________________________________
+
+
+
+Chapter 2: Overthinking – The Free Trial That Never Ends
+
+Overthinking rarely announces its arrival. It doesn’t knock on the door or ask for permission. It quietly sits in the corner of the mind, pretending to be helpful, until it slowly takes control of everything. At first, it feels like responsibility. Then it feels like intelligence. And by the time we realize it’s actually a problem, it has already turned one simple thought into a never-ending mental marathon.
+
+
+
+
+
+
+Overthinking begins innocently. A small question appears: Did I say the right thing? A normal mind would answer it once and move on. An overthinking mind, however, treats it like an unsolved mystery. It replays conversations, analyzes tone, pauses expressions, imagines hidden meanings, and creates multiple alternate realities—none of which can be confirmed. By the end, the original situation hasn’t changed, but the mind is exhausted.
+
+
+
+What makes overthinking dangerous is that it disguises itself as preparation. We believe we are being careful, thoughtful, and mature. We tell ourselves we are “considering all possibilities,” when in reality, we are just afraid of making the wrong decision. Overthinking is not about finding the best option; it is about avoiding responsibility for choosing one.
+
+
+
+The mind loves control, and overthinking gives it an illusion of control. It convinces us that if we think enough, plan enough, and worry enough, we can eliminate uncertainty. But life doesn’t work that way. Uncertainty is not a bug—it’s a feature. Overthinking refuses to accept this, so it fights imaginary battles, trying to predict outcomes that are not meant to be predicted.
+
+
+
+One of the biggest ironies of overthinking is that it consumes energy without producing action. Decisions remain pending, plans remain unfinished, and opportunities quietly pass by. While the mind is busy calculating risks, life keeps moving. Later, when the moment is gone, overthinking doesn’t take responsibility. Instead, it creates regret and asks, What if?—the most useless question in the human vocabulary.
+
+
+
+Overthinking is especially powerful at night. The world goes silent, distractions fade, and suddenly the mind becomes a cinema hall playing old mistakes on repeat. Situations that seemed manageable during the day suddenly feel catastrophic. A small problem becomes a life crisis, and tomorrow’s tasks feel overwhelming. Nothing new is learned during these late-night thinking sessions, yet we treat them as important meetings with ourselves.
+
+
+
+Another common trigger of overthinking is comparison. When we measure our journey against others, logic steps aside and insecurity takes over. We start questioning our pace, our choices, and our worth. Overthinking thrives on incomplete information. We see someone’s success, not their struggle. But the mind fills in the gaps with self-doubt and unnecessary pressure.
+
+
+
+Overthinking also has a close relationship with fear—fear of judgment, fear of failure, fear of disappointing others. It asks endless questions: What will they think? What if I fail? What if this goes wrong? But it rarely asks the most important one: What if it goes right? Overthinking assumes negative outcomes by default and then spends hours preparing for disasters that may never happen.
+
+
+
+What makes overthinking exhausting is that it doesn’t respect boundaries. It enters personal life, professional decisions, relationships, and even moments meant for rest. A simple message left on “seen” becomes a full psychological analysis. Silence becomes suspicious. Delay becomes rejection. Overthinking turns neutral situations into emotional challenges without evidence.
+
+
+
+Interestingly, overthinking often targets things we cannot control. We obsess over past mistakes that cannot be changed and future outcomes that cannot be guaranteed. Meanwhile, the present moment—where real action is possible—gets ignored. Overthinking pulls us away from now and traps us between regret and anxiety.
+
+
+
+The solution to overthinking is not thinking less; it is thinking clearly. Overthinking multiplies thoughts without direction. Clarity, on the other hand, simplifies. It asks direct questions and accepts imperfect answers. Overthinking wants certainty; clarity accepts probability. This difference changes everything.
+
+
+
+Action is the natural enemy of overthinking. Even imperfect action weakens it. When we act, the mind gets feedback from reality instead of imagination. Many fears disappear the moment we take the first step. Overthinking survives only in delay. Movement exposes its exaggerations.
+
+
+
+It’s also important to understand that not every thought deserves attention. The mind produces ideas constantly—some useful, some random, some unnecessary. Overthinking happens when we treat every thought like an emergency. Learning to observe thoughts without obeying them is a skill, and like all skills, it improves with practice.
+
+
+
+Overthinking doesn’t make us wiser; it makes us tired. It drains joy from simple moments and replaces curiosity with caution. Life becomes something to manage rather than experience. And the saddest part is that overthinking often prevents the very happiness it is trying to protect us from.
+
+
+
+Eventually, most people learn that peace does not come from having all the answers. It comes from trusting oneself enough to move forward without them. Overthinking fades when confidence grows—not the loud, arrogant kind, but quiet self-trust.
+
+
+
+Because in the end, life rewards those who show up, not those who overanalyze. And sometimes, the smartest thing the mind can do is stop talking and let life happen.
+
+_______________________________________
+
+Chapter 3: “I’ll Do It Tomorrow” – The Most Honest Lie We Tell Ourselves
+
+
+“I’ll do it tomorrow” is not just a sentence; it is a lifestyle. It sounds responsible, calm, and harmless. It gives instant relief, like a mental painkiller, without actually solving anything. At the moment we say it, we feel organized and mature, as if we have control over time itself. But tomorrow is a strange place—it never arrives in the way we expect it to.
+
+
+
+
+
+Procrastination rarely looks like laziness. It often looks like preparation. We convince ourselves that we need the “right mood,” the “perfect time,” or “better energy” to begin. So we delay, believing we are being sensible. In reality, we are avoiding the discomfort of starting. Starting exposes uncertainty, effort, and the possibility of failure. Tomorrow feels safer because it demands nothing right now.
+
+
+
+The human brain loves comfort, and procrastination offers it generously. It promises future productivity in exchange for present peace. We accept the deal without reading the terms and conditions. Those conditions usually include stress, rushed decisions, guilt, and the silent panic that appears when deadlines suddenly feel personal.
+
+
+
+Tomorrow becomes a storage room for unfinished intentions. Exercise plans, important conversations, creative ideas, personal growth—all neatly placed in the “later” category. Over time, this storage room gets so full that opening its door creates anxiety. We avoid it altogether and pretend everything is under control.
+
+
+
+One of the biggest myths about procrastination is that it disappears under pressure. Sometimes it does, but at a cost. Last-minute effort is not efficient; it is survival mode. It turns tasks into emergencies and drains satisfaction from accomplishment. We finish things exhausted, not proud. The work gets done, but the experience feels punishing.
+
+
+
+Procrastination also distorts time perception. Tomorrow always seems longer than today. We assume future hours will be more generous, more energetic, more focused. But tomorrow comes with its own responsibilities, distractions, and fatigue. Time doesn’t magically expand; expectations do.
+
+
+
+Interestingly, procrastination is selective. We delay tasks that require effort, clarity, or emotional energy, but we rarely postpone distractions. We never say, “I’ll scroll tomorrow.” That happens instantly. This reveals the truth: procrastination is not about time management; it is about emotion management.
+
+
+
+Fear plays a quiet but powerful role here. Fear of doing it wrong. Fear of not doing it well enough. Fear of discovering our limits. By postponing action, we postpone judgment—both from others and from ourselves. Tomorrow feels like a safe hiding place where expectations can’t reach us.
+
+
+
+There is also a strange confidence hidden inside procrastination. We assume we will handle it later, as if future us is more disciplined, more motivated, and more capable. We place unfair expectations on this imaginary future version while repeatedly disappointing the present one.
+
+
+
+The cost of procrastination is rarely immediate, which makes it dangerous. Its damage is slow and subtle. Missed opportunities. Accumulated stress. Eroded self-trust. Each delayed promise weakens confidence in our own word. Over time, we stop believing ourselves when we say, “I’ll do it tomorrow.”
+
+
+
+Action, however small, breaks this cycle. Procrastination cannot survive momentum. Starting poorly is better than planning perfectly. The first step does not need motivation; it creates motivation. Waiting for readiness is a trap—readiness comes after action, not before it.
+
+
+
+Consistency beats intensity every time. A little progress today is more powerful than grand plans for tomorrow. Discipline is not about forcing productivity; it is about showing up even when enthusiasm is absent. Tomorrow is not the enemy—delay is.
+
+
+
+Eventually, most people learn that “later” is a risky promise. Life rewards presence, not intention. The things we keep postponing quietly shape who we become. And the most freeing realization is this: doing something imperfectly today is always better than doing nothing perfectly planned for tomorrow.
+
+
+
+Because in the end, tomorrow is built by what we choose to do today—and tomorrow is tired of waiting.
+
+__________________________________________________________________
+
+
+
+Chapter 4: Advice That Nobody Asked For
+
+
+Advice is one of the cheapest resources in the world. It is available everywhere, offered freely, and delivered confidently—especially by people who have not solved their own problems. Unasked advice arrives without warning, without context, and without responsibility. It rarely fixes anything, but it always makes an appearance.
+
+
+
+
+
+The most fascinating thing about advice is how eager people are to give it and how reluctant they are to follow it. We treat advice like entertainment: enjoyable to share, unnecessary to apply. Giving advice makes us feel wise, experienced, and important. It gives us the illusion of clarity without requiring accountability.
+
+
+
+Unasked advice often comes packaged as concern. “I’m just telling you for your own good.” This sentence sounds kind, but it carries an assumption—that the listener lacks understanding. It ignores timing, emotional state, and personal context. Advice without permission often feels less like help and more like judgment.
+
+
+
+Another common feature of unsolicited advice is oversimplification. Complex problems are reduced to neat one-line solutions. “Just be confident.” “Just let it go.” “Just work harder.” These statements sound powerful but ignore reality. If solutions were that simple, problems would not exist. Advice feels easy because the advisor doesn’t have to live with its consequences.
+
+
+
+Interestingly, advice improves dramatically when it is about someone else’s life. We see clearly when emotions are not involved. Distance sharpens logic. But when our own life demands decisions, the same clarity disappears. The advice we give others suddenly feels unrealistic when applied to ourselves.
+
+
+
+Unasked advice also loves comparison. “Others have it worse.” “Someone else did it, so you can too.” While comparison is presented as motivation, it often invalidates personal struggle. Pain does not reduce because someone else is suffering. Advice that ignores emotional truth creates distance instead of support.
+
+
+
+There is also a social hierarchy in advice-giving. Age, experience, position, and confidence often decide who gets heard, not accuracy. Loud advice sounds convincing. Calm uncertainty is ignored. Wisdom does not always announce itself—it often waits quietly, which is why it gets overshadowed.
+
+
+
+Advice becomes especially irritating during difficult times. When someone is struggling, they rarely need solutions first; they need understanding. Jumping straight to advice skips empathy. It treats emotions as obstacles rather than information. Listening is harder than advising, which is why advice is so common.
+
+
+
+Another issue with unasked advice is timing. Even good advice given at the wrong moment feels wrong. Growth cannot be rushed or forced. People accept advice only when they are ready, not when others decide they should be.
+
+
+
+Advice also reflects the advisor’s life, not the listener’s. People suggest what worked for them, forgetting that circumstances differ. What healed one person may hurt another. Context matters more than intention.
+
+
+
+The truth is, advice is most powerful when requested. When someone asks, they are open. When someone listens, they are willing. Without that openness, advice becomes noise. Well-intentioned noise, but noise nonetheless.
+
+
+
+Sometimes, the best support is presence, not direction. Sitting with someone’s confusion is more helpful than trying to fix it. Silence, when chosen consciously, shows respect. It says, “I trust your process.”
+
+
+
+Ironically, people usually end up doing what they wanted to do anyway—regardless of advice. This makes most unsolicited advice unnecessary. Life teaches lessons personally. Experience is a strict but effective teacher.
+
+
+
+In the end, advice should be an invitation, not an instruction. Offered gently, accepted freely, and shared responsibly. Because wisdom forced is rarely wisdom learned.
+
+
+
+And perhaps the most honest advice of all is knowing when to keep it to ourselves.
+
+__________________________________________________________________
+
+
+
+Chapter 5: Smart Phones, Dumb Decisions
+
+
+The phone in our pocket is smarter than the computers that once sent humans to the moon, yet somehow it struggles to stop us from making terrible decisions. In fact, it often helps us make them faster. Smart phones were designed to make life easier, but somewhere along the way, they became experts at making us distracted, impatient, and oddly confident about things we barely understand.
+
+
+
+
+
+The first illusion a smart phone creates is efficiency. Everything is quick, accessible, and optimized. Messages are instant, answers are one tap away, and entertainment never ends. This constant availability trains the brain to expect immediate results. Waiting starts to feel like failure. Silence feels uncomfortable. Boredom feels unacceptable. And in this restless state, good decisions rarely survive.
+
+
+
+Smart phones reward reaction, not reflection. Notifications interrupt thought. Alerts demand attention. The mind jumps from one stimulus to another without finishing a single thought properly. Decision-making becomes impulsive because there is no space to pause. When reflection disappears, judgment weakens.
+
+
+
+Another dangerous feature is false expertise. With endless information available, we confuse access with understanding. Reading a few posts makes us feel informed. Watching a short video turns us into experts. Confidence rises faster than competence. This gap between knowledge and understanding leads to decisions that sound smart but collapse under reality.
+
+
+
+Social media amplifies this problem. We compare our behind-the-scenes life with other people’s highlights. We measure success through likes, opinions through comments, and worth through engagement. Decisions start serving appearance rather than values. We choose what looks good online, not what feels right offline.
+
+
+
+Smart phones also shorten emotional patience. Conversations become brief. Discomfort is avoided by scrolling. Difficult emotions are numbed by entertainment. Instead of processing feelings, we escape them. But emotions don’t disappear—they wait. And when ignored long enough, they influence decisions silently.
+
+
+
+Another subtle damage is reduced attention span. Deep thinking feels exhausting. Long-term planning feels overwhelming. We prefer quick wins over meaningful progress. Big decisions require sustained focus, but the phone trains us for constant interruption. As a result, we rush choices that deserve time.
+
+
+
+Smart phones also make regret easier. Old messages, photos, and memories remain accessible. We revisit past mistakes endlessly. Overthinking finds unlimited material. The past becomes a distraction instead of a lesson.
+
+
+
+Ironically, the same device that connects us globally disconnects us internally. Silence feels unnatural. Stillness feels uncomfortable. Without external stimulation, the mind feels lost. Yet clarity is born in quiet, not noise.
+
+
+
+Smart phones are not the enemy. Unconscious use is. The device only reflects habits. When used intentionally, it is powerful. When used mindlessly, it becomes a decision-making liability.
+
+
+
+Good decisions require presence. Presence requires attention. Attention requires boundaries. Without boundaries, technology controls behavior rather than supporting it.
+
+
+
+Perhaps the smartest thing we can do with a smart phone is to occasionally put it down. To let the mind breathe. To choose depth over speed.
+
+
+
+Because technology can assist thinking, but it cannot replace it. And no matter how smart the phone gets, the responsibility of making wise decisions will always remain human.
+
+__________________________________________________________________
+
+
+
+
+
+Chapter 6: Expectations vs Reality
+
+
+Expectations are quiet architects of disappointment. They rarely come with warnings, yet they shape how we experience almost everything. We don’t suffer because of reality itself; we suffer because reality refuses to match the version we had already prepared in our heads. Expectations promise comfort and control, but reality prefers honesty.
+
+
+
+
+The problem with expectations is not that we have them—it’s that we treat them like guarantees. We imagine how events should unfold, how people should behave, and how life should reward effort. When the outcome deviates, frustration feels personal, as if reality has broken a contract it never signed.
+
+
+
+Expectations often grow in silence. We don’t express them clearly, yet we feel betrayed when they are not met. This is especially true in relationships. We expect understanding without explanation, effort without communication, and consistency without conversation. Reality responds with confusion, not cruelty.
+
+
+
+Social conditioning feeds unrealistic expectations. Movies compress years of growth into minutes. Success appears smooth. Love looks effortless. Failure is temporary. Reality, however, is repetitive, slow, and uncomfortable. Progress happens in small steps, not dramatic moments.
+
+
+
+Another dangerous expectation is fairness. We believe effort should equal reward. Sometimes it does. Sometimes it doesn’t. Reality does not operate on emotional justice. It operates on opportunity, timing, and randomness. Accepting this is not pessimism—it is maturity.
+
+
+
+Expectations also distort perception. When we expect disappointment, we notice only failure. When we expect perfection, we overlook progress. Reality becomes filtered through emotional bias. We don’t see what is—we see what we hoped or feared.
+
+
+
+Interestingly, expectations affect behavior before outcomes. We act based on assumptions. We prepare reactions in advance. When reality surprises us, flexibility disappears. Rigidity grows.
+
+
+
+The biggest mismatch between expectations and reality appears in self-growth. We expect motivation to be consistent, change to be quick, and confidence to arrive fully formed. Reality offers inconsistency, slow improvement, and repeated self-doubt.
+
+
+
+Managing expectations does not mean lowering standards. It means adjusting perspective. High standards guide action; rigid expectations limit experience. Flexibility allows learning.
+
+
+
+Peace emerges when expectations become preferences. “I hope” replaces “I assume.” Reality feels lighter when we allow it to be imperfect.
+
+
+
+Life improves not when expectations disappear, but when they stop controlling emotional response. Reality becomes easier to accept when we stop demanding it behave according to our imagination.
+
+
+
+Because in the end, expectations create pressure, and reality creates growth. Learning to balance both is where wisdom begins.
+
+__________________________________________________________________
+
+
+
+Chapter 7: Money Comes, Logic Goes
+
+
+Money has a strange effect on the human brain. The moment it arrives, logic quietly begins to leave. Decisions that once required careful thought suddenly feel obvious, urgent, and emotionally justified. Money does not change who we are—it reveals how well we think under temptation.
+
+
+
+
+
+When money is scarce, every expense is questioned. We compare prices, calculate value, and delay purchases. Logic is alert. But when money comes unexpectedly or in excess, discipline weakens. Spending feels deserved. Justification becomes creative. “I earned this” replaces “Do I need this?”
+
+
+
+Money creates a false sense of security. We assume future income will take care of present irresponsibility. Planning feels unnecessary. Saving feels optional. The mind treats money like a permanent guest, forgetting its temporary nature.
+
+
+
+Another danger is emotional spending. Money becomes a response to stress, boredom, celebration, and insecurity. Purchases turn into mood management tools. The relief is temporary; the regret lasts longer.
+
+
+
+Social pressure amplifies financial irrationality. We spend to match appearances, not needs. Validation becomes expensive. Decisions serve image rather than stability.
+
+
+
+Money also distorts value perception. Price replaces purpose. Expensive feels better, even when unnecessary. Cheap feels risky, even when sufficient.
+
+
+
+Ironically, money-related mistakes are often repeated by intelligent people. Knowledge does not prevent impulse. Awareness does not guarantee restraint. Logic weakens in the presence of desire.
+
+
+
+Good financial decisions require emotional distance. Money should serve life, not control it. Spending aligned with values creates peace; spending driven by impulse creates anxiety.
+
+
+
+True financial intelligence is not about earning more—it’s about thinking clearly when money arrives. Because income increases opportunities, but logic determines outcomes.
+
+
+
+In the end, money is a tool. When used without awareness, it becomes a test we often fail. When used with clarity, it becomes freedom.
+
+__________________________________________________________________
+
+
+
+Chapter 8: Relationships Powered by Misunderstandings
+
+
+Relationships rarely fail because of hatred. They weaken because of misunderstandings—small, unspoken, repeatedly ignored misunderstandings that quietly grow stronger over time. Most relationships are not destroyed by big fights but by silent assumptions and unsaid expectations.
+
+
+
+
+
+Communication is often replaced by interpretation. We assume tone, intention, and meaning without verification. Silence becomes suspicious. Delays feel intentional. Neutral expressions are read as emotional messages. The mind fills gaps with imagination, not facts.
+
+
+
+Misunderstandings thrive when ego enters conversation. Instead of seeking clarity, we protect pride. Questions feel like weakness. Apologies feel like defeat. So we stay silent and expect understanding.
+
+
+
+Another issue is emotional timing. One person speaks from emotion, the other responds from logic. Neither feels heard. The message gets lost, and frustration grows.
+
+
+
+Past experiences influence present reactions. Old wounds shape current expectations. We respond not to the situation, but to memory.
+
+
+
+Technology complicates this further. Text lacks tone. Short replies feel cold. Online presence becomes emotional evidence. Overthinking finds endless material.
+
+
+
+Relationships often assume mind-reading. We expect others to know how we feel without expression. Reality doesn’t work that way.
+
+
+
+Understanding requires patience. It requires listening without planning a response. It requires courage to clarify instead of assume.
+
+
+
+Healthy relationships are not free from misunderstandings—they are quick to address them. Silence does not protect peace; clarity does.
+
+
+
+In the end, relationships survive not on perfection, but on willingness to understand. Because love is not about being right—it is about being present.
+
+__________________________________________________________________
+
+Chapter 9: Learning the Hard Way (Again and Again)
+
+
+
+Life has a stubborn way of teaching lessons. No matter how many times we hear advice, read books, or watch others’ mistakes, it insists on giving the experience personally. This is the hard way. And it is the way we remember. Knowledge becomes wisdom only when it is earned through consequences, discomfort, and repeated errors.
+
+
+
+
+
+
+The first truth about learning the hard way is that it is inevitable. Human nature resists theoretical guidance. We nod, we smile, we say “Yes, I understand,” but our choices often contradict understanding. Until life applies pressure, we continue experimenting, repeating patterns, and pretending we know better.
+
+
+
+Mistakes that could have been avoided through foresight become lessons with lasting impact. Missing deadlines, saying the wrong thing, trusting the wrong person, or investing in poor decisions—each episode leaves a mark. The irony is that when we finally understand, we rarely feel triumphant; we feel older, slightly wiser, and a little embarrassed.
+
+
+
+One fascinating aspect is repetition. Humans seem incapable of learning certain lessons in a single attempt. Overconfidence, stubbornness, and the seductive appeal of risk make us repeat errors. We develop a cycle: recognize the mistake, feel regret, promise improvement, forget, and repeat. Life watches this silently, sometimes chuckling, sometimes shaking its head in disbelief.
+
+
+
+The hard way also builds resilience. The same experiences that frustrate us teach patience, adaptability, and problem-solving. A failure in one area strengthens judgment in another. Mistakes, when reflected upon, shape intuition. The hard way is harsh, but it has a method.
+
+
+
+Ironically, learning the hard way often reveals the absurdity of earlier panic. A situation that once felt catastrophic later appears trivial, sometimes laughable. Experience provides perspective. What once caused anxiety becomes a story we tell with humor, a badge of lived reality.
+
+
+
+Another truth is that not all lessons are practical. Some are emotional. We learn humility, empathy, and the unpredictable nature of human behavior through personal experience. Books, advice, and observation are insufficient; immersion in life’s complexities is required.
+
+
+
+Patience is essential when learning the hard way. There is no shortcut to experiential knowledge. The mind may resist, pride may argue, and frustration may rise—but each step contributes to growth. Avoiding lessons only prolongs discomfort. Confronting them, even reluctantly, accelerates understanding.
+
+
+
+Failure also teaches boundaries. We understand our limits only when they are tested. Risk becomes meaningful when failure delivers insight. Every misstep carries feedback. Ignoring it is optional; reflecting on it is necessary.
+
+
+
+Humor, of course, is a companion to this process. Laughing at mistakes reduces shame and creates space for insight. Life’s harsh lessons become more manageable when observed with lightness. Comedy is wisdom’s friend, and perspective is its tool.
+
+
+
+Ultimately, learning the hard way is life’s insistence that understanding is earned. Repetition is not punishment—it is practice. Reflection transforms pain into insight, and insight into the quiet confidence that only experience can provide.
+
+
+
+Because in the end, knowledge without experience is theory, but knowledge earned the hard way is armor. And sometimes, that armor comes with a few scratches, stories, and laughter.
+
+__________________________________________________________________
+
+Chapter 10: Laughing at Ourselves – The Final Realization
+
+
+
+The ultimate lesson in life is often the simplest: we are, more often than not, ridiculously flawed, hilariously mistaken, and endlessly overconfident. For years, we chase perfection, reason, and control, only to realize that our greatest teacher has been ourselves—our own errors, illusions, and absurdities. Laughing at ourselves is not just humor; it is liberation.
+
+
+
+
+
+
+From small daily blunders to life-changing miscalculations, humans excel at creating situations worthy of comedy. We overthink, procrastinate, give unasked advice, make impulsive decisions, misinterpret intentions, and repeat mistakes. Yet somewhere in the midst of all this chaos, we are also learning, growing, and surviving. Comedy, it seems, is life’s way of softening the blows.
+
+
+
+Self-reflection is vital, but reflection without humor becomes harsh critique. We can endlessly analyze poor choices, missed opportunities, and awkward encounters—but the mind thrives when embarrassment becomes entertainment. Laughing at oneself converts shame into insight. It turns heavy mistakes into manageable stories.
+
+
+
+One of the funniest realities is that many of our fears are imagined, exaggerated by the mind. We stress about conversations we misremember, outcomes we cannot control, and judgments that may never exist. Later, we discover that the catastrophe never happened, the insult was imaginary, and the drama was entirely self-created. When we see this clearly, laughter feels inevitable, cathartic, and deserved.
+
+
+
+Humor also builds perspective. A heated argument, a failed project, or a personal blunder may feel catastrophic in the moment, but when viewed through the lens of comedy, it becomes smaller, less threatening, and easier to accept. Life’s hardships lose intensity when we learn to giggle at our own seriousness.
+
+
+
+Moreover, laughing at ourselves fosters connection. Others recognize shared absurdities, human errors, and common follies. Humor bridges gaps between people, creating empathy and understanding. Pride diminishes, humility grows, and relationships become warmer. The ability to laugh at one’s own mistakes is a social superpower disguised as entertainment.
+
+
+
+There is also freedom in accepting imperfection. Life rarely unfolds as planned. Plans are ignored, timelines are missed, and logic often deserts us at the worst times. Resisting reality is exhausting. Embracing our quirks, failures, and idiosyncrasies is freeing. Humor is the gateway to acceptance.
+
+
+
+Ironically, laughing at ourselves increases resilience. When setbacks occur, the ability to view them with amusement reduces anxiety, prevents despair, and allows faster recovery. What once felt overwhelming now becomes a story, a lesson, and eventually, a memory that evokes chuckles instead of panic.
+
+
+
+Even wisdom benefits from humor. Understanding life’s contradictions, unpredictability, and our own foibles deepens when we approach them lightly. Laughter sharpens observation, balances perspective, and illuminates truths that solemnity alone cannot reach.
+
+
+
+Ultimately, the final realization is this: life is not a tragedy to endure, nor a puzzle to solve perfectly. It is a comedy in which we are both protagonist and audience, teacher and student, fool and sage. Every error, misunderstanding, and irrational choice is a line in the script written for our amusement, reflection, and growth.
+
+
+
+So, in the end, we must embrace the absurdity within ourselves, celebrate the ridiculousness of our journey, and remember that the greatest wisdom often arrives disguised as laughter. Laugh at mistakes, laugh at missteps, and laugh at the versions of yourself that you once took too seriously. This laughter is not mockery—it is recognition, acceptance, and love for the wonderfully imperfect human being that you are.
+
+
+
+Because when we can laugh at ourselves, we finally understand that life is not about being perfect—it is about being present, aware, and delightfully human.
+
+__________________________________________________________________
+
+
+ Short Comedy Pieces 😂 
+
+
+
+1. Thinking Too Much Is Also a Workout
+
+
+Some people go to the gym to stay fit.
+
+Others overthink so much that their brain burns more calories than their body ever will.
+
+Sadly, overthinking still doesn’t give visible abs.
+
+
+
+
+
+2. “I’ll Do It Tomorrow” Is a Lifetime Plan
+
+Tomorrow is the most loyal friend we all have.
+
+It never complains, never arrives, and somehow keeps all our unfinished work safe forever.
+
+
+
+
+
+
+3. Google Knows Me Better Than My Family
+
+
+My family asks, “How are you?”
+
+Google asks, “Are you still interested in this?”
+
+And somehow, Google feels more honest.
+
+
+
+
+
+4. Advice Is Free Because It’s Usually Useless
+
+Everyone loves giving advice.
+
+Nobody loves following it.
+
+That’s why advice comes free—no warranty, no return policy.
+
+
+
+
+
+5. Smart Phone, Very Dumb Me
+
+I bought a smart phone to save time.
+
+Now I spend hours scrolling and still say, “I had no time today.”
+
+
+
+
+
+
+6. Money Has Magical Powers
+
+When money comes, logic leaves.
+
+When money goes, wisdom suddenly appears.
+
+Unfortunately, wisdom never pays the bills.
+
+
+
+
+
+7. Relationships Run on Misunderstandings
+
+Love is beautiful.
+
+Misunderstandings are powerful.
+
+Together, they create stories that could easily fill a Netflix series.
+
+
+
+
+
+8. Expectations Are Pre-Planned Disappointments
+
+Expectation is like ordering food by looking at pictures.
+
+Reality is what arrives at your table—
+
+Similar name, completely different experience.
+
+
+
+
+
+9. Experience Is a Very Expensive Teacher
+
+Life teaches lessons again and again.
+
+Not because we are bad students—
+
+But because we keep forgetting the syllabus.
+
+
+
+
+
+10. Laughing at Ourselves Is the Real Graduation
+
+
+One day you stop getting angry at your mistakes.
+
+You laugh, shake your head, and move on.
+
+That’s when life says, “Congratulations, you finally understood the joke.”
+
+_________________________________________
+
+- Aditya Reddy, Chennai Tamil Nadu 
+
+
+
+
+
+    </script>
+
+    <!-- 1. TOP UTILITY BAR (DATE & TIME) -->
+    <div class="top-utility-bar">
+        <div class="utility-left">
+            <span class="utility-badge">100% FREE DIGITAL LIBRARY</span>
+            <span>Read & Listen Hindi & English E-Books Online Anytime</span>
+        </div>
+        <div class="top-utility-item">
+            <i class="fa-regular fa-clock"></i>
+            <span id="liveDateTime">Loading Date & Time...</span>
+        </div>
+    </div>
+
+    <!-- 2. MAIN STICKY HEADER -->
+    <header class="main-header">
+        <div class="header-inner">
+            <a href="https://www.manie-book.online/" id="headerLogoLink" class="site-logo">
+                <img id="siteLogoImg" src="" alt="Mani E-Book Logo">
+            </a>
+
+            <div class="nav-right-group">
+                <nav>
+                    <ul class="navbar-links" id="navbarLinks" aria-label="Main navigation">
+                        <li class="mobile-nav-close-row">
+                            <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close navigation">
+                                <i class="fa-solid fa-xmark"></i>
+                            </button>
+                        </li>
+                        <li><a href="https://www.manie-book.online/">Home</a></li>
+                        <li><a href="https://www.manie-book.online/about.html">About Us</a></li>
+                        <li><a href="https://www.manie-book.online/authors.html">Authors</a></li>
+                        <li><a href="https://www.manie-book.online/team.html">Our Team</a></li>
+                        <li><a href="https://www.manie-book.online/upload.html">Become A Author</a></li>
+                        <li><a href="https://www.manie-book.online/disclaimer.html">Disclaimer</a></li>
+                    </ul>
+                </nav>
+
+                <button class="saved-shelf-btn" onclick="openSavedShelf()" title="Your Saved Books">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span>My Shelf</span>
+                    <span class="saved-count-pill" id="savedCountBadge">0</span>
+                </button>
+
+                <button class="mobile-menu-toggle" onclick="toggleMobileNav()" aria-label="Toggle Menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE -->
+    <section class="full-bleed-header-banner" aria-label="Book Header Banner">
+        <img id="topHeaderBannerImg" src="" alt="Mani E-Book Header Banner">
+    </section>
+
+    <!-- 4. FULL-SCREEN BORDERED CONTENT SECTION -->
+    <main class="reader-main-wrapper">
+        <div class="reader-border-box theme-white" id="readerBorderBox">
+            <div class="reader-controls-bar">
+                <div class="ai-voice-toolbar" title="Listen Full Content in Clear AI Voice (Hindi & English)">
+                    <button type="button" class="ai-voice-btn" id="aiVoiceToggleBtn" onclick="toggleAIVoice()">
+                        <i class="fa-solid fa-volume-high" id="aiVoiceIcon"></i>
+                        <span id="aiVoiceLabel">Listen E-Book</span>
+                    </button>
+
+                    <div class="ai-audio-wave" id="aiAudioWave" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                    </div>
+
+                    <select id="aiVoiceRateSelect" class="ai-speed-select" onchange="changeAIVoiceSpeed()" title="Voice Speed">
+                        <option value="0.85">0.85x</option>
+                        <option value="1" selected>1.0x</option>
+                        <option value="1.15">1.15x</option>
+                        <option value="1.3">1.3x</option>
+                    </select>
+
+                    <button type="button" class="ai-voice-stop-btn" id="aiVoiceStopBtn" onclick="stopAIVoice(true)" title="Stop Voice">
+                        <i class="fa-solid fa-stop"></i> Stop
+                    </button>
+
+                    <span class="ai-voice-status-text" id="aiVoiceStatus">Listen Hindi &amp; English Voice</span>
+                </div>
+
+                <div class="theme-switcher-wrapper">
+                    <div class="desktop-theme-boxes" role="group" aria-label="Reading Theme">
+                        <button type="button" class="theme-box-btn box-white active-theme" id="themeBtnWhite" onclick="setReaderTheme('white')">
+                            <i class="fa-regular fa-sun"></i> White
+                        </button>
+                        <button type="button" class="theme-box-btn box-cream" id="themeBtnCream" onclick="setReaderTheme('cream')">
+                            <i class="fa-solid fa-book-open"></i> Cream
+                        </button>
+                        <button type="button" class="theme-box-btn box-dark" id="themeBtnDark" onclick="setReaderTheme('dark')">
+                            <i class="fa-solid fa-moon"></i> Dark
+                        </button>
+                    </div>
+
+                    <select id="mobileThemeDropdown" class="mobile-theme-dropdown" onchange="setReaderTheme(this.value)" aria-label="Select Reading Theme">
+                        <option value="white" selected>Theme: White</option>
+                        <option value="cream">Theme: Cream</option>
+                        <option value="dark">Theme: Dark</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- AUTO-FORMATTED LEFT-ALIGNED CONTENT AREA -->
+            <article class="story-content-area" id="storyContentArea">
+                <div class="story-book-header">
+                    <!-- Title & Views automatic BOOK_SETTINGS se load honge -->
+                    <h1 class="story-book-title" data-book-title></h1>
+                    <div class="story-book-meta">
+                        <span><i class="fa-solid fa-eye" style="color:#f17329;"></i> <span data-book-views></span> Views</span>
+                        <span><i class="fa-solid fa-language" style="color:#2563eb;"></i> Listen Hindi &amp; English Voice</span>
+                    </div>
+                </div>
+
+                <div id="formattedStoryBody"></div>
+
+                <div class="story-end-bar">
+                    <div style="font-weight:700; font-size:14px;">&copy; Mani E-Book Digital Edition</div>
+                    <button type="button" class="story-share-btn" onclick="shareThisBook()">
+                        <i class="fa-solid fa-share-nodes"></i> Share This Book
+                    </button>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- SAVED SHELF MODAL -->
+    <div class="lib-overlay" id="savedShelfOverlay" onclick="closeSavedShelf()">
+        <div class="lib-popup" onclick="event.stopPropagation()">
+            <span class="lib-close" onclick="closeSavedShelf()">&times;</span>
+            <h3 style="margin-bottom: 8px; color: #1e3a8a;"><i class="fa-solid fa-bookmark" style="color:#f17329;"></i> My Saved Reading Shelf</h3>
+            <p style="font-size:13px; color:#64748b; margin-bottom:14px;">Click below to bookmark this book anytime.</p>
+            <div id="savedShelfBody" style="padding:14px; border:1px solid #e2e8f0; border-radius:12px;"></div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Mani E-Book. All Rights Reserved.</p>
+        <p>Read Free Books Anytime, Anywhere</p>
+    </footer>
+
+    <div id="maniToast" class="mani-toast" role="status" aria-live="polite"></div>
+
+    <script>
+        /* ================= SINGLE-SOURCE SYNC FOR BOOK TITLE & VIEWS ================= */
+        function syncBookSettings() {
+            const title = (BOOK_SETTINGS.bookTitle || "").trim();
+            const views = (BOOK_SETTINGS.bookViews || "").trim();
+
+            document.querySelectorAll('[data-book-title]').forEach(el => {
+                el.textContent = title;
+            });
+
+            document.querySelectorAll('[data-book-views]').forEach(el => {
+                el.textContent = views;
+            });
+
+            const bannerEl = document.getElementById('topHeaderBannerImg');
+            if (bannerEl && BOOK_SETTINGS.headerBannerUrl) bannerEl.src = BOOK_SETTINGS.headerBannerUrl;
+
+            const logoEl = document.getElementById('siteLogoImg');
+            if (logoEl && BOOK_SETTINGS.siteLogoUrl) logoEl.src = BOOK_SETTINGS.siteLogoUrl;
+
+            document.title = title ? `${title} | Mani E-Book` : "Mani E-Book | Digital Reader";
+        }
+        syncBookSettings();
+
+        /* ================= LIVE DATE & TIME ================= */
+        function updateLiveClock() {
+            const now = new Date();
+            const clockEl = document.getElementById('liveDateTime');
+            if (clockEl) {
+                clockEl.textContent = now.toLocaleString('en-IN', {
+                    weekday: 'short',
+                    day: '2-digit',
+                    month: 'short',
+                    year: 'numeric',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                    second: '2-digit',
+                    hour12: true
+                });
+            }
+        }
+        setInterval(updateLiveClock, 1000);
+        updateLiveClock();
+
+        /* ================= MOBILE NAVIGATION ================= */
+        function toggleMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            const isOpen = nav.classList.toggle('open');
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', String(isOpen));
+        }
+
+        function closeMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            if (nav) nav.classList.remove('open');
+            document.body.style.overflow = '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', 'false');
+        }
+
+        /* ================= TOAST NOTIFICATION ================= */
+        let toastTimer = null;
+        function showManiToast(message) {
+            const toast = document.getElementById('maniToast');
+            if (!toast) return;
+            toast.innerHTML = `<i class="fa-solid fa-circle-check" style="color:#4ade80;"></i> <span>${message}</span>`;
+            toast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove('show'), 2800);
+        }
+
+        /* ================= THEME SWITCHER ================= */
+        function setReaderTheme(themeName) {
+            const box = document.getElementById('readerBorderBox');
+            if (!box) return;
+
+            box.classList.remove('theme-white', 'theme-cream', 'theme-dark');
+            if (themeName === 'cream') box.classList.add('theme-cream');
+            else if (themeName === 'dark') box.classList.add('theme-dark');
+            else {
+                themeName = 'white';
+                box.classList.add('theme-white');
+            }
+
+            const btnWhite = document.getElementById('themeBtnWhite');
+            const btnCream = document.getElementById('themeBtnCream');
+            const btnDark = document.getElementById('themeBtnDark');
+            if (btnWhite) btnWhite.classList.toggle('active-theme', themeName === 'white');
+            if (btnCream) btnCream.classList.toggle('active-theme', themeName === 'cream');
+            if (btnDark) btnDark.classList.toggle('active-theme', themeName === 'dark');
+
+            const mobileSelect = document.getElementById('mobileThemeDropdown');
+            if (mobileSelect && mobileSelect.value !== themeName) {
+                mobileSelect.value = themeName;
+            }
+        }
+
+        /* ================= MY SHELF BOOKMARK SYSTEM ================= */
+        function isCurrentBookSaved() {
+            try {
+                const list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                return list.includes(BOOK_SETTINGS.bookTitle);
+            } catch (e) {
+                return false;
+            }
+        }
+
+        function updateSavedBadge() {
+            const badge = document.getElementById('savedCountBadge');
+            if (badge) badge.textContent = isCurrentBookSaved() ? '1' : '0';
+        }
+
+        function toggleCurrentBookSave() {
+            try {
+                let list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                if (list.includes(BOOK_SETTINGS.bookTitle)) {
+                    list = list.filter(t => t !== BOOK_SETTINGS.bookTitle);
+                    showManiToast('Removed from My Shelf');
+                } else {
+                    list.push(BOOK_SETTINGS.bookTitle);
+                    showManiToast('Saved to My Shelf!');
+                }
+                localStorage.setItem('maniEbookSingleSaved', JSON.stringify(list));
+            } catch (e) {}
+            updateSavedBadge();
+            openSavedShelf();
+        }
+
+        function openSavedShelf() {
+            const body = document.getElementById('savedShelfBody');
+            const saved = isCurrentBookSaved();
+            body.innerHTML = `
+                <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; text-align:left;">
+                    <img src="${BOOK_SETTINGS.coverImageUrl}" alt="${BOOK_SETTINGS.bookTitle}" style="width:52px; height:76px; object-fit:cover; border-radius:6px;">
+                    <div style="flex:1;">
+                        <div style="font-weight:800; color:#0f172a; font-size:14px;">${BOOK_SETTINGS.bookTitle}</div>
+                        <div style="font-size:12px; color:#64748b; margin-top:2px;"><i class="fa-solid fa-eye" style="color:#f17329;"></i> ${BOOK_SETTINGS.bookViews} Views</div>
+                    </div>
+                    <button type="button" onclick="toggleCurrentBookSave()" style="padding:8px 14px; border-radius:8px; border:none; background:${saved ? '#dc2626' : '#1e3a8a'}; color:#fff; font-weight:700; font-size:12px; cursor:pointer;">
+                        ${saved ? 'Remove' : 'Save Book'}
+                    </button>
+                </div>
+            `;
+            document.getElementById('savedShelfOverlay').style.display = 'flex';
+        }
+
+        function closeSavedShelf() {
+            document.getElementById('savedShelfOverlay').style.display = 'none';
+        }
+        updateSavedBadge();
+
+        /* ================= AUTO-FORMATTER FOR RAW SIMPLE CONTENT ================= */
+        let formattedBlocks = [];
+
+        function escapeHTML(str) {
+            return str
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function buildFormattedStoryContent() {
+            const rawScript = document.getElementById('rawBookStoryText');
+            const container = document.getElementById('formattedStoryBody');
+            if (!rawScript || !container) return;
+
+            const rawText = rawScript.textContent || '';
+            const lines = rawText
+                .split(/\r?\n/)
+                .map(line => line.trim())
+                .filter(line => line.length > 0);
+
+            container.innerHTML = '';
+            formattedBlocks = [];
+
+            lines.forEach((line, index) => {
+                if (index === 0 && /^\d+[kKmM]?\s*Views$/i.test(line)) {
+                    return;
+                }
+
+                if (/^[_\-*=]{5,}$/.test(line)) {
+                    const hr = document.createElement('hr');
+                    hr.className = 'story-divider';
+                    container.appendChild(hr);
+                    return;
+                }
+
+                const isChapterHeading = /^(अध्याय\s*[-–—:.\d]*|chapter\s*[-–—:.\d]*)/i.test(line);
+
+                let el;
+                if (isChapterHeading) {
+                    el = document.createElement('h2');
+                    el.className = 'story-chapter-heading';
+                    el.innerHTML = escapeHTML(line);
+                } else {
+                    el = document.createElement('p');
+                    el.className = 'story-paragraph';
+                    el.innerHTML = escapeHTML(line);
+                }
+
+                const blockIndex = formattedBlocks.length;
+                el.setAttribute('data-block-index', String(blockIndex));
+                container.appendChild(el);
+
+                formattedBlocks.push({
+                    index: blockIndex,
+                    text: line,
+                    element: el
+                });
+            });
+        }
+
+        buildFormattedStoryContent();
+
+        function shareThisBook() {
+            const pageUrl = window.location.href;
+            const shareText = `पढ़ें "${BOOK_SETTINGS.bookTitle}" पूरी किताब मुफ्त में Mani E-Book पर: ${pageUrl}`;
+            if (navigator.share) {
+                navigator.share({
+                    title: BOOK_SETTINGS.bookTitle,
+                    text: shareText,
+                    url: pageUrl
+                }).catch(() => {});
+            } else if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(shareText).then(() => {
+                    showManiToast('Book link copied! Share with your friends.');
+                });
+            } else {
+                showManiToast('Share link ready: ' + pageUrl);
+            }
+        }
+
+        /* ================= ZERO-ERROR AI VOICE ENGINE ================= */
+        const voiceEngine = {
+            isPlaying: false,
+            isPaused: false,
+            sentenceQueue: [],
+            currentIndex: 0,
+            sessionToken: 0,
+            keepAliveTimer: null,
+            voices: []
+        };
+
+        function loadSystemVoices() {
+            if (!('speechSynthesis' in window)) return;
+            const list = window.speechSynthesis.getVoices();
+            if (list && list.length > 0) {
+                voiceEngine.voices = list;
+            }
+        }
+
+        if ('speechSynthesis' in window) {
+            loadSystemVoices();
+            window.speechSynthesis.onvoiceschanged = loadSystemVoices;
+        }
+
+        function detectTextLanguage(text) {
+            const hindiChars = text.match(/[\u0900-\u097F]/g) || [];
+            const englishChars = text.match(/[A-Za-z]/g) || [];
+            return hindiChars.length >= englishChars.length ? 'hi-IN' : 'en-IN';
+        }
+
+        function getBestVoiceForLang(langCode) {
+            if (!voiceEngine.voices || voiceEngine.voices.length === 0) {
+                loadSystemVoices();
+            }
+            const voices = voiceEngine.voices || [];
+            if (voices.length === 0) return null;
+
+            const isHindi = langCode.startsWith('hi');
+            const preferredNames = isHindi
+                ? ['natural', 'neural', 'swara', 'madhur', 'google हिन्दी', 'google hindi', 'hindi', 'hi-in', 'lekha', 'hemant', 'kalpana']
+                : ['natural', 'neural', 'aria', 'jenny', 'guy', 'neerja', 'prabhat', 'google uk english', 'google us english', 'samantha', 'daniel', 'en-in', 'en-us', 'en-gb'];
+
+            for (const kw of preferredNames) {
+                const match = voices.find(v => {
+                    const nameLow = (v.name || '').toLowerCase();
+                    const langLow = (v.lang || '').toLowerCase();
+                    const langOk = isHindi ? langLow.startsWith('hi') : langLow.startsWith('en');
+                    return langOk && nameLow.includes(kw);
+                });
+                if (match) return match;
+            }
+
+            const fallback = voices.find(v => (v.lang || '').toLowerCase().startsWith(isHindi ? 'hi' : 'en'));
+            return fallback || voices[0];
+        }
+
+        function buildSentenceQueue() {
+            const queue = [];
+            for (const block of formattedBlocks) {
+                const cleaned = block.text
+                    .replace(/[—–]+/g, ', ')
+                    .replace(/\s+/g, ' ')
+                    .trim();
+                if (!cleaned) continue;
+
+                const sentences = cleaned.match(/[^।.!?]+[।.!?]*|[^।.!?]+$/g) || [cleaned];
+                for (let s of sentences) {
+                    s = s.trim();
+                    if (!s) continue;
+                    if (s.length <= 155) {
+                        queue.push({ text: s, blockIndex: block.index });
+                    } else {
+                        const parts = s.split(/([,;:])/);
+                        let buf = '';
+                        for (const p of parts) {
+                            if ((buf + p).length > 155 && buf.trim().length > 0) {
+                                queue.push({ text: buf.trim(), blockIndex: block.index });
+                                buf = p;
+                            } else {
+                                buf += p;
+                            }
+                        }
+                        if (buf.trim()) {
+                            queue.push({ text: buf.trim(), blockIndex: block.index });
+                        }
+                    }
+                }
+            }
+            return queue;
+        }
+
+        function highlightCurrentBlock(blockIndex) {
+            document.querySelectorAll('.speaking-now').forEach(el => el.classList.remove('speaking-now'));
+            if (blockIndex === null || blockIndex === undefined) return;
+            const block = formattedBlocks[blockIndex];
+            if (block && block.element) {
+                block.element.classList.add('speaking-now');
+                const rect = block.element.getBoundingClientRect();
+                const inView = rect.top >= 90 && rect.bottom <= (window.innerHeight - 60);
+                if (!inView) {
+                    block.element.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+            }
+        }
+
+        function updateAIVoiceUI() {
+            const btn = document.getElementById('aiVoiceToggleBtn');
+            const icon = document.getElementById('aiVoiceIcon');
+            const label = document.getElementById('aiVoiceLabel');
+            const wave = document.getElementById('aiAudioWave');
+            const stopBtn = document.getElementById('aiVoiceStopBtn');
+            const statusText = document.getElementById('aiVoiceStatus');
+
+            if (!btn) return;
+
+            btn.classList.remove('playing', 'paused');
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                btn.classList.add('playing');
+                icon.className = 'fa-solid fa-pause';
+                label.textContent = 'Pause Voice';
+                wave.classList.add('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Reading aloud...';
+            } else if (voiceEngine.isPlaying && voiceEngine.isPaused) {
+                btn.classList.add('paused');
+                icon.className = 'fa-solid fa-play';
+                label.textContent = 'Resume Voice';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Paused (Click Resume to continue)';
+            } else {
+                icon.className = 'fa-solid fa-volume-high';
+                label.textContent = 'Listen E-Book';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'none';
+                if (statusText) statusText.textContent = 'Listen Hindi & English Voice';
+            }
+        }
+
+        function startKeepAlive() {
+            stopKeepAlive();
+            voiceEngine.keepAliveTimer = setInterval(() => {
+                if (voiceEngine.isPlaying && !voiceEngine.isPaused && 'speechSynthesis' in window) {
+                    if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+                        window.speechSynthesis.pause();
+                        window.speechSynthesis.resume();
+                    }
+                }
+            }, 8500);
+        }
+
+        function stopKeepAlive() {
+            if (voiceEngine.keepAliveTimer) {
+                clearInterval(voiceEngine.keepAliveTimer);
+                voiceEngine.keepAliveTimer = null;
+            }
+        }
+
+        function cancelSpeechSynthesis() {
+            voiceEngine.sessionToken++;
+            stopKeepAlive();
+            if ('speechSynthesis' in window) {
+                try {
+                    window.speechSynthesis.cancel();
+                } catch (e) {}
+            }
+        }
+
+        function speakFromCurrentIndex(token) {
+            if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+
+            if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                stopAIVoice(false);
+                showManiToast('Complete E-Book Audio Finished');
+                return;
+            }
+
+            const item = voiceEngine.sentenceQueue[voiceEngine.currentIndex];
+            highlightCurrentBlock(item.blockIndex);
+
+            const langCode = detectTextLanguage(item.text);
+            const utterance = new SpeechSynthesisUtterance(item.text);
+            const selectedVoice = getBestVoiceForLang(langCode);
+
+            if (selectedVoice) {
+                utterance.voice = selectedVoice;
+                utterance.lang = selectedVoice.lang || langCode;
+            } else {
+                utterance.lang = langCode;
+            }
+
+            const rateSelect = document.getElementById('aiVoiceRateSelect');
+            utterance.rate = rateSelect ? parseFloat(rateSelect.value) || 1.0 : 1.0;
+            utterance.pitch = 1.0;
+            utterance.volume = 1.0;
+
+            utterance.onend = function () {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                voiceEngine.currentIndex++;
+                speakFromCurrentIndex(token);
+            };
+
+            utterance.onerror = function (event) {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                if (event && (event.error === 'interrupted' || event.error === 'canceled')) return;
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 120);
+            };
+
+            try {
+                window.speechSynthesis.speak(utterance);
+            } catch (e) {
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 150);
+            }
+        }
+
+        function toggleAIVoice() {
+            if (!('speechSynthesis' in window)) {
+                showManiToast('आपके ब्राउज़र में AI Voice उपलब्ध नहीं है।');
+                return;
+            }
+
+            if (!voiceEngine.isPlaying) {
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    voiceEngine.sentenceQueue = buildSentenceQueue();
+                }
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    showManiToast('पढ़ने के लिए कोई कंटेंट नहीं मिला।');
+                    return;
+                }
+                if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                    voiceEngine.currentIndex = 0;
+                }
+
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                voiceEngine.isPlaying = true;
+                voiceEngine.isPaused = false;
+                updateAIVoiceUI();
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+                showManiToast('Start Reading');
+                return;
+            }
+
+            if (!voiceEngine.isPaused) {
+                voiceEngine.isPaused = true;
+                cancelSpeechSynthesis();
+                updateAIVoiceUI();
+                showManiToast('Pause Reading');
+                return;
+            }
+
+            voiceEngine.isPaused = false;
+            const token = ++voiceEngine.sessionToken;
+            updateAIVoiceUI();
+            startKeepAlive();
+            speakFromCurrentIndex(token);
+            showManiToast('Start Again Reading');
+        }
+
+        function changeAIVoiceSpeed() {
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+            }
+        }
+
+        function stopAIVoice(showMsg) {
+            cancelSpeechSynthesis();
+            voiceEngine.isPlaying = false;
+            voiceEngine.isPaused = false;
+            voiceEngine.currentIndex = 0;
+            highlightCurrentBlock(null);
+            updateAIVoiceUI();
+            if (showMsg) {
+                showManiToast('Stop Reading');
+            }
+        }
+
+        window.addEventListener('beforeunload', () => {
+            cancelSpeechSynthesis();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeMobileNav();
+                closeSavedShelf();
+            }
+        });
+
+        /* ================= STRICT SECURITY ================= */
+        (function enforceStrictSecurity() {
+            document.addEventListener('contextmenu', function (e) {
+                e.preventDefault();
+                return false;
+            }, { capture: true });
+
+            ['copy', 'cut', 'dragstart', 'drop', 'dragover', 'selectstart'].forEach(function (evt) {
+                document.addEventListener(evt, function (e) {
+                    e.preventDefault();
+                    return false;
+                }, { capture: true });
+            });
+
+            document.addEventListener('keydown', function (e) {
+                const key = (e.key || '').toLowerCase();
+                const ctrlOrMeta = e.ctrlKey || e.metaKey;
+
+                if (e.key === 'F12' || e.keyCode === 123) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && e.shiftKey && ['i', 'j', 'c', 'k', 'm'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && ['u', 's', 'p', 'c', 'x', 'a', '+', '-', '=', '_', '0'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+            }, { capture: true });
+
+            window.addEventListener('wheel', function (e) {
+                if (e.ctrlKey || e.metaKey) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+
+            ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (gEvt) {
+                document.addEventListener(gEvt, function (e) {
+                    e.preventDefault();
+                }, { passive: false, capture: true });
+            });
+
+            document.addEventListener('touchmove', function (e) {
+                if (e.touches && e.touches.length > 1) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+        })();
+    </script>
+</body>
+</html>
