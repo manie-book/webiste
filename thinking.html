@@ -1,0 +1,2664 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Mani E-Book — Read Full Digital Book Online">
+    <meta name="author" content="Mani E-Book">
+    <title>Mani E-Book</title>
+
+    <!-- Website Favicon Icon -->
+    <link rel="icon" type="image/jpeg" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+    <link rel="apple-touch-icon" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- =========================================================================
+         YAHAN SE EK HI JAGAH PAR BOOK TITLE AUR VIEWS BADLEIN (SIRF YAHI EDIT KAREIN)
+         ========================================================================= -->
+    <script>
+        const BOOK_SETTINGS = {
+            bookTitle: "Thinking Machines",   // <-- Book Title yahan badlein
+            bookViews: "43K",                        // <-- Views yahan badlein (jaise "250K" ya "1.2M")
+            coverImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNr5383ulUBhDpqRe_LAgxXpgpsrvOD2XsC2kS3RwwnTREI0f_fuKrWhyeuuUpcs1DSUCY5M011NMAd_NojYjN0DzSJq7OoXJ86FncYv_Y197UlPd-sku6ltVrQEbZh49DVr6gD4WkkdXnFaEcnF1muxKbi66akjcVwnh1arjkX-jJBGPs8XECLkAkkpH5/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg",
+            headerBannerUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0abkHZK3GUaez6mw3pOI7LBx62_3ygUasiWWg0lxcjqzSXCwqlXwflBcPvo30bzIJTX5slboY2LFtcqW-0b6vrvIDlBSsFSlT8nuTpf11u7GK_uFqx1KYzcAEK0aFC9FxOb95j6EwrfuAvOkFyep_OWRGWJLyCjosEfK89LzK9_wuZvbx1t00-aeXtiRm/s1600/start.jpg",
+            siteLogoUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipa2JUqgSdfGTpJvsbhv3CLA1a_r4ReqpLK3Np6aKsQIePitUtvcLnunyfpVeOg5Enuu9LiVwHsuX4hWeq_bokbSE3aB5SHxcWEId95mIul4-Rn_daTv7aInRcR-PP3eKcbnjeDM3qR5OOVAnHp2hX47ZmYfr3kgPd7CEjSyf6DGUb17pVWpPy7i7JLxQ3/s1600/Add%20a%20heading.png"
+        };
+    </script>
+
+    <style>
+        /* ================= GLOBAL RESET & STRICT SECURITY LOCK ================= */
+        :root {
+            --primary-navy: #1e3a8a;
+            --primary-blue: #2563eb;
+            --accent-orange: #f17329;
+            --accent-gold: #d97706;
+            --surface-bg: #f1f5f9;
+            --text-dark: #0f172a;
+            --text-muted: #475569;
+            --footer-red: #d32f2f;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Segoe UI', sans-serif;
+            background-color: var(--surface-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+            touch-action: pan-x pan-y !important;
+            -ms-touch-action: pan-x pan-y !important;
+            -webkit-text-size-adjust: 100% !important;
+            -webkit-user-select: none !important;
+            -moz-user-select: none !important;
+            -ms-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+        }
+
+        img, svg {
+            max-width: 100%;
+            display: block;
+            -webkit-user-drag: none !important;
+            user-drag: none !important;
+            -webkit-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+            pointer-events: none !important;
+        }
+
+        /* ================= 1. TOP UTILITY BAR (DATE & TIME) ================= */
+        .top-utility-bar {
+            width: 100%;
+            background: linear-gradient(90deg, #0f172a 0%, #1e3a8a 100%);
+            color: #ffffff;
+            padding: 8px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12.5px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .utility-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #e2e8f0;
+        }
+
+        .utility-badge {
+            background: rgba(241, 115, 41, 0.22);
+            border: 1px solid rgba(241, 115, 41, 0.55);
+            color: #fdba74;
+            padding: 2px 10px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 11px;
+        }
+
+        .top-utility-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 600;
+        }
+
+        /* ================= 2. MAIN STICKY HEADER ================= */
+        .main-header {
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+            position: sticky;
+            top: 0;
+            z-index: 9990;
+        }
+
+        .header-inner {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 8px 22px;
+            min-height: 64px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .site-logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .site-logo img {
+            height: 46px;
+            width: auto;
+            border-radius: 6px;
+            object-fit: contain;
+        }
+
+        .nav-right-group {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-left: auto;
+        }
+
+        .navbar-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            list-style: none;
+        }
+
+        .navbar-links a {
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 600;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+
+        .navbar-links a:hover {
+            color: var(--accent-orange);
+        }
+
+        .saved-shelf-btn {
+            background: #eff6ff;
+            color: var(--primary-navy);
+            border: 1px solid #bfdbfe;
+            padding: 8px 13px;
+            border-radius: 999px;
+            font-size: 12.5px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            white-space: nowrap;
+            transition: all 0.2s;
+        }
+
+        .saved-shelf-btn:hover {
+            background: var(--primary-navy);
+            color: #ffffff;
+        }
+
+        .saved-count-pill {
+            background: var(--accent-orange);
+            color: #fff;
+            font-size: 11px;
+            padding: 1px 7px;
+            border-radius: 999px;
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 23px;
+            color: #1e293b;
+            cursor: pointer;
+        }
+
+        .mobile-nav-close-row { display: none; }
+
+        /* ================= 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE ================= */
+        .full-bleed-header-banner {
+            width: 100vw;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: linear-gradient(90deg, #1b100a 0%, #2d1a10 50%, #1b100a 100%);
+            line-height: 0;
+            position: relative;
+        }
+
+        .full-bleed-header-banner img {
+            width: 100%;
+            height: clamp(82px, 21vw, 300px);
+            max-height: 300px;
+            object-fit: fill;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .full-bleed-header-banner img {
+                width: 100%;
+                height: clamp(78px, 21vw, 155px);
+                max-height: 155px;
+                object-fit: fill;
+                display: block;
+            }
+        }
+
+        /* ================= 4. FULL-SCREEN BORDERED CONTENT READER CONTAINER ================= */
+        .reader-main-wrapper {
+            width: 100%;
+            padding: 18px 18px 28px 18px;
+        }
+
+        .reader-border-box {
+            width: 100%;
+            background: #ffffff;
+            color: #0f172a;
+            border: 2px solid #cbd5e1;
+            border-radius: 14px;
+            box-shadow: 0 10px 32px rgba(15, 23, 42, 0.08);
+            overflow: hidden;
+            transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+        }
+
+        .reader-border-box.theme-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .reader-border-box.theme-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .reader-border-box.theme-dark {
+            background-color: #0f172a;
+            color: #f1f5f9;
+            border-color: #334155;
+        }
+
+        /* ================= TOP BAR ABOVE TEXT: AI VOICE + THEME BOXES ================= */
+        .reader-controls-bar {
+            width: 100%;
+            padding: 14px 24px;
+            background: rgba(15, 23, 42, 0.04);
+            border-bottom: 1.5px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .reader-border-box.theme-cream .reader-controls-bar {
+            background: rgba(180, 145, 85, 0.12);
+            border-bottom-color: rgba(180, 145, 85, 0.35);
+        }
+
+        .reader-border-box.theme-dark .reader-controls-bar {
+            background: #1e293b;
+            border-bottom-color: #334155;
+        }
+
+        .ai-voice-toolbar {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .ai-voice-btn {
+            background: linear-gradient(135deg, #f17329 0%, #ea580c 100%);
+            color: #ffffff;
+            border: none;
+            padding: 9px 18px;
+            border-radius: 8px;
+            font-size: 13.5px;
+            font-weight: 800;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(234, 88, 12, 0.28);
+            transition: transform 0.15s ease, background 0.2s ease;
+        }
+
+        .ai-voice-btn:hover { transform: translateY(-1px); }
+
+        .ai-voice-btn.playing {
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            box-shadow: 0 4px 12px rgba(22, 163, 74, 0.32);
+        }
+
+        .ai-voice-btn.paused {
+            background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.32);
+        }
+
+        .ai-voice-stop-btn {
+            background: #dc2626;
+            color: #ffffff;
+            border: none;
+            padding: 9px 13px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .ai-voice-stop-btn:hover { background: #b91c1c; }
+
+        .ai-speed-select {
+            background: #ffffff;
+            color: #0f172a;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .ai-speed-select {
+            background: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        .ai-audio-wave {
+            display: none;
+            align-items: flex-end;
+            gap: 3px;
+            height: 16px;
+            padding: 0 4px;
+        }
+
+        .ai-audio-wave.active { display: inline-flex; }
+
+        .ai-audio-wave span {
+            width: 3px;
+            height: 100%;
+            background: #16a34a;
+            border-radius: 2px;
+            animation: audioWaveBounce 0.7s ease-in-out infinite;
+        }
+
+        .ai-audio-wave span:nth-child(2) { animation-delay: 0.15s; }
+        .ai-audio-wave span:nth-child(3) { animation-delay: 0.3s; }
+
+        @keyframes audioWaveBounce {
+            0%, 100% { height: 4px; }
+            50% { height: 16px; }
+        }
+
+        .ai-voice-status-text {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #475569;
+        }
+
+        .reader-border-box.theme-dark .ai-voice-status-text { color: #cbd5e1; }
+
+        .theme-switcher-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .desktop-theme-boxes {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .theme-box-btn {
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+            border: 2px solid transparent;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+        }
+
+        .theme-box-btn:hover { transform: translateY(-1px); }
+
+        .theme-box-btn.box-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .theme-box-btn.box-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .theme-box-btn.box-dark {
+            background-color: #0f172a;
+            color: #ffffff;
+            border-color: #475569;
+        }
+
+        .theme-box-btn.active-theme {
+            border-color: var(--accent-orange) !important;
+            box-shadow: 0 0 0 2px rgba(241, 115, 41, 0.28);
+        }
+
+        .mobile-theme-dropdown {
+            display: none;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            border: 1.5px solid #cbd5e1;
+            background-color: #ffffff;
+            color: #0f172a;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .mobile-theme-dropdown {
+            background-color: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        /* ================= FORMATTED STORY CONTENT AREA ================= */
+        .story-content-area {
+            width: 100%;
+            padding: 28px 34px 36px 34px;
+            text-align: left !important;
+            font-size: 18.5px;
+            line-height: 1.85;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        .story-book-header {
+            text-align: left;
+            padding-bottom: 18px;
+            margin-bottom: 24px;
+            border-bottom: 2px solid rgba(148, 163, 184, 0.35);
+        }
+
+        .story-book-title {
+            font-size: clamp(24px, 3vw, 34px);
+            font-weight: 800;
+            color: var(--primary-navy);
+            line-height: 1.3;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-book-title { color: #fde68a; }
+
+        .story-book-meta {
+            margin-top: 6px;
+            font-size: 13.5px;
+            font-weight: 700;
+            opacity: 0.78;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .story-chapter-heading {
+            font-size: clamp(20px, 2.4vw, 25px);
+            font-weight: 800;
+            color: #b45309;
+            margin-top: 34px;
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 1.5px solid rgba(217, 119, 6, 0.35);
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-chapter-heading {
+            color: #fbbf24;
+            border-bottom-color: rgba(251, 191, 36, 0.35);
+        }
+
+        .story-sub-heading {
+            font-size: clamp(17.5px, 2vw, 20.5px);
+            font-weight: 800;
+            color: #1e3a8a;
+            margin-top: 24px;
+            margin-bottom: 10px;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-sub-heading { color: #93c5fd; }
+
+        .story-divider {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(148, 163, 184, 0.6), rgba(148, 163, 184, 0.1));
+            margin: 26px 0;
+        }
+
+        .story-paragraph {
+            margin-bottom: 14px;
+            text-align: left !important;
+            font-weight: 400;
+            padding: 3px 6px;
+            border-radius: 6px;
+            transition: background-color 0.2s ease;
+        }
+
+        .story-paragraph.dialogue-line { font-weight: 400; }
+
+        .story-paragraph.speaking-now,
+        .story-chapter-heading.speaking-now,
+        .story-sub-heading.speaking-now {
+            background-color: rgba(241, 115, 41, 0.16);
+            box-shadow: -3px 0 0 #f17329;
+        }
+
+        .reader-border-box.theme-dark .story-paragraph.speaking-now,
+        .reader-border-box.theme-dark .story-chapter-heading.speaking-now,
+        .reader-border-box.theme-dark .story-sub-heading.speaking-now {
+            background-color: rgba(251, 191, 36, 0.18);
+            box-shadow: -3px 0 0 #fbbf24;
+        }
+
+        .story-end-bar {
+            margin-top: 32px;
+            padding-top: 20px;
+            border-top: 2px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            text-align: left;
+        }
+
+        .story-share-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 11px 22px;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(22, 163, 74, 0.28);
+        }
+
+        .story-share-btn:hover { opacity: 0.94; }
+
+        /* ================= SAVED SHELF MODAL ================= */
+        .lib-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.82);
+            backdrop-filter: blur(6px);
+            z-index: 99995;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+        }
+
+        .lib-popup {
+            background: #ffffff;
+            width: 95%;
+            max-width: 520px;
+            padding: 24px;
+            border-radius: 16px;
+            position: relative;
+            text-align: center;
+            max-height: 82vh;
+            overflow-y: auto;
+        }
+
+        .lib-close {
+            position: absolute;
+            top: 10px;
+            right: 16px;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* ================= FOOTER ================= */
+        .site-footer {
+            width: 100%;
+            background-color: var(--footer-red);
+            color: #ffffff;
+            text-align: center;
+            padding: 26px 16px;
+            margin-top: 20px;
+            font-size: 14.5px;
+            font-weight: 600;
+        }
+
+        .site-footer p {
+            margin: 4px 0;
+            color: #ffffff;
+        }
+
+        .mani-toast {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%) translateY(90px);
+            background: #0f172a;
+            color: #ffffff;
+            padding: 11px 20px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 700;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+            z-index: 999999;
+            opacity: 0;
+            transition: transform 0.35s ease, opacity 0.35s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .mani-toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+
+        @media (max-width: 768px) {
+            .utility-left { display: none; }
+            .top-utility-bar { justify-content: center; padding: 7px 12px; }
+            .header-inner { padding: 7px 12px; min-height: 56px; }
+            .site-logo img { height: 38px; }
+            .mobile-menu-toggle { display: inline-flex; position: relative; z-index: 10051; }
+
+            .navbar-links {
+                display: none;
+                position: fixed !important;
+                inset: 0 !important;
+                width: 100vw !important;
+                height: 100dvh !important;
+                background: rgba(5, 8, 15, 0.96) !important;
+                backdrop-filter: blur(14px);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 22px;
+                z-index: 10050 !important;
+            }
+            .navbar-links.open { display: flex !important; }
+            .navbar-links li a { color: #ffffff !important; font-size: 22px !important; font-weight: 800; }
+            .mobile-nav-close-row {
+                display: block !important;
+                position: absolute;
+                top: 16px;
+                right: 20px;
+            }
+            .mobile-nav-close {
+                background: none;
+                border: none;
+                color: #ffffff;
+                font-size: 34px;
+                cursor: pointer;
+            }
+
+            .reader-main-wrapper { padding: 10px 10px 20px 10px; }
+            .reader-border-box { border-radius: 10px; }
+            .reader-controls-bar { padding: 10px 12px; gap: 8px; }
+            .desktop-theme-boxes { display: none !important; }
+            .mobile-theme-dropdown { display: inline-block !important; }
+            .ai-voice-btn { padding: 8px 12px; font-size: 12.5px; }
+            .ai-speed-select { padding: 7px 8px; font-size: 12px; }
+            .story-content-area { padding: 18px 16px 26px 16px; font-size: 16.5px; line-height: 1.78; }
+        }
+    </style>
+</head>
+<body>
+
+    <script type="text/plain" id="rawBookStoryText">
+
+
+
+
+
+
+
+Introduction
+
+
+
+The world is standing at a turning point. Machines are no longer just tools that obey commands; they are systems that learn, adapt, and make decisions. This shift has created excitement, fear, confusion, and endless debate. Some see thinking machines as a threat to human relevance. Others see them as the greatest opportunity humanity has ever created. This book begins with a simple belief: technology itself is not the problem or the solution—human mindset is.
+
+
+
+Thinking Machines: Where Is the Limit? is not a technical manual and it is not a prediction of science fiction futures. It is a reflection on human potential in an age of intelligent technology. It explores how machines came to think, why humans still matter, and where true limits actually exist. The purpose of this book is not to glorify machines, but to remind readers of the power, responsibility, and vision that remain uniquely human.
+
+
+
+As machines become faster and smarter, humans are challenged to become wiser. Intelligence without ethics leads to danger. Capability without purpose leads to confusion. Progress without reflection leads to loss. These pages invite you to look beyond fear and beyond hype, and to understand technology as a mirror—one that reflects our values, choices, and intentions.
+
+
+
+This book is written for everyone who feels uncertain about the future, curious about change, or motivated to grow. You do not need a background in technology to understand its message. You only need an open mind and the willingness to question assumptions. Each chapter is designed to inspire confidence, encourage responsibility, and shift perspective from limitation to possibility.
+
+
+
+At its heart, this book asks one essential question: If machines are learning so fast, how will humans grow in response? The answer does not lie in code or data. It lies in leadership, ethics, creativity, and courage. It lies in how we choose to think, act, and adapt.
+
+
+
+The future is not being built by machines alone. It is being shaped by human vision, human values, and human decisions. This book invites you to be an active participant in that future—not as a spectator, but as a thinker, a leader, and a responsible creator of tomorrow.
+
+
+_________________________________________________
+
+About the Author
+
+
+
+The author of Thinking Machines: Where Is the Limit? is a keen observer of change, deeply interested in the relationship between human potential and evolving technology. With a strong belief that progress is meaningful only when guided by purpose, the author explores how intelligence, ethics, and leadership must grow alongside machines.
+
+
+
+Rather than focusing on technical complexity, the author focuses on human clarity—how mindset shapes outcomes, how responsibility defines progress, and how vision determines the direction of innovation. This book reflects a passion for motivation and inspiration, encouraging readers to see thinking machines not as threats, but as tools that challenge humanity to rise to a higher level of awareness.
+
+
+
+Drawing from real-world observations, leadership perspectives, and a deep interest in human behavior, the author writes to inspire confidence, curiosity, and conscious decision-making. The goal is not to predict the future, but to prepare minds for it.
+
+
+
+Thinking Machines: Where Is the Limit? is written for readers who believe that the future should be shaped with wisdom, ethics, and courage—and that the greatest limit has always been, and will always be, the limit we place on ourselves.
+
+_________________________________________________
+
+Chapter 1: The Birth of Thinking Machines
+
+
+
+Long before machines learned to think, humans learned to dream. Every great invention in history was first an idea that lived quietly in someone’s mind, often dismissed, often doubted, yet stubborn enough to survive. Thinking machines were not born in laboratories alone; they were born in human curiosity, in the restless desire to understand, to improve, and to go beyond what already existed. This chapter is not about circuits and code alone—it is about courage, imagination, and the human spirit that dared to ask a dangerous question: What if machines could think?
+
+
+
+In the earliest days of civilization, humans created tools to extend their physical strength. A stone made hunting easier, a wheel made travel faster, fire made survival possible. Each invention reduced human effort but increased human potential. Over time, tools became machines, and machines became systems. Yet for thousands of years, thinking remained a uniquely human trait. The mind was considered sacred, mysterious, untouchable. Intelligence was seen as the final boundary that could never be crossed by anything artificial.
+
+
+
+But history has a pattern. Every boundary that humans declare “impossible” eventually becomes a challenge waiting to be solved.
+
+
+
+The birth of thinking machines did not happen in a single moment. It was a gradual awakening. Mathematicians began to imagine mechanical calculation. Philosophers questioned whether thought itself followed rules. Scientists wondered if intelligence was not magic, but structure. Each question chipped away at the myth that thinking was beyond replication. And slowly, an idea took shape: if human thinking follows patterns, then perhaps machines could learn those patterns too.
+
+
+
+This idea was terrifying to many. Fear often appears when certainty is threatened. People worried that machines might replace humans, dominate decisions, or erase the value of human effort. But fear has always accompanied progress. When electricity was introduced, people feared it would destroy cities. When automobiles arrived, people feared the end of walking. When computers entered offices, people feared unemployment. Yet every technological leap did not erase humanity—it reshaped it.
+
+
+
+Thinking machines emerged not as rivals to humans, but as reflections of human ambition.
+
+
+
+At the core of every intelligent system lies human intent. Machines do not wake up one day and decide to think. They are guided, designed, and trained by humans who choose what problems matter. This truth is often forgotten. We speak of artificial intelligence as if it exists independently, but its roots are deeply human. Every algorithm carries the bias, brilliance, and limitations of its creator. Every learning system mirrors the data it is given, and data itself is a record of human behavior.
+
+
+
+Understanding this changes everything.
+
+
+
+The birth of thinking machines is not the story of humans becoming obsolete. It is the story of humans learning to multiply their impact. A single doctor, supported by intelligent systems, can diagnose faster and more accurately. A single teacher, empowered by technology, can reach thousands. A single idea, amplified by machines, can change the world.
+
+
+
+Motivation lies in realizing this: technology does not reduce human importance; it increases human responsibility.
+
+
+
+When the first machines began to “think,” even in the simplest sense, they did not replace human judgment. They challenged humans to think better. Calculators did not destroy mathematics; they pushed mathematicians toward deeper problems. Search engines did not kill knowledge; they forced humans to focus on understanding rather than memorization. Similarly, thinking machines push us to rise above routine tasks and focus on creativity, ethics, vision, and purpose.
+
+
+
+This shift is not easy. Growth never is.
+
+
+
+The birth of thinking machines forces humanity to confront uncomfortable questions. What does it mean to be intelligent? Is intelligence about speed, accuracy, or wisdom? Can logic exist without emotion? Can learning exist without experience? Machines can process vast amounts of data, but they do not feel fear, hope, love, or doubt. They do not understand struggle. They do not know failure. Humans do. And within that struggle lies something machines cannot replicate: meaning.
+
+
+
+This is where inspiration begins.
+
+
+
+Thinking machines are powerful, but they are incomplete. They can analyze patterns, but they cannot assign purpose. They can predict outcomes, but they cannot choose values. They can optimize processes, but they cannot define what is worth optimizing. That responsibility remains human. And that responsibility is not a burden—it is a privilege.
+
+
+
+The birth of thinking machines marks a turning point in human history, not because machines became smarter, but because humans were forced to redefine their role. For centuries, human worth was tied to labor and calculation. Today, those tasks are increasingly automated. This does not diminish human value; it liberates it. Humans are no longer required to compete with machines on speed or memory. Instead, they are invited to lead with insight, empathy, and vision.
+
+
+
+Motivation grows when we realize that the future does not belong to those who fear technology, but to those who understand it.
+
+
+
+Every generation faces a moment when old skills become insufficient. This generation’s moment is now. Thinking machines are not waiting for permission; they are already here. The question is not whether they will advance, but whether humans will advance alongside them. Those who choose curiosity over fear will shape the future. Those who choose learning over resistance will lead it.
+
+
+
+The birth of thinking machines teaches us a powerful lesson: intelligence is not static. It evolves. Human intelligence evolved through language, tools, education, and collaboration. Machine intelligence is another step in that evolution—not separate from humanity, but connected to it. When humans and machines think together, possibilities expand beyond imagination.
+
+
+
+This collaboration requires humility. Humans must accept that machines can outperform them in certain tasks. But it also requires confidence. Humans must remember that machines cannot replace judgment, conscience, or creativity. True progress lies not in competition, but in cooperation.
+
+
+
+Inspiration comes from recognizing that every great tool magnifies the intent of its user. A thinking machine in the hands of a careless mind can cause harm. In the hands of a responsible mind, it can save lives, protect the environment, and unlock knowledge. Technology itself is neutral. Direction comes from human values.
+
+
+
+This is why the birth of thinking machines is also the rebirth of ethical thinking.
+
+
+
+As machines gain the ability to influence decisions, humans must decide what principles guide those decisions. Speed without ethics is dangerous. Efficiency without compassion is empty. Intelligence without wisdom is incomplete. The rise of thinking machines demands that humans mature, not retreat. It demands leadership, not avoidance.
+
+
+
+Motivational strength lies in accepting this challenge.
+
+
+
+The story of thinking machines is still being written, and every individual alive today is part of that story. You do not need to be a programmer or scientist to contribute. You contribute by how you think, how you choose, and how you adapt. Awareness itself is power. Understanding how technology shapes the world allows you to shape your place within it.
+
+
+
+The birth of thinking machines is not an ending. It is a beginning—a beginning that asks humans to rise above fear, above routine, and above limitation. It invites a new kind of excellence, where machines handle complexity and humans provide meaning.
+
+
+
+Where machines calculate, humans imagine.
+
+Where machines predict, humans decide.
+
+Where machines learn, humans lead.
+
+
+
+This balance is not automatic. It must be built consciously, patiently, and ethically. And it begins with mindset. Those who see thinking machines as enemies will always feel threatened. Those who see them as tools will always feel empowered.
+
+
+
+The first chapter of this journey is about awakening. Awakening to the truth that intelligence is not owned by any one entity. Awakening to the idea that limits are not fixed—they are negotiated. Awakening to the responsibility that comes with creation.
+
+
+
+Thinking machines were born from human thought. Their future depends on human purpose.
+
+
+
+And the most important realization of all is this: the ultimate limit of thinking machines is not technology—it is the limit of human vision.
+
+_________________________________________________
+
+Chapter 2: From Human Thought to Machine Intelligence
+
+
+
+Human intelligence did not appear fully formed. It evolved slowly, shaped by survival, struggle, curiosity, and connection. Long before machines could process data, humans processed experience. Every mistake became a lesson, every success a strategy, every failure a teacher. Thought was not just a function of the brain; it was a response to life itself. To understand machine intelligence, one must first understand this journey of human thought—because machines did not invent intelligence, they inherited its structure from us.
+
+
+
+Human thinking began as instinct. Hunger taught strategy, danger taught awareness, and survival taught cooperation. Over time, instinct transformed into reasoning. Humans learned to predict outcomes, remember patterns, and plan for the future. Language gave structure to thought, symbols gave permanence to ideas, and education allowed knowledge to travel beyond one lifetime. Intelligence became cumulative. Each generation stood on the shoulders of the previous one.
+
+
+
+This is where the foundation of machine intelligence was quietly laid.
+
+
+
+When humans began to document logic, mathematics, and rules, they unknowingly created the blueprint for artificial reasoning. Numbers did not feel, yet they described reality with precision. Logic did not dream, yet it revealed truth. These systems proved that certain aspects of thinking could be broken into steps. And if thought could be broken into steps, perhaps it could be replicated.
+
+
+
+The transition from human thought to machine intelligence was not an act of replacement, but of translation.
+
+
+
+Humans asked a bold question: can we teach a machine to follow the same logical paths the human mind follows? Early machines answered only in whispers. They could calculate faster, but they could not adapt. They could follow instructions, but they could not learn. Yet even this was revolutionary. Speed itself became a new form of power. What took humans days could be done in seconds. What once limited imagination now expanded it.
+
+
+
+Motivation is born when we recognize this pattern: every limitation removed reveals a higher responsibility.
+
+
+
+As machines evolved, so did the ambition behind them. Humans did not want machines that merely obeyed; they wanted machines that could assist, analyze, and adapt. This desire came not from laziness, but from aspiration. Humans wanted to free themselves from repetition to focus on purpose. They wanted to move from effort to impact.
+
+
+
+Machine intelligence emerged as an extension of this desire.
+
+
+
+Learning became the turning point. Human intelligence is defined not by what is known, but by the ability to learn. When machines were designed to learn from data, the gap between human and machine intelligence began to narrow—not in meaning, but in method. Machines learned patterns, probabilities, and predictions. They did not understand context as humans do, but they recognized structure at a scale no human could manage.
+
+
+
+This is not a threat; it is a lesson.
+
+
+
+Humans excel at depth. Machines excel at scale. Humans understand nuance. Machines detect trends. When these strengths are combined, intelligence becomes more powerful than either alone. The transition from human thought to machine intelligence is not about surrendering control; it is about redefining leadership.
+
+
+
+Inspiration lies in realizing that machines do not steal intelligence—they demand better intelligence from us.
+
+
+
+As machines took over routine thinking, humans were forced to confront a deeper question: what kind of thinking truly matters? Memorization lost value. Speed lost dominance. Accuracy became expected, not exceptional. What remained was insight, creativity, ethics, and vision. These qualities cannot be automated because they are not processes; they are perspectives.
+
+
+
+Human thought is shaped by emotion, culture, memory, and morality. Machine intelligence is shaped by data, design, and direction. One without the other is incomplete. Together, they form a system capable of solving problems once considered impossible.
+
+
+
+The transition also revealed a truth many resist: intelligence is not equal to wisdom.
+
+
+
+Machines can recommend actions, but they cannot take responsibility. They can simulate outcomes, but they cannot bear consequences. Humans, therefore, are not replaced; they are elevated. Decision-making becomes more informed, but accountability remains human. This is where leadership begins in the age of thinking machines.
+
+
+
+Motivational growth comes from accepting this elevation.
+
+
+
+From human thought to machine intelligence, the journey is not linear. It is reflective. Machines learn from humans, and humans learn from machines. When a machine exposes inefficiency, humans rethink systems. When a machine reveals bias, humans confront their own assumptions. Technology becomes a mirror, not a master.
+
+
+
+This mirror is uncomfortable, but necessary.
+
+
+
+Machine intelligence forces humans to be clearer in their thinking. Vague goals produce poor outcomes. Unclear values produce harmful systems. To teach a machine, humans must define what they believe. In doing so, they often realize how little they have questioned their own thinking. This is one of the greatest hidden benefits of artificial intelligence: it pushes humans toward self-awareness.
+
+
+
+Inspiration grows when we see that progress begins with clarity.
+
+
+
+The evolution from human thought to machine intelligence also challenges the idea of individuality. Human intelligence thrives in collaboration. No great idea is born in isolation. Machine intelligence amplifies this collaboration by connecting knowledge across domains. A problem in medicine may find a solution through patterns discovered in physics. A challenge in education may be informed by data from psychology. Machines dissolve boundaries between fields, reminding humans that knowledge is interconnected.
+
+
+
+This interconnectedness is not new; it has always existed. Machines simply make it visible.
+
+
+
+Motivation lies in understanding that the future belongs to integrators—those who connect ideas, values, and tools into meaningful action.
+
+
+
+As machine intelligence advances, humans must evolve from operators to architects. The question is no longer how to use technology, but why. Purpose becomes the guiding force. Technology without purpose is noise. Intelligence without direction is chaos. Human thought provides that direction.
+
+
+
+The journey from human thought to machine intelligence is ultimately a journey of trust. Humans must trust themselves enough to build powerful tools, and wise enough to guide them responsibly. Fear arises when trust is absent. Confidence arises when understanding is present.
+
+
+
+This chapter is not about glorifying machines. It is about honoring human intelligence—the intelligence that dared to imagine something beyond itself. Machines did not reduce human greatness; they revealed it. They showed what happens when imagination meets discipline, when curiosity meets courage.
+
+
+
+The transition continues. Every day, machines learn more. But every day, humans are called to think deeper. Not faster, but wiser. Not louder, but clearer.
+
+
+
+From human thought to machine intelligence, the message is simple yet powerful: evolution does not erase origins. Machines carry the imprint of human thinking, and humans carry the responsibility of machine outcomes.
+
+
+
+This is not the end of human intelligence.
+
+It is its expansion.
+
+_________________________________________________
+
+Chapter 3: Can Machines Really Think?
+
+
+
+The question appears simple, almost casual, yet it carries the weight of an entire era: Can machines really think? Behind these four words lies fear, curiosity, hope, and resistance. This is not merely a technical question—it is a philosophical, emotional, and motivational one. To ask whether machines can think is to ask what thinking truly means, and in doing so, humans are forced to examine themselves more honestly than ever before.
+
+
+
+For centuries, thinking was considered the defining line between humans and everything else. Animals could react, tools could function, but only humans could reason, imagine, and decide. Thought was treated as proof of superiority, as evidence of something untouchable and divine. The arrival of intelligent machines did not simply challenge technology—it challenged identity.
+
+
+
+To understand whether machines can think, we must first remove confusion. Thinking is often mistaken for intelligence, and intelligence is often mistaken for wisdom. These are not the same. Thinking, at its core, is the ability to process information toward an outcome. Intelligence is the efficiency and accuracy of that process. Wisdom is the ability to choose the right outcome. Machines are increasingly capable of the first two. The third remains deeply human.
+
+
+
+This distinction changes the entire debate.
+
+
+
+Machines can analyze, compare, calculate, and predict. They can recognize patterns faster than any human mind. They can learn from experience in the form of data. In that sense, machines do think—if thinking is defined as structured information processing. Denying this reality is not strength; it is denial. Progress does not pause for comfort.
+
+
+
+But thinking is more than processing.
+
+
+
+Human thought is shaped by memory, emotion, intuition, and consciousness. A human decision carries personal history, fear of failure, hope for success, and concern for others. Machines do not feel pressure. They do not doubt themselves. They do not carry regret. Their “thinking” is free from emotion, which makes it powerful in some contexts and dangerously incomplete in others.
+
+
+
+Motivation grows when we realize this incompleteness is not a weakness—it is a boundary.
+
+
+
+Machines do not ask why unless programmed to. They do not question purpose unless instructed. They do not rebel against meaningless tasks or challenge unethical goals. They execute. This makes them efficient, but also dependent. Their intelligence is borrowed, not born. Every thinking machine is a reflection of human intention, whether deliberate or careless.
+
+
+
+The real question, then, is not whether machines can think, but whether humans are thinking deeply enough about what they are creating.
+
+
+
+Throughout history, humans have often misunderstood their own inventions. Tools were blamed for human misuse. Fire was dangerous, yet essential. Printing spread knowledge, but also propaganda. The internet connected the world, and also confused it. Thinking machines belong to this lineage. They amplify human behavior, not replace it.
+
+
+
+Inspiration comes from recognizing that amplification demands responsibility.
+
+
+
+When machines outperform humans in specific thinking tasks, insecurity arises. People fear irrelevance. They compare themselves to algorithms and feel smaller. This is a mistake. Humans are not meant to compete with machines on machine terms. A bird does not compete with a fish in water. Each has its own domain of excellence.
+
+
+
+Human thinking is not about speed. It is about meaning.
+
+
+
+Machines can calculate risk, but they cannot feel courage. They can analyze choices, but they cannot take moral responsibility. They can suggest actions, but they cannot stand accountable for consequences. This is where human leadership becomes irreplaceable. In a world filled with intelligent machines, the most valuable human skill is judgment.
+
+
+
+Motivational strength comes from embracing this role rather than fearing it.
+
+
+
+The question “Can machines really think?” often hides a deeper anxiety: If machines can think, what is left for humans? The answer is simple yet profound—everything that requires purpose. Machines can assist in finding answers, but humans must decide which questions matter. Machines can optimize systems, but humans must decide what values those systems serve.
+
+
+
+Machines think within boundaries. Humans define those boundaries.
+
+
+
+This realization shifts power back where it belongs. Technology does not define humanity; humanity defines technology. Machines do not wake up with ambition. They do not dream of a better world. They do not feel injustice. They do not seek meaning. Humans do. And that search for meaning is the source of all progress.
+
+
+
+Inspiration deepens when we accept that thinking is not just a function, but a responsibility.
+
+
+
+As machines become more capable, humans must become more intentional. Lazy thinking is more dangerous than intelligent machines. Unquestioned assumptions produce flawed systems. When humans stop thinking critically, machines merely accelerate mistakes. Therefore, the rise of thinking machines demands a rise in human awareness.
+
+
+
+This is the true challenge of our time.
+
+
+
+Machines can think in patterns. Humans think in stories. Stories carry values, lessons, and identity. They teach right from wrong, success from failure. No algorithm can replace the power of a story that inspires action, courage, or change. Machines can process stories, but they do not live them.
+
+
+
+The future will not belong to those who ask whether machines can think, but to those who understand how thinking should be guided.
+
+
+
+Motivation lies in understanding that humans are not losing relevance—they are being called to higher relevance. The presence of thinking machines removes excuses. When information is abundant, ignorance becomes a choice. When analysis is automated, poor decisions become unacceptable. Humans must rise to the level of wisdom their tools demand.
+
+
+
+Can machines really think? Yes, in their own way.
+
+Can they understand meaning? No.
+
+Can they replace human purpose? Never.
+
+
+
+The true danger is not thinking machines. The true danger is humans who stop thinking for themselves.
+
+
+
+This chapter leaves us with a powerful truth: machines thinking is not the end of human intelligence—it is the test of it. How humans respond will define whether technology becomes a force of progress or a reflection of our neglect.
+
+
+
+Thinking machines challenge humans to do what they have always done at their best—to think deeper, choose wiser, and lead with purpose.
+
+_________________________________________________
+
+Chapter 4: The Power of Human Vision Behind Technology
+
+
+
+Every powerful technology begins with an invisible force: human vision. Before a machine is built, before a line of code is written, before an algorithm learns, there is a human mind that dares to imagine something that does not yet exist. Technology is not born from machines—it is born from belief. Belief that a problem can be solved, belief that effort can be reduced, belief that the future can be better than the present.
+
+
+
+This chapter is about that belief.
+
+
+
+Human vision is the silent architect behind every thinking machine. Machines do not seek progress; humans do. Machines do not define goals; humans do. Machines do not care about impact; humans must. Without vision, technology is empty. With vision, it becomes transformative.
+
+
+
+Throughout history, progress has never been driven by resources alone, but by clarity of purpose. The same tools placed in different hands create different outcomes. One person sees a machine as a shortcut to profit. Another sees it as a pathway to service. The difference is not intelligence—it is intention.
+
+
+
+Vision is not about predicting the future. It is about deciding which future is worth building.
+
+
+
+Thinking machines magnify this truth. As technology becomes more powerful, the cost of poor vision increases. A small mistake, when scaled by intelligent systems, becomes a massive failure. A narrow goal, when optimized by machines, becomes a dangerous obsession. This is why human vision is no longer optional—it is essential.
+
+
+
+Motivation grows when we realize that vision is a skill, not a gift.
+
+
+
+Vision is built through observation, reflection, and courage. It requires the ability to look beyond immediate benefit and consider long-term impact. It requires asking difficult questions before easy ones. It requires the discipline to say no to possibilities that conflict with values.
+
+
+
+Machines can explore millions of options. Humans must decide which options should never be chosen.
+
+
+
+Behind every meaningful technological breakthrough stands someone who saw beyond limitations. They did not ask only “Can we build this?” They asked “Should we?” This second question is where vision lives. Without it, technology becomes directionless power.
+
+
+
+Inspiration comes from understanding that human vision gives technology its soul.
+
+
+
+Thinking machines can optimize processes, but they cannot define purpose. They can analyze what works, but they cannot decide what matters. They can improve efficiency, but they cannot choose significance. These decisions belong entirely to humans. And as machines grow more capable, the importance of these human decisions grows even greater.
+
+
+
+Vision demands responsibility. It demands ownership of outcomes, not excuses. When a system causes harm, the fault does not lie in the machine—it lies in the absence of thoughtful vision. Blaming technology is easy. Guiding it wisely is hard. Progress has always required courage.
+
+
+
+The power of human vision lies in its ability to balance possibility with restraint.
+
+
+
+Unlimited capability without ethical boundaries leads to destruction. History proves this repeatedly. The same intelligence that cures disease can create weapons. The same algorithms that improve lives can manipulate minds. Technology does not choose sides. Vision does.
+
+
+
+Motivational strength comes from accepting that humans are the guardians of direction.
+
+
+
+Human vision also transforms fear into opportunity. Many fear thinking machines because they imagine a future where humans are unnecessary. Vision reframes this fear into a challenge: how can machines make humans more human? How can technology free time for creativity, compassion, and leadership? How can intelligence be used not just to produce more, but to live better?
+
+
+
+These questions do not belong to engineers alone. They belong to every leader, teacher, policymaker, and citizen.
+
+
+
+Vision is not limited to those who build machines. It belongs to those who use them. A teacher using technology with vision creates empowerment. A leader using technology with vision creates trust. An organization using technology with vision creates sustainability. Without vision, technology creates dependency.
+
+
+
+Inspiration lies in realizing that vision multiplies impact.
+
+
+
+A single clear vision can guide thousands of decisions. Without vision, even intelligent systems produce chaos. This is why the future will not be led by those with the most advanced machines, but by those with the clearest values.
+
+
+
+Human vision also requires humility. It accepts that no vision is perfect, that learning is continuous, and that correction is necessary. Machines can adapt quickly, but humans must decide when adaptation is needed. Growth without reflection leads to drift.
+
+
+
+Thinking machines accelerate outcomes. Vision ensures those outcomes are meaningful.
+
+
+
+This chapter reminds us that technology does not move humanity forward by itself. It moves humanity faster—forward or backward—depending on who is guiding it. Speed is not progress. Direction is.
+
+
+
+Motivation deepens when we accept that vision is not about control, but about stewardship. Humans are not owners of technology’s future; they are caretakers of its influence. This mindset changes everything. It replaces exploitation with responsibility and ambition with service.
+
+
+
+The power of human vision is not measured by innovation alone, but by impact on human dignity.
+
+
+
+As machines become more intelligent, humans must become more intentional. Vision must expand beyond profit and convenience to include fairness, inclusion, and long-term well-being. These values cannot be automated. They must be chosen, protected, and defended.
+
+
+
+This is the true power behind technology—not intelligence, but intention.
+
+
+
+The chapter closes with a simple truth: thinking machines will follow the path humans set for them. If the path is shallow, outcomes will be empty. If the path is narrow, consequences will be severe. If the path is guided by vision, technology becomes a force for growth.
+
+
+
+Machines execute vision.
+
+Humans create it.
+
+
+
+And in that creation lies the real power behind every thinking machine.
+
+_________________________________________________
+
+Chapter 5: Fear or Opportunity — Changing the Mindset
+
+
+
+Every major transformation in human history has arrived with two companions: fear and opportunity. They appear together, yet only one can be chosen. Thinking machines are no different. For some, they symbolize loss—of jobs, relevance, control, and certainty. For others, they represent possibility—of growth, efficiency, creativity, and progress. The difference between these two perspectives is not intelligence or access to technology. It is mindset.
+
+
+
+Fear is a natural response to the unknown. When familiar patterns are disrupted, the human mind searches for stability. Thinking machines challenge deeply held beliefs about work, skill, and identity. They force uncomfortable questions: Will I be replaced? Will my knowledge become useless? Will my effort still matter? These fears are understandable, but they become dangerous when they freeze growth.
+
+
+
+Opportunity begins where fear ends.
+
+
+
+The mindset that sees only threat in technology is often rooted in a fixed view of human value. When worth is tied solely to routine skills or repetitive tasks, automation feels like erasure. But human value has never been about repetition. It has always been about adaptation. Those who survived and thrived across history were not the strongest or the fastest—they were the most flexible.
+
+
+
+Motivation grows when we remember this truth.
+
+
+
+Thinking machines do not remove opportunity; they expose where opportunity truly lies. They reveal which skills are outdated and which are essential. They shift focus from execution to understanding, from labor to leadership, from effort to insight. This shift is uncomfortable, but it is also empowering.
+
+
+
+Fear asks, What am I losing?
+
+Opportunity asks, What can I become?
+
+
+
+Changing mindset requires conscious effort. It requires questioning assumptions that once felt permanent. Education systems taught memorization; machines now outperform memory. Work cultures rewarded hours; machines now reward outcomes. Authority came from information; machines have made information universal. These changes do not diminish humans—they challenge them to evolve.
+
+
+
+Inspiration lies in embracing evolution rather than resisting it.
+
+
+
+A fearful mindset treats technology as an enemy. An opportunity-driven mindset treats it as a partner. Enemies must be fought. Partners must be understood. Understanding reduces fear. Knowledge replaces anxiety with clarity. Those who invest time in learning how thinking machines work gain confidence. Those who avoid understanding remain trapped in speculation.
+
+
+
+Confidence is built through competence.
+
+
+
+Opportunity does not mean blind optimism. It means informed courage. It means acknowledging risk while refusing paralysis. Every powerful tool carries danger. The answer has never been avoidance, but responsibility. Fire can burn or warm. Electricity can shock or illuminate. Thinking machines can mislead or empower. The outcome depends on how they are used and who is guiding them.
+
+
+
+Motivational strength comes from choosing agency over helplessness.
+
+
+
+Fear often exaggerates loss and ignores gain. Yes, some roles will disappear. They always have. But new roles will emerge—roles that demand creativity, ethical judgment, emotional intelligence, and strategic thinking. Machines can automate tasks, but they cannot automate purpose. Humans who align themselves with purpose will always find relevance.
+
+
+
+Opportunity belongs to learners.
+
+
+
+The most dangerous mindset in the age of thinking machines is not fear—it is complacency. Believing that past success guarantees future relevance is a silent trap. Technology does not respect experience alone; it rewards adaptability. Those who continuously learn will lead. Those who cling to outdated certainty will struggle.
+
+
+
+This is not a threat; it is an invitation.
+
+
+
+Changing mindset also requires redefining success. Success is no longer about knowing all the answers. It is about asking the right questions. It is about collaboration with tools that expand capability. It is about impact rather than effort. This shift liberates humans from perfectionism and invites growth.
+
+
+
+Inspiration deepens when we realize that mindset shapes destiny more than machinery ever could.
+
+
+
+Organizations, nations, and individuals who treat thinking machines as opportunities invest in education, ethics, and innovation. They build systems that empower people rather than replace them. They focus on augmentation, not elimination. Fear-driven approaches, in contrast, create resistance, stagnation, and inequality.
+
+
+
+The future is not decided by technology alone. It is decided by the collective mindset toward it.
+
+
+
+Fear narrows vision. Opportunity expands it. Fear asks for protection. Opportunity demands preparation. Fear seeks comfort. Opportunity demands courage. History consistently rewards the latter.
+
+
+
+Motivation arises when we choose growth over safety.
+
+
+
+Thinking machines will continue to advance. This is inevitable. What is not inevitable is how humans respond. A mindset anchored in fear will always feel behind. A mindset anchored in opportunity will always feel prepared.
+
+
+
+The shift begins internally. Before learning new skills, one must adopt a new attitude. Curiosity over judgment. Learning over denial. Engagement over avoidance. This inner change is more powerful than any external tool.
+
+
+
+Chapter 5 leaves us with a defining choice: fear or opportunity. Both are available. Both are natural. But only one leads forward.
+
+
+
+Technology does not decide the future.
+
+Mindset does.
+
+_________________________________________________
+
+Chapter 6: Machines That Learn, Humans Who Lead
+
+
+
+Learning is the heartbeat of intelligence. What separates a static system from a living one is the ability to grow through experience. When machines learned to learn, the world crossed a silent threshold. Systems no longer relied only on fixed instructions; they began to adapt, improve, and evolve. This moment did not reduce the role of humans—it clarified it. Machines may learn, but humans must lead.
+
+
+
+Machine learning is often misunderstood as independence. In reality, it is guided dependence. Machines learn within boundaries defined by humans. They learn from data chosen by humans. They learn toward goals set by humans. Their learning is powerful, but it is never neutral. It reflects priorities, assumptions, and values embedded at the start.
+
+
+
+Leadership begins where learning requires direction.
+
+
+
+Machines can absorb information at scale. They can detect patterns invisible to human eyes. They can improve performance through repetition without fatigue. These abilities are extraordinary, but they are incomplete. Learning without leadership risks optimization without meaning. A system can become extremely good at the wrong objective.
+
+
+
+Motivation grows when we realize that leadership is not threatened by learning machines—it is demanded by them.
+
+
+
+Human leadership is not about controlling every action. It is about setting vision, values, and limits. Leaders decide what success means. They decide what trade-offs are acceptable. They decide when efficiency must give way to fairness, and speed must yield to safety. Machines cannot make these decisions because they do not understand consequence beyond metrics.
+
+
+
+True leadership operates beyond numbers.
+
+
+
+As machines learn faster, humans must think deeper. Surface-level decisions are no longer sufficient. Leaders must anticipate second-order effects—the consequences of consequences. A learning system may optimize productivity while quietly increasing inequality. It may improve accuracy while reducing transparency. Without human leadership, learning becomes blind progress.
+
+
+
+Inspiration lies in recognizing that wisdom must guide intelligence.
+
+
+
+Humans who lead in the age of thinking machines do not compete with algorithms. They collaborate with them. They ask better questions, challenge outputs, and apply judgment where data ends. They understand that machine recommendations are inputs, not commands.
+
+
+
+Leadership also requires humility. Humans must accept that machines can be right more often in certain domains. Rejecting evidence out of ego weakens leadership. Trusting machines blindly weakens it even more. Balance is the mark of maturity.
+
+
+
+Motivational strength comes from mastering this balance.
+
+
+
+Learning machines expose an uncomfortable truth: many human decisions were never as rational as assumed. Bias, habit, and tradition often guided choices. When machines reveal better patterns, leaders are challenged to let go of outdated authority. This is not loss of power; it is refinement of it.
+
+
+
+Authority shifts from certainty to credibility.
+
+
+
+Humans who lead effectively focus on qualities machines lack: empathy, ethics, context, and long-term vision. Machines can learn what happened. Humans must decide what should happen next. Machines can predict outcomes. Humans must choose which outcomes align with values.
+
+
+
+This division of roles is not a weakness—it is a strength.
+
+
+
+Leadership in this era is also about protection. Learning systems can unintentionally reinforce bias, invade privacy, or create dependence. Leaders must act as guardians, ensuring that progress does not come at the cost of dignity. This responsibility cannot be automated. It requires conscience.
+
+
+
+Inspiration deepens when leadership is seen as service rather than control.
+
+
+
+Machines that learn also change how humans learn. Education shifts from memorization to critical thinking. Training shifts from instruction to interpretation. Leaders must create environments where humans continuously grow alongside machines. Stagnant cultures fall behind, regardless of technology.
+
+
+
+Motivation lies in building learning organizations, not just intelligent systems.
+
+
+
+The most effective leaders are not those who know everything, but those who remain curious. They question outputs, explore alternatives, and encourage dialogue between human insight and machine analysis. They treat learning machines as advisors, not authorities.
+
+
+
+This mindset transforms fear into confidence.
+
+
+
+As machines become better learners, the cost of poor leadership increases. A flawed vision, when amplified by learning systems, spreads faster and deeper. Leadership therefore becomes not just important, but critical. The future will not be shaped by the smartest machines, but by the wisest leaders.
+
+
+
+Machines that learn require humans who lead with clarity, courage, and compassion.
+
+
+
+This chapter affirms a powerful truth: learning multiplies power, but leadership determines direction. Without leadership, intelligence drifts. With leadership, intelligence serves purpose.
+
+
+
+Machines will continue to learn.
+
+Humans must continue to lead.
+
+
+
+And in that partnership lies the promise of a future where progress is not only intelligent, but meaningful.
+
+_________________________________________________
+
+Chapter 7: Ethics, Responsibility, and the Human Touch
+
+
+
+As thinking machines grow more capable, a quiet but profound question moves to the center of progress: Just because we can, should we? This question does not belong to machines. It belongs to humans. Intelligence without ethics is power without direction, and responsibility without compassion is authority without humanity. In the age of thinking machines, the human touch becomes more important, not less.
+
+
+
+Machines operate on logic, probability, and optimization. They do not understand right or wrong. They do not feel guilt, empathy, or moral conflict. They do not pause to consider dignity or fairness unless humans build those considerations into them. Ethics, therefore, cannot be automated. They must be chosen, defended, and applied by humans at every stage of technological development.
+
+
+
+This is where responsibility begins.
+
+
+
+Responsibility is often misunderstood as control. In reality, it is ownership of consequences. When a system causes harm, responsibility does not disappear into code. It returns to the humans who designed, deployed, and approved it. Blaming machines is an escape from accountability. Leadership demands the courage to stand behind outcomes, both positive and negative.
+
+
+
+Motivation grows when we accept responsibility as a form of strength, not burden.
+
+
+
+Ethical thinking requires slowing down in a world obsessed with speed. Machines reward efficiency. Markets reward scale. But ethics reward reflection. Not every problem that can be solved should be solved immediately. Not every process that can be optimized should be. The human touch is the ability to pause and ask whether progress aligns with values.
+
+
+
+This pause is not weakness. It is wisdom.
+
+
+
+Thinking machines can make decisions that affect lives—who gets a loan, who receives medical attention, who is monitored, who is ignored. These decisions carry moral weight. Data may inform them, but values must guide them. Fairness, transparency, and inclusion are not technical features; they are ethical commitments.
+
+
+
+Inspiration lies in understanding that ethics protect humanity from its own power.
+
+
+
+The human touch is often dismissed as inefficient, emotional, or subjective. Yet these qualities are precisely what protect against harm. Empathy recognizes suffering that data cannot measure. Compassion considers context that algorithms overlook. Moral judgment balances rules with humanity.
+
+
+
+Machines can enforce rules. Humans must interpret them.
+
+
+
+Responsibility also means anticipating misuse. Powerful tools attract misuse as much as innovation. Ethical leadership does not wait for damage to occur; it anticipates risk and designs safeguards. This requires imagination, humility, and courage—the willingness to limit capability in favor of safety.
+
+
+
+Motivational strength comes from choosing restraint in the face of temptation.
+
+
+
+Ethics in the age of thinking machines is not about rejecting technology. It is about humanizing it. Technology shaped by ethics becomes a force for trust. Technology driven only by competition becomes a source of fear. Trust is fragile. Once broken, it is difficult to restore. Ethical choices today shape public confidence tomorrow.
+
+
+
+The human touch also ensures inclusion. Machines trained on incomplete or biased data can silently exclude entire groups. Humans must actively correct this, not reactively explain it. Inclusion does not emerge from algorithms by accident. It requires deliberate attention.
+
+
+
+Inspiration deepens when we see ethics as a form of respect.
+
+
+
+Responsibility extends beyond developers and leaders. Users share it too. How technology is adopted, questioned, and challenged matters. Passive acceptance is as dangerous as reckless innovation. A society that values ethics encourages dialogue, transparency, and accountability.
+
+
+
+Ethics thrive where questions are allowed.
+
+
+
+The age of thinking machines tests humanity’s maturity. Power has arrived faster than wisdom. The challenge is not technological—it is moral. Will humans use intelligence to dominate or to serve? Will efficiency replace empathy, or will empathy guide efficiency?
+
+
+
+Motivation arises when we choose the higher path.
+
+
+
+The human touch is not nostalgia. It is necessity. In a world where machines can simulate conversation, only humans can offer genuine understanding. In a world where systems can predict behavior, only humans can forgive it. These qualities define civilization.
+
+
+
+Chapter 7 reminds us that the future does not belong to the most intelligent systems, but to the most ethical societies. Responsibility is the price of power. Ethics are the compass that prevents progress from losing its way.
+
+
+
+Machines can assist judgment.
+
+Humans must carry conscience.
+
+
+
+And as thinking machines reshape the world, the human touch remains the force that keeps it humane.
+
+_________________________________________________
+
+Chapter 8: Breaking Limits — When Technology Inspires Humanity
+
+
+
+Limits have always shaped human progress. Some limits protect, others restrain, and many exist only because they have never been challenged. Technology has a long history of breaking limits that once felt permanent. Thinking machines continue this tradition—not by replacing human potential, but by revealing how much more is possible when imagination meets capability.
+
+
+
+This chapter is about inspiration born from expansion.
+
+
+
+For generations, humans accepted constraints of time, distance, memory, and scale. Decisions were slow because information was scarce. Solutions were limited because patterns were hidden. Creativity was restricted by effort. Technology began to loosen these constraints, but thinking machines shattered them. Suddenly, complexity became manageable. Problems once considered too large could be approached with confidence.
+
+
+
+Inspiration grows when limits stop being walls and start becoming doors.
+
+
+
+Breaking limits is not about excess. It is about reach. Technology extends human reach into spaces previously inaccessible—medical diagnosis beyond individual expertise, education beyond geography, discovery beyond human lifespan. Machines enable humans to act at a scale that matches their ideas.
+
+
+
+Yet the true inspiration lies not in what machines can do, but in what humans dare to attempt because of them.
+
+
+
+When limits fall, expectations rise. Average becomes unacceptable. Guesswork gives way to evidence. Excuses fade in the presence of capability. This can feel intimidating, but it is also empowering. It pushes humanity toward excellence.
+
+
+
+Motivation is born when we realize that expanded tools demand expanded thinking.
+
+
+
+Breaking limits also exposes hidden potential. People once excluded by barriers of access, language, or ability find new voice through technology. Thinking machines can translate, adapt, and personalize. When guided wisely, they become instruments of inclusion. Opportunity spreads where limitation once dominated.
+
+
+
+This is technology at its best—not dominating humanity, but uplifting it.
+
+
+
+Inspiration also comes from confronting new limits. Every broken boundary reveals another. Technology does not end challenge; it redefines it. Once speed is solved, meaning becomes the challenge. Once information is abundant, wisdom becomes the challenge. Once prediction is possible, responsibility becomes the challenge.
+
+
+
+Progress never removes the need for growth.
+
+
+
+Breaking limits without reflection leads to emptiness. Unlimited capability without purpose results in confusion. That is why inspiration must accompany innovation. Machines can show what is possible. Humans must decide what is worthwhile.
+
+
+
+Motivational strength lies in choosing depth over excess.
+
+
+
+Thinking machines inspire humanity by forcing a redefinition of effort. Hard work is no longer about repetition. It is about creativity, judgment, and synthesis. The human role shifts from doing more to thinking better. This shift honors intelligence in its highest form.
+
+
+
+Technology becomes a mirror, reflecting both ambition and intention.
+
+
+
+When humans see machines accomplish tasks once thought impossible, belief changes. Minds open. Fear fades. Confidence grows. This psychological shift may be the most powerful limit broken of all—the limit of self-doubt.
+
+
+
+Inspiration deepens when belief expands.
+
+
+
+Breaking limits also requires courage. Every leap forward disrupts comfort. Resistance is natural. But stagnation is more dangerous than disruption. History remembers those who embraced change with purpose, not those who clung to familiarity.
+
+
+
+Motivation grows when we choose growth over certainty.
+
+
+
+This chapter reminds us that technology is not the end of human aspiration—it is its amplifier. Machines do not replace dreams; they test how boldly humans can dream. The real limit is not technical capability, but imagination guided by responsibility.
+
+
+
+Thinking machines break limits of scale and speed. Humans must break limits of mindset and vision.
+
+
+
+When technology inspires humanity, progress becomes meaningful. Capability gains direction. Innovation gains purpose.
+
+
+
+Limits will continue to fall. The question is not whether technology will advance, but whether humanity will rise with it.
+
+
+
+And that rise begins with the courage to believe that the future can be better—and the willingness to shape it wisely.
+
+_________________________________________________
+
+Chapter 9: The Future Workforce — Humans and Machines Together
+
+
+
+Work has always been a reflection of human needs and available tools. When tools change, work changes. Thinking machines are transforming the nature of work more rapidly than any technology before them. This transformation is often framed as a battle—humans versus machines. This framing is flawed. The future of work is not about replacement, but about partnership.
+
+
+
+This chapter is about coexistence with purpose.
+
+
+
+Machines excel at consistency, speed, and scale. Humans excel at creativity, empathy, judgment, and adaptability. The future workforce emerges where these strengths meet. Jobs will not disappear simply because machines arrive. They will evolve because the nature of value evolves.
+
+
+
+Motivation grows when we stop asking which jobs will vanish and start asking which skills will matter.
+
+
+
+The most valuable roles of the future will not be defined by tasks, but by impact. Tasks can be automated. Impact cannot. Humans who understand systems, interpret results, guide strategy, and uphold ethics will remain essential. Machines can support decisions, but humans must own them.
+
+
+
+The workforce of the future rewards thinkers, not just doers.
+
+
+
+Adaptability becomes the core skill. Careers will no longer follow straight lines. Continuous learning replaces fixed expertise. This reality can feel unstable, but it is also liberating. Individuals are no longer trapped by early choices. Growth becomes lifelong.
+
+
+
+Inspiration lies in seeing change as opportunity rather than threat.
+
+
+
+Human–machine collaboration also redefines productivity. Productivity is no longer about doing more alone. It is about achieving more together. A single individual, supported by intelligent systems, can create impact once reserved for large teams. This democratization of capability empowers innovation at every level.
+
+
+
+Motivational strength comes from embracing collaboration over competition.
+
+
+
+The future workforce also demands emotional intelligence. As machines handle logic-heavy tasks, human interactions become more important. Trust, communication, leadership, and empathy gain value. Technology cannot replace human connection. It amplifies the need for it.
+
+
+
+Work becomes more human, not less.
+
+
+
+Organizations must evolve as well. Rigid hierarchies struggle in a world of rapid change. Agile structures thrive. Learning cultures outperform static ones. Leaders must invest not just in technology, but in people who can grow with it.
+
+
+
+Inspiration grows when people are seen as assets, not costs.
+
+
+
+Education systems must shift focus. Memorization fades. Critical thinking, creativity, and ethical reasoning rise. Preparing the future workforce is not about teaching tools—it is about teaching adaptability.
+
+
+
+Machines will change. Learning must continue.
+
+
+
+The partnership between humans and machines also raises questions of fairness. Access to technology shapes opportunity. A future workforce that benefits only a few risks deep inequality. Inclusion must be intentional. Training, reskilling, and support are responsibilities, not options.
+
+
+
+Motivation arises when progress is shared.
+
+
+
+This chapter emphasizes a powerful truth: the future of work is not predetermined. It is designed by choices made today. Investment in learning, ethics, and collaboration determines whether technology creates empowerment or division.
+
+
+
+Humans and machines together represent the highest potential of progress—when intelligence is multiplied and purpose is preserved.
+
+
+
+Machines will work.
+
+Humans will lead, connect, and decide.
+
+
+
+And in that partnership, the future workforce finds not just efficiency, but meaning.
+
+_________________________________________________
+
+Chapter 10: Where Is the Limit? The Answer Lies Within Us
+
+
+
+Every journey reaches a moment of reflection. After exploring intelligence, machines, fear, leadership, ethics, limits, and collaboration, the final question returns—Where is the limit? Many expect the answer to be found in technology: in processing power, data, or algorithms. But the true limit has never lived inside machines. It lives within humans.
+
+
+
+This chapter is about responsibility, choice, and self-belief.
+
+
+
+Thinking machines are tools of expansion. They stretch speed, memory, and scale beyond human capability. Yet no machine has ever decided why it exists. No algorithm has ever chosen a value to defend. No system has ever taken moral responsibility for its impact. These decisions remain human.
+
+
+
+The limit is not what machines can do.
+
+The limit is what humans are willing to imagine, learn, and protect.
+
+
+
+History teaches a consistent lesson: technology moves forward whether humans are ready or not. What determines outcome is not capability, but character. Societies that pair innovation with wisdom thrive. Those that chase power without purpose struggle.
+
+
+
+Motivation grows when we accept that progress begins inside the human mind.
+
+
+
+Limits appear when fear replaces curiosity. When comfort replaces growth. When short-term gain replaces long-term vision. Machines do not create these limits. Humans do. And because humans create them, humans can remove them.
+
+
+
+The most dangerous limit is believing that the future is out of our control.
+
+
+
+Thinking machines challenge humanity to mature. They demand clearer values, stronger ethics, deeper learning, and more conscious leadership. They expose weaknesses not to shame, but to correct. The presence of intelligent machines removes excuses. When tools are powerful, responsibility becomes unavoidable.
+
+
+
+Inspiration lies in rising to that responsibility.
+
+
+
+The future does not require humans to become machines. It requires humans to become more human—more thoughtful, more compassionate, more intentional. Machines can handle complexity. Humans must handle meaning.
+
+
+
+This is the ultimate division of roles.
+
+
+
+The limit is not intelligence. It is wisdom. Not speed, but direction. Not automation, but intention. These qualities cannot be downloaded or optimized. They must be cultivated.
+
+
+
+Motivational strength comes from self-awareness.
+
+
+
+Each individual plays a role. You do not need to invent technology to shape its impact. You shape it by how you use it, question it, and guide it. Awareness is influence. Choice is power.
+
+
+
+The future is not written by machines. It is written by humans using machines.
+
+
+
+When humanity aligns capability with conscience, progress becomes sustainable. When it ignores values, progress becomes fragile. Thinking machines magnify both outcomes. They do not decide which one prevails.
+
+
+
+The answer to “Where is the limit?” is both simple and demanding.
+
+
+
+The limit is our willingness to learn continuously.
+
+The limit is our courage to change outdated thinking.
+
+The limit is our commitment to ethics over convenience.
+
+The limit is our belief in purposeful progress.
+
+
+
+Remove these limits, and technology becomes a force for good.
+
+
+
+This chapter closes not with a warning, but with a call. A call to think deeply, act responsibly, and lead consciously. Thinking machines are not the final chapter of human intelligence. They are the mirror that reveals what humanity chooses to become.
+
+
+
+The answer lies within us.
+
+_________________________________________________
+
+Anurag K Reddy, Hyderabad Telangana
+
+
+
+    </script>
+
+    <!-- 1. TOP UTILITY BAR (DATE & TIME) -->
+    <div class="top-utility-bar">
+        <div class="utility-left">
+            <span class="utility-badge">100% FREE DIGITAL LIBRARY</span>
+            <span>Read & Listen Hindi & English E-Books Online Anytime</span>
+        </div>
+        <div class="top-utility-item">
+            <i class="fa-regular fa-clock"></i>
+            <span id="liveDateTime">Loading Date & Time...</span>
+        </div>
+    </div>
+
+    <!-- 2. MAIN STICKY HEADER -->
+    <header class="main-header">
+        <div class="header-inner">
+            <a href="https://www.manie-book.online/" id="headerLogoLink" class="site-logo">
+                <img id="siteLogoImg" src="" alt="Mani E-Book Logo">
+            </a>
+
+            <div class="nav-right-group">
+                <nav>
+                    <ul class="navbar-links" id="navbarLinks" aria-label="Main navigation">
+                        <li class="mobile-nav-close-row">
+                            <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close navigation">
+                                <i class="fa-solid fa-xmark"></i>
+                            </button>
+                        </li>
+                        <li><a href="https://www.manie-book.online/">Home</a></li>
+                        <li><a href="https://www.manie-book.online/about.html">About Us</a></li>
+                        <li><a href="https://www.manie-book.online/authors.html">Authors</a></li>
+                        <li><a href="https://www.manie-book.online/team.html">Our Team</a></li>
+                        <li><a href="https://www.manie-book.online/upload.html">Become A Author</a></li>
+                        <li><a href="https://www.manie-book.online/disclaimer.html">Disclaimer</a></li>
+                    </ul>
+                </nav>
+
+                <button class="saved-shelf-btn" onclick="openSavedShelf()" title="Your Saved Books">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span>My Shelf</span>
+                    <span class="saved-count-pill" id="savedCountBadge">0</span>
+                </button>
+
+                <button class="mobile-menu-toggle" onclick="toggleMobileNav()" aria-label="Toggle Menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE -->
+    <section class="full-bleed-header-banner" aria-label="Book Header Banner">
+        <img id="topHeaderBannerImg" src="" alt="Mani E-Book Header Banner">
+    </section>
+
+    <!-- 4. FULL-SCREEN BORDERED CONTENT SECTION -->
+    <main class="reader-main-wrapper">
+        <div class="reader-border-box theme-white" id="readerBorderBox">
+            <div class="reader-controls-bar">
+                <div class="ai-voice-toolbar" title="Listen Full Content in Clear AI Voice (Hindi & English)">
+                    <button type="button" class="ai-voice-btn" id="aiVoiceToggleBtn" onclick="toggleAIVoice()">
+                        <i class="fa-solid fa-volume-high" id="aiVoiceIcon"></i>
+                        <span id="aiVoiceLabel">Listen E-Book</span>
+                    </button>
+
+                    <div class="ai-audio-wave" id="aiAudioWave" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                    </div>
+
+                    <select id="aiVoiceRateSelect" class="ai-speed-select" onchange="changeAIVoiceSpeed()" title="Voice Speed">
+                        <option value="0.85">0.85x</option>
+                        <option value="1" selected>1.0x</option>
+                        <option value="1.15">1.15x</option>
+                        <option value="1.3">1.3x</option>
+                    </select>
+
+                    <button type="button" class="ai-voice-stop-btn" id="aiVoiceStopBtn" onclick="stopAIVoice(true)" title="Stop Voice">
+                        <i class="fa-solid fa-stop"></i> Stop
+                    </button>
+
+                    <span class="ai-voice-status-text" id="aiVoiceStatus">Listen Hindi &amp; English Voice</span>
+                </div>
+
+                <div class="theme-switcher-wrapper">
+                    <div class="desktop-theme-boxes" role="group" aria-label="Reading Theme">
+                        <button type="button" class="theme-box-btn box-white active-theme" id="themeBtnWhite" onclick="setReaderTheme('white')">
+                            <i class="fa-regular fa-sun"></i> White
+                        </button>
+                        <button type="button" class="theme-box-btn box-cream" id="themeBtnCream" onclick="setReaderTheme('cream')">
+                            <i class="fa-solid fa-book-open"></i> Cream
+                        </button>
+                        <button type="button" class="theme-box-btn box-dark" id="themeBtnDark" onclick="setReaderTheme('dark')">
+                            <i class="fa-solid fa-moon"></i> Dark
+                        </button>
+                    </div>
+
+                    <select id="mobileThemeDropdown" class="mobile-theme-dropdown" onchange="setReaderTheme(this.value)" aria-label="Select Reading Theme">
+                        <option value="white" selected>Theme: White</option>
+                        <option value="cream">Theme: Cream</option>
+                        <option value="dark">Theme: Dark</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- AUTO-FORMATTED LEFT-ALIGNED CONTENT AREA -->
+            <article class="story-content-area" id="storyContentArea">
+                <div class="story-book-header">
+                    <!-- Title & Views automatic BOOK_SETTINGS se load honge -->
+                    <h1 class="story-book-title" data-book-title></h1>
+                    <div class="story-book-meta">
+                        <span><i class="fa-solid fa-eye" style="color:#f17329;"></i> <span data-book-views></span> Views</span>
+                        <span><i class="fa-solid fa-language" style="color:#2563eb;"></i> Listen Hindi &amp; English Voice</span>
+                    </div>
+                </div>
+
+                <div id="formattedStoryBody"></div>
+
+                <div class="story-end-bar">
+                    <div style="font-weight:700; font-size:14px;">&copy; Mani E-Book Digital Edition</div>
+                    <button type="button" class="story-share-btn" onclick="shareThisBook()">
+                        <i class="fa-solid fa-share-nodes"></i> Share This Book
+                    </button>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- SAVED SHELF MODAL -->
+    <div class="lib-overlay" id="savedShelfOverlay" onclick="closeSavedShelf()">
+        <div class="lib-popup" onclick="event.stopPropagation()">
+            <span class="lib-close" onclick="closeSavedShelf()">&times;</span>
+            <h3 style="margin-bottom: 8px; color: #1e3a8a;"><i class="fa-solid fa-bookmark" style="color:#f17329;"></i> My Saved Reading Shelf</h3>
+            <p style="font-size:13px; color:#64748b; margin-bottom:14px;">Click below to bookmark this book anytime.</p>
+            <div id="savedShelfBody" style="padding:14px; border:1px solid #e2e8f0; border-radius:12px;"></div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Mani E-Book. All Rights Reserved.</p>
+        <p>Read Free Books Anytime, Anywhere</p>
+    </footer>
+
+    <div id="maniToast" class="mani-toast" role="status" aria-live="polite"></div>
+
+    <script>
+        /* ================= SINGLE-SOURCE SYNC FOR BOOK TITLE & VIEWS ================= */
+        function syncBookSettings() {
+            const title = (BOOK_SETTINGS.bookTitle || "").trim();
+            const views = (BOOK_SETTINGS.bookViews || "").trim();
+
+            document.querySelectorAll('[data-book-title]').forEach(el => {
+                el.textContent = title;
+            });
+
+            document.querySelectorAll('[data-book-views]').forEach(el => {
+                el.textContent = views;
+            });
+
+            const bannerEl = document.getElementById('topHeaderBannerImg');
+            if (bannerEl && BOOK_SETTINGS.headerBannerUrl) bannerEl.src = BOOK_SETTINGS.headerBannerUrl;
+
+            const logoEl = document.getElementById('siteLogoImg');
+            if (logoEl && BOOK_SETTINGS.siteLogoUrl) logoEl.src = BOOK_SETTINGS.siteLogoUrl;
+
+            document.title = title ? `${title} | Mani E-Book` : "Mani E-Book | Digital Reader";
+        }
+        syncBookSettings();
+
+        /* ================= LIVE DATE & TIME ================= */
+        function updateLiveClock() {
+            const now = new Date();
+            const clockEl = document.getElementById('liveDateTime');
+            if (clockEl) {
+                clockEl.textContent = now.toLocaleString('en-IN', {
+                    weekday: 'short',
+                    day: '2-digit',
+                    month: 'short',
+                    year: 'numeric',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                    second: '2-digit',
+                    hour12: true
+                });
+            }
+        }
+        setInterval(updateLiveClock, 1000);
+        updateLiveClock();
+
+        /* ================= MOBILE NAVIGATION ================= */
+        function toggleMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            const isOpen = nav.classList.toggle('open');
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', String(isOpen));
+        }
+
+        function closeMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            if (nav) nav.classList.remove('open');
+            document.body.style.overflow = '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', 'false');
+        }
+
+        /* ================= TOAST NOTIFICATION ================= */
+        let toastTimer = null;
+        function showManiToast(message) {
+            const toast = document.getElementById('maniToast');
+            if (!toast) return;
+            toast.innerHTML = `<i class="fa-solid fa-circle-check" style="color:#4ade80;"></i> <span>${message}</span>`;
+            toast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove('show'), 2800);
+        }
+
+        /* ================= THEME SWITCHER ================= */
+        function setReaderTheme(themeName) {
+            const box = document.getElementById('readerBorderBox');
+            if (!box) return;
+
+            box.classList.remove('theme-white', 'theme-cream', 'theme-dark');
+            if (themeName === 'cream') box.classList.add('theme-cream');
+            else if (themeName === 'dark') box.classList.add('theme-dark');
+            else {
+                themeName = 'white';
+                box.classList.add('theme-white');
+            }
+
+            const btnWhite = document.getElementById('themeBtnWhite');
+            const btnCream = document.getElementById('themeBtnCream');
+            const btnDark = document.getElementById('themeBtnDark');
+            if (btnWhite) btnWhite.classList.toggle('active-theme', themeName === 'white');
+            if (btnCream) btnCream.classList.toggle('active-theme', themeName === 'cream');
+            if (btnDark) btnDark.classList.toggle('active-theme', themeName === 'dark');
+
+            const mobileSelect = document.getElementById('mobileThemeDropdown');
+            if (mobileSelect && mobileSelect.value !== themeName) {
+                mobileSelect.value = themeName;
+            }
+        }
+
+        /* ================= MY SHELF BOOKMARK SYSTEM ================= */
+        function isCurrentBookSaved() {
+            try {
+                const list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                return list.includes(BOOK_SETTINGS.bookTitle);
+            } catch (e) {
+                return false;
+            }
+        }
+
+        function updateSavedBadge() {
+            const badge = document.getElementById('savedCountBadge');
+            if (badge) badge.textContent = isCurrentBookSaved() ? '1' : '0';
+        }
+
+        function toggleCurrentBookSave() {
+            try {
+                let list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                if (list.includes(BOOK_SETTINGS.bookTitle)) {
+                    list = list.filter(t => t !== BOOK_SETTINGS.bookTitle);
+                    showManiToast('Removed from My Shelf');
+                } else {
+                    list.push(BOOK_SETTINGS.bookTitle);
+                    showManiToast('Saved to My Shelf!');
+                }
+                localStorage.setItem('maniEbookSingleSaved', JSON.stringify(list));
+            } catch (e) {}
+            updateSavedBadge();
+            openSavedShelf();
+        }
+
+        function openSavedShelf() {
+            const body = document.getElementById('savedShelfBody');
+            const saved = isCurrentBookSaved();
+            body.innerHTML = `
+                <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; text-align:left;">
+                    <img src="${BOOK_SETTINGS.coverImageUrl}" alt="${BOOK_SETTINGS.bookTitle}" style="width:52px; height:76px; object-fit:cover; border-radius:6px;">
+                    <div style="flex:1;">
+                        <div style="font-weight:800; color:#0f172a; font-size:14px;">${BOOK_SETTINGS.bookTitle}</div>
+                        <div style="font-size:12px; color:#64748b; margin-top:2px;"><i class="fa-solid fa-eye" style="color:#f17329;"></i> ${BOOK_SETTINGS.bookViews} Views</div>
+                    </div>
+                    <button type="button" onclick="toggleCurrentBookSave()" style="padding:8px 14px; border-radius:8px; border:none; background:${saved ? '#dc2626' : '#1e3a8a'}; color:#fff; font-weight:700; font-size:12px; cursor:pointer;">
+                        ${saved ? 'Remove' : 'Save Book'}
+                    </button>
+                </div>
+            `;
+            document.getElementById('savedShelfOverlay').style.display = 'flex';
+        }
+
+        function closeSavedShelf() {
+            document.getElementById('savedShelfOverlay').style.display = 'none';
+        }
+        updateSavedBadge();
+
+        /* ================= AUTO-FORMATTER FOR RAW SIMPLE CONTENT ================= */
+        let formattedBlocks = [];
+
+        function escapeHTML(str) {
+            return str
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function buildFormattedStoryContent() {
+            const rawScript = document.getElementById('rawBookStoryText');
+            const container = document.getElementById('formattedStoryBody');
+            if (!rawScript || !container) return;
+
+            const rawText = rawScript.textContent || '';
+            const lines = rawText
+                .split(/\r?\n/)
+                .map(line => line.trim())
+                .filter(line => line.length > 0);
+
+            container.innerHTML = '';
+            formattedBlocks = [];
+
+            lines.forEach((line, index) => {
+                if (index === 0 && /^\d+[kKmM]?\s*Views$/i.test(line)) {
+                    return;
+                }
+
+                if (/^[_\-*=]{5,}$/.test(line)) {
+                    const hr = document.createElement('hr');
+                    hr.className = 'story-divider';
+                    container.appendChild(hr);
+                    return;
+                }
+
+                const isChapterHeading = /^(अध्याय\s*[-–—:.\d]*|chapter\s*[-–—:.\d]*)/i.test(line);
+
+                let el;
+                if (isChapterHeading) {
+                    el = document.createElement('h2');
+                    el.className = 'story-chapter-heading';
+                    el.innerHTML = escapeHTML(line);
+                } else {
+                    el = document.createElement('p');
+                    el.className = 'story-paragraph';
+                    el.innerHTML = escapeHTML(line);
+                }
+
+                const blockIndex = formattedBlocks.length;
+                el.setAttribute('data-block-index', String(blockIndex));
+                container.appendChild(el);
+
+                formattedBlocks.push({
+                    index: blockIndex,
+                    text: line,
+                    element: el
+                });
+            });
+        }
+
+        buildFormattedStoryContent();
+
+        function shareThisBook() {
+            const pageUrl = window.location.href;
+            const shareText = `पढ़ें "${BOOK_SETTINGS.bookTitle}" पूरी किताब मुफ्त में Mani E-Book पर: ${pageUrl}`;
+            if (navigator.share) {
+                navigator.share({
+                    title: BOOK_SETTINGS.bookTitle,
+                    text: shareText,
+                    url: pageUrl
+                }).catch(() => {});
+            } else if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(shareText).then(() => {
+                    showManiToast('Book link copied! Share with your friends.');
+                });
+            } else {
+                showManiToast('Share link ready: ' + pageUrl);
+            }
+        }
+
+        /* ================= ZERO-ERROR AI VOICE ENGINE ================= */
+        const voiceEngine = {
+            isPlaying: false,
+            isPaused: false,
+            sentenceQueue: [],
+            currentIndex: 0,
+            sessionToken: 0,
+            keepAliveTimer: null,
+            voices: []
+        };
+
+        function loadSystemVoices() {
+            if (!('speechSynthesis' in window)) return;
+            const list = window.speechSynthesis.getVoices();
+            if (list && list.length > 0) {
+                voiceEngine.voices = list;
+            }
+        }
+
+        if ('speechSynthesis' in window) {
+            loadSystemVoices();
+            window.speechSynthesis.onvoiceschanged = loadSystemVoices;
+        }
+
+        function detectTextLanguage(text) {
+            const hindiChars = text.match(/[\u0900-\u097F]/g) || [];
+            const englishChars = text.match(/[A-Za-z]/g) || [];
+            return hindiChars.length >= englishChars.length ? 'hi-IN' : 'en-IN';
+        }
+
+        function getBestVoiceForLang(langCode) {
+            if (!voiceEngine.voices || voiceEngine.voices.length === 0) {
+                loadSystemVoices();
+            }
+            const voices = voiceEngine.voices || [];
+            if (voices.length === 0) return null;
+
+            const isHindi = langCode.startsWith('hi');
+            const preferredNames = isHindi
+                ? ['natural', 'neural', 'swara', 'madhur', 'google हिन्दी', 'google hindi', 'hindi', 'hi-in', 'lekha', 'hemant', 'kalpana']
+                : ['natural', 'neural', 'aria', 'jenny', 'guy', 'neerja', 'prabhat', 'google uk english', 'google us english', 'samantha', 'daniel', 'en-in', 'en-us', 'en-gb'];
+
+            for (const kw of preferredNames) {
+                const match = voices.find(v => {
+                    const nameLow = (v.name || '').toLowerCase();
+                    const langLow = (v.lang || '').toLowerCase();
+                    const langOk = isHindi ? langLow.startsWith('hi') : langLow.startsWith('en');
+                    return langOk && nameLow.includes(kw);
+                });
+                if (match) return match;
+            }
+
+            const fallback = voices.find(v => (v.lang || '').toLowerCase().startsWith(isHindi ? 'hi' : 'en'));
+            return fallback || voices[0];
+        }
+
+        function buildSentenceQueue() {
+            const queue = [];
+            for (const block of formattedBlocks) {
+                const cleaned = block.text
+                    .replace(/[—–]+/g, ', ')
+                    .replace(/\s+/g, ' ')
+                    .trim();
+                if (!cleaned) continue;
+
+                const sentences = cleaned.match(/[^।.!?]+[।.!?]*|[^।.!?]+$/g) || [cleaned];
+                for (let s of sentences) {
+                    s = s.trim();
+                    if (!s) continue;
+                    if (s.length <= 155) {
+                        queue.push({ text: s, blockIndex: block.index });
+                    } else {
+                        const parts = s.split(/([,;:])/);
+                        let buf = '';
+                        for (const p of parts) {
+                            if ((buf + p).length > 155 && buf.trim().length > 0) {
+                                queue.push({ text: buf.trim(), blockIndex: block.index });
+                                buf = p;
+                            } else {
+                                buf += p;
+                            }
+                        }
+                        if (buf.trim()) {
+                            queue.push({ text: buf.trim(), blockIndex: block.index });
+                        }
+                    }
+                }
+            }
+            return queue;
+        }
+
+        function highlightCurrentBlock(blockIndex) {
+            document.querySelectorAll('.speaking-now').forEach(el => el.classList.remove('speaking-now'));
+            if (blockIndex === null || blockIndex === undefined) return;
+            const block = formattedBlocks[blockIndex];
+            if (block && block.element) {
+                block.element.classList.add('speaking-now');
+                const rect = block.element.getBoundingClientRect();
+                const inView = rect.top >= 90 && rect.bottom <= (window.innerHeight - 60);
+                if (!inView) {
+                    block.element.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+            }
+        }
+
+        function updateAIVoiceUI() {
+            const btn = document.getElementById('aiVoiceToggleBtn');
+            const icon = document.getElementById('aiVoiceIcon');
+            const label = document.getElementById('aiVoiceLabel');
+            const wave = document.getElementById('aiAudioWave');
+            const stopBtn = document.getElementById('aiVoiceStopBtn');
+            const statusText = document.getElementById('aiVoiceStatus');
+
+            if (!btn) return;
+
+            btn.classList.remove('playing', 'paused');
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                btn.classList.add('playing');
+                icon.className = 'fa-solid fa-pause';
+                label.textContent = 'Pause Voice';
+                wave.classList.add('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Reading aloud...';
+            } else if (voiceEngine.isPlaying && voiceEngine.isPaused) {
+                btn.classList.add('paused');
+                icon.className = 'fa-solid fa-play';
+                label.textContent = 'Resume Voice';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Paused (Click Resume to continue)';
+            } else {
+                icon.className = 'fa-solid fa-volume-high';
+                label.textContent = 'Listen E-Book';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'none';
+                if (statusText) statusText.textContent = 'Listen Hindi & English Voice';
+            }
+        }
+
+        function startKeepAlive() {
+            stopKeepAlive();
+            voiceEngine.keepAliveTimer = setInterval(() => {
+                if (voiceEngine.isPlaying && !voiceEngine.isPaused && 'speechSynthesis' in window) {
+                    if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+                        window.speechSynthesis.pause();
+                        window.speechSynthesis.resume();
+                    }
+                }
+            }, 8500);
+        }
+
+        function stopKeepAlive() {
+            if (voiceEngine.keepAliveTimer) {
+                clearInterval(voiceEngine.keepAliveTimer);
+                voiceEngine.keepAliveTimer = null;
+            }
+        }
+
+        function cancelSpeechSynthesis() {
+            voiceEngine.sessionToken++;
+            stopKeepAlive();
+            if ('speechSynthesis' in window) {
+                try {
+                    window.speechSynthesis.cancel();
+                } catch (e) {}
+            }
+        }
+
+        function speakFromCurrentIndex(token) {
+            if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+
+            if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                stopAIVoice(false);
+                showManiToast('Complete E-Book Audio Finished');
+                return;
+            }
+
+            const item = voiceEngine.sentenceQueue[voiceEngine.currentIndex];
+            highlightCurrentBlock(item.blockIndex);
+
+            const langCode = detectTextLanguage(item.text);
+            const utterance = new SpeechSynthesisUtterance(item.text);
+            const selectedVoice = getBestVoiceForLang(langCode);
+
+            if (selectedVoice) {
+                utterance.voice = selectedVoice;
+                utterance.lang = selectedVoice.lang || langCode;
+            } else {
+                utterance.lang = langCode;
+            }
+
+            const rateSelect = document.getElementById('aiVoiceRateSelect');
+            utterance.rate = rateSelect ? parseFloat(rateSelect.value) || 1.0 : 1.0;
+            utterance.pitch = 1.0;
+            utterance.volume = 1.0;
+
+            utterance.onend = function () {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                voiceEngine.currentIndex++;
+                speakFromCurrentIndex(token);
+            };
+
+            utterance.onerror = function (event) {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                if (event && (event.error === 'interrupted' || event.error === 'canceled')) return;
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 120);
+            };
+
+            try {
+                window.speechSynthesis.speak(utterance);
+            } catch (e) {
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 150);
+            }
+        }
+
+        function toggleAIVoice() {
+            if (!('speechSynthesis' in window)) {
+                showManiToast('आपके ब्राउज़र में AI Voice उपलब्ध नहीं है।');
+                return;
+            }
+
+            if (!voiceEngine.isPlaying) {
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    voiceEngine.sentenceQueue = buildSentenceQueue();
+                }
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    showManiToast('पढ़ने के लिए कोई कंटेंट नहीं मिला।');
+                    return;
+                }
+                if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                    voiceEngine.currentIndex = 0;
+                }
+
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                voiceEngine.isPlaying = true;
+                voiceEngine.isPaused = false;
+                updateAIVoiceUI();
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+                showManiToast('Start Reading');
+                return;
+            }
+
+            if (!voiceEngine.isPaused) {
+                voiceEngine.isPaused = true;
+                cancelSpeechSynthesis();
+                updateAIVoiceUI();
+                showManiToast('Pause Reading');
+                return;
+            }
+
+            voiceEngine.isPaused = false;
+            const token = ++voiceEngine.sessionToken;
+            updateAIVoiceUI();
+            startKeepAlive();
+            speakFromCurrentIndex(token);
+            showManiToast('Start Again Reading');
+        }
+
+        function changeAIVoiceSpeed() {
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+            }
+        }
+
+        function stopAIVoice(showMsg) {
+            cancelSpeechSynthesis();
+            voiceEngine.isPlaying = false;
+            voiceEngine.isPaused = false;
+            voiceEngine.currentIndex = 0;
+            highlightCurrentBlock(null);
+            updateAIVoiceUI();
+            if (showMsg) {
+                showManiToast('Stop Reading');
+            }
+        }
+
+        window.addEventListener('beforeunload', () => {
+            cancelSpeechSynthesis();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeMobileNav();
+                closeSavedShelf();
+            }
+        });
+
+        /* ================= STRICT SECURITY ================= */
+        (function enforceStrictSecurity() {
+            document.addEventListener('contextmenu', function (e) {
+                e.preventDefault();
+                return false;
+            }, { capture: true });
+
+            ['copy', 'cut', 'dragstart', 'drop', 'dragover', 'selectstart'].forEach(function (evt) {
+                document.addEventListener(evt, function (e) {
+                    e.preventDefault();
+                    return false;
+                }, { capture: true });
+            });
+
+            document.addEventListener('keydown', function (e) {
+                const key = (e.key || '').toLowerCase();
+                const ctrlOrMeta = e.ctrlKey || e.metaKey;
+
+                if (e.key === 'F12' || e.keyCode === 123) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && e.shiftKey && ['i', 'j', 'c', 'k', 'm'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && ['u', 's', 'p', 'c', 'x', 'a', '+', '-', '=', '_', '0'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+            }, { capture: true });
+
+            window.addEventListener('wheel', function (e) {
+                if (e.ctrlKey || e.metaKey) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+
+            ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (gEvt) {
+                document.addEventListener(gEvt, function (e) {
+                    e.preventDefault();
+                }, { passive: false, capture: true });
+            });
+
+            document.addEventListener('touchmove', function (e) {
+                if (e.touches && e.touches.length > 1) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+        })();
+    </script>
+</body>
+</html>
