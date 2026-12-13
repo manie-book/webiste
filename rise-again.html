@@ -1,0 +1,10557 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Mani E-Book — Read Full Digital Book Online">
+    <meta name="author" content="Mani E-Book">
+    <title>Mani E-Book</title>
+
+    <!-- Website Favicon Icon -->
+    <link rel="icon" type="image/jpeg" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+    <link rel="apple-touch-icon" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- =========================================================================
+         YAHAN SE EK HI JAGAH PAR BOOK TITLE AUR VIEWS BADLEIN (SIRF YAHI EDIT KAREIN)
+         ========================================================================= -->
+    <script>
+        const BOOK_SETTINGS = {
+            bookTitle: "Still I Rise Again",   // <-- Book Title yahan badlein
+            bookViews: "43K",                        // <-- Views yahan badlein (jaise "250K" ya "1.2M")
+            coverImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNr5383ulUBhDpqRe_LAgxXpgpsrvOD2XsC2kS3RwwnTREI0f_fuKrWhyeuuUpcs1DSUCY5M011NMAd_NojYjN0DzSJq7OoXJ86FncYv_Y197UlPd-sku6ltVrQEbZh49DVr6gD4WkkdXnFaEcnF1muxKbi66akjcVwnh1arjkX-jJBGPs8XECLkAkkpH5/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg",
+            headerBannerUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0abkHZK3GUaez6mw3pOI7LBx62_3ygUasiWWg0lxcjqzSXCwqlXwflBcPvo30bzIJTX5slboY2LFtcqW-0b6vrvIDlBSsFSlT8nuTpf11u7GK_uFqx1KYzcAEK0aFC9FxOb95j6EwrfuAvOkFyep_OWRGWJLyCjosEfK89LzK9_wuZvbx1t00-aeXtiRm/s1600/start.jpg",
+            siteLogoUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipa2JUqgSdfGTpJvsbhv3CLA1a_r4ReqpLK3Np6aKsQIePitUtvcLnunyfpVeOg5Enuu9LiVwHsuX4hWeq_bokbSE3aB5SHxcWEId95mIul4-Rn_daTv7aInRcR-PP3eKcbnjeDM3qR5OOVAnHp2hX47ZmYfr3kgPd7CEjSyf6DGUb17pVWpPy7i7JLxQ3/s1600/Add%20a%20heading.png"
+        };
+    </script>
+
+    <style>
+        /* ================= GLOBAL RESET & STRICT SECURITY LOCK ================= */
+        :root {
+            --primary-navy: #1e3a8a;
+            --primary-blue: #2563eb;
+            --accent-orange: #f17329;
+            --accent-gold: #d97706;
+            --surface-bg: #f1f5f9;
+            --text-dark: #0f172a;
+            --text-muted: #475569;
+            --footer-red: #d32f2f;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Segoe UI', sans-serif;
+            background-color: var(--surface-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+            touch-action: pan-x pan-y !important;
+            -ms-touch-action: pan-x pan-y !important;
+            -webkit-text-size-adjust: 100% !important;
+            -webkit-user-select: none !important;
+            -moz-user-select: none !important;
+            -ms-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+        }
+
+        img, svg {
+            max-width: 100%;
+            display: block;
+            -webkit-user-drag: none !important;
+            user-drag: none !important;
+            -webkit-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+            pointer-events: none !important;
+        }
+
+        /* ================= 1. TOP UTILITY BAR (DATE & TIME) ================= */
+        .top-utility-bar {
+            width: 100%;
+            background: linear-gradient(90deg, #0f172a 0%, #1e3a8a 100%);
+            color: #ffffff;
+            padding: 8px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12.5px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .utility-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #e2e8f0;
+        }
+
+        .utility-badge {
+            background: rgba(241, 115, 41, 0.22);
+            border: 1px solid rgba(241, 115, 41, 0.55);
+            color: #fdba74;
+            padding: 2px 10px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 11px;
+        }
+
+        .top-utility-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 600;
+        }
+
+        /* ================= 2. MAIN STICKY HEADER ================= */
+        .main-header {
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+            position: sticky;
+            top: 0;
+            z-index: 9990;
+        }
+
+        .header-inner {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 8px 22px;
+            min-height: 64px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .site-logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .site-logo img {
+            height: 46px;
+            width: auto;
+            border-radius: 6px;
+            object-fit: contain;
+        }
+
+        .nav-right-group {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-left: auto;
+        }
+
+        .navbar-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            list-style: none;
+        }
+
+        .navbar-links a {
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 600;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+
+        .navbar-links a:hover {
+            color: var(--accent-orange);
+        }
+
+        .saved-shelf-btn {
+            background: #eff6ff;
+            color: var(--primary-navy);
+            border: 1px solid #bfdbfe;
+            padding: 8px 13px;
+            border-radius: 999px;
+            font-size: 12.5px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            white-space: nowrap;
+            transition: all 0.2s;
+        }
+
+        .saved-shelf-btn:hover {
+            background: var(--primary-navy);
+            color: #ffffff;
+        }
+
+        .saved-count-pill {
+            background: var(--accent-orange);
+            color: #fff;
+            font-size: 11px;
+            padding: 1px 7px;
+            border-radius: 999px;
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 23px;
+            color: #1e293b;
+            cursor: pointer;
+        }
+
+        .mobile-nav-close-row { display: none; }
+
+        /* ================= 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE ================= */
+        .full-bleed-header-banner {
+            width: 100vw;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: linear-gradient(90deg, #1b100a 0%, #2d1a10 50%, #1b100a 100%);
+            line-height: 0;
+            position: relative;
+        }
+
+        .full-bleed-header-banner img {
+            width: 100%;
+            height: clamp(82px, 21vw, 300px);
+            max-height: 300px;
+            object-fit: fill;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .full-bleed-header-banner img {
+                width: 100%;
+                height: clamp(78px, 21vw, 155px);
+                max-height: 155px;
+                object-fit: fill;
+                display: block;
+            }
+        }
+
+        /* ================= 4. FULL-SCREEN BORDERED CONTENT READER CONTAINER ================= */
+        .reader-main-wrapper {
+            width: 100%;
+            padding: 18px 18px 28px 18px;
+        }
+
+        .reader-border-box {
+            width: 100%;
+            background: #ffffff;
+            color: #0f172a;
+            border: 2px solid #cbd5e1;
+            border-radius: 14px;
+            box-shadow: 0 10px 32px rgba(15, 23, 42, 0.08);
+            overflow: hidden;
+            transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+        }
+
+        .reader-border-box.theme-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .reader-border-box.theme-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .reader-border-box.theme-dark {
+            background-color: #0f172a;
+            color: #f1f5f9;
+            border-color: #334155;
+        }
+
+        /* ================= TOP BAR ABOVE TEXT: AI VOICE + THEME BOXES ================= */
+        .reader-controls-bar {
+            width: 100%;
+            padding: 14px 24px;
+            background: rgba(15, 23, 42, 0.04);
+            border-bottom: 1.5px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .reader-border-box.theme-cream .reader-controls-bar {
+            background: rgba(180, 145, 85, 0.12);
+            border-bottom-color: rgba(180, 145, 85, 0.35);
+        }
+
+        .reader-border-box.theme-dark .reader-controls-bar {
+            background: #1e293b;
+            border-bottom-color: #334155;
+        }
+
+        .ai-voice-toolbar {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .ai-voice-btn {
+            background: linear-gradient(135deg, #f17329 0%, #ea580c 100%);
+            color: #ffffff;
+            border: none;
+            padding: 9px 18px;
+            border-radius: 8px;
+            font-size: 13.5px;
+            font-weight: 800;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(234, 88, 12, 0.28);
+            transition: transform 0.15s ease, background 0.2s ease;
+        }
+
+        .ai-voice-btn:hover { transform: translateY(-1px); }
+
+        .ai-voice-btn.playing {
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            box-shadow: 0 4px 12px rgba(22, 163, 74, 0.32);
+        }
+
+        .ai-voice-btn.paused {
+            background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.32);
+        }
+
+        .ai-voice-stop-btn {
+            background: #dc2626;
+            color: #ffffff;
+            border: none;
+            padding: 9px 13px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .ai-voice-stop-btn:hover { background: #b91c1c; }
+
+        .ai-speed-select {
+            background: #ffffff;
+            color: #0f172a;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .ai-speed-select {
+            background: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        .ai-audio-wave {
+            display: none;
+            align-items: flex-end;
+            gap: 3px;
+            height: 16px;
+            padding: 0 4px;
+        }
+
+        .ai-audio-wave.active { display: inline-flex; }
+
+        .ai-audio-wave span {
+            width: 3px;
+            height: 100%;
+            background: #16a34a;
+            border-radius: 2px;
+            animation: audioWaveBounce 0.7s ease-in-out infinite;
+        }
+
+        .ai-audio-wave span:nth-child(2) { animation-delay: 0.15s; }
+        .ai-audio-wave span:nth-child(3) { animation-delay: 0.3s; }
+
+        @keyframes audioWaveBounce {
+            0%, 100% { height: 4px; }
+            50% { height: 16px; }
+        }
+
+        .ai-voice-status-text {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #475569;
+        }
+
+        .reader-border-box.theme-dark .ai-voice-status-text { color: #cbd5e1; }
+
+        .theme-switcher-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .desktop-theme-boxes {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .theme-box-btn {
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+            border: 2px solid transparent;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+        }
+
+        .theme-box-btn:hover { transform: translateY(-1px); }
+
+        .theme-box-btn.box-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .theme-box-btn.box-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .theme-box-btn.box-dark {
+            background-color: #0f172a;
+            color: #ffffff;
+            border-color: #475569;
+        }
+
+        .theme-box-btn.active-theme {
+            border-color: var(--accent-orange) !important;
+            box-shadow: 0 0 0 2px rgba(241, 115, 41, 0.28);
+        }
+
+        .mobile-theme-dropdown {
+            display: none;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            border: 1.5px solid #cbd5e1;
+            background-color: #ffffff;
+            color: #0f172a;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .mobile-theme-dropdown {
+            background-color: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        /* ================= FORMATTED STORY CONTENT AREA ================= */
+        .story-content-area {
+            width: 100%;
+            padding: 28px 34px 36px 34px;
+            text-align: left !important;
+            font-size: 18.5px;
+            line-height: 1.85;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        .story-book-header {
+            text-align: left;
+            padding-bottom: 18px;
+            margin-bottom: 24px;
+            border-bottom: 2px solid rgba(148, 163, 184, 0.35);
+        }
+
+        .story-book-title {
+            font-size: clamp(24px, 3vw, 34px);
+            font-weight: 800;
+            color: var(--primary-navy);
+            line-height: 1.3;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-book-title { color: #fde68a; }
+
+        .story-book-meta {
+            margin-top: 6px;
+            font-size: 13.5px;
+            font-weight: 700;
+            opacity: 0.78;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .story-chapter-heading {
+            font-size: clamp(20px, 2.4vw, 25px);
+            font-weight: 800;
+            color: #b45309;
+            margin-top: 34px;
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 1.5px solid rgba(217, 119, 6, 0.35);
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-chapter-heading {
+            color: #fbbf24;
+            border-bottom-color: rgba(251, 191, 36, 0.35);
+        }
+
+        .story-sub-heading {
+            font-size: clamp(17.5px, 2vw, 20.5px);
+            font-weight: 800;
+            color: #1e3a8a;
+            margin-top: 24px;
+            margin-bottom: 10px;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-sub-heading { color: #93c5fd; }
+
+        .story-divider {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(148, 163, 184, 0.6), rgba(148, 163, 184, 0.1));
+            margin: 26px 0;
+        }
+
+        .story-paragraph {
+            margin-bottom: 14px;
+            text-align: left !important;
+            font-weight: 400;
+            padding: 3px 6px;
+            border-radius: 6px;
+            transition: background-color 0.2s ease;
+        }
+
+        .story-paragraph.dialogue-line { font-weight: 400; }
+
+        .story-paragraph.speaking-now,
+        .story-chapter-heading.speaking-now,
+        .story-sub-heading.speaking-now {
+            background-color: rgba(241, 115, 41, 0.16);
+            box-shadow: -3px 0 0 #f17329;
+        }
+
+        .reader-border-box.theme-dark .story-paragraph.speaking-now,
+        .reader-border-box.theme-dark .story-chapter-heading.speaking-now,
+        .reader-border-box.theme-dark .story-sub-heading.speaking-now {
+            background-color: rgba(251, 191, 36, 0.18);
+            box-shadow: -3px 0 0 #fbbf24;
+        }
+
+        .story-end-bar {
+            margin-top: 32px;
+            padding-top: 20px;
+            border-top: 2px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            text-align: left;
+        }
+
+        .story-share-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 11px 22px;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(22, 163, 74, 0.28);
+        }
+
+        .story-share-btn:hover { opacity: 0.94; }
+
+        /* ================= SAVED SHELF MODAL ================= */
+        .lib-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.82);
+            backdrop-filter: blur(6px);
+            z-index: 99995;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+        }
+
+        .lib-popup {
+            background: #ffffff;
+            width: 95%;
+            max-width: 520px;
+            padding: 24px;
+            border-radius: 16px;
+            position: relative;
+            text-align: center;
+            max-height: 82vh;
+            overflow-y: auto;
+        }
+
+        .lib-close {
+            position: absolute;
+            top: 10px;
+            right: 16px;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* ================= FOOTER ================= */
+        .site-footer {
+            width: 100%;
+            background-color: var(--footer-red);
+            color: #ffffff;
+            text-align: center;
+            padding: 26px 16px;
+            margin-top: 20px;
+            font-size: 14.5px;
+            font-weight: 600;
+        }
+
+        .site-footer p {
+            margin: 4px 0;
+            color: #ffffff;
+        }
+
+        .mani-toast {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%) translateY(90px);
+            background: #0f172a;
+            color: #ffffff;
+            padding: 11px 20px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 700;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+            z-index: 999999;
+            opacity: 0;
+            transition: transform 0.35s ease, opacity 0.35s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .mani-toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+
+        @media (max-width: 768px) {
+            .utility-left { display: none; }
+            .top-utility-bar { justify-content: center; padding: 7px 12px; }
+            .header-inner { padding: 7px 12px; min-height: 56px; }
+            .site-logo img { height: 38px; }
+            .mobile-menu-toggle { display: inline-flex; position: relative; z-index: 10051; }
+
+            .navbar-links {
+                display: none;
+                position: fixed !important;
+                inset: 0 !important;
+                width: 100vw !important;
+                height: 100dvh !important;
+                background: rgba(5, 8, 15, 0.96) !important;
+                backdrop-filter: blur(14px);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 22px;
+                z-index: 10050 !important;
+            }
+            .navbar-links.open { display: flex !important; }
+            .navbar-links li a { color: #ffffff !important; font-size: 22px !important; font-weight: 800; }
+            .mobile-nav-close-row {
+                display: block !important;
+                position: absolute;
+                top: 16px;
+                right: 20px;
+            }
+            .mobile-nav-close {
+                background: none;
+                border: none;
+                color: #ffffff;
+                font-size: 34px;
+                cursor: pointer;
+            }
+
+            .reader-main-wrapper { padding: 10px 10px 20px 10px; }
+            .reader-border-box { border-radius: 10px; }
+            .reader-controls-bar { padding: 10px 12px; gap: 8px; }
+            .desktop-theme-boxes { display: none !important; }
+            .mobile-theme-dropdown { display: inline-block !important; }
+            .ai-voice-btn { padding: 8px 12px; font-size: 12.5px; }
+            .ai-speed-select { padding: 7px 8px; font-size: 12px; }
+            .story-content-area { padding: 18px 16px 26px 16px; font-size: 16.5px; line-height: 1.78; }
+        }
+    </style>
+</head>
+<body>
+
+    <script type="text/plain" id="rawBookStoryText">
+
+
+
+
+
+
+
+Introduction
+
+
+
+There are some stories that don’t begin with perfection.
+
+
+
+They begin with broken pieces.
+
+
+
+With unanswered questions.
+
+
+
+With emotions that feel too heavy to carry and too deep to explain.
+
+
+
+This is one of those stories.
+
+
+
+Still I Rise Again is not just about love.
+
+
+
+It is about everything that comes with it—hope, connection, silence, distance, heartbreak, and healing.
+
+
+
+It is about how one person can change your world… and how losing them can change you.
+
+
+
+—
+
+
+
+We often believe that love will complete us.
+
+
+
+That when we finally find “the one,” everything will fall into place.
+
+
+
+That pain will disappear.
+
+
+
+That loneliness will fade.
+
+
+
+But life doesn’t always follow the stories we imagine.
+
+
+
+Sometimes, love teaches us not how to stay…
+
+
+
+But how to let go.
+
+
+
+—
+
+
+
+This story is about Aarav.
+
+
+
+A quiet soul carrying unseen battles.
+
+
+
+And Meera.
+
+
+
+A gentle presence who brought light into his life when he needed it the most.
+
+
+
+What begins as a simple connection slowly turns into something deeper—something real.
+
+
+
+But not all real things are meant to last forever.
+
+
+
+Some are meant to change us.
+
+
+
+—
+
+
+
+Through moments of laughter, silence, promises, and pain, this journey unfolds not just as a love story…
+
+
+
+But as a story of growth.
+
+
+
+Of falling apart.
+
+
+
+Of finding yourself when everything else feels lost.
+
+
+
+—
+
+
+
+Because sometimes, the most important relationship you will ever build…
+
+
+
+Is the one you have with yourself.
+
+
+
+—
+
+
+
+This book is for anyone who has ever loved deeply.
+
+
+
+For anyone who has ever felt broken.
+
+
+
+For anyone who has ever questioned their worth after losing someone they thought would stay.
+
+
+
+—
+
+
+
+And most importantly…
+
+
+
+It is for those who are still trying to stand again.
+
+
+
+—
+
+
+
+Because no matter how many times life knocks you down…
+
+
+
+No matter how much it hurts…
+
+
+
+No matter how lost you feel…
+
+
+
+—
+
+
+
+You can rise again.
+
+
+
+And when you do…
+
+
+
+You won’t just be healed.
+
+
+
+You will be stronger than ever before.
+
+
+
+—
+
+
+
+This is not just a story.
+
+
+
+It is a journey.
+
+
+
+And maybe…
+
+
+
+Somewhere within these pages…
+
+
+
+You will find a part of yourself too.
+
+________________________________________________
+
+Chapter 1: The First Glance
+
+
+
+The morning sun had just begun to stretch its golden fingers across the quiet town, painting everything in a soft warmth that felt both new and familiar. It was one of those mornings that carried a strange kind of hope—subtle, almost invisible, yet powerful enough to change the course of a day… or perhaps even a life.
+
+
+
+Aarav stood at the edge of the old college gate, his hands tucked into the pockets of his jacket, his eyes scanning the unfamiliar faces that passed by him. It was his first day here, a new beginning in a place where no one knew his past, his struggles, or the silent battles he had fought for years. To the world, he looked calm, composed—just another student stepping into a new chapter. But inside him, there was a storm that never truly settled.
+
+
+
+He had learned long ago how to hide it.
+
+
+
+As students rushed past him, laughing, talking, living freely in a way that felt distant to him, Aarav took a deep breath and stepped forward. The campus was bigger than he had imagined—lush green trees lining the pathways, the distant echo of voices, and the hum of life moving in every direction. It should have felt overwhelming, but strangely, it didn’t.
+
+
+
+It felt… quiet.
+
+
+
+Not the kind of quiet you hear, but the kind you feel inside.
+
+
+
+He walked slowly, his eyes observing everything yet connecting with nothing. People brushed past him, conversations floated in the air, but none of it seemed to reach him. It was as if he existed slightly outside of everything—present, yet distant.
+
+
+
+And then, it happened.
+
+
+
+It wasn’t loud. It wasn’t dramatic.
+
+
+
+It was just a moment.
+
+
+
+A fleeting second where the world seemed to pause, not entirely, but just enough for something unexpected to enter his life.
+
+
+
+He saw her.
+
+
+
+She was standing near the library steps, holding a few books close to her chest, her hair gently moving with the morning breeze. There was something about her that didn’t scream for attention, yet it was impossible to ignore. She wasn’t trying to stand out, but somehow, she did.
+
+
+
+Her eyes were searching for something—perhaps a classroom, a familiar face, or maybe just a sense of belonging. There was a softness in her expression, mixed with a quiet uncertainty, as if she too was new to this place… just like him.
+
+
+
+For reasons he couldn’t explain, Aarav stopped walking.
+
+
+
+His gaze lingered a second longer than it should have.
+
+
+
+And in that single second, something shifted.
+
+
+
+It wasn’t love. Not yet.
+
+
+
+It wasn’t even attraction in the way people usually describe it.
+
+
+
+It was… recognition.
+
+
+
+As if somewhere deep inside, a part of him whispered, “You’ve been waiting for this.”
+
+
+
+She adjusted the books in her hands and took a step forward, her eyes briefly lifting—and for the shortest moment, they met his.
+
+
+
+It lasted no more than a heartbeat.
+
+
+
+But it was enough.
+
+
+
+Aarav felt something unfamiliar stir within him, something he hadn’t allowed himself to feel in a long time. His chest tightened slightly, not in pain, but in a strange kind of awareness—like waking up from a long sleep.
+
+
+
+She quickly looked away, unaware of the storm she had just created in a stranger’s heart.
+
+
+
+And just like that, the moment passed.
+
+
+
+The world resumed its rhythm. Voices returned. Footsteps echoed again.
+
+
+
+But Aarav didn’t move.
+
+
+
+He stood there, his mind trying to understand what had just happened. It didn’t make sense. It shouldn’t have mattered. She was just another girl in a sea of people, just another passing face in a place full of strangers.
+
+
+
+And yet… she wasn’t.
+
+
+
+Something about her stayed.
+
+
+
+Not her face alone, not the way she looked—but the feeling.
+
+
+
+It lingered.
+
+
+
+He shook his head slightly, as if trying to push the thought away, and forced himself to walk again. Classes awaited him, schedules needed to be followed, and life demanded his attention. He didn’t have the luxury to get lost in meaningless thoughts.
+
+
+
+At least, that’s what he told himself.
+
+
+
+But even as he walked away, a part of him remained back there… near the library steps… in that single, quiet moment where everything had briefly changed.
+
+
+
+—
+
+
+
+The classroom was filled with the usual chaos of a first day—students finding seats, introducing themselves, forming quick connections that often felt forced but necessary. Aarav chose a seat by the window, a place where he could observe without being noticed.
+
+
+
+He preferred it that way.
+
+
+
+The professor entered, began speaking, and the class slowly settled into a rhythm. Names were called out, introductions were made, laughter echoed occasionally. Aarav listened when required, responded when necessary, but mostly remained silent.
+
+
+
+His mind, however, refused to stay where it was supposed to be.
+
+
+
+It kept drifting back.
+
+
+
+Back to that moment.
+
+
+
+Back to her.
+
+
+
+He didn’t know her name. He didn’t know anything about her. And yet, his thoughts kept circling around the same question—Why did that moment feel different?
+
+
+
+He had seen countless people before. Faces came and went, interactions happened and faded. Nothing stayed long enough to matter.
+
+
+
+So why did this?
+
+
+
+The sound of his name being called snapped him back to reality.
+
+
+
+“Aarav?”
+
+
+
+He looked up, slightly startled.
+
+
+
+“Yes.”
+
+
+
+“Introduce yourself.”
+
+
+
+He stood up slowly, aware of the eyes now on him. This was the part he disliked the most—being seen, being heard, being noticed.
+
+
+
+“I’m Aarav,” he said simply, his voice calm but distant. “I’ve recently moved here.”
+
+
+
+There was a pause, as if more was expected.
+
+
+
+But he had nothing more to give.
+
+
+
+The professor nodded, and Aarav sat back down, relieved that it was over.
+
+
+
+As the class continued, he leaned slightly toward the window, letting his gaze rest on the trees outside. The leaves moved gently with the wind, creating a rhythm that felt oddly comforting.
+
+
+
+For the first time in a long while, his thoughts didn’t feel heavy.
+
+
+
+They felt… curious.
+
+
+
+—
+
+
+
+The day moved forward, slowly yet steadily. Classes ended, corridors filled and emptied, conversations began and faded. It was just another ordinary day for everyone else.
+
+
+
+But not for him.
+
+
+
+Because somewhere between the morning and the afternoon, something had quietly changed.
+
+
+
+He found himself walking toward the library.
+
+
+
+Not because he needed a book.
+
+
+
+Not because he had any work to do.
+
+
+
+But because a part of him hoped… he might see her again.
+
+
+
+He didn’t question it.
+
+
+
+He didn’t try to understand it.
+
+
+
+He just walked.
+
+
+
+The library stood tall and silent, its doors open like an invitation to those seeking knowledge—or perhaps something more. Aarav stepped inside, the cool air brushing against his face as the outside world faded behind him.
+
+
+
+Rows of books stretched endlessly, the scent of paper and ink filling the space with a calm that felt almost sacred.
+
+
+
+He walked slowly, his eyes scanning the room without appearing to do so.
+
+
+
+And then… he saw her again.
+
+
+
+She was sitting by a corner table, her attention completely absorbed in the book in front of her. A strand of hair had fallen across her face, and she absentmindedly tucked it behind her ear as she turned a page.
+
+
+
+She looked… peaceful.
+
+
+
+Unaffected by the noise of the world.
+
+
+
+For a moment, Aarav simply stood there, watching from a distance. Not in a way that felt intrusive, but in a way that felt… drawn.
+
+
+
+As if something invisible connected that morning’s moment to this one.
+
+
+
+He considered walking away.
+
+
+
+It would have been easier.
+
+
+
+Safer.
+
+
+
+But his feet didn’t move.
+
+
+
+Instead, he found himself walking closer.
+
+
+
+One step at a time.
+
+
+
+Not with confidence, not with intention—but with a quiet pull he couldn’t ignore.
+
+
+
+He stopped a few feet away from her table, unsure of what to do next. Words didn’t come easily to him, especially not in moments like this.
+
+
+
+But before he could decide, she looked up.
+
+
+
+Their eyes met again.
+
+
+
+This time, it lasted longer.
+
+
+
+There was a brief flicker of recognition in her expression, as if she too remembered that moment from the morning. It wasn’t obvious, not something anyone else would notice—but it was there.
+
+
+
+A silent acknowledgment.
+
+
+
+Neither of them spoke.
+
+
+
+Neither of them needed to.
+
+
+
+Because sometimes, the most powerful beginnings don’t start with words.
+
+
+
+They start with a glance.
+
+
+
+And in that quiet corner of the library, surrounded by countless stories written by others, a new story had just begun—unwritten, uncertain, yet filled with a promise neither of them fully understood.
+
+
+
+Aarav felt it again.
+
+
+
+That same unfamiliar feeling.
+
+
+
+Only this time, it was stronger.
+
+
+
+He didn’t know where it would lead.
+
+
+
+He didn’t know what it would become.
+
+
+
+But for the first time in a long time, he didn’t feel the need to run from it.
+
+
+
+Because somewhere deep inside, beyond the fear, beyond the pain, beyond everything he had been carrying for years…
+
+
+
+There was a small, fragile hope.
+
+
+
+And it had just found a reason to stay.
+
+________________________________________________
+
+Chapter 2: When Hearts Began to Speak
+
+
+
+The silence between them was not empty.
+
+
+
+It was filled with something neither Aarav nor she could explain—something soft, unfamiliar, yet strangely comforting. In that quiet corner of the library, where words usually lived on pages, something unspoken had started to breathe between two strangers.
+
+
+
+Aarav stood there for a moment longer than necessary, his mind searching for the right thing to say. But words had never been his strength. He wasn’t the kind of person who could start conversations effortlessly or turn simple moments into something meaningful with just a sentence.
+
+
+
+And yet, this moment felt like it deserved something.
+
+
+
+Anything.
+
+
+
+“Is this seat taken?”
+
+
+
+The words came out simple, almost hesitant.
+
+
+
+She looked at the empty chair across from her, then back at him, and gently shook her head.
+
+
+
+“No.”
+
+
+
+Her voice was soft, but clear—like a calm breeze that didn’t try to be noticed, yet stayed with you once you felt it.
+
+
+
+Aarav pulled the chair and sat down, placing a book in front of him that he had picked up without even noticing what it was. For a few seconds, both of them pretended to be busy, their eyes fixed on pages that weren’t really being read.
+
+
+
+But the silence wasn’t awkward.
+
+
+
+It was… alive.
+
+
+
+Aarav could hear the faint sound of pages turning, the distant footsteps of someone walking past, the ticking of a clock somewhere in the background. And yet, all of it faded behind the awareness of her presence.
+
+
+
+He didn’t understand it.
+
+
+
+He didn’t need to.
+
+
+
+A few minutes passed before she finally spoke.
+
+
+
+“You’re new here, right?”
+
+
+
+Aarav looked up, slightly surprised. He hadn’t expected her to start the conversation.
+
+
+
+“Yes,” he replied. “First day.”
+
+
+
+She nodded, as if confirming something she had already guessed.
+
+
+
+“I thought so.”
+
+
+
+There was a small pause, but this time, it didn’t feel heavy.
+
+
+
+“I’m Meera,” she said, offering a gentle smile.
+
+
+
+Aarav felt something shift again—just hearing her name made everything feel a little more real.
+
+
+
+“Aarav.”
+
+
+
+For the first time, his name didn’t feel like just an introduction.
+
+
+
+It felt like a connection.
+
+
+
+Meera glanced at the book in front of him, her eyebrows lifting slightly.
+
+
+
+“You’re reading that?”
+
+
+
+Aarav followed her gaze and looked down. Only then did he realize the book he had picked up was upside down.
+
+
+
+For a second, he didn’t react.
+
+
+
+Then, unexpectedly, he let out a small laugh.
+
+
+
+It wasn’t loud. It wasn’t dramatic.
+
+
+
+But it was real.
+
+
+
+“I guess I’m not really reading,” he admitted.
+
+
+
+Meera smiled, a little wider this time.
+
+
+
+“That’s what I thought.”
+
+
+
+And just like that, something changed.
+
+
+
+The distance between them, which had felt like a quiet space, now felt like a bridge being built—slowly, naturally, without effort.
+
+
+
+They began to talk.
+
+
+
+Not about anything extraordinary.
+
+
+
+Not about dreams or deep secrets or life-changing experiences.
+
+
+
+Just small things.
+
+
+
+Where they were from.
+
+
+
+Which classes they had.
+
+
+
+How confusing the campus felt on the first day.
+
+
+
+Simple conversations that didn’t carry weight, yet somehow felt meaningful.
+
+
+
+Aarav noticed something as they spoke—Meera didn’t rush her words. She listened. Really listened. The kind of listening that made you feel heard, even when you weren’t saying much.
+
+
+
+And for someone like Aarav, who had spent most of his life keeping things inside, that mattered more than he could explain.
+
+
+
+“You don’t talk much, do you?” Meera asked after a while, tilting her head slightly.
+
+
+
+Aarav hesitated for a second.
+
+
+
+“I do… just not easily.”
+
+
+
+Meera nodded, as if she understood more than he had actually said.
+
+
+
+“That’s okay,” she replied softly. “Not everything needs to be said immediately.”
+
+
+
+Her words stayed with him.
+
+
+
+Because for the first time, someone wasn’t trying to pull words out of him.
+
+
+
+They were allowing him to find them on his own.
+
+
+
+—
+
+
+
+Days passed.
+
+
+
+What started as a single conversation in the library slowly turned into something more regular, more familiar.
+
+
+
+They didn’t plan it.
+
+
+
+They didn’t label it.
+
+
+
+But somehow, they kept meeting.
+
+
+
+Sometimes in the library.
+
+
+
+Sometimes in the corridor between classes.
+
+
+
+Sometimes just by chance.
+
+
+
+Or maybe… not entirely by chance.
+
+
+
+Aarav began to notice things he hadn’t before.
+
+
+
+Like how Meera always carried more books than she needed.
+
+
+
+How she paused for a second before answering certain questions, as if she chose her words carefully.
+
+
+
+How she smiled—not to impress, but because she genuinely felt something.
+
+
+
+And Meera noticed things too.
+
+
+
+Like how Aarav preferred sitting by the window.
+
+
+
+How he observed more than he spoke.
+
+
+
+How there was always something unspoken behind his calm expression.
+
+
+
+Neither of them pointed these things out.
+
+
+
+But they saw them.
+
+
+
+And somehow, that was enough.
+
+
+
+—
+
+
+
+One afternoon, the sky was covered in soft grey clouds, and a light drizzle had begun to fall. The campus looked different in the rain—quieter, slower, almost thoughtful.
+
+
+
+Aarav stood under a shelter near the main building, watching the rain as students rushed past him, trying to avoid getting wet.
+
+
+
+He liked the rain.
+
+
+
+It gave him an excuse to pause.
+
+
+
+To breathe.
+
+
+
+To feel without explaining why.
+
+
+
+“Do you always stand like this?”
+
+
+
+He turned to see Meera walking toward him, holding her bag over her head in a failed attempt to stay dry.
+
+
+
+“Like what?” he asked.
+
+
+
+“Like you’re watching the world instead of being in it.”
+
+
+
+Aarav looked back at the rain.
+
+
+
+“Maybe.”
+
+
+
+Meera stepped beside him, following his gaze.
+
+
+
+For a moment, neither of them spoke.
+
+
+
+The sound of rain filled the space between them.
+
+
+
+“Do you ever feel like everything is moving too fast?” Meera asked quietly.
+
+
+
+Aarav glanced at her.
+
+
+
+“All the time.”
+
+
+
+She nodded, as if she had expected that answer.
+
+
+
+“I don’t like rushing,” she said. “I feel like we miss things when we do.”
+
+
+
+Aarav didn’t respond immediately.
+
+
+
+Instead, he let her words settle.
+
+
+
+Because deep down, he felt the same.
+
+
+
+“Maybe that’s why we’re standing here,” he said after a pause.
+
+
+
+Meera smiled slightly.
+
+
+
+“Maybe.”
+
+
+
+The rain grew heavier, but neither of them moved.
+
+
+
+They didn’t need to.
+
+
+
+Because for the first time, standing still didn’t feel like being left behind.
+
+
+
+It felt like being exactly where they were supposed to be.
+
+
+
+—
+
+
+
+With each passing day, their conversations grew deeper.
+
+
+
+Not suddenly.
+
+
+
+Not dramatically.
+
+
+
+But naturally.
+
+
+
+They began to share little pieces of themselves—small thoughts, quiet fears, random memories.
+
+
+
+Nothing too heavy.
+
+
+
+But enough to matter.
+
+
+
+Aarav found himself speaking more than he usually did.
+
+
+
+Not because he forced himself to.
+
+
+
+But because with Meera, it didn’t feel like a burden.
+
+
+
+It felt… easy.
+
+
+
+And Meera, in her own way, began to open up too.
+
+
+
+Not all at once.
+
+
+
+But slowly.
+
+
+
+Like a story that reveals itself one page at a time.
+
+
+
+—
+
+
+
+One evening, as the sun began to set and the campus slowly emptied, they found themselves sitting on the same library steps where they had first seen each other.
+
+
+
+Neither of them mentioned it.
+
+
+
+But both of them remembered.
+
+
+
+“It’s strange,” Meera said, looking at the sky painted in shades of orange and pink.
+
+
+
+“What is?”
+
+
+
+“How quickly strangers become… something else.”
+
+
+
+Aarav followed her gaze.
+
+
+
+He knew what she meant.
+
+
+
+But he didn’t know what to call it.
+
+
+
+“Do we need to define it?” he asked.
+
+
+
+Meera thought for a moment.
+
+
+
+Then she shook her head.
+
+
+
+“No.”
+
+
+
+And that was enough.
+
+
+
+Because whatever this was—this quiet connection, this growing understanding, this unspoken comfort—it didn’t need a name.
+
+
+
+Not yet.
+
+
+
+—
+
+
+
+That night, as Aarav lay in his room, staring at the ceiling, he realized something he hadn’t felt in a long time.
+
+
+
+His thoughts weren’t heavy.
+
+
+
+They weren’t pulling him down into the past.
+
+
+
+They weren’t filled with regret or silence.
+
+
+
+Instead, they carried something new.
+
+
+
+Something light.
+
+
+
+Something… hopeful.
+
+
+
+He closed his eyes, and for the first time in a long while, the darkness didn’t feel empty.
+
+
+
+It felt peaceful.
+
+
+
+Because somewhere, between a glance and a conversation, between silence and words, something had begun.
+
+
+
+Something real.
+
+
+
+Their hearts hadn’t spoken loudly.
+
+
+
+They hadn’t confessed anything.
+
+
+
+They hadn’t even understood what was happening.
+
+
+
+But slowly, quietly, without pressure or expectations…
+
+
+
+They had started to speak.
+
+________________________________________________
+
+Chapter 3: Moments That Felt Like Forever
+
+
+
+There are some days in life that pass without leaving a trace.
+
+
+
+And then there are those rare, quiet days that stay—etched somewhere deep inside you, not because something extraordinary happened, but because of how they made you feel.
+
+
+
+For Aarav, those days had begun to increase.
+
+
+
+And almost all of them had one thing in common.
+
+
+
+Meera.
+
+
+
+It wasn’t something he had planned.
+
+
+
+He didn’t wake up every morning expecting to see her, and yet, a small part of him always hoped he would. It had become a silent habit—his eyes scanning familiar places without him even realizing it.
+
+
+
+The library corner.
+
+
+
+The pathway near the old banyan tree.
+
+
+
+The steps outside the main building.
+
+
+
+Places that once meant nothing now held memories.
+
+
+
+Small ones.
+
+
+
+But meaningful.
+
+
+
+—
+
+
+
+It had been a few weeks since that first conversation, and everything between them had settled into something comfortable—something that didn’t feel new anymore, yet didn’t feel old either.
+
+
+
+It just… felt right.
+
+
+
+They didn’t need reasons to talk.
+
+
+
+Sometimes they spoke for hours.
+
+
+
+Sometimes they sat in silence.
+
+
+
+And somehow, both felt equally complete.
+
+
+
+—
+
+
+
+One afternoon, the campus was unusually quiet. Most students had already left after classes, leaving behind a calm that felt almost like a pause in time.
+
+
+
+Aarav was sitting under the banyan tree, flipping through a notebook without really focusing on it. The gentle rustling of leaves above him created a soft rhythm, one that he had started to associate with peace.
+
+
+
+He didn’t notice when Meera walked up.
+
+
+
+“You come here often, don’t you?”
+
+
+
+Her voice pulled him out of his thoughts.
+
+
+
+He looked up and smiled slightly.
+
+
+
+“I guess I do.”
+
+
+
+Meera sat down beside him, placing her bag next to her.
+
+
+
+“It’s quiet here,” she said, looking around.
+
+
+
+Aarav nodded.
+
+
+
+“That’s why I like it.”
+
+
+
+There was a pause, but it wasn’t empty.
+
+
+
+It never was with her.
+
+
+
+“Do you always like being alone?” she asked.
+
+
+
+Aarav thought for a moment before answering.
+
+
+
+“I used to.”
+
+
+
+Meera glanced at him, sensing the unspoken part of that sentence.
+
+
+
+“And now?”
+
+
+
+Aarav looked ahead, his gaze settling somewhere distant.
+
+
+
+“Now… I don’t think I am.”
+
+
+
+Meera didn’t respond immediately.
+
+
+
+But her silence said enough.
+
+
+
+—
+
+
+
+Days turned into moments.
+
+
+
+And moments turned into memories.
+
+
+
+They began to share more of their time—not intentionally, but naturally.
+
+
+
+Walking between classes together.
+
+
+
+Sitting in the library, pretending to study.
+
+
+
+Stopping by the canteen, not because they were hungry, but because they didn’t want the conversation to end.
+
+
+
+Sometimes, they laughed.
+
+
+
+Sometimes, they just looked at each other and understood.
+
+
+
+It was simple.
+
+
+
+But it was everything.
+
+
+
+—
+
+
+
+One evening, the sky was clear, and the air carried a gentle coolness that hinted at the coming night. The campus lights had started to flicker on, casting a soft glow across the empty pathways.
+
+
+
+Aarav and Meera were walking slowly, their steps unhurried, as if neither of them wanted the moment to end.
+
+
+
+“Do you believe in timing?” Meera asked suddenly.
+
+
+
+Aarav looked at her.
+
+
+
+“What kind of timing?”
+
+
+
+“The kind where people meet exactly when they’re supposed to.”
+
+
+
+Aarav thought about it.
+
+
+
+“I didn’t before.”
+
+
+
+“And now?”
+
+
+
+He hesitated, then smiled faintly.
+
+
+
+“Now I’m not so sure.”
+
+
+
+Meera smiled back, but there was something softer in her expression—something thoughtful.
+
+
+
+“Maybe some people are meant to cross paths,” she said quietly.
+
+
+
+“Even if they don’t know why.”
+
+
+
+Aarav didn’t reply.
+
+
+
+Because deep down, he felt it too.
+
+
+
+There was something about this connection that didn’t feel random.
+
+
+
+It felt… placed.
+
+
+
+—
+
+
+
+One of their most favorite places had become the library steps.
+
+
+
+Not because it was special.
+
+
+
+But because it was where everything had started.
+
+
+
+They sat there often, watching people come and go, sharing stories that didn’t always need endings.
+
+
+
+That evening, the sky slowly turned darker, and a soft breeze moved through the air.
+
+
+
+Meera was talking about something—Aarav didn’t even remember what—but he found himself watching her instead.
+
+
+
+The way her eyes lit up when she spoke.
+
+
+
+The way she paused, searching for the right words.
+
+
+
+The way she smiled without even realizing it.
+
+
+
+There was something in those small details that stayed with him.
+
+
+
+“You’re not listening,” Meera said suddenly, narrowing her eyes slightly.
+
+
+
+Aarav blinked, caught off guard.
+
+
+
+“I am.”
+
+
+
+“No, you’re not.”
+
+
+
+There was a hint of amusement in her voice.
+
+
+
+“Then what was I saying?” she challenged.
+
+
+
+Aarav paused.
+
+
+
+Then, without thinking too much, he replied,
+
+
+
+“You were talking about how your school used to organize those random surprise events… and how you hated them at first but ended up enjoying them.”
+
+
+
+Meera looked at him, surprised.
+
+
+
+“…Okay, maybe you were listening.”
+
+
+
+Aarav smiled slightly.
+
+
+
+“I usually am.”
+
+
+
+There was a brief silence.
+
+
+
+But this one felt different.
+
+
+
+Because now, it wasn’t just comfort.
+
+
+
+It was awareness.
+
+
+
+—
+
+
+
+That night, as they sat there, neither of them felt the need to leave.
+
+
+
+Time seemed to move differently when they were together.
+
+
+
+Slower.
+
+
+
+Softer.
+
+
+
+Almost as if it respected the moment.
+
+
+
+“Do you ever wish you could pause time?” Meera asked quietly.
+
+
+
+Aarav didn’t answer immediately.
+
+
+
+He looked around—the empty campus, the dim lights, the quiet sky.
+
+
+
+Then he looked at her.
+
+
+
+“Maybe not pause it,” he said.
+
+
+
+“But stay in certain moments a little longer.”
+
+
+
+Meera nodded.
+
+
+
+“I feel that too.”
+
+
+
+Her voice was softer now.
+
+
+
+“Like… some moments don’t feel like they belong to time.”
+
+
+
+Aarav understood.
+
+
+
+Because sitting there, beside her, it didn’t feel like time was passing.
+
+
+
+It felt like it was… staying.
+
+
+
+—
+
+
+
+As the days went on, something began to change.
+
+
+
+Not in a way that was obvious.
+
+
+
+Not in a way that could be pointed out.
+
+
+
+But in a way that could be felt.
+
+
+
+Aarav started noticing how his day felt incomplete if he didn’t see Meera.
+
+
+
+How certain thoughts made him want to share them with her first.
+
+
+
+How her presence made everything else feel… lighter.
+
+
+
+And Meera, in her own quiet way, began to feel it too.
+
+
+
+The comfort had deepened.
+
+
+
+The connection had grown.
+
+
+
+But neither of them spoke about it.
+
+
+
+Because sometimes, when something feels right, you don’t question it.
+
+
+
+You just let it be.
+
+
+
+—
+
+
+
+One afternoon, it started raining again.
+
+
+
+Not heavily.
+
+
+
+Just a soft, steady drizzle.
+
+
+
+Aarav stood near the same shelter as before, watching the rain fall in thin lines against the grey sky.
+
+
+
+And just like before, Meera joined him.
+
+
+
+“You really like the rain, don’t you?” she said.
+
+
+
+Aarav nodded.
+
+
+
+“It feels honest.”
+
+
+
+Meera looked at him, curious.
+
+
+
+“Honest?”
+
+
+
+“It doesn’t hide anything,” he explained. “It just… falls.”
+
+
+
+Meera smiled slightly.
+
+
+
+“That’s a nice way to look at it.”
+
+
+
+They stood there, watching silently.
+
+
+
+Then, without saying anything, Meera stepped out into the rain.
+
+
+
+Aarav frowned slightly.
+
+
+
+“You’ll get wet.”
+
+
+
+She turned back, a playful expression on her face.
+
+
+
+“Maybe I want to.”
+
+
+
+Before he could respond, she held out her hand.
+
+
+
+“Come on.”
+
+
+
+Aarav hesitated.
+
+
+
+Not because he didn’t want to.
+
+
+
+But because moments like this… they weren’t something he was used to.
+
+
+
+Still, something inside him shifted.
+
+
+
+And without overthinking, he stepped forward.
+
+
+
+The rain touched his face, cool and unexpected.
+
+
+
+Meera laughed softly, spinning slightly as the raindrops fell around her.
+
+
+
+For a moment, Aarav just stood there, watching her.
+
+
+
+And then… he smiled.
+
+
+
+Not a small, restrained smile.
+
+
+
+But a real one.
+
+
+
+The kind that comes from feeling something deeply.
+
+
+
+They didn’t talk.
+
+
+
+They didn’t need to.
+
+
+
+Because in that moment, standing in the rain, nothing else mattered.
+
+
+
+Not the past.
+
+
+
+Not the future.
+
+
+
+Just that second.
+
+
+
+Just that feeling.
+
+
+
+—
+
+
+
+Later, as they stood under the shelter again, slightly drenched and completely quiet, Meera looked at him.
+
+
+
+“That was worth it,” she said.
+
+
+
+Aarav nodded.
+
+
+
+“Yeah.”
+
+
+
+And for the first time, he realized something clearly.
+
+
+
+It wasn’t just the moment that felt special.
+
+
+
+It was who he was sharing it with.
+
+
+
+—
+
+
+
+That night, as Aarav lay in his bed, staring at the ceiling, he replayed the day in his mind.
+
+
+
+The laughter.
+
+
+
+The rain.
+
+
+
+The silence.
+
+
+
+Every small detail.
+
+
+
+And for the first time, he didn’t try to push it away.
+
+
+
+He didn’t question it.
+
+
+
+He didn’t tell himself it didn’t matter.
+
+
+
+Because it did.
+
+
+
+More than he wanted to admit.
+
+
+
+Because somewhere between conversations, shared silences, and moments that felt like they belonged to forever…
+
+
+
+He had started to feel something.
+
+
+
+Something deeper than comfort.
+
+
+
+Something stronger than connection.
+
+
+
+Something that quietly, steadily, without asking for permission…
+
+
+
+Was turning into love.
+
+
+
+And though he didn’t say it.
+
+
+
+Though he didn’t even fully understand it yet…
+
+
+
+His heart had already begun to know.
+
+______________________________________________
+
+Chapter 4: The Promise of “Always”
+
+
+
+Some feelings don’t arrive suddenly.
+
+
+
+They don’t knock loudly or demand to be noticed.
+
+
+
+They grow—quietly, steadily—like a soft light that slowly fills a room until you realize the darkness is no longer there.
+
+
+
+That’s what it had become between Aarav and Meera.
+
+
+
+Not something dramatic.
+
+
+
+Not something rushed.
+
+
+
+But something that felt… certain.
+
+
+
+—
+
+
+
+The days no longer felt ordinary.
+
+
+
+They carried a rhythm now—one that both of them had unknowingly created together.
+
+
+
+Morning meant looking for each other.
+
+
+
+Afternoons meant sitting side by side, sharing conversations that didn’t need a purpose.
+
+
+
+Evenings meant delaying goodbyes, stretching moments just a little longer than necessary.
+
+
+
+And nights… nights meant remembering.
+
+
+
+—
+
+
+
+Aarav had started to notice a change within himself.
+
+
+
+It wasn’t just that he smiled more.
+
+
+
+It wasn’t just that he talked more.
+
+
+
+It was deeper than that.
+
+
+
+The heaviness he had carried for so long… it had begun to fade.
+
+
+
+Not completely.
+
+
+
+But enough for him to breathe a little easier.
+
+
+
+And somewhere, he knew why.
+
+
+
+It was her.
+
+
+
+—
+
+
+
+One evening, the sky was painted in soft shades of gold and fading blue. The sun was slowly setting, leaving behind a calm that wrapped itself around everything it touched.
+
+
+
+Aarav and Meera were sitting on the library steps again.
+
+
+
+Their place.
+
+
+
+Neither of them had claimed it, yet it belonged to them in a way words couldn’t define.
+
+
+
+Meera was unusually quiet that day.
+
+
+
+Aarav noticed it.
+
+
+
+He always did.
+
+
+
+“You’re thinking about something,” he said gently.
+
+
+
+Meera looked at him, surprised for a second.
+
+
+
+“Am I that obvious?”
+
+
+
+Aarav smiled faintly.
+
+
+
+“Only to me.”
+
+
+
+There was a brief pause.
+
+
+
+Meera looked away, her gaze settling somewhere far ahead.
+
+
+
+“Do you ever get scared?” she asked softly.
+
+
+
+Aarav’s expression shifted slightly.
+
+
+
+“Of what?”
+
+
+
+“Of losing something… even before you actually have it.”
+
+
+
+Her words hung in the air, delicate yet heavy.
+
+
+
+Aarav didn’t answer immediately.
+
+
+
+Because he understood the feeling.
+
+
+
+More than she knew.
+
+
+
+“I think… I used to live in that fear,” he said after a moment.
+
+
+
+Meera turned to him.
+
+
+
+“And now?”
+
+
+
+Aarav looked at her, his eyes steady but calm.
+
+
+
+“Now I don’t want to.”
+
+
+
+There was something in the way he said it.
+
+
+
+Not just words.
+
+
+
+A decision.
+
+
+
+Meera’s expression softened, but her eyes still carried that quiet uncertainty.
+
+
+
+“It’s just…” she hesitated, searching for the right words. “Sometimes things feel so right that it scares me.”
+
+
+
+Aarav let out a small breath.
+
+
+
+“Maybe that’s because we’re not used to things being right.”
+
+
+
+Meera didn’t respond.
+
+
+
+But she didn’t disagree either.
+
+
+
+—
+
+
+
+The wind picked up slightly, brushing past them in soft waves.
+
+
+
+The campus was quieter than usual, as if even the world around them had slowed down to listen.
+
+
+
+Aarav looked at his hands for a moment, then back at her.
+
+
+
+“Can I ask you something?” he said.
+
+
+
+Meera nodded.
+
+
+
+“Why do you stay?”
+
+
+
+She blinked, confused.
+
+
+
+“Stay?”
+
+
+
+“With me,” he clarified. “I mean… you could be anywhere, with anyone. You’re… easy to talk to. You fit in everywhere.”
+
+
+
+Meera looked at him for a long moment.
+
+
+
+As if the answer wasn’t something she needed to think about.
+
+
+
+“It’s not about where I can be,” she said quietly. “It’s about where I feel like I belong.”
+
+
+
+Aarav felt something shift inside him.
+
+
+
+“And… here?” he asked, his voice softer now.
+
+
+
+Meera met his eyes.
+
+
+
+“Here feels right.”
+
+
+
+There was no hesitation in her voice.
+
+
+
+No doubt.
+
+
+
+Just truth.
+
+
+
+—
+
+
+
+Silence followed.
+
+
+
+But this silence was different.
+
+
+
+It wasn’t just comfort anymore.
+
+
+
+It was something deeper.
+
+
+
+Something that felt like it was standing at the edge of becoming something more.
+
+
+
+Aarav could feel his heartbeat a little louder than usual.
+
+
+
+Not out of nervousness.
+
+
+
+But because something inside him was finally ready to be said.
+
+
+
+“I’m not good with words,” he admitted quietly.
+
+
+
+Meera smiled slightly.
+
+
+
+“I know.”
+
+
+
+“But… when I’m with you, I don’t feel like I need to hide anything.”
+
+
+
+Meera’s expression softened.
+
+
+
+“That’s because you don’t have to.”
+
+
+
+Aarav looked at her, holding that moment just a little longer.
+
+
+
+“I don’t know when it happened,” he continued. “Or how.”
+
+
+
+He paused.
+
+
+
+“But things feel different now.”
+
+
+
+Meera didn’t interrupt.
+
+
+
+She didn’t look away.
+
+
+
+She just listened.
+
+
+
+And that made it easier.
+
+
+
+“You matter to me,” Aarav said, his voice steady but honest. “More than I expected… more than I planned.”
+
+
+
+The air around them seemed to still.
+
+
+
+Meera’s eyes held his, searching, understanding.
+
+
+
+And then, slowly, she smiled.
+
+
+
+Not a wide smile.
+
+
+
+Not a dramatic one.
+
+
+
+Just a soft, real one.
+
+
+
+“You matter to me too,” she said.
+
+
+
+Her voice was gentle, but it carried a weight that words often fail to hold.
+
+
+
+—
+
+
+
+For a moment, neither of them moved.
+
+
+
+Neither of them spoke.
+
+
+
+Because sometimes, words are just confirmations of what the heart already knows.
+
+
+
+And in that moment…
+
+
+
+They both knew.
+
+
+
+—
+
+
+
+The sky had grown darker now, the first stars beginning to appear.
+
+
+
+The world around them had faded into a quiet background.
+
+
+
+Aarav took a small breath, as if gathering something within himself.
+
+
+
+“I don’t know what the future looks like,” he said slowly. “I don’t know where we’ll be or what will change.”
+
+
+
+Meera listened carefully.
+
+
+
+“But I know this,” he continued. “Whatever this is… I don’t want it to be temporary.”
+
+
+
+There it was.
+
+
+
+Not a confession filled with dramatic words.
+
+
+
+Not a declaration shaped by perfection.
+
+
+
+But something real.
+
+
+
+Something honest.
+
+
+
+Something that came from a place deeper than fear.
+
+
+
+Meera’s eyes softened.
+
+
+
+“You think too much about the future,” she said gently.
+
+
+
+Aarav gave a small smile.
+
+
+
+“Maybe.”
+
+
+
+Meera shifted slightly, turning more toward him.
+
+
+
+“What if we just… let it be?” she suggested. “Without worrying about where it’s going.”
+
+
+
+Aarav looked at her.
+
+
+
+“And if it goes somewhere?”
+
+
+
+Meera smiled.
+
+
+
+“Then we’ll be there.”
+
+
+
+There was something incredibly simple about her words.
+
+
+
+And yet, they carried a kind of strength that Aarav had never known.
+
+
+
+—
+
+
+
+He hesitated for a brief second.
+
+
+
+Then, slowly, he extended his hand.
+
+
+
+Not forcefully.
+
+
+
+Not with expectation.
+
+
+
+Just… there.
+
+
+
+A quiet offer.
+
+
+
+A silent question.
+
+
+
+Meera looked at his hand.
+
+
+
+Then at him.
+
+
+
+And without overthinking, she placed her hand in his.
+
+
+
+It wasn’t dramatic.
+
+
+
+There was no sudden music, no overwhelming reaction.
+
+
+
+Just a simple touch.
+
+
+
+Warm.
+
+
+
+Real.
+
+
+
+Certain.
+
+
+
+And in that small, quiet gesture…
+
+
+
+Something shifted.
+
+
+
+Something settled.
+
+
+
+Something became… official in a way that didn’t need a name.
+
+
+
+—
+
+
+
+They sat there, hands gently intertwined, watching the night settle around them.
+
+
+
+Neither of them spoke.
+
+
+
+Because they didn’t need to.
+
+
+
+The moment was enough.
+
+
+
+—
+
+
+
+After a while, Meera spoke softly.
+
+
+
+“Do you believe in forever?”
+
+
+
+Aarav thought for a moment.
+
+
+
+“I don’t know if forever exists,” he admitted.
+
+
+
+Meera nodded slightly.
+
+
+
+“Me neither.”
+
+
+
+There was a small pause.
+
+
+
+“But I do believe in ‘always’,” she added.
+
+
+
+Aarav looked at her, curious.
+
+
+
+“Always?”
+
+
+
+Meera smiled faintly.
+
+
+
+“Not forever in time… but forever in feeling.”
+
+
+
+Aarav didn’t say anything.
+
+
+
+But something about that stayed with him.
+
+
+
+—
+
+
+
+“Then let’s promise something,” Meera said, her voice gentle but certain.
+
+
+
+Aarav raised an eyebrow slightly.
+
+
+
+“What?”
+
+
+
+“That no matter what happens… no matter where life takes us…”
+
+
+
+She paused, tightening her hold on his hand just slightly.
+
+
+
+“We won’t let this feeling disappear.”
+
+
+
+Aarav felt his chest tighten—not with fear, but with something deeper.
+
+
+
+Something that felt like a quiet commitment.
+
+
+
+“I promise,” he said.
+
+
+
+And he meant it.
+
+
+
+Not because he knew the future.
+
+
+
+Not because he was sure nothing would change.
+
+
+
+But because in that moment…
+
+
+
+He believed it.
+
+
+
+—
+
+
+
+They sat there a little longer, holding onto a promise that neither of them fully understood yet.
+
+
+
+A promise that felt simple.
+
+
+
+But carried a weight they hadn’t yet experienced.
+
+
+
+Because sometimes, the most beautiful promises are made in the calmest moments…
+
+
+
+Without realizing how much they will be tested.
+
+
+
+—
+
+
+
+That night, as Aarav walked back, he felt something he had never allowed himself to feel before.
+
+
+
+Certainty.
+
+
+
+Not about the future.
+
+
+
+Not about what would happen next.
+
+
+
+But about what he felt right now.
+
+
+
+And for him…
+
+
+
+That was enough.
+
+
+
+Because somewhere between a first glance, shared silences, laughter in the rain, and a promise made under a quiet sky…
+
+
+
+He had found something real.
+
+
+
+Something rare.
+
+
+
+Something worth holding onto.
+
+
+
+Even if he didn’t know how long it would last.
+
+
+
+Because for the first time in his life…
+
+
+
+He wasn’t afraid to believe in “always.”
+
+_________________________________________________
+
+Chapter 5: When Love Started Fading
+
+
+
+Love doesn’t always break in loud, visible ways.
+
+
+
+Sometimes, it fades.
+
+
+
+Quietly.
+
+
+
+Slowly.
+
+
+
+Almost invisibly—until one day, you look back and realize that something that once felt full of life has begun to feel… distant.
+
+
+
+Aarav didn’t notice it at first.
+
+
+
+Because nothing had changed on the surface.
+
+
+
+They still met.
+
+
+
+They still talked.
+
+
+
+They still sat on the same library steps, walked the same pathways, and shared the same spaces that had once felt like the beginning of something beautiful.
+
+
+
+But somewhere between those moments…
+
+
+
+Something had shifted.
+
+
+
+—
+
+
+
+It started with small things.
+
+
+
+Things that didn’t seem important enough to question.
+
+
+
+Like how Meera would sometimes take longer to reply.
+
+
+
+How she seemed distracted in conversations that once flowed effortlessly.
+
+
+
+How her eyes, which once held a quiet warmth when she looked at him, now carried something else—something he couldn’t quite understand.
+
+
+
+Aarav tried to ignore it.
+
+
+
+Because he didn’t want to believe it.
+
+
+
+Because the idea of something changing scared him more than he wanted to admit.
+
+
+
+So he told himself it was nothing.
+
+
+
+Just a phase.
+
+
+
+Just a bad day.
+
+
+
+Just overthinking.
+
+
+
+—
+
+
+
+But feelings have a way of revealing themselves… no matter how much you try to hide from them.
+
+
+
+—
+
+
+
+One afternoon, they were sitting in the library again.
+
+
+
+Their place.
+
+
+
+But it didn’t feel the same.
+
+
+
+Meera was flipping through a book, her attention fixed on the pages, while Aarav sat across from her, watching quietly.
+
+
+
+Waiting.
+
+
+
+For something.
+
+
+
+Anything.
+
+
+
+A word.
+
+
+
+A glance.
+
+
+
+A sign that things were still the same.
+
+
+
+But nothing came.
+
+
+
+“Meera,” he said softly.
+
+
+
+She looked up, almost as if she had forgotten he was there.
+
+
+
+“Hmm?”
+
+
+
+That moment.
+
+
+
+That one small moment.
+
+
+
+It stayed with him.
+
+
+
+Because she had never looked at him like that before.
+
+
+
+As if he had interrupted something.
+
+
+
+As if his presence was… unexpected.
+
+
+
+“You seem… busy,” he said carefully.
+
+
+
+Meera closed the book slowly.
+
+
+
+“Just a little.”
+
+
+
+Her voice wasn’t cold.
+
+
+
+But it wasn’t the same either.
+
+
+
+Aarav nodded.
+
+
+
+He didn’t push.
+
+
+
+He never did.
+
+
+
+—
+
+
+
+Days passed.
+
+
+
+And the distance grew—not suddenly, not drastically, but steadily.
+
+
+
+Conversations became shorter.
+
+
+
+Silences became longer.
+
+
+
+And the comfort they once shared began to feel… uncertain.
+
+
+
+Aarav found himself thinking more.
+
+
+
+Questioning more.
+
+
+
+Not about her.
+
+
+
+But about everything between them.
+
+
+
+Had he said something wrong?
+
+
+
+Had he done something differently?
+
+
+
+Or was it something he didn’t even realize?
+
+
+
+The worst part wasn’t the silence.
+
+
+
+It was not knowing why.
+
+
+
+—
+
+
+
+One evening, they met on the library steps again.
+
+
+
+But this time, there was a noticeable gap between them.
+
+
+
+Not physical.
+
+
+
+But emotional.
+
+
+
+Aarav could feel it.
+
+
+
+He always could.
+
+
+
+“You’ve been distant,” he said finally, breaking the silence.
+
+
+
+Meera didn’t respond immediately.
+
+
+
+She kept her eyes fixed ahead, as if she had expected this conversation… but didn’t know how to face it.
+
+
+
+“I’ve just been… thinking,” she said.
+
+
+
+“About what?”
+
+
+
+There was no accusation in his voice.
+
+
+
+Just a quiet need to understand.
+
+
+
+Meera took a deep breath.
+
+
+
+“About everything.”
+
+
+
+Aarav frowned slightly.
+
+
+
+“Everything… what?”
+
+
+
+Meera turned to him, and for the first time in days, her eyes held something clear.
+
+
+
+Not warmth.
+
+
+
+Not comfort.
+
+
+
+But confusion.
+
+
+
+“I don’t know,” she admitted. “That’s the problem.”
+
+
+
+Aarav felt his chest tighten.
+
+
+
+“What does that mean?”
+
+
+
+Meera looked away again.
+
+
+
+“It means… things don’t feel as simple as they did before.”
+
+
+
+Her words landed heavier than she probably intended.
+
+
+
+Aarav stayed silent for a moment.
+
+
+
+Then, quietly, he asked,
+
+
+
+“Did something change?”
+
+
+
+Meera hesitated.
+
+
+
+“I think… something did.”
+
+
+
+Aarav swallowed.
+
+
+
+“And you don’t know what?”
+
+
+
+Meera shook her head slowly.
+
+
+
+“No.”
+
+
+
+—
+
+
+
+That answer hurt more than anything else could have.
+
+
+
+Because if there was a reason, he could understand it.
+
+
+
+If there was a mistake, he could fix it.
+
+
+
+But this…
+
+
+
+This uncertainty…
+
+
+
+It left him with nothing to hold onto.
+
+
+
+—
+
+
+
+“I thought we were okay,” Aarav said, his voice barely above a whisper.
+
+
+
+Meera’s expression softened, but it wasn’t enough.
+
+
+
+“We are,” she said quickly.
+
+
+
+But even she didn’t sound convinced.
+
+
+
+Aarav noticed it.
+
+
+
+And that made it worse.
+
+
+
+—
+
+
+
+The silence returned.
+
+
+
+But this time, it wasn’t comforting.
+
+
+
+It was heavy.
+
+
+
+Unsettling.
+
+
+
+Almost painful.
+
+
+
+—
+
+
+
+“I need some space,” Meera said suddenly.
+
+
+
+The words came out quietly.
+
+
+
+But they echoed louder than anything else.
+
+
+
+Aarav froze.
+
+
+
+Not because he didn’t hear her.
+
+
+
+But because he did.
+
+
+
+And he didn’t know how to react.
+
+
+
+“Space?” he repeated.
+
+
+
+Meera nodded, her eyes avoiding his.
+
+
+
+“Just… some time to figure things out.”
+
+
+
+Aarav felt something inside him crack.
+
+
+
+Not completely.
+
+
+
+But enough for him to feel it.
+
+
+
+“And what about… us?” he asked.
+
+
+
+Meera hesitated.
+
+
+
+“I don’t know right now.”
+
+
+
+There it was again.
+
+
+
+That same uncertainty.
+
+
+
+That same distance.
+
+
+
+—
+
+
+
+Aarav looked at her for a long moment.
+
+
+
+Trying to find something.
+
+
+
+A reason.
+
+
+
+A feeling.
+
+
+
+A sign that what they had was still there.
+
+
+
+But all he saw was someone who wasn’t sure anymore.
+
+
+
+And that was something he couldn’t fight.
+
+
+
+—
+
+
+
+“Okay,” he said finally.
+
+
+
+Just one word.
+
+
+
+But it carried everything he didn’t say.
+
+
+
+He didn’t argue.
+
+
+
+He didn’t try to convince her.
+
+
+
+He didn’t hold her back.
+
+
+
+Because love, to him, had never been about forcing someone to stay.
+
+
+
+Even if it meant… letting them go.
+
+
+
+—
+
+
+
+Meera looked at him, surprised.
+
+
+
+“You’re not going to say anything?”
+
+
+
+Aarav gave a faint smile.
+
+
+
+“What should I say?”
+
+
+
+Meera didn’t answer.
+
+
+
+Because there was nothing to say.
+
+
+
+—
+
+
+
+That evening, they sat there for a few more minutes.
+
+
+
+But it didn’t feel like before.
+
+
+
+It didn’t feel like two people sharing a moment.
+
+
+
+It felt like two people slowly drifting apart… while sitting right next to each other.
+
+
+
+—
+
+
+
+When they finally stood up to leave, neither of them said goodbye properly.
+
+
+
+No promises.
+
+
+
+No reassurances.
+
+
+
+Just a quiet understanding that something had changed.
+
+
+
+And neither of them knew how to fix it.
+
+
+
+—
+
+
+
+That night, Aarav lay awake, staring at the ceiling.
+
+
+
+But this time, his thoughts weren’t light.
+
+
+
+They weren’t hopeful.
+
+
+
+They were heavy.
+
+
+
+Confused.
+
+
+
+Restless.
+
+
+
+He replayed every moment.
+
+
+
+Every conversation.
+
+
+
+Every silence.
+
+
+
+Trying to find where things had started to fall apart.
+
+
+
+But there was no clear answer.
+
+
+
+Just a feeling.
+
+
+
+A slow, quiet fading.
+
+
+
+—
+
+
+
+And for the first time since he had met Meera…
+
+
+
+He felt it.
+
+
+
+That familiar emptiness.
+
+
+
+The one he thought he had left behind.
+
+
+
+The one he believed would never return.
+
+
+
+—
+
+
+
+Because sometimes, love doesn’t end with a goodbye.
+
+
+
+It ends with a question.
+
+
+
+An uncertainty.
+
+
+
+A silence that grows louder with time.
+
+
+
+—
+
+
+
+And somewhere between what they had…
+
+
+
+And what they were becoming…
+
+
+
+Aarav realized something he didn’t want to accept.
+
+
+
+The promise of “always”…
+
+
+
+Was starting to feel like “maybe.”
+
+
+
+And that was the beginning of everything falling apart.
+
+________________________________________________
+
+Chapter 6: The Day Everything Broke
+
+
+
+There are days that change everything.
+
+
+
+Not slowly.
+
+
+
+Not gently.
+
+
+
+But all at once—like a quiet glass shattering into pieces, leaving behind a silence so loud that it becomes impossible to ignore.
+
+
+
+Aarav didn’t know that day would be one of them.
+
+
+
+It started like any other.
+
+
+
+The morning felt normal. The sky carried the same soft light, the campus buzzed with the same routine, and people moved around with the same careless energy.
+
+
+
+But for Aarav… nothing felt the same anymore.
+
+
+
+It had been days since Meera had asked for space.
+
+
+
+Days that felt longer than they should have.
+
+
+
+Days filled with unanswered messages, half-written thoughts, and a silence that grew heavier with every passing hour.
+
+
+
+He had tried to respect it.
+
+
+
+Tried not to call.
+
+
+
+Tried not to ask.
+
+
+
+Tried to give her the time she needed.
+
+
+
+But the truth was—he was breaking quietly.
+
+
+
+And no one could see it.
+
+
+
+—
+
+
+
+That morning, something felt different.
+
+
+
+Not in the world around him.
+
+
+
+But inside him.
+
+
+
+A strange kind of restlessness.
+
+
+
+As if something was about to happen.
+
+
+
+As if the silence was about to end… in a way he wasn’t ready for.
+
+
+
+—
+
+
+
+He found himself walking toward the library again.
+
+
+
+Not because he expected to see her.
+
+
+
+But because a part of him still hoped.
+
+
+
+Hope has a way of staying… even when everything else begins to fall apart.
+
+
+
+—
+
+
+
+The library was quieter than usual.
+
+
+
+Aarav stepped inside slowly, his eyes scanning the familiar corners without intention.
+
+
+
+And then—
+
+
+
+He saw her.
+
+
+
+For a second, everything around him faded.
+
+
+
+The noise.
+
+
+
+The people.
+
+
+
+The world.
+
+
+
+It all disappeared into the background.
+
+
+
+Because she was there.
+
+
+
+Sitting at the same corner table.
+
+
+
+The same place where everything had once begun.
+
+
+
+—
+
+
+
+But something was different.
+
+
+
+It wasn’t just her presence.
+
+
+
+It was… who she was with.
+
+
+
+Aarav’s steps slowed.
+
+
+
+Then stopped.
+
+
+
+A boy sat across from her.
+
+
+
+They were talking.
+
+
+
+Not casually.
+
+
+
+Not distantly.
+
+
+
+But closely.
+
+
+
+Comfortably.
+
+
+
+The kind of comfort that Aarav recognized.
+
+
+
+Because it used to be his.
+
+
+
+—
+
+
+
+He didn’t move.
+
+
+
+He couldn’t.
+
+
+
+Because in that moment…
+
+
+
+Something inside him understood before his mind could process it.
+
+
+
+—
+
+
+
+Meera laughed.
+
+
+
+Softly.
+
+
+
+The same way she used to with him.
+
+
+
+The same expression.
+
+
+
+The same ease.
+
+
+
+But it wasn’t for him anymore.
+
+
+
+—
+
+
+
+Aarav felt his chest tighten.
+
+
+
+Not sharply.
+
+
+
+Not suddenly.
+
+
+
+But slowly.
+
+
+
+Like something was being pulled apart from within.
+
+
+
+—
+
+
+
+He told himself he was overthinking.
+
+
+
+That it didn’t mean anything.
+
+
+
+That she was just talking to someone.
+
+
+
+That he had no right to assume anything.
+
+
+
+—
+
+
+
+But then…
+
+
+
+She looked up.
+
+
+
+And their eyes met.
+
+
+
+—
+
+
+
+For a moment, everything froze.
+
+
+
+The world held its breath.
+
+
+
+Time paused.
+
+
+
+And in that single second…
+
+
+
+Everything was said.
+
+
+
+—
+
+
+
+There was no surprise in her eyes.
+
+
+
+No confusion.
+
+
+
+No sudden warmth.
+
+
+
+Just… stillness.
+
+
+
+And something else.
+
+
+
+Something that felt like distance.
+
+
+
+—
+
+
+
+Aarav waited.
+
+
+
+For a smile.
+
+
+
+For a reaction.
+
+
+
+For something.
+
+
+
+But it didn’t come.
+
+
+
+—
+
+
+
+Instead, Meera looked away.
+
+
+
+Back at the boy sitting in front of her.
+
+
+
+And continued talking.
+
+
+
+—
+
+
+
+That was it.
+
+
+
+That was the moment.
+
+
+
+Not loud.
+
+
+
+Not dramatic.
+
+
+
+But final.
+
+
+
+—
+
+
+
+Aarav felt something inside him break.
+
+
+
+Completely.
+
+
+
+Not slowly this time.
+
+
+
+Not quietly.
+
+
+
+But all at once.
+
+
+
+—
+
+
+
+He turned around.
+
+
+
+Without thinking.
+
+
+
+Without stopping.
+
+
+
+And walked out of the library.
+
+
+
+—
+
+
+
+The air outside felt heavier.
+
+
+
+Harder to breathe.
+
+
+
+As if the world had suddenly lost something… and he didn’t know how to exist in it anymore.
+
+
+
+—
+
+
+
+He walked aimlessly.
+
+
+
+Through the same paths.
+
+
+
+Past the same places.
+
+
+
+But everything felt different now.
+
+
+
+Empty.
+
+
+
+—
+
+
+
+The library steps.
+
+
+
+The banyan tree.
+
+
+
+The rain shelter.
+
+
+
+Places that once held memories…
+
+
+
+Now felt like reminders.
+
+
+
+—
+
+
+
+He stopped near the steps.
+
+
+
+The same place where they had made a promise.
+
+
+
+Where they had believed in “always.”
+
+
+
+And suddenly…
+
+
+
+That word felt like a lie.
+
+
+
+—
+
+
+
+“Why?”
+
+
+
+The word escaped his lips before he could stop it.
+
+
+
+Not loud.
+
+
+
+Not angry.
+
+
+
+Just… broken.
+
+
+
+—
+
+
+
+He didn’t expect an answer.
+
+
+
+Because sometimes, the question isn’t meant for someone else.
+
+
+
+It’s meant for the silence that follows.
+
+
+
+—
+
+
+
+He sat down slowly, his hands resting on his knees, his gaze fixed ahead.
+
+
+
+But he wasn’t seeing anything.
+
+
+
+Because everything inside him was replaying that moment.
+
+
+
+Her laughter.
+
+
+
+Her eyes.
+
+
+
+Her turning away.
+
+
+
+—
+
+
+
+That was what hurt the most.
+
+
+
+Not that she was with someone else.
+
+
+
+But that she didn’t even hesitate.
+
+
+
+—
+
+
+
+As if he had already become a part of the past.
+
+
+
+—
+
+
+
+The hours passed.
+
+
+
+But he didn’t notice.
+
+
+
+Because when something breaks inside you…
+
+
+
+Time doesn’t move the same way anymore.
+
+
+
+—
+
+
+
+By the time he stood up, the sky had already begun to darken.
+
+
+
+The campus had emptied.
+
+
+
+And the world had moved on.
+
+
+
+—
+
+
+
+But he hadn’t.
+
+
+
+—
+
+
+
+That night, Aarav didn’t sleep.
+
+
+
+He sat by the window, staring into the darkness, his mind caught between memories and reality.
+
+
+
+Every moment replayed.
+
+
+
+Every word echoed.
+
+
+
+Every promise… questioned.
+
+
+
+—
+
+
+
+“Always.”
+
+
+
+He whispered the word to himself.
+
+
+
+And for the first time…
+
+
+
+It felt meaningless.
+
+
+
+—
+
+
+
+His phone lay beside him.
+
+
+
+Silent.
+
+
+
+No messages.
+
+
+
+No explanations.
+
+
+
+No closure.
+
+
+
+—
+
+
+
+Just absence.
+
+
+
+—
+
+
+
+He picked it up.
+
+
+
+Stared at her name.
+
+
+
+His thumb hovered over the screen.
+
+
+
+So many questions.
+
+
+
+So many things left unsaid.
+
+
+
+—
+
+
+
+But then he stopped.
+
+
+
+Because deep down…
+
+
+
+He already knew.
+
+
+
+—
+
+
+
+Some answers don’t come through words.
+
+
+
+They come through actions.
+
+
+
+Through silence.
+
+
+
+Through the way someone chooses to stay…
+
+
+
+Or not stay.
+
+
+
+—
+
+
+
+He put the phone down.
+
+
+
+Without typing anything.
+
+
+
+Without asking anything.
+
+
+
+—
+
+
+
+Because what he had seen…
+
+
+
+Was enough.
+
+
+
+—
+
+
+
+Tears didn’t fall immediately.
+
+
+
+They came slowly.
+
+
+
+Quietly.
+
+
+
+Without sound.
+
+
+
+—
+
+
+
+Not out of weakness.
+
+
+
+But because something real had ended.
+
+
+
+Something he had believed in.
+
+
+
+Something he had trusted.
+
+
+
+—
+
+
+
+And losing that…
+
+
+
+Wasn’t easy.
+
+
+
+—
+
+
+
+For the first time in a long while…
+
+
+
+Aarav felt completely alone.
+
+
+
+Not physically.
+
+
+
+But emotionally.
+
+
+
+The kind of loneliness that exists even when the world is full of people.
+
+
+
+—
+
+
+
+Because the one person who had made everything feel lighter…
+
+
+
+Was now the reason everything felt heavy again.
+
+
+
+—
+
+
+
+That night didn’t bring answers.
+
+
+
+It didn’t bring closure.
+
+
+
+It didn’t bring peace.
+
+
+
+—
+
+
+
+It only brought one truth.
+
+
+
+A painful one.
+
+
+
+A final one.
+
+
+
+—
+
+
+
+Some stories don’t end with explanations.
+
+
+
+They end with realization.
+
+
+
+—
+
+
+
+And as Aarav sat there, staring into the darkness, one thing became clear.
+
+
+
+The love that once felt like forever…
+
+
+
+Had broken.
+
+
+
+Completely.
+
+
+
+And this time…
+
+
+
+There was no going back.
+
+_________________________________________________
+
+Chapter 7: Lost, Alone, and Silent
+
+
+
+There is a kind of silence that doesn’t come from the absence of sound.
+
+
+
+It comes from the absence of something that once made everything feel alive.
+
+
+
+After that day in the library, Aarav didn’t just lose Meera.
+
+
+
+He lost the version of himself that existed when she was there.
+
+
+
+And that loss… was heavier than anything he had ever felt before.
+
+
+
+—
+
+
+
+The days that followed didn’t feel real.
+
+
+
+They passed.
+
+
+
+Classes happened.
+
+
+
+People talked.
+
+
+
+Life moved forward.
+
+
+
+But Aarav… stayed behind.
+
+
+
+—
+
+
+
+He still came to college.
+
+
+
+Out of habit.
+
+
+
+Out of routine.
+
+
+
+Not out of desire.
+
+
+
+Because desire had quietly disappeared the moment everything broke.
+
+
+
+—
+
+
+
+He stopped sitting at the places they used to share.
+
+
+
+The library corner.
+
+
+
+The steps.
+
+
+
+The banyan tree.
+
+
+
+He avoided them.
+
+
+
+Not because he wanted to forget.
+
+
+
+But because remembering hurt too much.
+
+
+
+—
+
+
+
+And yet, no matter how much he tried…
+
+
+
+Memories followed him.
+
+
+
+In small ways.
+
+
+
+Unexpected ways.
+
+
+
+The sound of someone laughing.
+
+
+
+The sight of rain touching the ground.
+
+
+
+The way the evening sky looked just before it turned dark.
+
+
+
+Everything reminded him of her.
+
+
+
+—
+
+
+
+It wasn’t just the big moments.
+
+
+
+It was the little ones.
+
+
+
+The ones that once felt ordinary.
+
+
+
+But now felt irreplaceable.
+
+
+
+—
+
+
+
+Aarav had always been quiet.
+
+
+
+But now, his silence felt different.
+
+
+
+Before, it was a choice.
+
+
+
+Now, it felt like a weight.
+
+
+
+—
+
+
+
+He spoke less.
+
+
+
+Smiled less.
+
+
+
+Even his eyes… had changed.
+
+
+
+The calmness was still there.
+
+
+
+But the warmth behind it had faded.
+
+
+
+—
+
+
+
+People noticed.
+
+
+
+But no one really understood.
+
+
+
+Because pain like this doesn’t show itself clearly.
+
+
+
+It hides.
+
+
+
+Behind normal conversations.
+
+
+
+Behind routine behavior.
+
+
+
+Behind a face that pretends everything is okay.
+
+
+
+—
+
+
+
+One afternoon, Aarav sat alone in the classroom, long after everyone had left.
+
+
+
+The empty chairs around him felt strangely familiar.
+
+
+
+Like they matched the emptiness inside him.
+
+
+
+He rested his head back and closed his eyes.
+
+
+
+And for a moment…
+
+
+
+Everything came rushing back.
+
+
+
+—
+
+
+
+Her voice.
+
+
+
+Her laughter.
+
+
+
+Her words.
+
+
+
+Her silence.
+
+
+
+—
+
+
+
+He opened his eyes quickly.
+
+
+
+As if trying to escape his own thoughts.
+
+
+
+But there was nowhere to go.
+
+
+
+Because the pain wasn’t outside.
+
+
+
+It was within.
+
+
+
+—
+
+
+
+“Why does it still hurt?”
+
+
+
+He whispered to himself.
+
+
+
+There was no answer.
+
+
+
+Because healing doesn’t come with explanations.
+
+
+
+—
+
+
+
+Days turned into weeks.
+
+
+
+But the heaviness didn’t fade.
+
+
+
+If anything, it settled deeper.
+
+
+
+More quietly.
+
+
+
+More permanently.
+
+
+
+—
+
+
+
+Aarav stopped checking his phone.
+
+
+
+Because there was nothing to check.
+
+
+
+No messages.
+
+
+
+No missed calls.
+
+
+
+No sign that anything had ever existed.
+
+
+
+—
+
+
+
+It felt strange.
+
+
+
+How someone could be such a big part of your life…
+
+
+
+And then suddenly…
+
+
+
+Become nothing.
+
+
+
+—
+
+
+
+He didn’t hate her.
+
+
+
+That would have been easier.
+
+
+
+Hate gives you something to hold onto.
+
+
+
+Something to blame.
+
+
+
+—
+
+
+
+But what he felt…
+
+
+
+Was something else.
+
+
+
+Something softer.
+
+
+
+And more painful.
+
+
+
+—
+
+
+
+He missed her.
+
+
+
+—
+
+
+
+Not just who she was.
+
+
+
+But how she made him feel.
+
+
+
+—
+
+
+
+The way she listened.
+
+
+
+The way she understood.
+
+
+
+The way she made everything seem… lighter.
+
+
+
+—
+
+
+
+And now, without her…
+
+
+
+Everything felt heavy again.
+
+
+
+—
+
+
+
+One evening, it started raining.
+
+
+
+Softly at first.
+
+
+
+Then steadily.
+
+
+
+—
+
+
+
+Aarav stood near the window, watching the rain fall.
+
+
+
+Just like he used to.
+
+
+
+But this time…
+
+
+
+It didn’t feel the same.
+
+
+
+—
+
+
+
+The rain no longer felt honest.
+
+
+
+It felt empty.
+
+
+
+Like something that used to mean something…
+
+
+
+But didn’t anymore.
+
+
+
+—
+
+
+
+He remembered that day.
+
+
+
+When she had pulled him into the rain.
+
+
+
+When they had laughed without reason.
+
+
+
+When everything had felt simple.
+
+
+
+—
+
+
+
+And now…
+
+
+
+It felt like a memory from another life.
+
+
+
+—
+
+
+
+Aarav closed his eyes.
+
+
+
+But the images didn’t stop.
+
+
+
+They never did.
+
+
+
+—
+
+
+
+Because the hardest part of losing someone…
+
+
+
+Is not the moment they leave.
+
+
+
+It’s everything that stays behind.
+
+
+
+—
+
+
+
+The memories.
+
+
+
+The habits.
+
+
+
+The feelings that don’t know where to go.
+
+
+
+—
+
+
+
+That night, he found himself walking.
+
+
+
+Without direction.
+
+
+
+Without purpose.
+
+
+
+Just moving.
+
+
+
+—
+
+
+
+The campus was quiet.
+
+
+
+Almost empty.
+
+
+
+—
+
+
+
+And somehow…
+
+
+
+His feet brought him back to the same place.
+
+
+
+The library steps.
+
+
+
+—
+
+
+
+He stopped.
+
+
+
+For a moment.
+
+
+
+As if debating whether to stay…
+
+
+
+Or leave.
+
+
+
+—
+
+
+
+Then slowly…
+
+
+
+He sat down.
+
+
+
+—
+
+
+
+The same place.
+
+
+
+The same steps.
+
+
+
+But everything else had changed.
+
+
+
+—
+
+
+
+He looked around.
+
+
+
+Half expecting something.
+
+
+
+Someone.
+
+
+
+—
+
+
+
+But there was nothing.
+
+
+
+—
+
+
+
+Just silence.
+
+
+
+—
+
+
+
+“I promised…”
+
+
+
+He whispered, his voice barely audible.
+
+
+
+The words felt incomplete.
+
+
+
+Broken.
+
+
+
+Just like the promise itself.
+
+
+
+—
+
+
+
+He let out a slow breath.
+
+
+
+His hands clenched slightly.
+
+
+
+—
+
+
+
+“I really believed it.”
+
+
+
+—
+
+
+
+That was the truth.
+
+
+
+He had believed in it.
+
+
+
+In her.
+
+
+
+In them.
+
+
+
+—
+
+
+
+And maybe…
+
+
+
+That was his mistake.
+
+
+
+—
+
+
+
+A tear slipped down his cheek.
+
+
+
+Then another.
+
+
+
+—
+
+
+
+This time, he didn’t stop them.
+
+
+
+Because there was no reason to.
+
+
+
+—
+
+
+
+He wasn’t trying to be strong anymore.
+
+
+
+—
+
+
+
+Because sometimes…
+
+
+
+Strength isn’t about holding everything together.
+
+
+
+It’s about allowing yourself to feel when everything falls apart.
+
+
+
+—
+
+
+
+The night grew darker.
+
+
+
+The air colder.
+
+
+
+But Aarav didn’t move.
+
+
+
+—
+
+
+
+Because for the first time…
+
+
+
+He wasn’t running from the pain.
+
+
+
+—
+
+
+
+He was sitting with it.
+
+
+
+—
+
+
+
+Feeling it.
+
+
+
+Understanding it.
+
+
+
+—
+
+
+
+And maybe…
+
+
+
+That was the beginning of something.
+
+
+
+—
+
+
+
+Not healing.
+
+
+
+Not yet.
+
+
+
+—
+
+
+
+But acceptance.
+
+
+
+—
+
+
+
+Because somewhere, deep inside…
+
+
+
+A small part of him had started to realize something.
+
+
+
+—
+
+
+
+That he couldn’t go back.
+
+
+
+—
+
+
+
+No matter how much he wanted to.
+
+
+
+No matter how much he missed her.
+
+
+
+No matter how much it hurt.
+
+
+
+—
+
+
+
+What was gone…
+
+
+
+Was gone.
+
+
+
+—
+
+
+
+And for now…
+
+
+
+All he could do…
+
+
+
+Was sit in the silence.
+
+
+
+—
+
+
+
+Lost.
+
+
+
+Alone.
+
+
+
+And slowly learning…
+
+
+
+How to exist without the one person who once felt like everything.
+
+_______________________________________________
+
+Chapter 8: Finding Myself Again
+
+
+
+Pain doesn’t leave all at once.
+
+
+
+It doesn’t disappear just because time passes.
+
+
+
+It stays.
+
+
+
+Quietly.
+
+
+
+Slowly changing its shape—until one day, it no longer feels like something that’s breaking you…
+
+
+
+But something that’s rebuilding you.
+
+
+
+Aarav didn’t realize when that change began.
+
+
+
+Because it didn’t start with strength.
+
+
+
+It didn’t start with confidence.
+
+
+
+It started with exhaustion.
+
+
+
+—
+
+
+
+He was tired.
+
+
+
+Tired of overthinking.
+
+
+
+Tired of remembering.
+
+
+
+Tired of holding onto something that wasn’t there anymore.
+
+
+
+—
+
+
+
+And somewhere in that exhaustion…
+
+
+
+Something shifted.
+
+
+
+Not a sudden realization.
+
+
+
+Not a powerful decision.
+
+
+
+Just a quiet thought.
+
+
+
+“Maybe… it’s time to let go.”
+
+
+
+—
+
+
+
+The next morning felt no different.
+
+
+
+The same sunlight.
+
+
+
+The same routine.
+
+
+
+The same world moving forward without waiting.
+
+
+
+—
+
+
+
+But Aarav…
+
+
+
+He did something different.
+
+
+
+—
+
+
+
+He didn’t check his phone.
+
+
+
+—
+
+
+
+For the first time in weeks, he didn’t wake up hoping for a message that would never come.
+
+
+
+He didn’t look for her name.
+
+
+
+He didn’t wait for something to change.
+
+
+
+—
+
+
+
+He just… got up.
+
+
+
+—
+
+
+
+It was a small step.
+
+
+
+Almost invisible.
+
+
+
+But it mattered.
+
+
+
+—
+
+
+
+Because healing doesn’t begin with big moments.
+
+
+
+It begins with small decisions.
+
+
+
+—
+
+
+
+That day, Aarav went to college like always.
+
+
+
+But this time…
+
+
+
+He didn’t avoid everything.
+
+
+
+—
+
+
+
+He walked past the library.
+
+
+
+Paused for a second.
+
+
+
+Then kept going.
+
+
+
+—
+
+
+
+Not because it didn’t hurt.
+
+
+
+But because he didn’t stop himself anymore.
+
+
+
+—
+
+
+
+Pain was still there.
+
+
+
+But it didn’t control his every step.
+
+
+
+—
+
+
+
+Days passed.
+
+
+
+And slowly…
+
+
+
+Very slowly…
+
+
+
+Aarav began to change.
+
+
+
+—
+
+
+
+He started sitting in different places.
+
+
+
+Not the ones filled with memories.
+
+
+
+But new ones.
+
+
+
+—
+
+
+
+He began talking to people again.
+
+
+
+Not deeply.
+
+
+
+Not immediately.
+
+
+
+But enough to remind himself that the world hadn’t ended.
+
+
+
+—
+
+
+
+He picked up books again.
+
+
+
+Not to escape.
+
+
+
+But to understand.
+
+
+
+—
+
+
+
+Stories about loss.
+
+
+
+About healing.
+
+
+
+About people who had once been broken…
+
+
+
+And had found a way to stand again.
+
+
+
+—
+
+
+
+And somewhere between those pages…
+
+
+
+He started seeing himself.
+
+
+
+—
+
+
+
+One afternoon, he sat alone under a different tree.
+
+
+
+Not the banyan tree.
+
+
+
+Not their place.
+
+
+
+Just… somewhere new.
+
+
+
+—
+
+
+
+The air felt different there.
+
+
+
+Lighter.
+
+
+
+Less heavy with the past.
+
+
+
+—
+
+
+
+He leaned back slightly, looking up at the sky.
+
+
+
+For the first time in a long while…
+
+
+
+His thoughts weren’t chasing memories.
+
+
+
+—
+
+
+
+They were… quiet.
+
+
+
+—
+
+
+
+Not empty.
+
+
+
+Not numb.
+
+
+
+Just… still.
+
+
+
+—
+
+
+
+And that stillness…
+
+
+
+Felt peaceful.
+
+
+
+—
+
+
+
+He took a deep breath.
+
+
+
+And for the first time…
+
+
+
+It didn’t feel heavy.
+
+
+
+—
+
+
+
+“Maybe I’ll be okay.”
+
+
+
+The words came out softly.
+
+
+
+Uncertain.
+
+
+
+But real.
+
+
+
+—
+
+
+
+He didn’t fully believe them yet.
+
+
+
+But he didn’t reject them either.
+
+
+
+—
+
+
+
+And that was enough.
+
+
+
+—
+
+
+
+The process wasn’t easy.
+
+
+
+It wasn’t smooth.
+
+
+
+—
+
+
+
+There were days when everything felt fine.
+
+
+
+And then suddenly…
+
+
+
+A memory would return.
+
+
+
+A song.
+
+
+
+A place.
+
+
+
+A random thought.
+
+
+
+—
+
+
+
+And the pain would come back.
+
+
+
+—
+
+
+
+But this time…
+
+
+
+It didn’t break him the same way.
+
+
+
+—
+
+
+
+Because now…
+
+
+
+He understood it.
+
+
+
+—
+
+
+
+He didn’t fight it.
+
+
+
+He didn’t run from it.
+
+
+
+—
+
+
+
+He let it come.
+
+
+
+And then… let it go.
+
+
+
+—
+
+
+
+Slowly…
+
+
+
+He was learning something important.
+
+
+
+—
+
+
+
+That healing isn’t about forgetting.
+
+
+
+It’s about remembering without falling apart.
+
+
+
+—
+
+
+
+One evening, as the sun began to set, Aarav found himself walking near the same rain shelter.
+
+
+
+—
+
+
+
+He stopped.
+
+
+
+—
+
+
+
+Not because he was stuck.
+
+
+
+But because he wanted to see how it felt.
+
+
+
+—
+
+
+
+The place looked the same.
+
+
+
+The memories didn’t disappear.
+
+
+
+—
+
+
+
+But something had changed.
+
+
+
+—
+
+
+
+Him.
+
+
+
+—
+
+
+
+He stood there for a moment.
+
+
+
+Watching the empty space where they once stood together.
+
+
+
+—
+
+
+
+And instead of pain…
+
+
+
+He felt something else.
+
+
+
+—
+
+
+
+A quiet acceptance.
+
+
+
+—
+
+
+
+It happened.
+
+
+
+It was real.
+
+
+
+It mattered.
+
+
+
+—
+
+
+
+But it was over.
+
+
+
+—
+
+
+
+And that was okay.
+
+
+
+—
+
+
+
+For the first time…
+
+
+
+He didn’t ask “why.”
+
+
+
+—
+
+
+
+He didn’t need answers anymore.
+
+
+
+—
+
+
+
+Because not every story ends with closure.
+
+
+
+Some end with understanding.
+
+
+
+—
+
+
+
+And understanding…
+
+
+
+Was enough.
+
+
+
+—
+
+
+
+Days turned into weeks.
+
+
+
+And Aarav continued to grow.
+
+
+
+—
+
+
+
+Not loudly.
+
+
+
+Not noticeably.
+
+
+
+—
+
+
+
+But deeply.
+
+
+
+—
+
+
+
+He started focusing on himself.
+
+
+
+His thoughts.
+
+
+
+His goals.
+
+
+
+The things he had ignored while he was lost in something else.
+
+
+
+—
+
+
+
+He spent more time alone.
+
+
+
+But this time…
+
+
+
+It didn’t feel lonely.
+
+
+
+—
+
+
+
+It felt… necessary.
+
+
+
+—
+
+
+
+Because he was no longer alone with his pain.
+
+
+
+—
+
+
+
+He was alone with himself.
+
+
+
+—
+
+
+
+And for the first time…
+
+
+
+That didn’t scare him.
+
+
+
+—
+
+
+
+One night, as he sat by his window, looking at the quiet sky, he realized something.
+
+
+
+—
+
+
+
+He had changed.
+
+
+
+—
+
+
+
+Not into someone completely different.
+
+
+
+But into someone stronger.
+
+
+
+More aware.
+
+
+
+More grounded.
+
+
+
+—
+
+
+
+The boy who once needed someone to feel complete…
+
+
+
+Was slowly learning how to stand on his own.
+
+
+
+—
+
+
+
+And that realization…
+
+
+
+Felt powerful.
+
+
+
+—
+
+
+
+Not in a loud, confident way.
+
+
+
+—
+
+
+
+But in a calm, steady way.
+
+
+
+—
+
+
+
+The kind that doesn’t shake easily.
+
+
+
+—
+
+
+
+He smiled slightly.
+
+
+
+A real smile.
+
+
+
+—
+
+
+
+Not because everything was perfect.
+
+
+
+But because everything was… moving.
+
+
+
+—
+
+
+
+Forward.
+
+
+
+—
+
+
+
+He didn’t know what the future held.
+
+
+
+He didn’t know who would come into his life next.
+
+
+
+—
+
+
+
+But for the first time…
+
+
+
+He wasn’t afraid of it.
+
+
+
+—
+
+
+
+Because he had already faced something difficult.
+
+
+
+He had already lost something meaningful.
+
+
+
+—
+
+
+
+And he was still here.
+
+
+
+—
+
+
+
+Still standing.
+
+
+
+—
+
+
+
+Still learning.
+
+
+
+—
+
+
+
+And slowly…
+
+
+
+He was finding himself again.
+
+
+
+—
+
+
+
+Not the version he used to be.
+
+
+
+—
+
+
+
+But a new one.
+
+
+
+Stronger.
+
+
+
+Wiser.
+
+
+
+And ready…
+
+
+
+For whatever came next.
+
+_______________________________________________
+
+
+Chapter 9: Stronger Than Before
+
+
+
+Strength doesn’t arrive in a single moment.
+
+
+
+It doesn’t announce itself with loud victories or visible changes.
+
+
+
+It builds quietly—through the days you didn’t give up, through the nights you chose to keep going, through the moments you thought you couldn’t handle… but did.
+
+
+
+Aarav had changed.
+
+
+
+Not in a way that the world would immediately notice.
+
+
+
+But in a way that he could feel.
+
+
+
+Deeply.
+
+
+
+—
+
+
+
+The campus no longer felt like a place filled with memories.
+
+
+
+It felt like a place filled with possibilities.
+
+
+
+The same paths.
+
+
+
+The same buildings.
+
+
+
+The same corners.
+
+
+
+But a different perspective.
+
+
+
+—
+
+
+
+Aarav walked with a calmness that wasn’t there before.
+
+
+
+Not because life had become easier.
+
+
+
+But because he had become stronger.
+
+
+
+—
+
+
+
+He no longer avoided places.
+
+
+
+He no longer ran from thoughts.
+
+
+
+He no longer feared silence.
+
+
+
+—
+
+
+
+Because now…
+
+
+
+Silence didn’t remind him of what he lost.
+
+
+
+It reminded him of what he had found.
+
+
+
+—
+
+
+
+Himself.
+
+
+
+—
+
+
+
+Days became more productive.
+
+
+
+More focused.
+
+
+
+He attended classes with attention.
+
+
+
+He started participating again.
+
+
+
+Not to prove anything to anyone.
+
+
+
+But to reconnect with the part of him he had ignored for so long.
+
+
+
+—
+
+
+
+He spent time reading, learning, improving.
+
+
+
+Not as an escape.
+
+
+
+But as a way forward.
+
+
+
+—
+
+
+
+And slowly…
+
+
+
+Life began to feel fuller again.
+
+
+
+—
+
+
+
+One afternoon, Aarav was sitting in the library.
+
+
+
+Not at their old corner.
+
+
+
+But somewhere new.
+
+
+
+A place that didn’t carry memories.
+
+
+
+Just space.
+
+
+
+—
+
+
+
+He was reading.
+
+
+
+Actually reading this time.
+
+
+
+Not pretending.
+
+
+
+—
+
+
+
+And for a moment…
+
+
+
+He realized something.
+
+
+
+—
+
+
+
+He was at peace.
+
+
+
+—
+
+
+
+Not completely.
+
+
+
+Not perfectly.
+
+
+
+—
+
+
+
+But enough to breathe freely.
+
+
+
+—
+
+
+
+He closed the book and leaned back slightly.
+
+
+
+Looking around.
+
+
+
+—
+
+
+
+People were talking.
+
+
+
+Walking.
+
+
+
+Living.
+
+
+
+—
+
+
+
+And for the first time in a long while…
+
+
+
+He felt like he was a part of it again.
+
+
+
+—
+
+
+
+Not outside.
+
+
+
+Not distant.
+
+
+
+—
+
+
+
+Present.
+
+
+
+—
+
+
+
+As he stood up to leave, his eyes instinctively moved across the room.
+
+
+
+—
+
+
+
+And then…
+
+
+
+They stopped.
+
+
+
+—
+
+
+
+Meera.
+
+
+
+—
+
+
+
+She was there.
+
+
+
+Standing near the bookshelf.
+
+
+
+Looking through a few books.
+
+
+
+—
+
+
+
+For a second, time paused.
+
+
+
+Not like before.
+
+
+
+Not painfully.
+
+
+
+Not heavily.
+
+
+
+—
+
+
+
+Just… quietly.
+
+
+
+—
+
+
+
+Aarav didn’t freeze.
+
+
+
+He didn’t look away immediately.
+
+
+
+—
+
+
+
+He just… saw her.
+
+
+
+—
+
+
+
+And something surprising happened.
+
+
+
+—
+
+
+
+It didn’t hurt the same way.
+
+
+
+—
+
+
+
+There was no sharp pain.
+
+
+
+No overwhelming emotion.
+
+
+
+No sudden collapse inside him.
+
+
+
+—
+
+
+
+Just a feeling.
+
+
+
+Soft.
+
+
+
+Distant.
+
+
+
+—
+
+
+
+Like looking at something that once mattered deeply…
+
+
+
+But no longer had the same hold.
+
+
+
+—
+
+
+
+Meera looked up.
+
+
+
+And their eyes met.
+
+
+
+—
+
+
+
+This time, it was different.
+
+
+
+—
+
+
+
+There was recognition.
+
+
+
+There was understanding.
+
+
+
+—
+
+
+
+But there was no confusion.
+
+
+
+No unfinished questions.
+
+
+
+—
+
+
+
+Just… acceptance.
+
+
+
+—
+
+
+
+For a brief moment, neither of them moved.
+
+
+
+—
+
+
+
+And then…
+
+
+
+Meera gave a small, gentle smile.
+
+
+
+—
+
+
+
+Not the same smile.
+
+
+
+Not the one that once carried warmth and closeness.
+
+
+
+—
+
+
+
+But a respectful one.
+
+
+
+A quiet acknowledgment of what once was.
+
+
+
+—
+
+
+
+Aarav looked at her.
+
+
+
+And slowly…
+
+
+
+He smiled back.
+
+
+
+—
+
+
+
+Not out of habit.
+
+
+
+Not out of pain.
+
+
+
+—
+
+
+
+But out of peace.
+
+
+
+—
+
+
+
+No words were spoken.
+
+
+
+No conversation was needed.
+
+
+
+—
+
+
+
+Because everything that needed to be said…
+
+
+
+Had already been understood.
+
+
+
+—
+
+
+
+Aarav didn’t walk toward her.
+
+
+
+He didn’t stop.
+
+
+
+He didn’t go back.
+
+
+
+—
+
+
+
+He simply turned…
+
+
+
+And walked ahead.
+
+
+
+—
+
+
+
+And this time…
+
+
+
+It didn’t feel like leaving something behind.
+
+
+
+—
+
+
+
+It felt like moving forward.
+
+
+
+—
+
+
+
+Outside, the sky was clear.
+
+
+
+The air felt lighter.
+
+
+
+—
+
+
+
+Aarav walked slowly, his steps steady.
+
+
+
+—
+
+
+
+There was no rush.
+
+
+
+No urgency.
+
+
+
+—
+
+
+
+Because he wasn’t trying to reach somewhere.
+
+
+
+—
+
+
+
+He was simply… living.
+
+
+
+—
+
+
+
+And that was enough.
+
+
+
+—
+
+
+
+As he reached the open ground, he paused for a moment.
+
+
+
+Looking up at the sky.
+
+
+
+—
+
+
+
+He remembered who he was before.
+
+
+
+He remembered what he had lost.
+
+
+
+He remembered what he had learned.
+
+
+
+—
+
+
+
+And suddenly…
+
+
+
+Everything made sense.
+
+
+
+—
+
+
+
+Not the pain.
+
+
+
+Not the reason.
+
+
+
+—
+
+
+
+But the purpose.
+
+
+
+—
+
+
+
+It had changed him.
+
+
+
+—
+
+
+
+It had taught him how to feel deeply…
+
+
+
+And how to survive it.
+
+
+
+—
+
+
+
+It had shown him that love is not just about holding on…
+
+
+
+But also about letting go.
+
+
+
+—
+
+
+
+And most importantly…
+
+
+
+It had shown him that he didn’t need someone else to feel complete.
+
+
+
+—
+
+
+
+Because he already was.
+
+
+
+—
+
+
+
+Aarav took a deep breath.
+
+
+
+And for the first time…
+
+
+
+It felt full.
+
+
+
+—
+
+
+
+Not heavy.
+
+
+
+Not broken.
+
+
+
+—
+
+
+
+Just… full.
+
+
+
+—
+
+
+
+A small smile appeared on his face.
+
+
+
+—
+
+
+
+Not because everything was perfect.
+
+
+
+—
+
+
+
+But because he was no longer the same person who had once been broken.
+
+
+
+—
+
+
+
+He had faced pain.
+
+
+
+He had faced loss.
+
+
+
+He had faced himself.
+
+
+
+—
+
+
+
+And he had come out stronger.
+
+
+
+—
+
+
+
+Not untouched.
+
+
+
+Not unchanged.
+
+
+
+—
+
+
+
+But better.
+
+
+
+—
+
+
+
+And as he stood there, looking at the open sky, one thought quietly settled within him.
+
+
+
+—
+
+
+
+“I made it.”
+
+
+
+—
+
+
+
+Not loudly.
+
+
+
+Not proudly.
+
+
+
+—
+
+
+
+But truthfully.
+
+
+
+—
+
+
+
+Because strength isn’t about never falling.
+
+
+
+—
+
+
+
+It’s about rising…
+
+
+
+Even when you thought you couldn’t.
+
+
+
+—
+
+
+
+And Aarav had done exactly that.
+
+
+
+—
+
+
+
+He had risen.
+
+
+
+—
+
+
+
+Stronger than before.
+
+_______________________________________________
+
+Chapter 10: Still I Rise Again
+
+
+
+Some endings don’t feel like endings.
+
+
+
+They feel like a quiet turning point—where something closes, not with noise or pain, but with understanding.
+
+
+
+And something new begins… not with excitement, but with peace.
+
+
+
+Aarav didn’t realize when life had started to feel different.
+
+
+
+Not better in a dramatic way.
+
+
+
+Not perfect.
+
+
+
+But… lighter.
+
+
+
+Steadier.
+
+
+
+Real.
+
+
+
+—
+
+
+
+The days moved forward like they always did.
+
+
+
+Classes.
+
+
+
+Conversations.
+
+
+
+Moments that came and went.
+
+
+
+—
+
+
+
+But this time, Aarav was not just moving through them.
+
+
+
+He was living them.
+
+
+
+—
+
+
+
+There was no constant weight on his chest.
+
+
+
+No endless loop of memories pulling him back.
+
+
+
+No unanswered questions demanding closure.
+
+
+
+—
+
+
+
+Because somewhere along the way…
+
+
+
+He had stopped needing answers.
+
+
+
+—
+
+
+
+He had accepted what was.
+
+
+
+And that acceptance had quietly set him free.
+
+
+
+—
+
+
+
+One morning, as the sun rose gently over the campus, Aarav found himself walking toward a place he hadn’t visited in a long time.
+
+
+
+—
+
+
+
+The library steps.
+
+
+
+—
+
+
+
+Not by accident.
+
+
+
+Not by habit.
+
+
+
+—
+
+
+
+By choice.
+
+
+
+—
+
+
+
+He stopped there for a moment.
+
+
+
+Looking at the same place where everything had once begun.
+
+
+
+—
+
+
+
+The first glance.
+
+
+
+The first conversation.
+
+
+
+The first promise.
+
+
+
+—
+
+
+
+And the first heartbreak.
+
+
+
+—
+
+
+
+Everything was still there.
+
+
+
+Not physically.
+
+
+
+But in memory.
+
+
+
+—
+
+
+
+He slowly sat down.
+
+
+
+His hands resting beside him.
+
+
+
+His gaze calm.
+
+
+
+—
+
+
+
+There was no rush of emotion.
+
+
+
+No overwhelming pain.
+
+
+
+—
+
+
+
+Just… stillness.
+
+
+
+—
+
+
+
+He took a deep breath.
+
+
+
+And closed his eyes for a moment.
+
+
+
+—
+
+
+
+“I used to think this was the end of me.”
+
+
+
+The thought came quietly.
+
+
+
+—
+
+
+
+And in some ways…
+
+
+
+It had been.
+
+
+
+—
+
+
+
+The end of a version of him.
+
+
+
+The one who believed love would always stay.
+
+
+
+The one who didn’t know what loss truly felt like.
+
+
+
+—
+
+
+
+But it was also the beginning.
+
+
+
+—
+
+
+
+The beginning of someone stronger.
+
+
+
+Someone wiser.
+
+
+
+Someone who understood that life doesn’t break you to destroy you…
+
+
+
+It breaks you to rebuild you.
+
+
+
+—
+
+
+
+Aarav opened his eyes.
+
+
+
+The world looked the same.
+
+
+
+But he didn’t.
+
+
+
+—
+
+
+
+And that made all the difference.
+
+
+
+—
+
+
+
+A soft breeze passed by.
+
+
+
+Carrying with it a quiet sense of closure.
+
+
+
+—
+
+
+
+He stood up slowly.
+
+
+
+Not because he needed to leave.
+
+
+
+But because he was ready to move forward.
+
+
+
+—
+
+
+
+As he turned, he noticed someone sitting a few steps away.
+
+
+
+A girl.
+
+
+
+New.
+
+
+
+Unfamiliar.
+
+
+
+Looking around with the same quiet uncertainty…
+
+
+
+The same searching eyes…
+
+
+
+The same feeling of not quite belonging yet.
+
+
+
+—
+
+
+
+For a brief second, Aarav paused.
+
+
+
+—
+
+
+
+It reminded him of something.
+
+
+
+—
+
+
+
+Of himself.
+
+
+
+—
+
+
+
+And of a moment…
+
+
+
+That had once changed everything.
+
+
+
+—
+
+
+
+The girl adjusted the books in her hands, looking slightly lost.
+
+
+
+—
+
+
+
+Aarav hesitated.
+
+
+
+—
+
+
+
+Not out of fear.
+
+
+
+Not out of pain.
+
+
+
+—
+
+
+
+But because this moment felt familiar in a different way.
+
+
+
+—
+
+
+
+A chance.
+
+
+
+Not to repeat the past.
+
+
+
+But to respond differently.
+
+
+
+—
+
+
+
+He walked toward her.
+
+
+
+Calmly.
+
+
+
+Naturally.
+
+
+
+—
+
+
+
+“First day?” he asked.
+
+
+
+—
+
+
+
+The girl looked up, a little surprised.
+
+
+
+Then nodded.
+
+
+
+“Yes.”
+
+
+
+—
+
+
+
+Aarav smiled slightly.
+
+
+
+—
+
+
+
+“Yeah… it can feel a bit overwhelming at first.”
+
+
+
+—
+
+
+
+She let out a small breath, relieved.
+
+
+
+“I thought I was the only one feeling that.”
+
+
+
+—
+
+
+
+Aarav shook his head.
+
+
+
+“No… you’re not.”
+
+
+
+—
+
+
+
+There was a brief pause.
+
+
+
+—
+
+
+
+Then she smiled.
+
+
+
+A simple, genuine smile.
+
+
+
+—
+
+
+
+“I’m Riya.”
+
+
+
+—
+
+
+
+Aarav looked at her.
+
+
+
+And for the first time…
+
+
+
+There was no comparison.
+
+
+
+No memory overlapping the present.
+
+
+
+—
+
+
+
+Just a moment.
+
+
+
+New.
+
+
+
+Untouched.
+
+
+
+—
+
+
+
+“Aarav.”
+
+
+
+—
+
+
+
+The name felt the same.
+
+
+
+But the person behind it had changed.
+
+
+
+—
+
+
+
+They stood there for a moment.
+
+
+
+Two strangers.
+
+
+
+At the beginning of something unknown.
+
+
+
+—
+
+
+
+But this time…
+
+
+
+Aarav wasn’t carrying the past into it.
+
+
+
+—
+
+
+
+He wasn’t expecting anything.
+
+
+
+Not promises.
+
+
+
+Not forever.
+
+
+
+—
+
+
+
+Just… presence.
+
+
+
+—
+
+
+
+“Do you know where the main lecture hall is?” Riya asked.
+
+
+
+—
+
+
+
+Aarav nodded.
+
+
+
+“Yeah, I’ll show you.”
+
+
+
+—
+
+
+
+They began to walk.
+
+
+
+Slowly.
+
+
+
+Side by side.
+
+
+
+—
+
+
+
+The same campus.
+
+
+
+The same paths.
+
+
+
+—
+
+
+
+But a completely different story.
+
+
+
+—
+
+
+
+As they moved forward, Aarav realized something quietly.
+
+
+
+—
+
+
+
+Life doesn’t stop after heartbreak.
+
+
+
+It doesn’t end when something breaks.
+
+
+
+—
+
+
+
+It continues.
+
+
+
+—
+
+
+
+And sometimes…
+
+
+
+It gives you another chance.
+
+
+
+—
+
+
+
+Not to fix the past.
+
+
+
+But to grow beyond it.
+
+
+
+—
+
+
+
+He didn’t know what this new chapter would bring.
+
+
+
+He didn’t know where this path would lead.
+
+
+
+—
+
+
+
+But for the first time…
+
+
+
+He didn’t need to know.
+
+
+
+—
+
+
+
+Because he had already learned the most important thing.
+
+
+
+—
+
+
+
+That no matter how hard you fall…
+
+
+
+No matter how deeply you break…
+
+
+
+—
+
+
+
+You can rise again.
+
+
+
+—
+
+
+
+Not the same.
+
+
+
+But stronger.
+
+
+
+—
+
+
+
+Wiser.
+
+
+
+—
+
+
+
+And more real than ever before.
+
+
+
+—
+
+
+
+As the sunlight grew brighter and the day unfolded ahead, Aarav walked forward without hesitation.
+
+
+
+—
+
+
+
+Not looking back.
+
+
+
+Not holding on.
+
+
+
+—
+
+
+
+Just moving ahead.
+
+
+
+—
+
+
+
+And somewhere, deep within him…
+
+
+
+A quiet truth settled.
+
+
+
+—
+
+
+
+He had loved.
+
+
+
+He had lost.
+
+
+
+He had healed.
+
+
+
+—
+
+
+
+And now…
+
+
+
+He was ready.
+
+
+
+—
+
+
+
+Ready for life.
+
+
+
+Ready for whatever came next.
+
+
+
+—
+
+
+
+Because no matter what happened…
+
+
+
+He knew one thing for certain.
+
+
+
+—
+
+
+
+He would rise again.
+
+
+
+—
+
+
+
+Still.
+
+
+
+Always.
+
+
+
+—
+
+
+
+And this time…
+
+
+
+Stronger than ever before.
+
+_______________________________________
+
+Neelam  Singh 
+
+
+    </script>
+
+    <!-- 1. TOP UTILITY BAR (DATE & TIME) -->
+    <div class="top-utility-bar">
+        <div class="utility-left">
+            <span class="utility-badge">100% FREE DIGITAL LIBRARY</span>
+            <span>Read & Listen Hindi & English E-Books Online Anytime</span>
+        </div>
+        <div class="top-utility-item">
+            <i class="fa-regular fa-clock"></i>
+            <span id="liveDateTime">Loading Date & Time...</span>
+        </div>
+    </div>
+
+    <!-- 2. MAIN STICKY HEADER -->
+    <header class="main-header">
+        <div class="header-inner">
+            <a href="https://www.manie-book.online/" id="headerLogoLink" class="site-logo">
+                <img id="siteLogoImg" src="" alt="Mani E-Book Logo">
+            </a>
+
+            <div class="nav-right-group">
+                <nav>
+                    <ul class="navbar-links" id="navbarLinks" aria-label="Main navigation">
+                        <li class="mobile-nav-close-row">
+                            <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close navigation">
+                                <i class="fa-solid fa-xmark"></i>
+                            </button>
+                        </li>
+                        <li><a href="https://www.manie-book.online/">Home</a></li>
+                        <li><a href="https://www.manie-book.online/about.html">About Us</a></li>
+                        <li><a href="https://www.manie-book.online/authors.html">Authors</a></li>
+                        <li><a href="https://www.manie-book.online/team.html">Our Team</a></li>
+                        <li><a href="https://www.manie-book.online/upload.html">Become A Author</a></li>
+                        <li><a href="https://www.manie-book.online/disclaimer.html">Disclaimer</a></li>
+                    </ul>
+                </nav>
+
+                <button class="saved-shelf-btn" onclick="openSavedShelf()" title="Your Saved Books">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span>My Shelf</span>
+                    <span class="saved-count-pill" id="savedCountBadge">0</span>
+                </button>
+
+                <button class="mobile-menu-toggle" onclick="toggleMobileNav()" aria-label="Toggle Menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE -->
+    <section class="full-bleed-header-banner" aria-label="Book Header Banner">
+        <img id="topHeaderBannerImg" src="" alt="Mani E-Book Header Banner">
+    </section>
+
+    <!-- 4. FULL-SCREEN BORDERED CONTENT SECTION -->
+    <main class="reader-main-wrapper">
+        <div class="reader-border-box theme-white" id="readerBorderBox">
+            <div class="reader-controls-bar">
+                <div class="ai-voice-toolbar" title="Listen Full Content in Clear AI Voice (Hindi & English)">
+                    <button type="button" class="ai-voice-btn" id="aiVoiceToggleBtn" onclick="toggleAIVoice()">
+                        <i class="fa-solid fa-volume-high" id="aiVoiceIcon"></i>
+                        <span id="aiVoiceLabel">Listen E-Book</span>
+                    </button>
+
+                    <div class="ai-audio-wave" id="aiAudioWave" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                    </div>
+
+                    <select id="aiVoiceRateSelect" class="ai-speed-select" onchange="changeAIVoiceSpeed()" title="Voice Speed">
+                        <option value="0.85">0.85x</option>
+                        <option value="1" selected>1.0x</option>
+                        <option value="1.15">1.15x</option>
+                        <option value="1.3">1.3x</option>
+                    </select>
+
+                    <button type="button" class="ai-voice-stop-btn" id="aiVoiceStopBtn" onclick="stopAIVoice(true)" title="Stop Voice">
+                        <i class="fa-solid fa-stop"></i> Stop
+                    </button>
+
+                    <span class="ai-voice-status-text" id="aiVoiceStatus">Listen Hindi &amp; English Voice</span>
+                </div>
+
+                <div class="theme-switcher-wrapper">
+                    <div class="desktop-theme-boxes" role="group" aria-label="Reading Theme">
+                        <button type="button" class="theme-box-btn box-white active-theme" id="themeBtnWhite" onclick="setReaderTheme('white')">
+                            <i class="fa-regular fa-sun"></i> White
+                        </button>
+                        <button type="button" class="theme-box-btn box-cream" id="themeBtnCream" onclick="setReaderTheme('cream')">
+                            <i class="fa-solid fa-book-open"></i> Cream
+                        </button>
+                        <button type="button" class="theme-box-btn box-dark" id="themeBtnDark" onclick="setReaderTheme('dark')">
+                            <i class="fa-solid fa-moon"></i> Dark
+                        </button>
+                    </div>
+
+                    <select id="mobileThemeDropdown" class="mobile-theme-dropdown" onchange="setReaderTheme(this.value)" aria-label="Select Reading Theme">
+                        <option value="white" selected>Theme: White</option>
+                        <option value="cream">Theme: Cream</option>
+                        <option value="dark">Theme: Dark</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- AUTO-FORMATTED LEFT-ALIGNED CONTENT AREA -->
+            <article class="story-content-area" id="storyContentArea">
+                <div class="story-book-header">
+                    <!-- Title & Views automatic BOOK_SETTINGS se load honge -->
+                    <h1 class="story-book-title" data-book-title></h1>
+                    <div class="story-book-meta">
+                        <span><i class="fa-solid fa-eye" style="color:#f17329;"></i> <span data-book-views></span> Views</span>
+                        <span><i class="fa-solid fa-language" style="color:#2563eb;"></i> Listen Hindi &amp; English Voice</span>
+                    </div>
+                </div>
+
+                <div id="formattedStoryBody"></div>
+
+                <div class="story-end-bar">
+                    <div style="font-weight:700; font-size:14px;">&copy; Mani E-Book Digital Edition</div>
+                    <button type="button" class="story-share-btn" onclick="shareThisBook()">
+                        <i class="fa-solid fa-share-nodes"></i> Share This Book
+                    </button>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- SAVED SHELF MODAL -->
+    <div class="lib-overlay" id="savedShelfOverlay" onclick="closeSavedShelf()">
+        <div class="lib-popup" onclick="event.stopPropagation()">
+            <span class="lib-close" onclick="closeSavedShelf()">&times;</span>
+            <h3 style="margin-bottom: 8px; color: #1e3a8a;"><i class="fa-solid fa-bookmark" style="color:#f17329;"></i> My Saved Reading Shelf</h3>
+            <p style="font-size:13px; color:#64748b; margin-bottom:14px;">Click below to bookmark this book anytime.</p>
+            <div id="savedShelfBody" style="padding:14px; border:1px solid #e2e8f0; border-radius:12px;"></div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Mani E-Book. All Rights Reserved.</p>
+        <p>Read Free Books Anytime, Anywhere</p>
+    </footer>
+
+    <div id="maniToast" class="mani-toast" role="status" aria-live="polite"></div>
+
+    <script>
+        /* ================= SINGLE-SOURCE SYNC FOR BOOK TITLE & VIEWS ================= */
+        function syncBookSettings() {
+            const title = (BOOK_SETTINGS.bookTitle || "").trim();
+            const views = (BOOK_SETTINGS.bookViews || "").trim();
+
+            document.querySelectorAll('[data-book-title]').forEach(el => {
+                el.textContent = title;
+            });
+
+            document.querySelectorAll('[data-book-views]').forEach(el => {
+                el.textContent = views;
+            });
+
+            const bannerEl = document.getElementById('topHeaderBannerImg');
+            if (bannerEl && BOOK_SETTINGS.headerBannerUrl) bannerEl.src = BOOK_SETTINGS.headerBannerUrl;
+
+            const logoEl = document.getElementById('siteLogoImg');
+            if (logoEl && BOOK_SETTINGS.siteLogoUrl) logoEl.src = BOOK_SETTINGS.siteLogoUrl;
+
+            document.title = title ? `${title} | Mani E-Book` : "Mani E-Book | Digital Reader";
+        }
+        syncBookSettings();
+
+        /* ================= LIVE DATE & TIME ================= */
+        function updateLiveClock() {
+            const now = new Date();
+            const clockEl = document.getElementById('liveDateTime');
+            if (clockEl) {
+                clockEl.textContent = now.toLocaleString('en-IN', {
+                    weekday: 'short',
+                    day: '2-digit',
+                    month: 'short',
+                    year: 'numeric',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                    second: '2-digit',
+                    hour12: true
+                });
+            }
+        }
+        setInterval(updateLiveClock, 1000);
+        updateLiveClock();
+
+        /* ================= MOBILE NAVIGATION ================= */
+        function toggleMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            const isOpen = nav.classList.toggle('open');
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', String(isOpen));
+        }
+
+        function closeMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            if (nav) nav.classList.remove('open');
+            document.body.style.overflow = '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', 'false');
+        }
+
+        /* ================= TOAST NOTIFICATION ================= */
+        let toastTimer = null;
+        function showManiToast(message) {
+            const toast = document.getElementById('maniToast');
+            if (!toast) return;
+            toast.innerHTML = `<i class="fa-solid fa-circle-check" style="color:#4ade80;"></i> <span>${message}</span>`;
+            toast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove('show'), 2800);
+        }
+
+        /* ================= THEME SWITCHER ================= */
+        function setReaderTheme(themeName) {
+            const box = document.getElementById('readerBorderBox');
+            if (!box) return;
+
+            box.classList.remove('theme-white', 'theme-cream', 'theme-dark');
+            if (themeName === 'cream') box.classList.add('theme-cream');
+            else if (themeName === 'dark') box.classList.add('theme-dark');
+            else {
+                themeName = 'white';
+                box.classList.add('theme-white');
+            }
+
+            const btnWhite = document.getElementById('themeBtnWhite');
+            const btnCream = document.getElementById('themeBtnCream');
+            const btnDark = document.getElementById('themeBtnDark');
+            if (btnWhite) btnWhite.classList.toggle('active-theme', themeName === 'white');
+            if (btnCream) btnCream.classList.toggle('active-theme', themeName === 'cream');
+            if (btnDark) btnDark.classList.toggle('active-theme', themeName === 'dark');
+
+            const mobileSelect = document.getElementById('mobileThemeDropdown');
+            if (mobileSelect && mobileSelect.value !== themeName) {
+                mobileSelect.value = themeName;
+            }
+        }
+
+        /* ================= MY SHELF BOOKMARK SYSTEM ================= */
+        function isCurrentBookSaved() {
+            try {
+                const list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                return list.includes(BOOK_SETTINGS.bookTitle);
+            } catch (e) {
+                return false;
+            }
+        }
+
+        function updateSavedBadge() {
+            const badge = document.getElementById('savedCountBadge');
+            if (badge) badge.textContent = isCurrentBookSaved() ? '1' : '0';
+        }
+
+        function toggleCurrentBookSave() {
+            try {
+                let list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                if (list.includes(BOOK_SETTINGS.bookTitle)) {
+                    list = list.filter(t => t !== BOOK_SETTINGS.bookTitle);
+                    showManiToast('Removed from My Shelf');
+                } else {
+                    list.push(BOOK_SETTINGS.bookTitle);
+                    showManiToast('Saved to My Shelf!');
+                }
+                localStorage.setItem('maniEbookSingleSaved', JSON.stringify(list));
+            } catch (e) {}
+            updateSavedBadge();
+            openSavedShelf();
+        }
+
+        function openSavedShelf() {
+            const body = document.getElementById('savedShelfBody');
+            const saved = isCurrentBookSaved();
+            body.innerHTML = `
+                <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; text-align:left;">
+                    <img src="${BOOK_SETTINGS.coverImageUrl}" alt="${BOOK_SETTINGS.bookTitle}" style="width:52px; height:76px; object-fit:cover; border-radius:6px;">
+                    <div style="flex:1;">
+                        <div style="font-weight:800; color:#0f172a; font-size:14px;">${BOOK_SETTINGS.bookTitle}</div>
+                        <div style="font-size:12px; color:#64748b; margin-top:2px;"><i class="fa-solid fa-eye" style="color:#f17329;"></i> ${BOOK_SETTINGS.bookViews} Views</div>
+                    </div>
+                    <button type="button" onclick="toggleCurrentBookSave()" style="padding:8px 14px; border-radius:8px; border:none; background:${saved ? '#dc2626' : '#1e3a8a'}; color:#fff; font-weight:700; font-size:12px; cursor:pointer;">
+                        ${saved ? 'Remove' : 'Save Book'}
+                    </button>
+                </div>
+            `;
+            document.getElementById('savedShelfOverlay').style.display = 'flex';
+        }
+
+        function closeSavedShelf() {
+            document.getElementById('savedShelfOverlay').style.display = 'none';
+        }
+        updateSavedBadge();
+
+        /* ================= AUTO-FORMATTER FOR RAW SIMPLE CONTENT ================= */
+        let formattedBlocks = [];
+
+        function escapeHTML(str) {
+            return str
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function buildFormattedStoryContent() {
+            const rawScript = document.getElementById('rawBookStoryText');
+            const container = document.getElementById('formattedStoryBody');
+            if (!rawScript || !container) return;
+
+            const rawText = rawScript.textContent || '';
+            const lines = rawText
+                .split(/\r?\n/)
+                .map(line => line.trim())
+                .filter(line => line.length > 0);
+
+            container.innerHTML = '';
+            formattedBlocks = [];
+
+            lines.forEach((line, index) => {
+                if (index === 0 && /^\d+[kKmM]?\s*Views$/i.test(line)) {
+                    return;
+                }
+
+                if (/^[_\-*=]{5,}$/.test(line)) {
+                    const hr = document.createElement('hr');
+                    hr.className = 'story-divider';
+                    container.appendChild(hr);
+                    return;
+                }
+
+                const isChapterHeading = /^(अध्याय\s*[-–—:.\d]*|chapter\s*[-–—:.\d]*)/i.test(line);
+
+                let el;
+                if (isChapterHeading) {
+                    el = document.createElement('h2');
+                    el.className = 'story-chapter-heading';
+                    el.innerHTML = escapeHTML(line);
+                } else {
+                    el = document.createElement('p');
+                    el.className = 'story-paragraph';
+                    el.innerHTML = escapeHTML(line);
+                }
+
+                const blockIndex = formattedBlocks.length;
+                el.setAttribute('data-block-index', String(blockIndex));
+                container.appendChild(el);
+
+                formattedBlocks.push({
+                    index: blockIndex,
+                    text: line,
+                    element: el
+                });
+            });
+        }
+
+        buildFormattedStoryContent();
+
+        function shareThisBook() {
+            const pageUrl = window.location.href;
+            const shareText = `पढ़ें "${BOOK_SETTINGS.bookTitle}" पूरी किताब मुफ्त में Mani E-Book पर: ${pageUrl}`;
+            if (navigator.share) {
+                navigator.share({
+                    title: BOOK_SETTINGS.bookTitle,
+                    text: shareText,
+                    url: pageUrl
+                }).catch(() => {});
+            } else if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(shareText).then(() => {
+                    showManiToast('Book link copied! Share with your friends.');
+                });
+            } else {
+                showManiToast('Share link ready: ' + pageUrl);
+            }
+        }
+
+        /* ================= ZERO-ERROR AI VOICE ENGINE ================= */
+        const voiceEngine = {
+            isPlaying: false,
+            isPaused: false,
+            sentenceQueue: [],
+            currentIndex: 0,
+            sessionToken: 0,
+            keepAliveTimer: null,
+            voices: []
+        };
+
+        function loadSystemVoices() {
+            if (!('speechSynthesis' in window)) return;
+            const list = window.speechSynthesis.getVoices();
+            if (list && list.length > 0) {
+                voiceEngine.voices = list;
+            }
+        }
+
+        if ('speechSynthesis' in window) {
+            loadSystemVoices();
+            window.speechSynthesis.onvoiceschanged = loadSystemVoices;
+        }
+
+        function detectTextLanguage(text) {
+            const hindiChars = text.match(/[\u0900-\u097F]/g) || [];
+            const englishChars = text.match(/[A-Za-z]/g) || [];
+            return hindiChars.length >= englishChars.length ? 'hi-IN' : 'en-IN';
+        }
+
+        function getBestVoiceForLang(langCode) {
+            if (!voiceEngine.voices || voiceEngine.voices.length === 0) {
+                loadSystemVoices();
+            }
+            const voices = voiceEngine.voices || [];
+            if (voices.length === 0) return null;
+
+            const isHindi = langCode.startsWith('hi');
+            const preferredNames = isHindi
+                ? ['natural', 'neural', 'swara', 'madhur', 'google हिन्दी', 'google hindi', 'hindi', 'hi-in', 'lekha', 'hemant', 'kalpana']
+                : ['natural', 'neural', 'aria', 'jenny', 'guy', 'neerja', 'prabhat', 'google uk english', 'google us english', 'samantha', 'daniel', 'en-in', 'en-us', 'en-gb'];
+
+            for (const kw of preferredNames) {
+                const match = voices.find(v => {
+                    const nameLow = (v.name || '').toLowerCase();
+                    const langLow = (v.lang || '').toLowerCase();
+                    const langOk = isHindi ? langLow.startsWith('hi') : langLow.startsWith('en');
+                    return langOk && nameLow.includes(kw);
+                });
+                if (match) return match;
+            }
+
+            const fallback = voices.find(v => (v.lang || '').toLowerCase().startsWith(isHindi ? 'hi' : 'en'));
+            return fallback || voices[0];
+        }
+
+        function buildSentenceQueue() {
+            const queue = [];
+            for (const block of formattedBlocks) {
+                const cleaned = block.text
+                    .replace(/[—–]+/g, ', ')
+                    .replace(/\s+/g, ' ')
+                    .trim();
+                if (!cleaned) continue;
+
+                const sentences = cleaned.match(/[^।.!?]+[।.!?]*|[^।.!?]+$/g) || [cleaned];
+                for (let s of sentences) {
+                    s = s.trim();
+                    if (!s) continue;
+                    if (s.length <= 155) {
+                        queue.push({ text: s, blockIndex: block.index });
+                    } else {
+                        const parts = s.split(/([,;:])/);
+                        let buf = '';
+                        for (const p of parts) {
+                            if ((buf + p).length > 155 && buf.trim().length > 0) {
+                                queue.push({ text: buf.trim(), blockIndex: block.index });
+                                buf = p;
+                            } else {
+                                buf += p;
+                            }
+                        }
+                        if (buf.trim()) {
+                            queue.push({ text: buf.trim(), blockIndex: block.index });
+                        }
+                    }
+                }
+            }
+            return queue;
+        }
+
+        function highlightCurrentBlock(blockIndex) {
+            document.querySelectorAll('.speaking-now').forEach(el => el.classList.remove('speaking-now'));
+            if (blockIndex === null || blockIndex === undefined) return;
+            const block = formattedBlocks[blockIndex];
+            if (block && block.element) {
+                block.element.classList.add('speaking-now');
+                const rect = block.element.getBoundingClientRect();
+                const inView = rect.top >= 90 && rect.bottom <= (window.innerHeight - 60);
+                if (!inView) {
+                    block.element.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+            }
+        }
+
+        function updateAIVoiceUI() {
+            const btn = document.getElementById('aiVoiceToggleBtn');
+            const icon = document.getElementById('aiVoiceIcon');
+            const label = document.getElementById('aiVoiceLabel');
+            const wave = document.getElementById('aiAudioWave');
+            const stopBtn = document.getElementById('aiVoiceStopBtn');
+            const statusText = document.getElementById('aiVoiceStatus');
+
+            if (!btn) return;
+
+            btn.classList.remove('playing', 'paused');
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                btn.classList.add('playing');
+                icon.className = 'fa-solid fa-pause';
+                label.textContent = 'Pause Voice';
+                wave.classList.add('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Reading aloud...';
+            } else if (voiceEngine.isPlaying && voiceEngine.isPaused) {
+                btn.classList.add('paused');
+                icon.className = 'fa-solid fa-play';
+                label.textContent = 'Resume Voice';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Paused (Click Resume to continue)';
+            } else {
+                icon.className = 'fa-solid fa-volume-high';
+                label.textContent = 'Listen E-Book';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'none';
+                if (statusText) statusText.textContent = 'Listen Hindi & English Voice';
+            }
+        }
+
+        function startKeepAlive() {
+            stopKeepAlive();
+            voiceEngine.keepAliveTimer = setInterval(() => {
+                if (voiceEngine.isPlaying && !voiceEngine.isPaused && 'speechSynthesis' in window) {
+                    if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+                        window.speechSynthesis.pause();
+                        window.speechSynthesis.resume();
+                    }
+                }
+            }, 8500);
+        }
+
+        function stopKeepAlive() {
+            if (voiceEngine.keepAliveTimer) {
+                clearInterval(voiceEngine.keepAliveTimer);
+                voiceEngine.keepAliveTimer = null;
+            }
+        }
+
+        function cancelSpeechSynthesis() {
+            voiceEngine.sessionToken++;
+            stopKeepAlive();
+            if ('speechSynthesis' in window) {
+                try {
+                    window.speechSynthesis.cancel();
+                } catch (e) {}
+            }
+        }
+
+        function speakFromCurrentIndex(token) {
+            if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+
+            if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                stopAIVoice(false);
+                showManiToast('Complete E-Book Audio Finished');
+                return;
+            }
+
+            const item = voiceEngine.sentenceQueue[voiceEngine.currentIndex];
+            highlightCurrentBlock(item.blockIndex);
+
+            const langCode = detectTextLanguage(item.text);
+            const utterance = new SpeechSynthesisUtterance(item.text);
+            const selectedVoice = getBestVoiceForLang(langCode);
+
+            if (selectedVoice) {
+                utterance.voice = selectedVoice;
+                utterance.lang = selectedVoice.lang || langCode;
+            } else {
+                utterance.lang = langCode;
+            }
+
+            const rateSelect = document.getElementById('aiVoiceRateSelect');
+            utterance.rate = rateSelect ? parseFloat(rateSelect.value) || 1.0 : 1.0;
+            utterance.pitch = 1.0;
+            utterance.volume = 1.0;
+
+            utterance.onend = function () {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                voiceEngine.currentIndex++;
+                speakFromCurrentIndex(token);
+            };
+
+            utterance.onerror = function (event) {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                if (event && (event.error === 'interrupted' || event.error === 'canceled')) return;
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 120);
+            };
+
+            try {
+                window.speechSynthesis.speak(utterance);
+            } catch (e) {
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 150);
+            }
+        }
+
+        function toggleAIVoice() {
+            if (!('speechSynthesis' in window)) {
+                showManiToast('आपके ब्राउज़र में AI Voice उपलब्ध नहीं है।');
+                return;
+            }
+
+            if (!voiceEngine.isPlaying) {
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    voiceEngine.sentenceQueue = buildSentenceQueue();
+                }
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    showManiToast('पढ़ने के लिए कोई कंटेंट नहीं मिला।');
+                    return;
+                }
+                if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                    voiceEngine.currentIndex = 0;
+                }
+
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                voiceEngine.isPlaying = true;
+                voiceEngine.isPaused = false;
+                updateAIVoiceUI();
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+                showManiToast('Start Reading');
+                return;
+            }
+
+            if (!voiceEngine.isPaused) {
+                voiceEngine.isPaused = true;
+                cancelSpeechSynthesis();
+                updateAIVoiceUI();
+                showManiToast('Pause Reading');
+                return;
+            }
+
+            voiceEngine.isPaused = false;
+            const token = ++voiceEngine.sessionToken;
+            updateAIVoiceUI();
+            startKeepAlive();
+            speakFromCurrentIndex(token);
+            showManiToast('Start Again Reading');
+        }
+
+        function changeAIVoiceSpeed() {
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+            }
+        }
+
+        function stopAIVoice(showMsg) {
+            cancelSpeechSynthesis();
+            voiceEngine.isPlaying = false;
+            voiceEngine.isPaused = false;
+            voiceEngine.currentIndex = 0;
+            highlightCurrentBlock(null);
+            updateAIVoiceUI();
+            if (showMsg) {
+                showManiToast('Stop Reading');
+            }
+        }
+
+        window.addEventListener('beforeunload', () => {
+            cancelSpeechSynthesis();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeMobileNav();
+                closeSavedShelf();
+            }
+        });
+
+        /* ================= STRICT SECURITY ================= */
+        (function enforceStrictSecurity() {
+            document.addEventListener('contextmenu', function (e) {
+                e.preventDefault();
+                return false;
+            }, { capture: true });
+
+            ['copy', 'cut', 'dragstart', 'drop', 'dragover', 'selectstart'].forEach(function (evt) {
+                document.addEventListener(evt, function (e) {
+                    e.preventDefault();
+                    return false;
+                }, { capture: true });
+            });
+
+            document.addEventListener('keydown', function (e) {
+                const key = (e.key || '').toLowerCase();
+                const ctrlOrMeta = e.ctrlKey || e.metaKey;
+
+                if (e.key === 'F12' || e.keyCode === 123) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && e.shiftKey && ['i', 'j', 'c', 'k', 'm'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && ['u', 's', 'p', 'c', 'x', 'a', '+', '-', '=', '_', '0'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+            }, { capture: true });
+
+            window.addEventListener('wheel', function (e) {
+                if (e.ctrlKey || e.metaKey) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+
+            ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (gEvt) {
+                document.addEventListener(gEvt, function (e) {
+                    e.preventDefault();
+                }, { passive: false, capture: true });
+            });
+
+            document.addEventListener('touchmove', function (e) {
+                if (e.touches && e.touches.length > 1) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+        })();
+    </script>
+</body>
+</html>
