@@ -1,0 +1,2685 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Mani E-Book — Read Full Digital Book Online">
+    <meta name="author" content="Mani E-Book">
+    <title>Mani E-Book</title>
+
+    <!-- Website Favicon Icon -->
+    <link rel="icon" type="image/jpeg" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+    <link rel="apple-touch-icon" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- =========================================================================
+         YAHAN SE EK HI JAGAH PAR BOOK TITLE AUR VIEWS BADLEIN (SIRF YAHI EDIT KAREIN)
+         ========================================================================= -->
+    <script>
+        const BOOK_SETTINGS = {
+            bookTitle: "EMOTION – EK HAWA KI TARAH",   // <-- Book Title yahan badlein
+            bookViews: "75K",                        // <-- Views yahan badlein (jaise "250K" ya "1.2M")
+            coverImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNr5383ulUBhDpqRe_LAgxXpgpsrvOD2XsC2kS3RwwnTREI0f_fuKrWhyeuuUpcs1DSUCY5M011NMAd_NojYjN0DzSJq7OoXJ86FncYv_Y197UlPd-sku6ltVrQEbZh49DVr6gD4WkkdXnFaEcnF1muxKbi66akjcVwnh1arjkX-jJBGPs8XECLkAkkpH5/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg",
+            headerBannerUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0abkHZK3GUaez6mw3pOI7LBx62_3ygUasiWWg0lxcjqzSXCwqlXwflBcPvo30bzIJTX5slboY2LFtcqW-0b6vrvIDlBSsFSlT8nuTpf11u7GK_uFqx1KYzcAEK0aFC9FxOb95j6EwrfuAvOkFyep_OWRGWJLyCjosEfK89LzK9_wuZvbx1t00-aeXtiRm/s1600/start.jpg",
+            siteLogoUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipa2JUqgSdfGTpJvsbhv3CLA1a_r4ReqpLK3Np6aKsQIePitUtvcLnunyfpVeOg5Enuu9LiVwHsuX4hWeq_bokbSE3aB5SHxcWEId95mIul4-Rn_daTv7aInRcR-PP3eKcbnjeDM3qR5OOVAnHp2hX47ZmYfr3kgPd7CEjSyf6DGUb17pVWpPy7i7JLxQ3/s1600/Add%20a%20heading.png"
+        };
+    </script>
+
+    <style>
+        /* ================= GLOBAL RESET & STRICT SECURITY LOCK ================= */
+        :root {
+            --primary-navy: #1e3a8a;
+            --primary-blue: #2563eb;
+            --accent-orange: #f17329;
+            --accent-gold: #d97706;
+            --surface-bg: #f1f5f9;
+            --text-dark: #0f172a;
+            --text-muted: #475569;
+            --footer-red: #d32f2f;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Segoe UI', sans-serif;
+            background-color: var(--surface-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+            touch-action: pan-x pan-y !important;
+            -ms-touch-action: pan-x pan-y !important;
+            -webkit-text-size-adjust: 100% !important;
+            -webkit-user-select: none !important;
+            -moz-user-select: none !important;
+            -ms-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+        }
+
+        img, svg {
+            max-width: 100%;
+            display: block;
+            -webkit-user-drag: none !important;
+            user-drag: none !important;
+            -webkit-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+            pointer-events: none !important;
+        }
+
+        /* ================= 1. TOP UTILITY BAR (DATE & TIME) ================= */
+        .top-utility-bar {
+            width: 100%;
+            background: linear-gradient(90deg, #0f172a 0%, #1e3a8a 100%);
+            color: #ffffff;
+            padding: 8px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12.5px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .utility-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #e2e8f0;
+        }
+
+        .utility-badge {
+            background: rgba(241, 115, 41, 0.22);
+            border: 1px solid rgba(241, 115, 41, 0.55);
+            color: #fdba74;
+            padding: 2px 10px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 11px;
+        }
+
+        .top-utility-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 600;
+        }
+
+        /* ================= 2. MAIN STICKY HEADER ================= */
+        .main-header {
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+            position: sticky;
+            top: 0;
+            z-index: 9990;
+        }
+
+        .header-inner {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 8px 22px;
+            min-height: 64px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .site-logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .site-logo img {
+            height: 46px;
+            width: auto;
+            border-radius: 6px;
+            object-fit: contain;
+        }
+
+        .nav-right-group {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-left: auto;
+        }
+
+        .navbar-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            list-style: none;
+        }
+
+        .navbar-links a {
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 600;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+
+        .navbar-links a:hover {
+            color: var(--accent-orange);
+        }
+
+        .saved-shelf-btn {
+            background: #eff6ff;
+            color: var(--primary-navy);
+            border: 1px solid #bfdbfe;
+            padding: 8px 13px;
+            border-radius: 999px;
+            font-size: 12.5px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            white-space: nowrap;
+            transition: all 0.2s;
+        }
+
+        .saved-shelf-btn:hover {
+            background: var(--primary-navy);
+            color: #ffffff;
+        }
+
+        .saved-count-pill {
+            background: var(--accent-orange);
+            color: #fff;
+            font-size: 11px;
+            padding: 1px 7px;
+            border-radius: 999px;
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 23px;
+            color: #1e293b;
+            cursor: pointer;
+        }
+
+        .mobile-nav-close-row { display: none; }
+
+        /* ================= 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE ================= */
+        .full-bleed-header-banner {
+            width: 100vw;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: linear-gradient(90deg, #1b100a 0%, #2d1a10 50%, #1b100a 100%);
+            line-height: 0;
+            position: relative;
+        }
+
+        .full-bleed-header-banner img {
+            width: 100%;
+            height: clamp(82px, 21vw, 300px);
+            max-height: 300px;
+            object-fit: fill;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .full-bleed-header-banner img {
+                width: 100%;
+                height: clamp(78px, 21vw, 155px);
+                max-height: 155px;
+                object-fit: fill;
+                display: block;
+            }
+        }
+
+        /* ================= 4. FULL-SCREEN BORDERED CONTENT READER CONTAINER ================= */
+        .reader-main-wrapper {
+            width: 100%;
+            padding: 18px 18px 28px 18px;
+        }
+
+        .reader-border-box {
+            width: 100%;
+            background: #ffffff;
+            color: #0f172a;
+            border: 2px solid #cbd5e1;
+            border-radius: 14px;
+            box-shadow: 0 10px 32px rgba(15, 23, 42, 0.08);
+            overflow: hidden;
+            transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+        }
+
+        .reader-border-box.theme-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .reader-border-box.theme-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .reader-border-box.theme-dark {
+            background-color: #0f172a;
+            color: #f1f5f9;
+            border-color: #334155;
+        }
+
+        /* ================= TOP BAR ABOVE TEXT: AI VOICE + THEME BOXES ================= */
+        .reader-controls-bar {
+            width: 100%;
+            padding: 14px 24px;
+            background: rgba(15, 23, 42, 0.04);
+            border-bottom: 1.5px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .reader-border-box.theme-cream .reader-controls-bar {
+            background: rgba(180, 145, 85, 0.12);
+            border-bottom-color: rgba(180, 145, 85, 0.35);
+        }
+
+        .reader-border-box.theme-dark .reader-controls-bar {
+            background: #1e293b;
+            border-bottom-color: #334155;
+        }
+
+        .ai-voice-toolbar {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .ai-voice-btn {
+            background: linear-gradient(135deg, #f17329 0%, #ea580c 100%);
+            color: #ffffff;
+            border: none;
+            padding: 9px 18px;
+            border-radius: 8px;
+            font-size: 13.5px;
+            font-weight: 800;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(234, 88, 12, 0.28);
+            transition: transform 0.15s ease, background 0.2s ease;
+        }
+
+        .ai-voice-btn:hover { transform: translateY(-1px); }
+
+        .ai-voice-btn.playing {
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            box-shadow: 0 4px 12px rgba(22, 163, 74, 0.32);
+        }
+
+        .ai-voice-btn.paused {
+            background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.32);
+        }
+
+        .ai-voice-stop-btn {
+            background: #dc2626;
+            color: #ffffff;
+            border: none;
+            padding: 9px 13px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .ai-voice-stop-btn:hover { background: #b91c1c; }
+
+        .ai-speed-select {
+            background: #ffffff;
+            color: #0f172a;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .ai-speed-select {
+            background: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        .ai-audio-wave {
+            display: none;
+            align-items: flex-end;
+            gap: 3px;
+            height: 16px;
+            padding: 0 4px;
+        }
+
+        .ai-audio-wave.active { display: inline-flex; }
+
+        .ai-audio-wave span {
+            width: 3px;
+            height: 100%;
+            background: #16a34a;
+            border-radius: 2px;
+            animation: audioWaveBounce 0.7s ease-in-out infinite;
+        }
+
+        .ai-audio-wave span:nth-child(2) { animation-delay: 0.15s; }
+        .ai-audio-wave span:nth-child(3) { animation-delay: 0.3s; }
+
+        @keyframes audioWaveBounce {
+            0%, 100% { height: 4px; }
+            50% { height: 16px; }
+        }
+
+        .ai-voice-status-text {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #475569;
+        }
+
+        .reader-border-box.theme-dark .ai-voice-status-text { color: #cbd5e1; }
+
+        .theme-switcher-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .desktop-theme-boxes {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .theme-box-btn {
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+            border: 2px solid transparent;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+        }
+
+        .theme-box-btn:hover { transform: translateY(-1px); }
+
+        .theme-box-btn.box-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .theme-box-btn.box-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .theme-box-btn.box-dark {
+            background-color: #0f172a;
+            color: #ffffff;
+            border-color: #475569;
+        }
+
+        .theme-box-btn.active-theme {
+            border-color: var(--accent-orange) !important;
+            box-shadow: 0 0 0 2px rgba(241, 115, 41, 0.28);
+        }
+
+        .mobile-theme-dropdown {
+            display: none;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            border: 1.5px solid #cbd5e1;
+            background-color: #ffffff;
+            color: #0f172a;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .mobile-theme-dropdown {
+            background-color: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        /* ================= FORMATTED STORY CONTENT AREA ================= */
+        .story-content-area {
+            width: 100%;
+            padding: 28px 34px 36px 34px;
+            text-align: left !important;
+            font-size: 18.5px;
+            line-height: 1.85;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        .story-book-header {
+            text-align: left;
+            padding-bottom: 18px;
+            margin-bottom: 24px;
+            border-bottom: 2px solid rgba(148, 163, 184, 0.35);
+        }
+
+        .story-book-title {
+            font-size: clamp(24px, 3vw, 34px);
+            font-weight: 800;
+            color: var(--primary-navy);
+            line-height: 1.3;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-book-title { color: #fde68a; }
+
+        .story-book-meta {
+            margin-top: 6px;
+            font-size: 13.5px;
+            font-weight: 700;
+            opacity: 0.78;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .story-chapter-heading {
+            font-size: clamp(20px, 2.4vw, 25px);
+            font-weight: 800;
+            color: #b45309;
+            margin-top: 34px;
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 1.5px solid rgba(217, 119, 6, 0.35);
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-chapter-heading {
+            color: #fbbf24;
+            border-bottom-color: rgba(251, 191, 36, 0.35);
+        }
+
+        .story-sub-heading {
+            font-size: clamp(17.5px, 2vw, 20.5px);
+            font-weight: 800;
+            color: #1e3a8a;
+            margin-top: 24px;
+            margin-bottom: 10px;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-sub-heading { color: #93c5fd; }
+
+        .story-divider {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(148, 163, 184, 0.6), rgba(148, 163, 184, 0.1));
+            margin: 26px 0;
+        }
+
+        .story-paragraph {
+            margin-bottom: 14px;
+            text-align: left !important;
+            font-weight: 400;
+            padding: 3px 6px;
+            border-radius: 6px;
+            transition: background-color 0.2s ease;
+        }
+
+        .story-paragraph.dialogue-line { font-weight: 400; }
+
+        .story-paragraph.speaking-now,
+        .story-chapter-heading.speaking-now,
+        .story-sub-heading.speaking-now {
+            background-color: rgba(241, 115, 41, 0.16);
+            box-shadow: -3px 0 0 #f17329;
+        }
+
+        .reader-border-box.theme-dark .story-paragraph.speaking-now,
+        .reader-border-box.theme-dark .story-chapter-heading.speaking-now,
+        .reader-border-box.theme-dark .story-sub-heading.speaking-now {
+            background-color: rgba(251, 191, 36, 0.18);
+            box-shadow: -3px 0 0 #fbbf24;
+        }
+
+        .story-end-bar {
+            margin-top: 32px;
+            padding-top: 20px;
+            border-top: 2px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            text-align: left;
+        }
+
+        .story-share-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 11px 22px;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(22, 163, 74, 0.28);
+        }
+
+        .story-share-btn:hover { opacity: 0.94; }
+
+        /* ================= SAVED SHELF MODAL ================= */
+        .lib-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.82);
+            backdrop-filter: blur(6px);
+            z-index: 99995;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+        }
+
+        .lib-popup {
+            background: #ffffff;
+            width: 95%;
+            max-width: 520px;
+            padding: 24px;
+            border-radius: 16px;
+            position: relative;
+            text-align: center;
+            max-height: 82vh;
+            overflow-y: auto;
+        }
+
+        .lib-close {
+            position: absolute;
+            top: 10px;
+            right: 16px;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* ================= FOOTER ================= */
+        .site-footer {
+            width: 100%;
+            background-color: var(--footer-red);
+            color: #ffffff;
+            text-align: center;
+            padding: 26px 16px;
+            margin-top: 20px;
+            font-size: 14.5px;
+            font-weight: 600;
+        }
+
+        .site-footer p {
+            margin: 4px 0;
+            color: #ffffff;
+        }
+
+        .mani-toast {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%) translateY(90px);
+            background: #0f172a;
+            color: #ffffff;
+            padding: 11px 20px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 700;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+            z-index: 999999;
+            opacity: 0;
+            transition: transform 0.35s ease, opacity 0.35s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .mani-toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+
+        @media (max-width: 768px) {
+            .utility-left { display: none; }
+            .top-utility-bar { justify-content: center; padding: 7px 12px; }
+            .header-inner { padding: 7px 12px; min-height: 56px; }
+            .site-logo img { height: 38px; }
+            .mobile-menu-toggle { display: inline-flex; position: relative; z-index: 10051; }
+
+            .navbar-links {
+                display: none;
+                position: fixed !important;
+                inset: 0 !important;
+                width: 100vw !important;
+                height: 100dvh !important;
+                background: rgba(5, 8, 15, 0.96) !important;
+                backdrop-filter: blur(14px);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 22px;
+                z-index: 10050 !important;
+            }
+            .navbar-links.open { display: flex !important; }
+            .navbar-links li a { color: #ffffff !important; font-size: 22px !important; font-weight: 800; }
+            .mobile-nav-close-row {
+                display: block !important;
+                position: absolute;
+                top: 16px;
+                right: 20px;
+            }
+            .mobile-nav-close {
+                background: none;
+                border: none;
+                color: #ffffff;
+                font-size: 34px;
+                cursor: pointer;
+            }
+
+            .reader-main-wrapper { padding: 10px 10px 20px 10px; }
+            .reader-border-box { border-radius: 10px; }
+            .reader-controls-bar { padding: 10px 12px; gap: 8px; }
+            .desktop-theme-boxes { display: none !important; }
+            .mobile-theme-dropdown { display: inline-block !important; }
+            .ai-voice-btn { padding: 8px 12px; font-size: 12.5px; }
+            .ai-speed-select { padding: 7px 8px; font-size: 12px; }
+            .story-content-area { padding: 18px 16px 26px 16px; font-size: 16.5px; line-height: 1.78; }
+        }
+    </style>
+</head>
+<body>
+
+    <script type="text/plain" id="rawBookStoryText">
+
+
+
+Introduction
+BOOK TITLE: Emotion — एक हवा की तरह है
+Author’s Note: This book is a quiet offering — a map of inner rooms, a companion for nights that feel too long, and a small lantern for mornings that are just learning to arrive.
+
+“Emotion — एक हवा की तरह है — अगर खाली जगह मिलेगी, वहीं बसेगा।”
+(Emotion is like the wind — it settles where there is space.)
+
+Emotions are not events. They are atmospheres. They pass through us, alter us, and often remain long after their first gust. This book is built on that simple truth. It does not promise answers or quick fixes. Instead it listens — to the hush of loss, the soft laughter of healing, the storm of disbelief, and the gentle presence of love. It names the rooms inside us and walks through them, page by page, with tenderness and honesty.
+
+Why this book? Because most of us live with invisible interiors: corners where a childhood memory sits still, drawers full of unsent words, windows shuttered against fear. In these hidden places winds gather — sometimes comforting, sometimes terrifying. I wrote these chapters to give those winds language. To show how a tiny opening can let in hope, how a locked door can be blown open by a single unexpected moment, and how, after many storms, the heart learns to breathe again.
+
+How to read this book:
+• Read slowly. Let a single paragraph sit with you.
+• Return to pages that feel familiar — they will reveal new meanings each time.
+• Use it like a journal: pause, reflect, and write your own margins.
+• Share a chapter with someone you trust. Sometimes the wind moves easier when we are not alone.
+
+What this book is not: a manual for fixing people, a list of rules about what to feel, or a prescription for when to move on. Emotions cannot be scheduled or fully controlled. This book is a witness — an attempt to honor the messy, beautiful choreography of what it means to feel.
+
+A quiet hope: that these pages will help you recognize the spaces you have given away, the rooms you have kept locked, and the windows you might want to open. That you will find compassion for yourself during the storms and permission to celebrate the gentle breezes. That, by the end, you will understand one simple thing as surely as you know your own name: emotions will come, and they will settle — but you can decide the atmosphere you allow inside.
+
+Welcome in. Take a breath. Let the wind move through.
+
+_________________________________________________________________________________
+
+About the Author
+Manish Chaudhary, a thinker shaped by experience and emotion, writes with a depth that comes from observing life closely — its silences, its storms, and its unexpected winds. Known for his ability to express complex feelings in simple, heart-touching words, he believes that every human carries an inner world that deserves to be heard.
+
+Born and raised in India, Manish grew up surrounded by stories, people, and moments that taught him how emotions can transform a person — quietly, powerfully, permanently. His writing is not crafted to impress but to connect. Every line he writes carries honesty, vulnerability, and the raw truth of what it means to feel deeply.
+
+Professionally, Manish is a leader who has spent years guiding teams, building ideas, and inspiring others. Personally, he is a keen observer of human behavior — someone who listens more than he speaks, notices the things others overlook, and understands that hearts often communicate in ways words cannot.
+
+What makes his voice unique is his ability to blend sensitivity with strength. He writes from real experiences — moments of love, loss, hope, healing, distance, and discovery. His words carry the emotion of someone who has been through storms yet still believes in gentle winds.
+
+Emotion — एक हवा की तरह है is his most intimate work — a book born not from imagination but from the truths he has lived, the questions he has carried, and the feelings he has allowed himself to understand. It is a reflection of his belief that emotions are not weaknesses; they are the air that keeps life alive.
+
+When Manish writes, he does not aim to teach — he aims to walk beside the reader. His purpose is simple:
+to remind every person that their heart, with all its wounds and wonders, is completely valid.
+
+He hopes that through this book, you will find your own emotions mirrored, your own stories reflected, and your own inner wind understood.
+
+This is not just his book — it is his offering, his presence, his truth.
+
+
+CHAPTER 1 — When the Wind First Touches the Heart
+Emotion is like the wind—unseen, unpredictable, and always searching for the empty spaces inside us.
+It never enters by force.
+It slips through the tiniest cracks:
+a memory we never dealt with,
+a loneliness we pretended didn’t exist,
+a hope we quietly hid inside,
+or an unspoken pain we never shared with anyone.
+The human heart is a landscape of shifting seasons.
+Sometimes it is summer—warm, bright, full of life.
+Sometimes it is winter—cold, silent, and covered in the frost of unspoken fears.
+And sometimes, it is autumn—full of beautiful decay, letting go of everything it once held tightly.
+And then there are moments of spring—when something new blooms, often at the most unexpected times.
+But the truth is simple:
+emotion enters where there is space.
+Just like wind cannot fill a room that is already tightly shut,
+emotion also cannot enter a heart that has no empty corner left.
+People often think emotions come from outside—through people, events, losses, or love.
+But emotions always begin from the inside.
+The outside world only gives them shape.
+The real birthplace is always internal.
+There are moments in life when we feel hollow, even surrounded by a crowd.
+Moments when the noise around us fades,
+and suddenly, there is a strange silence inside—
+a silence that is not peaceful,
+but heavy, like a room waiting for someone to enter it.
+That is the moment when emotion, like wind, finds its way in.
+
+Some winds are soft—
+the gentle breeze of affection,
+the quiet warmth of trust,
+the cool breath of hope.
+These winds comfort us.
+They touch us lightly,
+like a hand resting softly on a trembling shoulder.
+But some winds arrive as storms—
+the furious wind of heartbreak,
+the wild rush of fear,
+the trembling gust of loss.
+These winds shake everything inside us.
+They uproot memories,
+scatter dreams,
+and shatter the very things we thought were unbreakable.
+Yet, even storms have a purpose.
+They clear the space for something new.
+They tear down what is weak so something stronger can be built.
+They break us only to hollow us out—
+so that one day, a gentler wind can enter again.
+The heart is fragile, but it is also a master builder.
+It repairs itself quietly while the world sleeps.
+It puts itself back together in moments when no one is watching.
+And the most magical thing?
+It never rebuilds the same way twice.
+Every person who enters our life shapes it.
+Every moment of love, every moment of loss, every unexpected goodbye—
+they carve small rooms inside our chest.
+Some rooms are filled.
+Some remain empty.
+Some stay locked for years.
+And some rooms…
+are waiting for someone we haven’t met yet.
+Emotion moves through these rooms like wind—
+sometimes pausing, sometimes passing,
+sometimes settling permanently.
+There are people in our lives who come like a fresh breeze.
+They don’t force their way in.
+They don’t demand anything.
+They simply enter the empty space we never acknowledged,
+and suddenly, everything inside feels lighter.
+There are also people who enter like storms.
+We never invite them,
+but they arrive with thunder in their eyes and lightning in their words.
+They shake us, test us, and sometimes destroy what we held most gently.
+But once the storm passes,
+the air feels clearer.
+We breathe differently.
+We see differently.
+We become different.
+Emotion is not right or wrong.
+It is not loyal to logic.
+It doesn’t obey rules.
+It doesn’t wait for permission.
+Emotion simply follows emptiness.
+
+A lonely heart attracts attachment.
+A fearful heart attracts overthinking.
+A wounded heart attracts silence.
+A hopeful heart attracts love.
+A calm heart attracts clarity.
+An empty heart attracts everything.
+People often say, “I don’t know why I felt this way.”
+But the truth is we always know.
+We just don’t admit it.
+Emotion settles where we give it space.
+If we leave a corner of our heart open to love, love will find it.
+If we leave a corner open to fear, fear will settle.
+If we leave a space open to memories, memories will keep returning.
+If we leave a space open to grief, grief will build a home.
+And if we leave a space open to hope—
+then hope will bloom like a silent flower in the middle of the night.
+The story of every human is the story of the spaces inside them.
+
+You may not remember the exact day someone entered your life,
+but you will always remember the way they filled a space inside you.
+Sometimes a person fills a space you didn’t even know was empty.
+Sometimes they create a space you never wanted to exist.
+And sometimes, they leave a space that can never be replaced.
+Emotion is the wind that moves through these spaces—
+constantly, quietly, and without warning.
+And the most beautiful thing?
+Even after the strongest storms,
+the heart still opens its windows again.
+Because no matter how many times it breaks,
+the heart never stops believing
+there is a gentler wind waiting to enter.
+CHAPTER 2 — The Empty Spaces We Hide Inside
+(Emotion – एक हवा की तरह है)
+
+Every person walks through life carrying invisible rooms inside them—
+some lit with warmth,
+some dark with silence,
+some abandoned,
+and some still under construction.
+
+These inner rooms are not built in a day.
+They are shaped slowly, quietly, through every moment we live:
+every smile that stayed longer in our memory,
+every tear that fell unnoticed,
+every dream we whispered in the dark,
+every fear we never admitted out loud.
+
+And it is in these rooms—
+these secret emotional spaces—
+that the wind of emotion searches for a place to settle.
+
+The Birth of Emptiness
+Emptiness is not created by the absence of people.
+It is created by the absence of understanding.
+A crowded room can still feel lonely.
+A loving family can still fail to hear the cry inside someone’s silence.
+A person surrounded by friends can still feel unseen.
+
+Emptiness is born when:
+
+what we feel is not what we can express,
+
+what we need is not what we receive,
+
+what we give is more than what comes back,
+
+and what we hope for is different from what life delivers.
+
+Everyone carries an emptiness,
+even the strongest,
+even the happiest,
+even the ones who pretend to need nothing.
+
+Some emptiness comes from childhood—
+a wound we outgrew physically but never emotionally.
+Some comes from love—
+a person who left without warning,
+or someone who stayed but changed along the way.
+Some comes from expectations—
+dreams that didn’t bloom,
+words we never heard,
+or moments we never got.
+
+But the strangest thing is this:
+we rarely show our emptiness to the world.
+We hide it under smiles, jokes, work, responsibilities,
+and sometimes under silence so deep
+that even we forget it exists.
+
+Yet the wind never forgets.
+Emotion always finds the hidden room.
+
+Why Empty Spaces Attract Emotion
+Nature hates a vacuum.
+Where there is space, something will always come to fill it.
+
+The heart works the same way.
+
+If there is a space shaped like longing,
+longing will find it.
+
+If there is a space shaped like loss,
+grief will drift toward it.
+
+If there is a space shaped like love,
+love will enter softly, naturally, without asking permission.
+
+Emotion doesn’t come because we choose it.
+Emotion comes because we have space for it.
+
+Some people wonder why a minor thing hurt them deeply.
+Some wonder why a stranger’s kindness touched them so much.
+Some wonder why they got attached too quickly
+or why a small disappointment broke them completely.
+
+It was not the situation—it was the space inside.
+A space waiting to be filled.
+
+The more empty a heart is,
+the faster the wind settles inside it.
+
+The Rooms We Keep Locked
+Every heart has a room
+that we don’t open often—
+a room that contains what we fear the most.
+
+Maybe it’s a memory,
+maybe a person,
+maybe a failure,
+maybe a truth we’re not ready to face.
+
+But emotion has a strange gift—
+it can slip in through the smallest crack,
+even under a locked door.
+
+One unexpected song,
+one forgotten photograph,
+one familiar scent,
+one unexpected message
+can blow the door open.
+
+And suddenly,
+the wind rushes in,
+carrying everything we had tried so hard to bury.
+
+This is why some moments break us so easily—
+because we didn’t realize how fragile the lock was.
+
+The Emptiness That Saves Us
+Not all emptiness is painful.
+Some emptiness is necessary.
+Some spaces are meant to stay open—
+to let new light enter,
+new people find us,
+new beginnings breathe inside us.
+
+A heart completely full has no space for growth.
+No space for change.
+No space for healing.
+
+So sometimes life removes things from us—
+not to hurt us,
+but to make space for something better.
+
+You may not understand it today.
+You may not appreciate it tomorrow.
+But one day, you will look back
+and realize that the emptiness you hated
+was the very reason something beautiful entered your life.
+
+The wind cannot enter a closed room.
+Emotion cannot settle in a heart without space.
+
+Sometimes what feels like loneliness
+is actually preparation.
+Sometimes what feels like loss
+is actually rearrangement.
+Sometimes what feels like emptiness
+is actually a blessing in disguise.
+
+The Silent Conversations We Have With Ourselves
+When the world becomes too loud,
+we retreat into the silent rooms inside our mind.
+
+There, in that quiet space,
+we ask the questions we never ask out loud:
+
+“Why does this hurt so much?”
+“Why did they leave?”
+“What did I do wrong?”
+“Will I ever feel whole again?”
+“Why do I still care?”
+
+These questions don’t need answers.
+They need space.
+They need time.
+They need honesty.
+
+And as the wind moves through this space,
+the answers begin to take shape—
+slowly, gently, one truth at a time.
+
+Emotion does not heal us instantly.
+It heals us like the wind shapes mountains—
+softly, patiently, over time.
+
+The Heart Learns to Breathe Again
+When emptiness becomes too heavy,
+it feels like the heart forgets how to breathe.
+
+But slowly—
+through one kind conversation,
+one unexpected moment of peace,
+one sunrise we didn’t expect to watch—
+the heart begins to open again.
+
+A tiny breeze enters.
+A soft feeling settles.
+A small hope rises.
+
+And that is the moment
+when life begins again.
+
+Emotion is the wind
+that teaches the heart how to breathe
+after forgetting for too long.
+
+Conclusion of Chapter 2
+The empty spaces inside us are not weaknesses.
+They are waiting rooms—
+for healing,
+for new people,
+for unexpected love,
+for the next version of ourselves.
+
+Emotion is simply the wind
+that fills those spaces
+with the stories we are meant to live.
+
+CHAPTER 3 — When the Heart Becomes a Silent Room
+There comes a time in every life when the heart grows quiet.
+Not because it has nothing left to say,
+but because it has said everything once…
+and nothing changed.
+
+Silence is not the absence of emotion.
+Silence is the weight of emotion.
+
+A heart that once rushed toward everything with open arms
+slowly begins to close its windows,
+one by one,
+until only a faint crack remains—
+just enough for the world to enter,
+but not enough for it to hurt again.
+
+This silent room inside us is not built suddenly.
+It forms after countless moments where we felt misunderstood,
+times when we gave more love than we received,
+times when we waited for someone who never returned,
+times when we held back tears because being strong felt easier
+than explaining why we were breaking.
+
+People think silence is peace.
+But silence is sometimes exhaustion.
+A tired soul withdrawing from a world
+that asked too much and understood too little.
+
+Inside this room, thoughts echo differently.
+Every memory becomes louder.
+Every regret grows sharper.
+Every dream feels distant.
+And every fear finds a corner to curl up in.
+
+Sometimes the silence feels comforting—
+like a blanket covering old wounds.
+Sometimes it feels suffocating—
+as if the heart has forgotten how to breathe.
+Sometimes it feels necessary—
+a pause between who we were and who we must become.
+
+Emotion moves differently in this silence.
+It does not rush like a storm.
+It tiptoes, carefully, respectfully,
+as if afraid to disturb something fragile.
+It sits beside us quietly—
+grief, hope, longing, love—
+all of them waiting patiently for the heart
+to speak again.
+
+In this silent room, we begin to see things clearly.
+We understand which relationships were real
+and which were only habits.
+We learn the difference between someone who cares
+and someone who only pretends.
+We realize who stayed because they loved us
+and who stayed only until they were no longer entertained.
+
+This room teaches us truths
+that life never speaks openly.
+
+It shows how deeply we can love,
+how quietly we can break,
+how strongly we can heal,
+and how silently we can rebuild ourselves
+after everything falls apart.
+
+Sometimes, in this silence,
+we discover that the person we were waiting for
+was never meant to return.
+Sometimes we realize
+that the person we were holding onto
+was only holding onto our kindness—not us.
+Sometimes we understand
+that the emptiness we feared
+was actually making space for a new beginning.
+
+But the most powerful moment
+is when the heart slowly opens its window again.
+
+It starts with something small—
+a message from an unexpected person,
+a memory that doesn’t hurt anymore,
+a soft laugh we didn’t plan,
+a sunrise that feels warmer than usual.
+
+And the wind enters—
+gently this time,
+as if asking permission.
+
+Emotion settles again,
+but now differently.
+Not as a storm,
+but as a breeze.
+Not to break us,
+but to remind us
+that the heart is alive.
+
+This silent room inside the heart
+becomes the birthplace of the new self—
+a self that loves cautiously,
+trusts slowly,
+heals quietly,
+but still hopes deeply.
+
+Because no matter how many times the heart falls,
+it always rises with one stubborn truth—
+there is still a gentle wind somewhere in this world
+meant only for us.
+
+And when the heart is ready,
+that wind always finds its way in.
+
+CHAPTER 4 — The People Who Become Our Winds
+Some people enter our lives like a season,
+and some like a storm.
+But then there are a few—very few—
+who enter like a gentle wind
+and settle so deeply inside us
+that their presence becomes a part of our breathing.
+
+They don’t arrive with grand gestures
+or dramatic moments.
+They come quietly—
+through a conversation we didn’t expect,
+a kindness we didn’t ask for,
+a truth they spoke without hesitation,
+or simply through the comfort
+of being themselves.
+
+These people do not fill our emptiness;
+they recognize it.
+They don’t try to heal our wounds;
+they respect them.
+They don’t rush into our life;
+they walk slowly,
+carefully,
+as if holding something fragile and precious.
+
+And without even realizing it,
+we begin to open windows inside ourselves
+that we had kept closed for years.
+
+The strange part is—
+we don’t choose them.
+It feels as if life chooses them for us.
+They enter at the exact moment
+when our heart has just enough space,
+just enough vulnerability,
+just enough courage
+to let someone in again.
+
+Their presence changes the atmosphere inside us.
+The air feels lighter.
+The days feel calmer.
+The nights feel less lonely.
+And the silence inside the heart
+feels less like a burden
+and more like a place of rest.
+
+Sometimes these people stay.
+Sometimes they leave.
+But what they leave behind
+is never small.
+
+Some people steady our storms.
+Some awaken the courage we forgot we had.
+Some remind us how to smile without pretending.
+Some teach us that love doesn’t have to be loud
+to be real.
+
+They do not complete us—
+they make us remember
+that we were never incomplete.
+
+Even when they walk away,
+their wind remains.
+A part of their presence
+settles inside the walls of our heart—
+in the memories we revisit,
+in the lessons they unknowingly taught us,
+in the pieces of ourselves
+that grew because of them.
+
+There are people we think of even years later—
+not because we want them back,
+but because they once touched a place inside us
+that no one else even saw.
+
+When they leave,
+we often mistake the silence they leave behind
+as loneliness.
+But slowly, we realize
+it is not loneliness—
+it is the aftermath of a gentle wind
+that once passed through us.
+
+And it is this wind
+that makes us believe again—
+in connection,
+in softness,
+in love that is not loud,
+in people who heal without trying,
+in the idea that our hearts are not broken,
+just waiting for the right breeze.
+
+Life sends many people into our path,
+but only a few become winds—
+those who enter unseen,
+settle quietly,
+and leave us changed forever.
+
+Sometimes, without knowing it,
+we become winds for others too.
+A smile, a word, a moment of kindness
+might settle in someone’s heart
+the way another’s settled in ours.
+
+And that is the beauty
+of the invisible winds between hearts—
+we never know
+whose emptiness we may be filling,
+whose silence we may be easing,
+or whose story we may be softly rewriting
+just by being ourselves.
+
+In the end,
+emotion is not just what happens inside us.
+Emotion is also who enters us—
+and how they change the way
+the wind moves through our soul.
+
+CHAPTER 5 — When Storms Become Teachers
+Every heart, no matter how gentle,
+must one day face a storm.
+
+Storms do not ask for permission.
+They do not warn us before arriving.
+They don’t tell us how long they’ll stay
+or what they’ll take with them when they leave.
+
+They just come—
+unexpected, uninvited, unstoppable.
+
+And suddenly,
+everything inside us begins to shake.
+
+The beliefs we held tightly,
+the dreams we built carefully,
+the people we trusted blindly,
+the plans we made confidently—
+all of them tremble in the wind.
+
+Storms come in many forms:
+a sudden betrayal,
+a painful breakup,
+a friendship falling apart,
+a dream collapsing,
+a truth revealing itself too late,
+or simply a moment
+that changes our entire world.
+
+At first, the storm feels unfair.
+It feels like punishment.
+It feels like life has singled us out
+to test how much we can endure.
+
+We question everything.
+We question ourselves.
+We wonder why this had to happen,
+why things didn’t go the way we wanted,
+why people couldn’t stay,
+why happiness couldn’t last,
+why the wind had to turn violent.
+
+But storms do not come to destroy us.
+They come to reveal us.
+
+A storm shows us
+how deeply we can bend
+without breaking.
+It shows us the strength
+we never knew we had.
+It shows us the truth about people—
+who runs away when the sky darkens,
+and who stands beside us
+holding our hand through the thunder.
+
+Storms take away things
+we were never meant to keep.
+They remove people
+who were only blocking the door
+to someone better.
+They end chapters
+that we had outgrown
+but were afraid to close.
+
+And in doing so,
+they create space—
+a space that hurts at first,
+but heals eventually,
+and transforms silently.
+
+Pain is the price we pay
+for a stronger version of ourselves.
+
+Storms carve us, shape us,
+and force us to rebuild—
+not the same way,
+but wiser, quieter, deeper.
+
+After every storm,
+there is a moment
+when the world becomes still.
+
+The heart, exhausted,
+sits among the ruins of what once was.
+We look at the pieces—
+broken plans, lost relationships,
+shattered trust, forgotten dreams—
+and we wonder
+how we could ever put it all back together.
+
+But then something happens.
+Something small.
+Something silent.
+
+A tiny breeze moves through the heart.
+A soft reminder that not all winds destroy.
+Some come to clear the air.
+Some come to show us the sky again.
+
+Slowly, we start picking up the pieces—
+not to rebuild the old,
+but to create something new.
+Piece by piece,
+moment by moment,
+we discover parts of ourselves
+that the calm never showed us.
+
+Storms teach us boundaries.
+They teach us detachment.
+They teach us patience.
+They teach us courage.
+And above all,
+they teach us the art of letting go.
+
+Letting go of what hurt us.
+Letting go of what changed us.
+Letting go of who we used to be.
+
+Because the person who survives a storm
+is never the same
+as the one who walked into it.
+
+Storms do not simply pass through us—
+they pass into us,
+leaving behind lessons
+written in the language of pain,
+growth, and revelation.
+
+And one day,
+when the heart has healed enough,
+we look back and realize
+that the storm didn’t break us—
+it freed us.
+
+The sky cannot clear
+without the storm.
+The air cannot freshen
+without the wind.
+And the heart cannot grow
+without the fall.
+
+Storms are not enemies.
+They are teachers—
+disguised as chaos,
+delivering clarity.
+
+And when the heart finally steps out
+of its darkest moments,
+it understands one profound truth:
+
+Every storm that shook us
+also shaped us.
+
+CHAPTER 6 — The Quiet Healing We Never Notice
+Healing is not loud.
+It does not arrive with fireworks,
+grand moments,
+or sudden miracles.
+It slips into our life
+the same way dawn slips into the sky—
+slowly, gently,
+almost unnoticed.
+
+We often wait for a dramatic moment
+when everything suddenly feels better—
+when the pain disappears,
+when the memories stop hurting,
+when the heart suddenly becomes whole again.
+
+But healing doesn’t work that way.
+It begins in small, invisible steps
+that we don’t recognize
+until long after they’ve happened.
+
+Healing starts the day
+we wake up and don’t feel the heaviness
+we carried yesterday.
+Healing starts when we laugh
+without forcing it.
+Healing starts when a memory
+doesn’t stab anymore—
+it only touches.
+Healing starts when we stop replaying
+the same conversations in our mind,
+trying to rewrite endings
+we never controlled.
+
+Healing starts quietly—
+in the middle of ordinary days,
+in moments we don’t pay attention to.
+
+One morning,
+we realize we didn’t check our phone
+waiting for someone’s message.
+One evening,
+we walk past a place
+that once hurt us
+and feel nothing.
+One night,
+we sleep without overthinking.
+One day,
+we finally stop blaming ourselves
+for things that were never our fault.
+
+Healing is not an event.
+It is a slow transformation
+that happens while we’re busy surviving.
+
+There are still days when the heart feels heavy,
+when old wounds ache,
+when memories return without warning.
+But the difference is—
+they don’t break us anymore.
+They only remind us
+of how far we’ve come.
+
+We often mistake healing
+for forgetting.
+But healing is not forgetting—
+it is remembering without pain.
+It is carrying the memory
+without letting it control us.
+It is knowing the story happened,
+but it no longer defines us.
+
+The heart heals
+the way broken bones heal—
+by growing stronger
+at the very place where it once cracked.
+
+Some days, healing looks like progress.
+Some days, healing looks like rest.
+Some days, healing looks like silence.
+Some days, healing looks like tears.
+
+And all of it is valid.
+All of it is part of becoming whole again.
+
+There are people who help us heal
+without even realizing it—
+those who speak kindly,
+who listen without judgment,
+who stay when others would leave.
+Their presence feels like fresh air—
+a soft breeze blowing through
+the darkest rooms inside our chest.
+
+And sometimes,
+healing comes from within—
+from a strength we discover
+only when we have no choice left
+but to rise.
+
+Even when we feel shattered,
+there is a quiet part of us
+that refuses to give up—
+a part that whispers,
+“Not yet.
+Not this time.
+I will not break completely.”
+
+This voice is the beginning of healing.
+The wind that enters the heart
+after months of storms.
+The softness that reminds us
+we are still alive,
+still capable of feeling,
+still deserving of love.
+
+Healing does not ask for speed.
+It only asks for patience—
+to trust the process,
+to allow time to do its work,
+to believe that nothing stays broken forever.
+
+One day, without even realizing it,
+we step out of our own darkness
+into a version of ourselves
+we never thought we’d become—
+stronger, wiser, softer,
+and more alive than before.
+
+And that is when we understand
+the deepest truth:
+
+Wounds do not close because we forget.
+Wounds close because the heart
+learns to breathe again.
+
+CHAPTER 7 — The Love We Give Without Asking Anything Back
+There is a kind of love
+that does not demand,
+does not expect,
+does not control,
+does not measure.
+A love that simply gives—
+quietly, endlessly,
+as naturally as the wind moves through the sky.
+
+This love is not loud.
+It does not announce itself.
+It doesn’t need the world to see it
+or validate it.
+It lives quietly in the small corners of the heart—
+in the way we care,
+in the way we wait,
+in the way we worry,
+in the way we hope
+even when there is no reason left to hope.
+
+Some people teach us this love.
+They enter our life and awaken something inside us
+we didn’t know existed—
+a selfless softness,
+a gentle longing,
+a deep desire to protect,
+to understand,
+to stay—even when staying hurts.
+
+We love them
+not because they are perfect,
+but because something about them
+makes our heart breathe differently.
+Their presence changes the rhythm inside us,
+like a wind that finds its home
+in our empty spaces.
+
+We love them
+even when they are far,
+even when they don’t understand our feelings,
+even when life takes them onto a different path.
+Because this kind of love
+is not about possession—
+it is about connection.
+It is not about holding someone tightly,
+but about wishing them peace
+even if that peace takes them away from us.
+
+This love is brave.
+It is gentle.
+It is rare.
+
+It teaches us
+that the heart can care deeply
+without agreement,
+without assurance,
+without guarantees.
+
+Sometimes this love breaks us.
+Sometimes it heals us.
+Sometimes it does both
+in the same breath.
+
+There are nights
+when we lie awake
+thinking of someone
+who doesn’t know
+how much space they occupy in our silence.
+There are days
+when we smile because of a memory
+that is no longer ours to live again.
+There are moments
+when we remind ourselves
+that loving them was never a mistake—
+it was a chapter that shaped us
+in ways nothing else ever could.
+
+This kind of love
+is not weak.
+It is not foolish.
+It is not meaningless.
+It is the purest form of human emotion—
+one that gives without wanting,
+one that stays without being asked,
+one that forgives without explanation,
+one that remembers without bitterness.
+
+And yet,
+this love is also the most misunderstood.
+People assume
+that if a love has no return,
+it has no value.
+But the truth is—
+unreturned love
+is still love.
+It still teaches.
+It still transforms.
+It still builds something inside us.
+
+It teaches us resilience—
+to feel deeply and still stand strong.
+It teaches us patience—
+to accept the things we cannot force.
+It teaches us clarity—
+to understand that some people
+come into our life
+not to stay,
+but to awaken something
+we would never have discovered alone.
+
+And one day,
+when the heart has grown enough,
+we realize something profound:
+
+We did not love them
+because they were ours.
+We loved them
+because loving them
+made us more ourselves.
+
+This love is a quiet wind—
+it does not shout,
+it does not chase,
+it does not demand.
+
+It simply stays
+in the corners of the soul,
+changing us,
+softening us,
+reminding us
+that the heart is capable
+of a depth so profound
+that even silence cannot hide it.
+
+And even if they never know
+how deeply we cared,
+the love we carried for them
+will forever be the wind
+that shaped the person
+we became.
+
+Because true love
+does not ask for anything back.
+Its only purpose
+is to leave us better
+than it found us.
+
+CHAPTER 8 — The Moments That Change Everything
+Life does not always change in years.
+Sometimes, it changes in a single moment—
+quiet, sudden, unexpected,
+a moment we don’t even recognize
+until much later,
+when we look back and realize
+that everything after it
+felt different.
+
+These moments come without warning.
+They can arrive in a conversation,
+a glance from someone we didn’t know would matter,
+a small truth spoken at the right time,
+a silence that said more than words ever could,
+or a goodbye that rewrote our entire heart.
+
+We often think change happens
+through big decisions,
+big losses,
+big achievements.
+But the heart doesn’t work like that.
+The heart changes
+with the smallest emotional shifts—
+the kind we don’t notice until
+our inner landscape feels unfamiliar.
+
+Sometimes a moment enters like light—
+soft, warm, comforting—
+and suddenly the room inside us
+that once felt dark
+becomes brighter without explanation.
+
+Sometimes a moment enters like a question—
+a question that was waiting quietly
+inside our soul
+for years.
+And when that moment arrives,
+the question rises to the surface and demands:
+“Is this who you still want to be?”
+“Is this where your heart still belongs?”
+“Is this pain worth holding onto?”
+“Is this love worth fighting for?”
+“Is this the life you promised yourself?”
+
+These questions do not break us.
+They awaken us.
+
+There are moments
+when we hear something simple—
+a piece of advice,
+a sentence in a book,
+a truth from a stranger—
+and it stays inside us forever,
+changing the way we see everything.
+
+There are moments
+when we look at someone
+and realize they mean more to us
+than we ever intended.
+Moments when a friendship becomes love
+without us noticing the exact second it happened.
+Moments when love becomes distance,
+and distance becomes acceptance.
+
+There are moments
+when we break silently—
+not because someone hurt us,
+but because we finally admitted
+that something we were holding onto
+was never ours to keep.
+
+There are moments
+when letting go happens
+without a dramatic ending—
+just a simple breath,
+a quiet decision,
+a soft understanding
+that the chapter has served its purpose.
+
+There are moments
+when the heart finally decides
+to forgive—
+not because the person deserves it,
+but because carrying the wound
+has become too heavy.
+
+There are moments
+when we choose ourselves
+after years of choosing everyone else.
+
+Moments shape us more
+than entire years ever could.
+
+Sometimes life changes
+when someone leaves.
+Sometimes it changes
+when someone arrives.
+Sometimes it changes
+when no one does—
+only we do.
+
+The human heart
+is not transformed by time
+but by emotional impact.
+
+A single moment of truth
+can heal a decade of confusion.
+A single moment of kindness
+can soften a lifetime of hurt.
+A single moment of clarity
+can free us from years of doubt.
+A single moment of courage
+can redirect our destiny.
+
+And then there are the rarest moments—
+the ones that feel like the wind has stopped,
+the world has paused,
+and something inside us whispers,
+“This is it.
+This is the moment everything will change.”
+
+These moments come only a few times in a lifetime,
+and we never forget them—
+the day we finally said goodbye,
+the day we finally said yes,
+the day we realized our worth,
+the day we chose peace over chaos,
+the day we looked in the mirror
+and saw a version of ourselves
+we didn’t recognize but had always hoped to become.
+
+Moments like these
+do not simply pass through us;
+they stay inside us
+as quiet turning points.
+
+They become the invisible winds
+that push us gently
+toward the next chapter of our life.
+
+And years later,
+when we look back,
+we understand one truth:
+
+It was never the years that changed us—
+it was the moments the heart never forgot.
+
+Chapter 9 — When Silence Learns to Speak
+Silence is often misunderstood. People think silence means emptiness, indifference, or a lack of feeling. But silence is rarely empty — it is usually overflowing. It carries emotions that words cannot hold, truths that the tongue cannot speak, and memories that the mind cannot forget. Silence is a language, subtle and invisible, yet powerful enough to shake a heart.
+
+In this chapter, the story of silence becomes the story of emotions that never found space in words. It is about those moments when feelings grow too large for sentences, too heavy for conversations, and too delicate for explanations. Silence is where they go to breathe.
+
+Silence appears in relationships when two people feel deeply but speak less — not because the bond is weak, but because the heart is louder than the voice. It appears in separation, where unspoken emotions fill the air like unsent letters. It appears in pain, where the soul becomes too tired to explain itself. It appears in love, where eyes speak far more honestly than lips ever could.
+
+In silence, people learn truths about themselves. They understand what hurts them, what heals them, and what they truly desire. Silence forces one to meet their own reflection — not the physical one, but the emotional one hidden inside. It teaches patience, acceptance, and strength. It teaches how to listen, not just to others, but to one’s own heartbeat.
+
+Sometimes silence is comforting, like a soft blanket wrapped around a tired soul. Sometimes it is suffocating, like a room with no windows. But silence always has a purpose. It holds emotions in place so they don’t scatter. It gives the heart space to process what it cannot immediately handle. It protects feelings that are too vulnerable to be spoken aloud.
+
+Silence also speaks when someone leaves. Their absence becomes a sound — a sound made of memories, questions, and unfinished sentences. That silence teaches us how much they meant and how much space they occupied in our life. It teaches that emotions are indeed like air — invisible, but impossible to ignore, because everything feels different when they are gone.
+
+When silence learns to speak, it doesn’t use words. It uses awareness, presence, and realization. It uses the quiet weight of understanding. It tells you what matters and what doesn’t, who values you and who doesn’t, what you need to hold on to and what you must let go.
+
+This chapter is about the silence that changes people — slowly, softly, but permanently.
+
+___________________________________________________________________________________
+
+Chapter 10 — The Storm Inside the Heart
+Every human carries a storm within — a whirlwind of emotions that rise, collide, and calm in their own rhythm. Some storms are loud, shaking the world outside. Others remain quietly destructive, tearing a person apart from within while the face still shows a practiced smile. This chapter explores that storm — not as a weakness, but as a natural part of being human.
+
+The storm inside the heart begins with tiny winds. A small hurt. An unspoken fear. A memory that returns when least expected. These little gusts gather strength over time, becoming clouds of confusion, waves of insecurity, and lightning made of anger or longing. Most people don’t realize how fast these emotional winds can turn into a storm until they are standing right in the middle of it.
+
+There are storms of love — when someone feels too deeply, too intensely, and fears losing what they treasure. There are storms of loss — when a person who was once the center of your world becomes a memory you can’t touch. There are storms of guilt — made of regrets, mistakes, and words you wish you could take back. There are storms of expectation — when life doesn’t unfold the way your heart hoped it would.
+
+These storms feel overwhelming. They push, pull, and bend a person from within. But even in this chaos, emotions behave like air — they occupy any empty space they find. If the heart has unresolved feelings, the storm fills that space until it becomes impossible to ignore. It demands attention, pushing the person to confront what they’ve buried for too long.
+
+Yet every storm carries a message. It teaches resilience — how to stand when everything inside you is shaking. It teaches clarity — because once the storm passes, the heart becomes clearer, lighter, and more honest. The storm removes what was fake, exposes what was real, and reveals the strength that was hidden.
+
+Inside the storm, the person learns who they truly are. They realize what they truly need and whom they cannot live without. They understand which emotions were temporary and which ones were permanent. The storm becomes a mirror, showing the soul its raw reflection.
+
+In the end, storms don’t break people — they reshape them. They prepare the heart for the calm that follows. After the storm, emotions settle like soft rain, the air becomes clearer, and life feels new again. What once felt unbearable begins to make sense.
+
+The storm inside the heart is not an enemy; it is a force of transformation. It arrives to clean, to heal, and to remind a person that they are alive — truly, deeply alive.
+
+
+
+
+    </script>
+
+    <!-- 1. TOP UTILITY BAR (DATE & TIME) -->
+    <div class="top-utility-bar">
+        <div class="utility-left">
+            <span class="utility-badge">100% FREE DIGITAL LIBRARY</span>
+            <span>Read & Listen Hindi & English E-Books Online Anytime</span>
+        </div>
+        <div class="top-utility-item">
+            <i class="fa-regular fa-clock"></i>
+            <span id="liveDateTime">Loading Date & Time...</span>
+        </div>
+    </div>
+
+    <!-- 2. MAIN STICKY HEADER -->
+    <header class="main-header">
+        <div class="header-inner">
+            <a href="https://www.manie-book.online/" id="headerLogoLink" class="site-logo">
+                <img id="siteLogoImg" src="" alt="Mani E-Book Logo">
+            </a>
+
+            <div class="nav-right-group">
+                <nav>
+                    <ul class="navbar-links" id="navbarLinks" aria-label="Main navigation">
+                        <li class="mobile-nav-close-row">
+                            <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close navigation">
+                                <i class="fa-solid fa-xmark"></i>
+                            </button>
+                        </li>
+                        <li><a href="https://www.manie-book.online/">Home</a></li>
+                        <li><a href="https://www.manie-book.online/about.html">About Us</a></li>
+                        <li><a href="https://www.manie-book.online/authors.html">Authors</a></li>
+                        <li><a href="https://www.manie-book.online/team.html">Our Team</a></li>
+                        <li><a href="https://www.manie-book.online/upload.html">Become A Author</a></li>
+                        <li><a href="https://www.manie-book.online/disclaimer.html">Disclaimer</a></li>
+                    </ul>
+                </nav>
+
+                <button class="saved-shelf-btn" onclick="openSavedShelf()" title="Your Saved Books">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span>My Shelf</span>
+                    <span class="saved-count-pill" id="savedCountBadge">0</span>
+                </button>
+
+                <button class="mobile-menu-toggle" onclick="toggleMobileNav()" aria-label="Toggle Menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE -->
+    <section class="full-bleed-header-banner" aria-label="Book Header Banner">
+        <img id="topHeaderBannerImg" src="" alt="Mani E-Book Header Banner">
+    </section>
+
+    <!-- 4. FULL-SCREEN BORDERED CONTENT SECTION -->
+    <main class="reader-main-wrapper">
+        <div class="reader-border-box theme-white" id="readerBorderBox">
+            <div class="reader-controls-bar">
+                <div class="ai-voice-toolbar" title="Listen Full Content in Clear AI Voice (Hindi & English)">
+                    <button type="button" class="ai-voice-btn" id="aiVoiceToggleBtn" onclick="toggleAIVoice()">
+                        <i class="fa-solid fa-volume-high" id="aiVoiceIcon"></i>
+                        <span id="aiVoiceLabel">Listen E-Book</span>
+                    </button>
+
+                    <div class="ai-audio-wave" id="aiAudioWave" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                    </div>
+
+                    <select id="aiVoiceRateSelect" class="ai-speed-select" onchange="changeAIVoiceSpeed()" title="Voice Speed">
+                        <option value="0.85">0.85x</option>
+                        <option value="1" selected>1.0x</option>
+                        <option value="1.15">1.15x</option>
+                        <option value="1.3">1.3x</option>
+                    </select>
+
+                    <button type="button" class="ai-voice-stop-btn" id="aiVoiceStopBtn" onclick="stopAIVoice(true)" title="Stop Voice">
+                        <i class="fa-solid fa-stop"></i> Stop
+                    </button>
+
+                    <span class="ai-voice-status-text" id="aiVoiceStatus">Listen Hindi &amp; English Voice</span>
+                </div>
+
+                <div class="theme-switcher-wrapper">
+                    <div class="desktop-theme-boxes" role="group" aria-label="Reading Theme">
+                        <button type="button" class="theme-box-btn box-white active-theme" id="themeBtnWhite" onclick="setReaderTheme('white')">
+                            <i class="fa-regular fa-sun"></i> White
+                        </button>
+                        <button type="button" class="theme-box-btn box-cream" id="themeBtnCream" onclick="setReaderTheme('cream')">
+                            <i class="fa-solid fa-book-open"></i> Cream
+                        </button>
+                        <button type="button" class="theme-box-btn box-dark" id="themeBtnDark" onclick="setReaderTheme('dark')">
+                            <i class="fa-solid fa-moon"></i> Dark
+                        </button>
+                    </div>
+
+                    <select id="mobileThemeDropdown" class="mobile-theme-dropdown" onchange="setReaderTheme(this.value)" aria-label="Select Reading Theme">
+                        <option value="white" selected>Theme: White</option>
+                        <option value="cream">Theme: Cream</option>
+                        <option value="dark">Theme: Dark</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- AUTO-FORMATTED LEFT-ALIGNED CONTENT AREA -->
+            <article class="story-content-area" id="storyContentArea">
+                <div class="story-book-header">
+                    <!-- Title & Views automatic BOOK_SETTINGS se load honge -->
+                    <h1 class="story-book-title" data-book-title></h1>
+                    <div class="story-book-meta">
+                        <span><i class="fa-solid fa-eye" style="color:#f17329;"></i> <span data-book-views></span> Views</span>
+                        <span><i class="fa-solid fa-language" style="color:#2563eb;"></i> Listen Hindi &amp; English Voice</span>
+                    </div>
+                </div>
+
+                <div id="formattedStoryBody"></div>
+
+                <div class="story-end-bar">
+                    <div style="font-weight:700; font-size:14px;">&copy; Mani E-Book Digital Edition</div>
+                    <button type="button" class="story-share-btn" onclick="shareThisBook()">
+                        <i class="fa-solid fa-share-nodes"></i> Share This Book
+                    </button>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- SAVED SHELF MODAL -->
+    <div class="lib-overlay" id="savedShelfOverlay" onclick="closeSavedShelf()">
+        <div class="lib-popup" onclick="event.stopPropagation()">
+            <span class="lib-close" onclick="closeSavedShelf()">&times;</span>
+            <h3 style="margin-bottom: 8px; color: #1e3a8a;"><i class="fa-solid fa-bookmark" style="color:#f17329;"></i> My Saved Reading Shelf</h3>
+            <p style="font-size:13px; color:#64748b; margin-bottom:14px;">Click below to bookmark this book anytime.</p>
+            <div id="savedShelfBody" style="padding:14px; border:1px solid #e2e8f0; border-radius:12px;"></div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Mani E-Book. All Rights Reserved.</p>
+        <p>Read Free Books Anytime, Anywhere</p>
+    </footer>
+
+    <div id="maniToast" class="mani-toast" role="status" aria-live="polite"></div>
+
+    <script>
+        /* ================= SINGLE-SOURCE SYNC FOR BOOK TITLE & VIEWS ================= */
+        function syncBookSettings() {
+            const title = (BOOK_SETTINGS.bookTitle || "").trim();
+            const views = (BOOK_SETTINGS.bookViews || "").trim();
+
+            document.querySelectorAll('[data-book-title]').forEach(el => {
+                el.textContent = title;
+            });
+
+            document.querySelectorAll('[data-book-views]').forEach(el => {
+                el.textContent = views;
+            });
+
+            const bannerEl = document.getElementById('topHeaderBannerImg');
+            if (bannerEl && BOOK_SETTINGS.headerBannerUrl) bannerEl.src = BOOK_SETTINGS.headerBannerUrl;
+
+            const logoEl = document.getElementById('siteLogoImg');
+            if (logoEl && BOOK_SETTINGS.siteLogoUrl) logoEl.src = BOOK_SETTINGS.siteLogoUrl;
+
+            document.title = title ? `${title} | Mani E-Book` : "Mani E-Book | Digital Reader";
+        }
+        syncBookSettings();
+
+        /* ================= LIVE DATE & TIME ================= */
+        function updateLiveClock() {
+            const now = new Date();
+            const clockEl = document.getElementById('liveDateTime');
+            if (clockEl) {
+                clockEl.textContent = now.toLocaleString('en-IN', {
+                    weekday: 'short',
+                    day: '2-digit',
+                    month: 'short',
+                    year: 'numeric',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                    second: '2-digit',
+                    hour12: true
+                });
+            }
+        }
+        setInterval(updateLiveClock, 1000);
+        updateLiveClock();
+
+        /* ================= MOBILE NAVIGATION ================= */
+        function toggleMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            const isOpen = nav.classList.toggle('open');
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', String(isOpen));
+        }
+
+        function closeMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            if (nav) nav.classList.remove('open');
+            document.body.style.overflow = '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', 'false');
+        }
+
+        /* ================= TOAST NOTIFICATION ================= */
+        let toastTimer = null;
+        function showManiToast(message) {
+            const toast = document.getElementById('maniToast');
+            if (!toast) return;
+            toast.innerHTML = `<i class="fa-solid fa-circle-check" style="color:#4ade80;"></i> <span>${message}</span>`;
+            toast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove('show'), 2800);
+        }
+
+        /* ================= THEME SWITCHER ================= */
+        function setReaderTheme(themeName) {
+            const box = document.getElementById('readerBorderBox');
+            if (!box) return;
+
+            box.classList.remove('theme-white', 'theme-cream', 'theme-dark');
+            if (themeName === 'cream') box.classList.add('theme-cream');
+            else if (themeName === 'dark') box.classList.add('theme-dark');
+            else {
+                themeName = 'white';
+                box.classList.add('theme-white');
+            }
+
+            const btnWhite = document.getElementById('themeBtnWhite');
+            const btnCream = document.getElementById('themeBtnCream');
+            const btnDark = document.getElementById('themeBtnDark');
+            if (btnWhite) btnWhite.classList.toggle('active-theme', themeName === 'white');
+            if (btnCream) btnCream.classList.toggle('active-theme', themeName === 'cream');
+            if (btnDark) btnDark.classList.toggle('active-theme', themeName === 'dark');
+
+            const mobileSelect = document.getElementById('mobileThemeDropdown');
+            if (mobileSelect && mobileSelect.value !== themeName) {
+                mobileSelect.value = themeName;
+            }
+        }
+
+        /* ================= MY SHELF BOOKMARK SYSTEM ================= */
+        function isCurrentBookSaved() {
+            try {
+                const list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                return list.includes(BOOK_SETTINGS.bookTitle);
+            } catch (e) {
+                return false;
+            }
+        }
+
+        function updateSavedBadge() {
+            const badge = document.getElementById('savedCountBadge');
+            if (badge) badge.textContent = isCurrentBookSaved() ? '1' : '0';
+        }
+
+        function toggleCurrentBookSave() {
+            try {
+                let list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                if (list.includes(BOOK_SETTINGS.bookTitle)) {
+                    list = list.filter(t => t !== BOOK_SETTINGS.bookTitle);
+                    showManiToast('Removed from My Shelf');
+                } else {
+                    list.push(BOOK_SETTINGS.bookTitle);
+                    showManiToast('Saved to My Shelf!');
+                }
+                localStorage.setItem('maniEbookSingleSaved', JSON.stringify(list));
+            } catch (e) {}
+            updateSavedBadge();
+            openSavedShelf();
+        }
+
+        function openSavedShelf() {
+            const body = document.getElementById('savedShelfBody');
+            const saved = isCurrentBookSaved();
+            body.innerHTML = `
+                <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; text-align:left;">
+                    <img src="${BOOK_SETTINGS.coverImageUrl}" alt="${BOOK_SETTINGS.bookTitle}" style="width:52px; height:76px; object-fit:cover; border-radius:6px;">
+                    <div style="flex:1;">
+                        <div style="font-weight:800; color:#0f172a; font-size:14px;">${BOOK_SETTINGS.bookTitle}</div>
+                        <div style="font-size:12px; color:#64748b; margin-top:2px;"><i class="fa-solid fa-eye" style="color:#f17329;"></i> ${BOOK_SETTINGS.bookViews} Views</div>
+                    </div>
+                    <button type="button" onclick="toggleCurrentBookSave()" style="padding:8px 14px; border-radius:8px; border:none; background:${saved ? '#dc2626' : '#1e3a8a'}; color:#fff; font-weight:700; font-size:12px; cursor:pointer;">
+                        ${saved ? 'Remove' : 'Save Book'}
+                    </button>
+                </div>
+            `;
+            document.getElementById('savedShelfOverlay').style.display = 'flex';
+        }
+
+        function closeSavedShelf() {
+            document.getElementById('savedShelfOverlay').style.display = 'none';
+        }
+        updateSavedBadge();
+
+        /* ================= AUTO-FORMATTER FOR RAW SIMPLE CONTENT ================= */
+        let formattedBlocks = [];
+
+        function escapeHTML(str) {
+            return str
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function buildFormattedStoryContent() {
+            const rawScript = document.getElementById('rawBookStoryText');
+            const container = document.getElementById('formattedStoryBody');
+            if (!rawScript || !container) return;
+
+            const rawText = rawScript.textContent || '';
+            const lines = rawText
+                .split(/\r?\n/)
+                .map(line => line.trim())
+                .filter(line => line.length > 0);
+
+            container.innerHTML = '';
+            formattedBlocks = [];
+
+            lines.forEach((line, index) => {
+                if (index === 0 && /^\d+[kKmM]?\s*Views$/i.test(line)) {
+                    return;
+                }
+
+                if (/^[_\-*=]{5,}$/.test(line)) {
+                    const hr = document.createElement('hr');
+                    hr.className = 'story-divider';
+                    container.appendChild(hr);
+                    return;
+                }
+
+                const isChapterHeading = /^(अध्याय\s*[-–—:.\d]*|chapter\s*[-–—:.\d]*)/i.test(line);
+
+                let el;
+                if (isChapterHeading) {
+                    el = document.createElement('h2');
+                    el.className = 'story-chapter-heading';
+                    el.innerHTML = escapeHTML(line);
+                } else {
+                    el = document.createElement('p');
+                    el.className = 'story-paragraph';
+                    el.innerHTML = escapeHTML(line);
+                }
+
+                const blockIndex = formattedBlocks.length;
+                el.setAttribute('data-block-index', String(blockIndex));
+                container.appendChild(el);
+
+                formattedBlocks.push({
+                    index: blockIndex,
+                    text: line,
+                    element: el
+                });
+            });
+        }
+
+        buildFormattedStoryContent();
+
+        function shareThisBook() {
+            const pageUrl = window.location.href;
+            const shareText = `पढ़ें "${BOOK_SETTINGS.bookTitle}" पूरी किताब मुफ्त में Mani E-Book पर: ${pageUrl}`;
+            if (navigator.share) {
+                navigator.share({
+                    title: BOOK_SETTINGS.bookTitle,
+                    text: shareText,
+                    url: pageUrl
+                }).catch(() => {});
+            } else if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(shareText).then(() => {
+                    showManiToast('Book link copied! Share with your friends.');
+                });
+            } else {
+                showManiToast('Share link ready: ' + pageUrl);
+            }
+        }
+
+        /* ================= ZERO-ERROR AI VOICE ENGINE ================= */
+        const voiceEngine = {
+            isPlaying: false,
+            isPaused: false,
+            sentenceQueue: [],
+            currentIndex: 0,
+            sessionToken: 0,
+            keepAliveTimer: null,
+            voices: []
+        };
+
+        function loadSystemVoices() {
+            if (!('speechSynthesis' in window)) return;
+            const list = window.speechSynthesis.getVoices();
+            if (list && list.length > 0) {
+                voiceEngine.voices = list;
+            }
+        }
+
+        if ('speechSynthesis' in window) {
+            loadSystemVoices();
+            window.speechSynthesis.onvoiceschanged = loadSystemVoices;
+        }
+
+        function detectTextLanguage(text) {
+            const hindiChars = text.match(/[\u0900-\u097F]/g) || [];
+            const englishChars = text.match(/[A-Za-z]/g) || [];
+            return hindiChars.length >= englishChars.length ? 'hi-IN' : 'en-IN';
+        }
+
+        function getBestVoiceForLang(langCode) {
+            if (!voiceEngine.voices || voiceEngine.voices.length === 0) {
+                loadSystemVoices();
+            }
+            const voices = voiceEngine.voices || [];
+            if (voices.length === 0) return null;
+
+            const isHindi = langCode.startsWith('hi');
+            const preferredNames = isHindi
+                ? ['natural', 'neural', 'swara', 'madhur', 'google हिन्दी', 'google hindi', 'hindi', 'hi-in', 'lekha', 'hemant', 'kalpana']
+                : ['natural', 'neural', 'aria', 'jenny', 'guy', 'neerja', 'prabhat', 'google uk english', 'google us english', 'samantha', 'daniel', 'en-in', 'en-us', 'en-gb'];
+
+            for (const kw of preferredNames) {
+                const match = voices.find(v => {
+                    const nameLow = (v.name || '').toLowerCase();
+                    const langLow = (v.lang || '').toLowerCase();
+                    const langOk = isHindi ? langLow.startsWith('hi') : langLow.startsWith('en');
+                    return langOk && nameLow.includes(kw);
+                });
+                if (match) return match;
+            }
+
+            const fallback = voices.find(v => (v.lang || '').toLowerCase().startsWith(isHindi ? 'hi' : 'en'));
+            return fallback || voices[0];
+        }
+
+        function buildSentenceQueue() {
+            const queue = [];
+            for (const block of formattedBlocks) {
+                const cleaned = block.text
+                    .replace(/[—–]+/g, ', ')
+                    .replace(/\s+/g, ' ')
+                    .trim();
+                if (!cleaned) continue;
+
+                const sentences = cleaned.match(/[^।.!?]+[।.!?]*|[^।.!?]+$/g) || [cleaned];
+                for (let s of sentences) {
+                    s = s.trim();
+                    if (!s) continue;
+                    if (s.length <= 155) {
+                        queue.push({ text: s, blockIndex: block.index });
+                    } else {
+                        const parts = s.split(/([,;:])/);
+                        let buf = '';
+                        for (const p of parts) {
+                            if ((buf + p).length > 155 && buf.trim().length > 0) {
+                                queue.push({ text: buf.trim(), blockIndex: block.index });
+                                buf = p;
+                            } else {
+                                buf += p;
+                            }
+                        }
+                        if (buf.trim()) {
+                            queue.push({ text: buf.trim(), blockIndex: block.index });
+                        }
+                    }
+                }
+            }
+            return queue;
+        }
+
+        function highlightCurrentBlock(blockIndex) {
+            document.querySelectorAll('.speaking-now').forEach(el => el.classList.remove('speaking-now'));
+            if (blockIndex === null || blockIndex === undefined) return;
+            const block = formattedBlocks[blockIndex];
+            if (block && block.element) {
+                block.element.classList.add('speaking-now');
+                const rect = block.element.getBoundingClientRect();
+                const inView = rect.top >= 90 && rect.bottom <= (window.innerHeight - 60);
+                if (!inView) {
+                    block.element.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+            }
+        }
+
+        function updateAIVoiceUI() {
+            const btn = document.getElementById('aiVoiceToggleBtn');
+            const icon = document.getElementById('aiVoiceIcon');
+            const label = document.getElementById('aiVoiceLabel');
+            const wave = document.getElementById('aiAudioWave');
+            const stopBtn = document.getElementById('aiVoiceStopBtn');
+            const statusText = document.getElementById('aiVoiceStatus');
+
+            if (!btn) return;
+
+            btn.classList.remove('playing', 'paused');
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                btn.classList.add('playing');
+                icon.className = 'fa-solid fa-pause';
+                label.textContent = 'Pause Voice';
+                wave.classList.add('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Reading aloud...';
+            } else if (voiceEngine.isPlaying && voiceEngine.isPaused) {
+                btn.classList.add('paused');
+                icon.className = 'fa-solid fa-play';
+                label.textContent = 'Resume Voice';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Paused (Click Resume to continue)';
+            } else {
+                icon.className = 'fa-solid fa-volume-high';
+                label.textContent = 'Listen E-Book';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'none';
+                if (statusText) statusText.textContent = 'Listen Hindi & English Voice';
+            }
+        }
+
+        function startKeepAlive() {
+            stopKeepAlive();
+            voiceEngine.keepAliveTimer = setInterval(() => {
+                if (voiceEngine.isPlaying && !voiceEngine.isPaused && 'speechSynthesis' in window) {
+                    if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+                        window.speechSynthesis.pause();
+                        window.speechSynthesis.resume();
+                    }
+                }
+            }, 8500);
+        }
+
+        function stopKeepAlive() {
+            if (voiceEngine.keepAliveTimer) {
+                clearInterval(voiceEngine.keepAliveTimer);
+                voiceEngine.keepAliveTimer = null;
+            }
+        }
+
+        function cancelSpeechSynthesis() {
+            voiceEngine.sessionToken++;
+            stopKeepAlive();
+            if ('speechSynthesis' in window) {
+                try {
+                    window.speechSynthesis.cancel();
+                } catch (e) {}
+            }
+        }
+
+        function speakFromCurrentIndex(token) {
+            if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+
+            if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                stopAIVoice(false);
+                showManiToast('Complete E-Book Audio Finished');
+                return;
+            }
+
+            const item = voiceEngine.sentenceQueue[voiceEngine.currentIndex];
+            highlightCurrentBlock(item.blockIndex);
+
+            const langCode = detectTextLanguage(item.text);
+            const utterance = new SpeechSynthesisUtterance(item.text);
+            const selectedVoice = getBestVoiceForLang(langCode);
+
+            if (selectedVoice) {
+                utterance.voice = selectedVoice;
+                utterance.lang = selectedVoice.lang || langCode;
+            } else {
+                utterance.lang = langCode;
+            }
+
+            const rateSelect = document.getElementById('aiVoiceRateSelect');
+            utterance.rate = rateSelect ? parseFloat(rateSelect.value) || 1.0 : 1.0;
+            utterance.pitch = 1.0;
+            utterance.volume = 1.0;
+
+            utterance.onend = function () {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                voiceEngine.currentIndex++;
+                speakFromCurrentIndex(token);
+            };
+
+            utterance.onerror = function (event) {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                if (event && (event.error === 'interrupted' || event.error === 'canceled')) return;
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 120);
+            };
+
+            try {
+                window.speechSynthesis.speak(utterance);
+            } catch (e) {
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 150);
+            }
+        }
+
+        function toggleAIVoice() {
+            if (!('speechSynthesis' in window)) {
+                showManiToast('आपके ब्राउज़र में AI Voice उपलब्ध नहीं है।');
+                return;
+            }
+
+            if (!voiceEngine.isPlaying) {
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    voiceEngine.sentenceQueue = buildSentenceQueue();
+                }
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    showManiToast('पढ़ने के लिए कोई कंटेंट नहीं मिला।');
+                    return;
+                }
+                if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                    voiceEngine.currentIndex = 0;
+                }
+
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                voiceEngine.isPlaying = true;
+                voiceEngine.isPaused = false;
+                updateAIVoiceUI();
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+                showManiToast('Start Reading');
+                return;
+            }
+
+            if (!voiceEngine.isPaused) {
+                voiceEngine.isPaused = true;
+                cancelSpeechSynthesis();
+                updateAIVoiceUI();
+                showManiToast('Pause Reading');
+                return;
+            }
+
+            voiceEngine.isPaused = false;
+            const token = ++voiceEngine.sessionToken;
+            updateAIVoiceUI();
+            startKeepAlive();
+            speakFromCurrentIndex(token);
+            showManiToast('Start Again Reading');
+        }
+
+        function changeAIVoiceSpeed() {
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+            }
+        }
+
+        function stopAIVoice(showMsg) {
+            cancelSpeechSynthesis();
+            voiceEngine.isPlaying = false;
+            voiceEngine.isPaused = false;
+            voiceEngine.currentIndex = 0;
+            highlightCurrentBlock(null);
+            updateAIVoiceUI();
+            if (showMsg) {
+                showManiToast('Stop Reading');
+            }
+        }
+
+        window.addEventListener('beforeunload', () => {
+            cancelSpeechSynthesis();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeMobileNav();
+                closeSavedShelf();
+            }
+        });
+
+        /* ================= STRICT SECURITY ================= */
+        (function enforceStrictSecurity() {
+            document.addEventListener('contextmenu', function (e) {
+                e.preventDefault();
+                return false;
+            }, { capture: true });
+
+            ['copy', 'cut', 'dragstart', 'drop', 'dragover', 'selectstart'].forEach(function (evt) {
+                document.addEventListener(evt, function (e) {
+                    e.preventDefault();
+                    return false;
+                }, { capture: true });
+            });
+
+            document.addEventListener('keydown', function (e) {
+                const key = (e.key || '').toLowerCase();
+                const ctrlOrMeta = e.ctrlKey || e.metaKey;
+
+                if (e.key === 'F12' || e.keyCode === 123) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && e.shiftKey && ['i', 'j', 'c', 'k', 'm'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && ['u', 's', 'p', 'c', 'x', 'a', '+', '-', '=', '_', '0'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+            }, { capture: true });
+
+            window.addEventListener('wheel', function (e) {
+                if (e.ctrlKey || e.metaKey) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+
+            ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (gEvt) {
+                document.addEventListener(gEvt, function (e) {
+                    e.preventDefault();
+                }, { passive: false, capture: true });
+            });
+
+            document.addEventListener('touchmove', function (e) {
+                if (e.touches && e.touches.length > 1) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+        })();
+    </script>
+</body>
+</html>
