@@ -1,0 +1,2360 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Mani E-Book — Read Full Digital Book Online">
+    <meta name="author" content="Mani E-Book">
+    <title>Mani E-Book</title>
+
+    <!-- Website Favicon Icon -->
+    <link rel="icon" type="image/jpeg" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+    <link rel="apple-touch-icon" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- =========================================================================
+         YAHAN SE EK HI JAGAH PAR BOOK TITLE AUR VIEWS BADLEIN (SIRF YAHI EDIT KAREIN)
+         ========================================================================= -->
+    <script>
+        const BOOK_SETTINGS = {
+            bookTitle: "Two Lives One Person ",   // <-- Book Title yahan badlein
+            bookViews: "87K",                        // <-- Views yahan badlein (jaise "250K" ya "1.2M")
+            coverImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNr5383ulUBhDpqRe_LAgxXpgpsrvOD2XsC2kS3RwwnTREI0f_fuKrWhyeuuUpcs1DSUCY5M011NMAd_NojYjN0DzSJq7OoXJ86FncYv_Y197UlPd-sku6ltVrQEbZh49DVr6gD4WkkdXnFaEcnF1muxKbi66akjcVwnh1arjkX-jJBGPs8XECLkAkkpH5/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg",
+            headerBannerUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0abkHZK3GUaez6mw3pOI7LBx62_3ygUasiWWg0lxcjqzSXCwqlXwflBcPvo30bzIJTX5slboY2LFtcqW-0b6vrvIDlBSsFSlT8nuTpf11u7GK_uFqx1KYzcAEK0aFC9FxOb95j6EwrfuAvOkFyep_OWRGWJLyCjosEfK89LzK9_wuZvbx1t00-aeXtiRm/s1600/start.jpg",
+            siteLogoUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipa2JUqgSdfGTpJvsbhv3CLA1a_r4ReqpLK3Np6aKsQIePitUtvcLnunyfpVeOg5Enuu9LiVwHsuX4hWeq_bokbSE3aB5SHxcWEId95mIul4-Rn_daTv7aInRcR-PP3eKcbnjeDM3qR5OOVAnHp2hX47ZmYfr3kgPd7CEjSyf6DGUb17pVWpPy7i7JLxQ3/s1600/Add%20a%20heading.png"
+        };
+    </script>
+
+    <style>
+        /* ================= GLOBAL RESET & STRICT SECURITY LOCK ================= */
+        :root {
+            --primary-navy: #1e3a8a;
+            --primary-blue: #2563eb;
+            --accent-orange: #f17329;
+            --accent-gold: #d97706;
+            --surface-bg: #f1f5f9;
+            --text-dark: #0f172a;
+            --text-muted: #475569;
+            --footer-red: #d32f2f;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Segoe UI', sans-serif;
+            background-color: var(--surface-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+            touch-action: pan-x pan-y !important;
+            -ms-touch-action: pan-x pan-y !important;
+            -webkit-text-size-adjust: 100% !important;
+            -webkit-user-select: none !important;
+            -moz-user-select: none !important;
+            -ms-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+        }
+
+        img, svg {
+            max-width: 100%;
+            display: block;
+            -webkit-user-drag: none !important;
+            user-drag: none !important;
+            -webkit-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+            pointer-events: none !important;
+        }
+
+        /* ================= 1. TOP UTILITY BAR (DATE & TIME) ================= */
+        .top-utility-bar {
+            width: 100%;
+            background: linear-gradient(90deg, #0f172a 0%, #1e3a8a 100%);
+            color: #ffffff;
+            padding: 8px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12.5px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .utility-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #e2e8f0;
+        }
+
+        .utility-badge {
+            background: rgba(241, 115, 41, 0.22);
+            border: 1px solid rgba(241, 115, 41, 0.55);
+            color: #fdba74;
+            padding: 2px 10px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 11px;
+        }
+
+        .top-utility-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 600;
+        }
+
+        /* ================= 2. MAIN STICKY HEADER ================= */
+        .main-header {
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+            position: sticky;
+            top: 0;
+            z-index: 9990;
+        }
+
+        .header-inner {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 8px 22px;
+            min-height: 64px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .site-logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .site-logo img {
+            height: 46px;
+            width: auto;
+            border-radius: 6px;
+            object-fit: contain;
+        }
+
+        .nav-right-group {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-left: auto;
+        }
+
+        .navbar-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            list-style: none;
+        }
+
+        .navbar-links a {
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 600;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+
+        .navbar-links a:hover {
+            color: var(--accent-orange);
+        }
+
+        .saved-shelf-btn {
+            background: #eff6ff;
+            color: var(--primary-navy);
+            border: 1px solid #bfdbfe;
+            padding: 8px 13px;
+            border-radius: 999px;
+            font-size: 12.5px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            white-space: nowrap;
+            transition: all 0.2s;
+        }
+
+        .saved-shelf-btn:hover {
+            background: var(--primary-navy);
+            color: #ffffff;
+        }
+
+        .saved-count-pill {
+            background: var(--accent-orange);
+            color: #fff;
+            font-size: 11px;
+            padding: 1px 7px;
+            border-radius: 999px;
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 23px;
+            color: #1e293b;
+            cursor: pointer;
+        }
+
+        .mobile-nav-close-row { display: none; }
+
+        /* ================= 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE ================= */
+        .full-bleed-header-banner {
+            width: 100vw;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: linear-gradient(90deg, #1b100a 0%, #2d1a10 50%, #1b100a 100%);
+            line-height: 0;
+            position: relative;
+        }
+
+        .full-bleed-header-banner img {
+            width: 100%;
+            height: clamp(82px, 21vw, 300px);
+            max-height: 300px;
+            object-fit: fill;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .full-bleed-header-banner img {
+                width: 100%;
+                height: clamp(78px, 21vw, 155px);
+                max-height: 155px;
+                object-fit: fill;
+                display: block;
+            }
+        }
+
+        /* ================= 4. FULL-SCREEN BORDERED CONTENT READER CONTAINER ================= */
+        .reader-main-wrapper {
+            width: 100%;
+            padding: 18px 18px 28px 18px;
+        }
+
+        .reader-border-box {
+            width: 100%;
+            background: #ffffff;
+            color: #0f172a;
+            border: 2px solid #cbd5e1;
+            border-radius: 14px;
+            box-shadow: 0 10px 32px rgba(15, 23, 42, 0.08);
+            overflow: hidden;
+            transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+        }
+
+        .reader-border-box.theme-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .reader-border-box.theme-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .reader-border-box.theme-dark {
+            background-color: #0f172a;
+            color: #f1f5f9;
+            border-color: #334155;
+        }
+
+        /* ================= TOP BAR ABOVE TEXT: AI VOICE + THEME BOXES ================= */
+        .reader-controls-bar {
+            width: 100%;
+            padding: 14px 24px;
+            background: rgba(15, 23, 42, 0.04);
+            border-bottom: 1.5px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .reader-border-box.theme-cream .reader-controls-bar {
+            background: rgba(180, 145, 85, 0.12);
+            border-bottom-color: rgba(180, 145, 85, 0.35);
+        }
+
+        .reader-border-box.theme-dark .reader-controls-bar {
+            background: #1e293b;
+            border-bottom-color: #334155;
+        }
+
+        .ai-voice-toolbar {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .ai-voice-btn {
+            background: linear-gradient(135deg, #f17329 0%, #ea580c 100%);
+            color: #ffffff;
+            border: none;
+            padding: 9px 18px;
+            border-radius: 8px;
+            font-size: 13.5px;
+            font-weight: 800;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(234, 88, 12, 0.28);
+            transition: transform 0.15s ease, background 0.2s ease;
+        }
+
+        .ai-voice-btn:hover { transform: translateY(-1px); }
+
+        .ai-voice-btn.playing {
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            box-shadow: 0 4px 12px rgba(22, 163, 74, 0.32);
+        }
+
+        .ai-voice-btn.paused {
+            background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.32);
+        }
+
+        .ai-voice-stop-btn {
+            background: #dc2626;
+            color: #ffffff;
+            border: none;
+            padding: 9px 13px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .ai-voice-stop-btn:hover { background: #b91c1c; }
+
+        .ai-speed-select {
+            background: #ffffff;
+            color: #0f172a;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .ai-speed-select {
+            background: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        .ai-audio-wave {
+            display: none;
+            align-items: flex-end;
+            gap: 3px;
+            height: 16px;
+            padding: 0 4px;
+        }
+
+        .ai-audio-wave.active { display: inline-flex; }
+
+        .ai-audio-wave span {
+            width: 3px;
+            height: 100%;
+            background: #16a34a;
+            border-radius: 2px;
+            animation: audioWaveBounce 0.7s ease-in-out infinite;
+        }
+
+        .ai-audio-wave span:nth-child(2) { animation-delay: 0.15s; }
+        .ai-audio-wave span:nth-child(3) { animation-delay: 0.3s; }
+
+        @keyframes audioWaveBounce {
+            0%, 100% { height: 4px; }
+            50% { height: 16px; }
+        }
+
+        .ai-voice-status-text {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #475569;
+        }
+
+        .reader-border-box.theme-dark .ai-voice-status-text { color: #cbd5e1; }
+
+        .theme-switcher-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .desktop-theme-boxes {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .theme-box-btn {
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+            border: 2px solid transparent;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+        }
+
+        .theme-box-btn:hover { transform: translateY(-1px); }
+
+        .theme-box-btn.box-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .theme-box-btn.box-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .theme-box-btn.box-dark {
+            background-color: #0f172a;
+            color: #ffffff;
+            border-color: #475569;
+        }
+
+        .theme-box-btn.active-theme {
+            border-color: var(--accent-orange) !important;
+            box-shadow: 0 0 0 2px rgba(241, 115, 41, 0.28);
+        }
+
+        .mobile-theme-dropdown {
+            display: none;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            border: 1.5px solid #cbd5e1;
+            background-color: #ffffff;
+            color: #0f172a;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .mobile-theme-dropdown {
+            background-color: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        /* ================= FORMATTED STORY CONTENT AREA ================= */
+        .story-content-area {
+            width: 100%;
+            padding: 28px 34px 36px 34px;
+            text-align: left !important;
+            font-size: 18.5px;
+            line-height: 1.85;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        .story-book-header {
+            text-align: left;
+            padding-bottom: 18px;
+            margin-bottom: 24px;
+            border-bottom: 2px solid rgba(148, 163, 184, 0.35);
+        }
+
+        .story-book-title {
+            font-size: clamp(24px, 3vw, 34px);
+            font-weight: 800;
+            color: var(--primary-navy);
+            line-height: 1.3;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-book-title { color: #fde68a; }
+
+        .story-book-meta {
+            margin-top: 6px;
+            font-size: 13.5px;
+            font-weight: 700;
+            opacity: 0.78;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .story-chapter-heading {
+            font-size: clamp(20px, 2.4vw, 25px);
+            font-weight: 800;
+            color: #b45309;
+            margin-top: 34px;
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 1.5px solid rgba(217, 119, 6, 0.35);
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-chapter-heading {
+            color: #fbbf24;
+            border-bottom-color: rgba(251, 191, 36, 0.35);
+        }
+
+        .story-sub-heading {
+            font-size: clamp(17.5px, 2vw, 20.5px);
+            font-weight: 800;
+            color: #1e3a8a;
+            margin-top: 24px;
+            margin-bottom: 10px;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-sub-heading { color: #93c5fd; }
+
+        .story-divider {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(148, 163, 184, 0.6), rgba(148, 163, 184, 0.1));
+            margin: 26px 0;
+        }
+
+        .story-paragraph {
+            margin-bottom: 14px;
+            text-align: left !important;
+            font-weight: 400;
+            padding: 3px 6px;
+            border-radius: 6px;
+            transition: background-color 0.2s ease;
+        }
+
+        .story-paragraph.dialogue-line { font-weight: 400; }
+
+        .story-paragraph.speaking-now,
+        .story-chapter-heading.speaking-now,
+        .story-sub-heading.speaking-now {
+            background-color: rgba(241, 115, 41, 0.16);
+            box-shadow: -3px 0 0 #f17329;
+        }
+
+        .reader-border-box.theme-dark .story-paragraph.speaking-now,
+        .reader-border-box.theme-dark .story-chapter-heading.speaking-now,
+        .reader-border-box.theme-dark .story-sub-heading.speaking-now {
+            background-color: rgba(251, 191, 36, 0.18);
+            box-shadow: -3px 0 0 #fbbf24;
+        }
+
+        .story-end-bar {
+            margin-top: 32px;
+            padding-top: 20px;
+            border-top: 2px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            text-align: left;
+        }
+
+        .story-share-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 11px 22px;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(22, 163, 74, 0.28);
+        }
+
+        .story-share-btn:hover { opacity: 0.94; }
+
+        /* ================= SAVED SHELF MODAL ================= */
+        .lib-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.82);
+            backdrop-filter: blur(6px);
+            z-index: 99995;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+        }
+
+        .lib-popup {
+            background: #ffffff;
+            width: 95%;
+            max-width: 520px;
+            padding: 24px;
+            border-radius: 16px;
+            position: relative;
+            text-align: center;
+            max-height: 82vh;
+            overflow-y: auto;
+        }
+
+        .lib-close {
+            position: absolute;
+            top: 10px;
+            right: 16px;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* ================= FOOTER ================= */
+        .site-footer {
+            width: 100%;
+            background-color: var(--footer-red);
+            color: #ffffff;
+            text-align: center;
+            padding: 26px 16px;
+            margin-top: 20px;
+            font-size: 14.5px;
+            font-weight: 600;
+        }
+
+        .site-footer p {
+            margin: 4px 0;
+            color: #ffffff;
+        }
+
+        .mani-toast {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%) translateY(90px);
+            background: #0f172a;
+            color: #ffffff;
+            padding: 11px 20px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 700;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+            z-index: 999999;
+            opacity: 0;
+            transition: transform 0.35s ease, opacity 0.35s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .mani-toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+
+        @media (max-width: 768px) {
+            .utility-left { display: none; }
+            .top-utility-bar { justify-content: center; padding: 7px 12px; }
+            .header-inner { padding: 7px 12px; min-height: 56px; }
+            .site-logo img { height: 38px; }
+            .mobile-menu-toggle { display: inline-flex; position: relative; z-index: 10051; }
+
+            .navbar-links {
+                display: none;
+                position: fixed !important;
+                inset: 0 !important;
+                width: 100vw !important;
+                height: 100dvh !important;
+                background: rgba(5, 8, 15, 0.96) !important;
+                backdrop-filter: blur(14px);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 22px;
+                z-index: 10050 !important;
+            }
+            .navbar-links.open { display: flex !important; }
+            .navbar-links li a { color: #ffffff !important; font-size: 22px !important; font-weight: 800; }
+            .mobile-nav-close-row {
+                display: block !important;
+                position: absolute;
+                top: 16px;
+                right: 20px;
+            }
+            .mobile-nav-close {
+                background: none;
+                border: none;
+                color: #ffffff;
+                font-size: 34px;
+                cursor: pointer;
+            }
+
+            .reader-main-wrapper { padding: 10px 10px 20px 10px; }
+            .reader-border-box { border-radius: 10px; }
+            .reader-controls-bar { padding: 10px 12px; gap: 8px; }
+            .desktop-theme-boxes { display: none !important; }
+            .mobile-theme-dropdown { display: inline-block !important; }
+            .ai-voice-btn { padding: 8px 12px; font-size: 12.5px; }
+            .ai-speed-select { padding: 7px 8px; font-size: 12px; }
+            .story-content-area { padding: 18px 16px 26px 16px; font-size: 16.5px; line-height: 1.78; }
+        }
+    </style>
+</head>
+<body>
+
+    <script type="text/plain" id="rawBookStoryText">
+
+
+
+
+
+
+ 
+
+Introduction
+
+
+
+In today’s fast-paced world, most of us wear multiple hats—some visible to others, some known only to ourselves. By day, we are professionals, measured by performance, productivity, and precision. By night—or in stolen moments—we are individuals with emotions, relationships, passions, and needs that cannot be quantified. For many, these two worlds coexist, but rarely in harmony.
+
+
+
+This book explores the delicate balance between professional discipline and personal freedom. It is a guide to understanding the invisible split within each of us, the masks we wear, the routines we follow, and the boundaries we must establish. Through these pages, you will discover how to reclaim your personal self without sacrificing ambition, how to honor your responsibilities without losing your freedom, and how to create a life where work and personal fulfillment coexist as partners rather than rivals.
+
+
+
+The chapters that follow are practical, reflective, and designed to inspire introspection. They do not promise shortcuts or simple formulas. Instead, they offer awareness, strategies, and insights drawn from human behavior, psychology, and life experience.
+
+
+
+By the end of this journey, you will see that a person is not defined solely by their achievements or by their leisure, but by how consciously they navigate the space between the two. You will learn that balance is not a destination but a skill, and that living intentionally in both worlds is the key to a complete life.
+
+
+
+Whether you are a young professional trying to find your footing, a seasoned worker seeking meaning beyond deadlines, or someone looking to reconnect with the personal self, this book is for you.
+
+
+
+Welcome to the journey of discovering how one person can live two lives—and thrive in both.
+
+__________________________________________________________________
+
+
+
+Dedication
+
+
+
+To those who strive every day to excel at work yet never forget the life that waits beyond deadlines.
+
+
+
+To the professionals who sometimes feel stretched thin, yet continue to seek joy, connection, and meaning.
+
+
+
+And to the personal self within each of us—the quiet, patient, resilient part that reminds us who we truly are.
+
+
+
+May this book inspire you to honor both lives and embrace the balance that makes a life complete.
+
+_________________________________________
+
+
+
+
+
+Chapter 1: The Split Within
+
+
+
+There is a quiet conflict that lives inside almost every individual, though few are able to name it clearly. It does not announce itself loudly, nor does it arrive as a sudden crisis. Instead, it grows slowly—through routines, expectations, responsibilities, and roles we accept without question. This conflict is the split within: the division between who we are professionally and who we are personally.
+
+
+
+From the outside, life appears seamless. One person, one name, one face. But internally, many people live two parallel lives. One life wakes up with alarms, deadlines, meetings, targets, and performance reviews. The other life longs for peace, authenticity, connection, creativity, and rest. The problem does not lie in having these two lives. The problem begins when the boundary between them disappears.
+
+
+
+Modern life rewards professionalism. From an early age, we are trained to prepare for it. Education systems focus on skills, discipline, achievement, and competition. We are taught how to behave, how to speak, how to present ourselves, and how to succeed. Over time, this professional self becomes strong, polished, and efficient. It learns how to function even when motivation is low or emotions are heavy. It learns how to perform.
+
+
+
+But somewhere along this journey, the personal self begins to fade into the background. Not because it is weak, but because it is quiet. It does not shout for attention the way deadlines do. It does not send reminders like calendars. It waits patiently—until it can no longer wait.
+
+
+
+The split within is not immediately visible. In fact, it often looks like success. A person may be respected at work, financially stable, disciplined, and productive. Yet internally, something feels incomplete. There is a sense of emotional fatigue that cannot be cured by sleep alone. There is irritation without a clear cause, and restlessness even during moments of comfort. This is the personal self asking to be acknowledged.
+
+
+
+Professional life demands structure. It thrives on predictability, rules, and control. Time is measured, outcomes are evaluated, and mistakes are documented. In this world, emotions are often managed, filtered, or postponed. There is little space for vulnerability. Efficiency matters more than expression. Results matter more than feelings.
+
+
+
+Personal life, on the other hand, demands honesty. It requires presence rather than performance. There are no metrics for joy, no deadlines for healing, and no promotions for being emotionally available. It is messy, unpredictable, and deeply human. It does not function well under constant pressure or artificial expectations.
+
+
+
+The conflict arises when professional discipline begins to dominate personal freedom. When the habits that make someone effective at work—control, seriousness, emotional restraint—start defining how they live at home, the personal self feels imprisoned. Conversations become transactional. Relationships become scheduled. Rest becomes guilt-ridden. Even joy begins to feel unproductive.
+
+
+
+Many people do not realize when this shift happens. They assume this is simply adulthood. They tell themselves that sacrifice is normal, that exhaustion is the price of responsibility, and that personal happiness can wait. But waiting has consequences. Over time, the personal self does not disappear; it reacts. It reacts through burnout, emotional numbness, sudden anger, or a sense of emptiness that success cannot fill.
+
+
+
+The split within is not about choosing one life over the other. It is not a battle between ambition and peace. It is about recognizing that both lives require different rules. The mistake is not in being professional; the mistake is in being professional all the time.
+
+
+
+Professionalism is a role, not an identity. It is something we wear, not something we are. When this distinction is lost, people begin to measure their worth only through productivity. They feel valuable when they are busy and irrelevant when they are resting. This mindset slowly erodes self-worth and replaces it with constant pressure.
+
+
+
+The personal self does not measure life in achievements. It measures life in experiences. It remembers moments, not milestones. It values connection over recognition and meaning over momentum. When ignored for too long, it begins to feel like a stranger inside one’s own body.
+
+
+
+This internal division often shows up in subtle ways. A person may be physically present with family but mentally at work. They may respond to emails during personal conversations or carry work stress into moments meant for relaxation. Over time, loved ones begin to feel the distance. The individual may still be responsible and reliable, but no longer emotionally available.
+
+
+
+The tragedy is that many people normalize this state. They believe that blending professional stress into personal life is unavoidable. They wear their exhaustion like a badge of honor and confuse constant busyness with importance. But importance without presence is hollow.
+
+
+
+The split within also affects how people see themselves. When professional identity becomes dominant, failures at work begin to feel like personal failures. Criticism feels like an attack on self-worth. Success brings temporary relief but not lasting satisfaction. The emotional balance becomes fragile, dependent on external validation.
+
+
+
+Personal life is meant to be a space of recovery. It is where the mind should loosen its grip, where emotions should be processed rather than suppressed. When this space is invaded by professional expectations, recovery becomes impossible. The mind remains alert even when the body rests. This is how chronic stress takes root.
+
+
+
+Understanding the split within requires honesty. It requires admitting that discipline without freedom becomes rigidity, and freedom without discipline becomes chaos. Both lives need to exist, but they must not compete for dominance. They must be separated with intention.
+
+
+
+The first step is awareness. Many people live divided lives without realizing it. They feel the symptoms but not the cause. Awareness means noticing when work emotions spill into personal interactions, when rest feels uncomfortable, and when silence feels threatening. These are signs that the professional self has taken over spaces where it does not belong.
+
+
+
+This chapter is not an argument against ambition. It is not a rejection of hard work or responsibility. Instead, it is a reminder that discipline is a tool, not a lifestyle. Tools are meant to be used when needed and set aside when the task is done.
+
+
+
+The personal self needs protection. It needs boundaries that keep professional demands from consuming emotional space. Without these boundaries, life becomes a continuous performance with no backstage. And no human can perform endlessly without losing something essential.
+
+
+
+The split within is not a weakness. It is a signal. It tells us that we are complex beings, not machines. It reminds us that productivity and peace follow different rhythms. When we try to force one rhythm onto every part of life, imbalance is inevitable.
+
+
+
+As this book unfolds, it will explore how to recognize, respect, and regulate these two lives. But before balance can be achieved, the split must be acknowledged. This chapter exists to name the problem clearly, without exaggeration or distraction.
+
+
+
+A person is not incomplete because they live two lives. They become incomplete when they forget that these lives require different energies, different mindsets, and different boundaries. The professional self should serve the personal self—not replace it.
+
+
+
+The split within is where the journey begins. Recognizing it is not failure; it is clarity. And clarity is always the first step toward a complete life.
+
+_________________________________________________
+
+Chapter 2: Wearing the Professional Mask
+
+
+
+Every morning, millions of people prepare not just their clothes, but their personalities. Along with shoes, watches, and bags, they put on something invisible yet powerful—the professional mask. This mask is not fake in the way lies are fake; it is deliberate. It is designed. It exists to help a person function efficiently in a structured world that values output, control, and consistency over emotional truth.
+
+
+
+The professional mask is learned early. In classrooms, students are rewarded for obedience, punctuality, and performance. Emotions are tolerated only if they do not interfere with results. Curiosity is encouraged, but only within boundaries. Over time, individuals understand what is acceptable and what must be hidden. This understanding becomes the foundation of professionalism.
+
+
+
+By adulthood, the mask feels natural. It knows how to speak politely under pressure, how to remain calm during conflict, how to suppress frustration, and how to smile when necessary. It understands hierarchy, expectations, and consequences. It is efficient, controlled, and dependable. In many ways, it is essential.
+
+
+
+Without this mask, professional environments would collapse into chaos. Work requires coordination, predictability, and restraint. Not every emotion can be expressed, and not every personal truth can be shared. The professional mask allows individuals to collaborate with people they did not choose, follow systems they did not design, and perform tasks regardless of mood. It protects both the individual and the institution.
+
+
+
+The problem does not begin with wearing the mask. The problem begins when the mask refuses to come off.
+
+
+
+Many people do not realize when this shift occurs. At first, professionalism is limited to working hours. But gradually, its habits extend beyond the workplace. Emotional control turns into emotional suppression. Seriousness becomes the default tone. Conversations become measured, careful, and guarded—even with people who once felt safe.
+
+
+
+The mask becomes so familiar that removing it feels uncomfortable. Silence feels awkward. Vulnerability feels risky. Unstructured time feels wasteful. The individual begins to equate seriousness with maturity and emotional distance with strength. This is how the professional mask transforms from a role into an identity.
+
+
+
+Professional environments often reward this transformation. The more someone suppresses emotion, the more “reliable” they appear. The more they sacrifice personal needs, the more “committed” they seem. Over time, this reinforcement convinces people that the mask is not just necessary—it is admirable.
+
+
+
+But admiration comes at a cost.
+
+
+
+The professional mask is designed for performance, not for healing. It is excellent at handling pressure, but terrible at processing pain. When worn continuously, it prevents emotional release. Stress has no exit. Disappointment has no voice. Joy becomes restrained, and grief becomes postponed.
+
+
+
+This does not mean emotions disappear. They accumulate.
+
+
+
+Unexpressed emotions do not dissolve; they harden. They show up as irritability, exhaustion, detachment, or sudden emotional outbursts that feel disproportionate. People often mistake these signs as personal flaws, not realizing they are symptoms of long-term emotional containment.
+
+
+
+Another consequence of constant masking is disconnection—from others and from oneself. When a person interacts with everyone through a professional lens, relationships lose depth. Conversations remain polite but shallow. Conflicts remain unresolved because they are avoided rather than addressed. Over time, even close relationships begin to feel formal.
+
+
+
+The individual may still be present, still responsible, still dependable—but no longer emotionally available. This creates a quiet loneliness that is difficult to explain. Surrounded by people, yet unseen. Accomplished, yet unfulfilled.
+
+
+
+The professional mask also reshapes self-perception. When identity becomes tied to competence, any mistake feels dangerous. Failure threatens not just performance, but self-worth. This creates a constant need to prove value, leading to overwork, perfectionism, and fear of rest.
+
+
+
+Rest becomes uncomfortable because it removes the mask. Without tasks and roles, the individual is left alone with themselves—and many no longer know how to be that person. The silence feels unfamiliar. This is why some people stay busy not because they are needed, but because stillness exposes what they have been avoiding.
+
+
+
+The mask also affects how people handle emotions like sadness or fear. Instead of acknowledging them, individuals rationalize them away. They tell themselves to be “strong,” to “focus on work,” to “not overthink.” While these strategies may work temporarily, they train the mind to ignore emotional signals rather than understand them.
+
+
+
+Over time, this creates emotional illiteracy. People struggle to name what they feel. They know they are not okay, but cannot explain why. They feel restless, but do not know what they need. The professional mask keeps functioning, but the personal self grows increasingly distant.
+
+
+
+It is important to understand that professionalism itself is not the enemy. Discipline, responsibility, and emotional regulation are valuable skills. The issue is misplacement. What works in a meeting room does not always work in a living room. What protects us at work can isolate us at home.
+
+
+
+The mask must be situational, not permanent.
+
+
+
+Healthy individuals know when to wear it and when to set it aside. They understand that professionalism is a language spoken in specific spaces, not a personality that defines every interaction. This awareness requires intentional effort because the world rarely encourages us to remove the mask.
+
+
+
+Removing the mask does not mean becoming careless or irresponsible. It means allowing emotional honesty in safe spaces. It means admitting fatigue instead of hiding it behind productivity. It means allowing joy to be loud and grief to be acknowledged. It means remembering that worth is not measured only by output.
+
+
+
+The fear many people have is that without the mask, they will lose control. But control is not the same as balance. True balance comes from flexibility—the ability to shift between roles without confusion or guilt.
+
+
+
+The professional mask should serve life, not consume it.
+
+
+
+This chapter is not about rejecting professionalism. It is about restoring choice. Choice to be serious when needed and soft when possible. Choice to perform when required and rest when deserved. Choice to be competent without becoming emotionally unavailable.
+
+
+
+As the journey continues, the next step is learning how discipline shapes us—and how it can quietly dominate us if left unchecked. Understanding the mask is essential, because only what is understood can be managed.
+
+
+
+A mask worn consciously is protection.
+
+A mask worn unconsciously becomes a prison.
+
+
+
+Recognizing the difference is where freedom begins.
+
+_________________________________________________
+
+Chapter 3: Rules, Routines, and Responsibilities
+
+
+
+Discipline is often celebrated as the backbone of success. Rules create order, routines create consistency, and responsibilities create reliability. Together, they form the structure that allows professional life to function smoothly. Without them, goals remain ideas, plans remain intentions, and potential remains unrealized. Discipline, in its healthy form, is a powerful ally.
+
+
+
+But discipline is not neutral. It shapes behavior, mindset, and identity. When applied with awareness, it builds strength. When applied without reflection, it slowly takes control.
+
+
+
+Rules are the first teachers of discipline. They define what is acceptable, what is expected, and what is rewarded. In professional spaces, rules provide clarity. They reduce uncertainty and create fairness. When everyone follows the same guidelines, coordination becomes possible. Time is respected, authority is recognized, and accountability is enforced.
+
+
+
+Over time, these rules become internalized. People stop needing reminders because the structure lives inside them. This internal discipline is often praised as maturity. The individual becomes dependable, predictable, and efficient. They know how to function even when motivation is low. They do what needs to be done, not what they feel like doing.
+
+
+
+Routines strengthen this process. Repetition removes resistance. When actions become habits, they require less emotional energy. Morning schedules, work processes, and daily rituals help the mind conserve effort and maintain focus. Routines are especially effective in professional life because they minimize distraction and maximize output.
+
+
+
+Responsibilities give these routines meaning. Responsibility is the weight that keeps discipline in place. It reminds the individual that their actions affect others. Teams depend on them. Systems rely on them. Outcomes are tied to their consistency. Responsibility transforms discipline from a personal choice into a moral obligation.
+
+
+
+Together, rules, routines, and responsibilities create a strong professional identity. The individual becomes someone others can rely on. They show up on time, meet expectations, and deliver results. In many ways, this identity is earned through effort and sacrifice.
+
+
+
+The problem begins when this structure becomes rigid.
+
+
+
+Professional discipline is designed for controlled environments. It assumes predictable inputs, defined goals, and measurable outcomes. Personal life does not work this way. Emotions are not predictable. Relationships do not follow schedules. Healing does not respond to pressure. When professional discipline is applied to personal life, it often causes harm.
+
+
+
+Many people begin to manage their personal lives the same way they manage projects. Time with family becomes something to “fit in.” Rest becomes something to “optimize.” Emotions become something to “handle efficiently.” This mindset creates distance, not balance.
+
+
+
+Routines that once provided stability begin to feel suffocating. The individual feels restless when plans change. They struggle with uncertainty. Spontaneity feels uncomfortable. This is a sign that discipline has turned into control.
+
+
+
+Responsibilities also expand beyond their rightful boundaries. People begin to feel responsible for everything—outcomes, emotions, expectations, even situations beyond their control. Saying no becomes difficult. Delegating feels risky. Rest feels irresponsible.
+
+
+
+This constant sense of responsibility creates chronic pressure. The mind remains alert even during downtime. There is always something to manage, something to prepare for, something that could go wrong. Over time, this mental load becomes exhausting.
+
+
+
+The most subtle effect of excessive discipline is emotional neglect. When life is governed by rules and routines, emotions are often postponed. There is always something more important to attend to. Feelings are acknowledged later—except “later” rarely arrives.
+
+
+
+This neglect does not come from cruelty; it comes from conditioning. The disciplined mind prioritizes function over feeling. It believes emotions can wait. But emotions do not wait. They accumulate quietly and express themselves in indirect ways.
+
+
+
+Another consequence is the loss of internal permission. Disciplined individuals often struggle to rest without justification. They need a reason to pause. Free time feels undeserved unless it has been earned through exhaustion. Joy feels indulgent unless it serves a purpose.
+
+
+
+This mindset erodes the ability to enjoy life as it is. Moments are evaluated rather than experienced. Even leisure becomes structured. The personal self begins to live under the same performance standards as the professional self.
+
+
+
+It is important to recognize that discipline itself is not the issue. The issue is imbalance. Discipline is meant to support life, not replace it. When rules become unquestionable, routines become inflexible, and responsibilities become endless, discipline stops serving and starts ruling.
+
+
+
+Healthy discipline includes adaptability. It allows exceptions. It recognizes that not everything can be planned or controlled. It understands that rest is not a reward but a requirement. It leaves space for the unpredictable nature of human experience.
+
+
+
+Professional success often hides the cost of excessive discipline. From the outside, the individual appears stable and accomplished. From the inside, they may feel emotionally restricted, constantly tense, and quietly dissatisfied. This contrast makes it difficult to acknowledge the problem. How can something that looks like success feel so heavy?
+
+
+
+The answer lies in misalignment. When the tools of professional life dominate personal space, the individual loses touch with their natural rhythms. Life becomes efficient but not nourishing. Order exists, but meaning feels thin.
+
+
+
+Reclaiming balance begins with questioning rules that no longer serve, softening routines that restrict emotional flow, and redefining responsibility in humane terms. Responsibility should include care for oneself, not just obligation to others.
+
+
+
+This chapter does not suggest abandoning discipline. It suggests redefining it. True discipline includes knowing when to push and when to pause. It includes the courage to rest without guilt and the wisdom to leave space for what cannot be scheduled.
+
+
+
+Rules create order.
+
+Routines create stability.
+
+Responsibilities create purpose.
+
+
+
+But without flexibility, they create confinement.
+
+
+
+Understanding this distinction is essential, because discipline that lacks compassion will eventually exhaust the very life it was meant to organize.
+
+_________________________________________________
+
+Chapter 4: The Cost of Carrying Work Home
+
+
+
+Work does not always end when the workday ends. For many people, it follows them home quietly—through thoughts, emotions, and habits. There is no physical weight, yet it feels heavy. This invisible burden is the cost of carrying work home, and it is paid not immediately, but gradually, over time.
+
+
+
+At first, it seems harmless. A quick email after hours. A phone call during dinner. Thinking about tomorrow’s tasks while trying to rest. These moments are justified as responsibility, dedication, or ambition. They feel temporary. But repetition turns them into a pattern.
+
+
+
+The mind does not recognize office walls. When work concerns are not consciously set aside, they occupy mental space meant for recovery. The body may leave the workplace, but the mind remains active. This continuous engagement prevents true rest.
+
+
+
+Carrying work home blurs emotional boundaries. Professional stress enters personal interactions. Irritation caused by deadlines leaks into conversations. Anxiety about performance affects mood. Loved ones become silent witnesses to pressures they did not create and cannot solve.
+
+
+
+Over time, this creates emotional distance. The individual may still be physically present, but mentally preoccupied. Responses become shorter. Patience thins. Attention fragments. Relationships begin to feel like interruptions rather than connections.
+
+
+
+One of the hidden costs of carrying work home is the normalization of stress. When stress becomes constant, it stops feeling abnormal. The body adjusts to tension, and relaxation begins to feel unfamiliar. Calmness feels empty, even uncomfortable. This is how chronic stress embeds itself into daily life.
+
+
+
+Another cost is the erosion of personal identity. When work dominates thought patterns, personal interests slowly fade. Hobbies are postponed. Curiosity is replaced by obligation. Life becomes centered around tasks rather than experiences. The person begins to describe themselves primarily by what they do, not by who they are.
+
+
+
+Sleep often becomes the first casualty. The mind replays conversations, decisions, and unfinished tasks. Even during rest, the nervous system remains alert. This lack of mental recovery affects emotional regulation, concentration, and overall well-being.
+
+
+
+Carrying work home also distorts priorities. Urgent tasks overshadow important relationships. People promise themselves they will make time “after things settle down,” not realizing that work rarely settles—it only changes form. Life is postponed indefinitely.
+
+
+
+There is also a quiet sense of guilt attached to rest. When work is always present mentally, rest feels undeserved. Relaxation becomes conditional. Joy is allowed only when tasks are completed, but tasks are never truly finished. This creates a cycle where fulfillment is always just out of reach.
+
+
+
+The impact on relationships is subtle but deep. Partners, family members, and friends may feel secondary to work. Even without words, they sense divided attention. Over time, they may stop asking for presence, interpreting absence as lack of interest rather than overload.
+
+
+
+Perhaps the most damaging cost is emotional disconnection from oneself. When professional concerns dominate inner dialogue, there is little space left for self-reflection. Feelings are pushed aside. Needs go unrecognized. The individual becomes efficient at functioning, but poor at listening inward.
+
+
+
+It is important to understand that this pattern is often encouraged by external systems. Technology makes work portable. Expectations of availability blur time boundaries. Productivity is praised more than presence. In such an environment, carrying work home feels not just normal, but expected.
+
+
+
+Yet human capacity has limits. The mind requires contrast—effort and ease, focus and release. Without this contrast, resilience declines. Burnout does not happen suddenly; it accumulates through continuous mental engagement without recovery.
+
+
+
+The solution is not detachment from responsibility, but containment. Work must be held within its proper space. Mental boundaries are as important as physical ones. This requires intentional closure—rituals that signal the end of work, decisions to disconnect, and permission to be unavailable.
+
+
+
+Learning to leave work at work is not a sign of indifference. It is a sign of respect—for one’s energy, relationships, and long-term effectiveness. A rested mind performs better than an exhausted one.
+
+
+
+This chapter is not a warning against ambition. It is a reminder of cost. Every choice has a price, and carrying work home charges interest over time. Awareness of this cost allows individuals to choose more consciously.
+
+
+
+Work provides purpose and structure.
+
+Home provides recovery and meaning.
+
+
+
+When one invades the other, both suffer.
+
+
+
+Recognizing this is the first step toward reclaiming personal space—and protecting the life that exists beyond professional roles.
+
+_________________________________________________
+
+
+Chapter 5: Rediscovering the Personal Self
+
+
+
+The personal self rarely disappears suddenly. It fades quietly, step by step, beneath responsibilities, expectations, and routines. There is no clear moment of loss—only a gradual distance from what once felt natural and alive. Rediscovering the personal self is not about becoming someone new; it is about returning to someone familiar who has been waiting patiently.
+
+
+
+The personal self exists beyond roles. It is not defined by job titles, achievements, or productivity. It is defined by preferences, emotions, curiosities, values, and rhythms. It knows what feels right and what feels heavy. When ignored for long periods, it does not rebel loudly; it withdraws.
+
+
+
+Many people realize this withdrawal only during moments of stillness. A rare day off, a quiet evening, or an unexpected pause reveals an uncomfortable emptiness. Without tasks to manage or roles to perform, the individual feels unsure of what to do or how to feel. This confusion is not laziness; it is disconnection.
+
+
+
+Professional life trains the mind to be outward-focused. Attention is directed toward goals, outcomes, and external validation. The personal self, however, requires inward attention. It asks different questions: What do I feel? What do I need? What matters to me right now? These questions often go unanswered because they are not urgent.
+
+
+
+Rediscovery begins with noticing. Noticing fatigue without immediately trying to fix it. Noticing irritation without justifying it. Noticing joy without minimizing it. Awareness without judgment creates space for reconnection.
+
+
+
+One of the first barriers to rediscovering the personal self is guilt. Many people feel guilty for wanting rest, silence, or pleasure without productivity. They believe personal needs must be earned. This belief keeps the personal self in constant negotiation rather than genuine expression.
+
+
+
+The personal self does not respond well to negotiation. It does not thrive on efficiency or optimization. It responds to permission. Permission to feel without explanation. Permission to rest without reason. Permission to enjoy without outcome.
+
+
+
+Another barrier is unfamiliarity. After years of prioritizing work, many people no longer recognize their own preferences. They struggle to answer simple questions about what they enjoy. This is not a failure; it is a consequence of neglect. Rediscovery, like any relationship, requires time and patience.
+
+
+
+Small acts of personal choice are often the doorway back. Choosing how to spend an hour without considering usefulness. Listening to music without multitasking. Engaging in a hobby without turning it into a side project. These moments may feel insignificant, but they rebuild trust with the self.
+
+
+
+The personal self also communicates through the body. Tension, fatigue, and restlessness are not weaknesses; they are messages. When these signals are constantly overridden by discipline, the body learns to shout. Rediscovery involves learning to listen before it reaches that point.
+
+
+
+Emotional honesty is central to this process. This does not mean emotional intensity at all times; it means accuracy. Naming feelings as they are, not as they should be. Allowing complexity without forcing resolution. This honesty brings clarity and reduces inner conflict.
+
+
+
+Rediscovering the personal self also reshapes relationships. When individuals reconnect with themselves, they become more present with others. Conversations deepen. Listening improves. Boundaries become clearer. The need to perform diminishes, replaced by authenticity.
+
+
+
+Importantly, the personal self is not opposed to ambition. It simply requires that ambition align with values rather than replace them. When work supports personal meaning, effort feels purposeful rather than draining.
+
+
+
+This chapter is not about retreating from responsibility. It is about rebalancing attention. The personal self does not need dominance; it needs recognition. Even small, consistent acknowledgment can restore vitality.
+
+
+
+Rediscovery is not dramatic. It does not require life changes or bold decisions. It requires consistency—showing up for oneself in ordinary moments. Over time, these moments accumulate into a sense of wholeness.
+
+
+
+The personal self is resilient. It waits without resentment. It responds quickly to care. The moment it is invited back into awareness, it begins to return.
+
+
+
+Work may define what we do.
+
+The personal self defines who we are.
+
+
+
+Rediscovering it is not indulgence—it is restoration.
+
+
+_________________________________________________
+
+Chapter 6: Freedom Beyond Designations
+
+
+
+Designations are convenient. They offer clarity, structure, and social recognition. They tell others who we are in professional terms and tell us where we stand in systems built on hierarchy and function. Titles create order in organizations and direction in careers. But when a designation begins to define the whole person, freedom quietly disappears.
+
+
+
+From early adulthood, people are introduced by what they do. Conversations often begin with a single question: What do you do? Over time, the answer to this question becomes a shortcut to identity. The role starts to overshadow the person behind it. Gradually, self-worth becomes tied to designation rather than character.
+
+
+
+Designations are temporary by nature. They change with promotions, transfers, resignations, or retirement. Yet many people build a permanent sense of self on something inherently temporary. This creates hidden insecurity. Any threat to the role feels like a threat to existence itself.
+
+
+
+Freedom beyond designations begins with recognizing this dependence. A role describes responsibility, not identity. It explains function, not value. When individuals confuse the two, they limit themselves to the boundaries of their title.
+
+
+
+Professional roles often come with behavioral expectations. How to speak, how to dress, how to react, what to prioritize. While these expectations are useful within professional spaces, they can restrict natural expression outside them. People begin to censor themselves even when no longer required.
+
+
+
+This self-censorship slowly shrinks freedom. Opinions are filtered. Emotions are restrained. Interests unrelated to the role feel irrelevant or childish. Life becomes narrower, organized around what fits the designation.
+
+
+
+True freedom is not the absence of responsibility; it is the presence of choice. Freedom beyond designations means knowing that one can step out of the role mentally and emotionally when needed. It means understanding that value exists before and after any title.
+
+
+
+This freedom allows experimentation. When individuals are not overly attached to their designations, they explore interests without fear of inconsistency. They allow themselves to be beginners. They accept that growth may involve changing paths or redefining success.
+
+
+
+Letting go of over-identification with roles also reduces fear. Fear of failure decreases because failure no longer defines the self. Fear of judgment weakens because approval is no longer the primary source of worth. The individual becomes more grounded, less reactive.
+
+
+
+Freedom beyond designations also improves leadership and performance. People who are not trapped by titles are more adaptable. They listen better, collaborate more openly, and take feedback without defensiveness. Their confidence comes from self-awareness, not authority.
+
+
+
+Importantly, this freedom does not mean disrespecting roles or systems. It means placing them in proper context. A designation is a responsibility to fulfill, not a personality to maintain.
+
+
+
+Personal life thrives when this distinction is clear. Relationships feel more equal. Conversations feel more relaxed. The need to impress fades. Authentic connection becomes possible.
+
+
+
+This chapter invites a quiet shift in perspective. Instead of asking, Who am I because of my role? the question becomes, Who am I regardless of my role? The answer may not come immediately, but the asking itself creates space.
+
+
+
+Freedom beyond designations is not rebellion. It is remembrance—of the self that exists beyond labels, achievements, and positions.
+
+
+
+Roles may change.
+
+Titles may disappear.
+
+But the person remains.
+
+
+
+And that person deserves a life that feels expansive, not confined by a nameplate.
+
+_________________________________________________
+
+Chapter 7: Boundaries — The Line That Protects Both Lives
+
+
+
+Boundaries are often misunderstood. Many see them as walls that separate people or limits that restrict freedom. In reality, boundaries are lines of protection. They do not exist to push life away; they exist to preserve what matters on both sides. Without boundaries, professional and personal lives do not blend—they collide.
+
+
+
+The absence of boundaries rarely feels dramatic at first. It feels like flexibility, availability, or dedication. Saying yes becomes a habit. Being reachable at all times feels responsible. Over time, however, this openness turns into exposure. There is no safe space left to recover.
+
+
+
+Professional life naturally expands. Tasks grow, expectations increase, and urgency multiplies. Personal life, without boundaries, quietly shrinks. Time once meant for rest or connection is absorbed by work concerns. The imbalance grows not because of one decision, but because of many small, unexamined ones.
+
+
+
+Boundaries begin with clarity. They require an honest understanding of where one role ends and another begins. This clarity is internal before it is external. A person must first decide what belongs where. Only then can they communicate or protect it.
+
+
+
+Mental boundaries are the most difficult to establish. Even when work hours end, the mind may continue rehearsing conversations, solving problems, or anticipating challenges. Without mental boundaries, physical separation means little. The body may rest, but the mind remains occupied.
+
+
+
+Emotional boundaries are equally important. Professional environments often demand emotional restraint. Personal environments require emotional openness. When these expectations are confused, people either overshare where they should not or withhold where they should open up. Both patterns create discomfort.
+
+
+
+Healthy boundaries allow emotional context to change with space. What is appropriate in a meeting is not required at home. What is safe at home may not be suitable at work. Understanding this difference reduces internal tension.
+
+
+
+Time boundaries are often the most visible. Clear start and end points for work create rhythm. When work stretches endlessly into personal time, life loses structure. Rest becomes irregular, and recovery becomes incomplete.
+
+
+
+Setting boundaries often triggers discomfort—both internally and externally. Internally, there may be guilt or fear of appearing uncommitted. Externally, others may resist new limits because they benefited from the absence of boundaries. This resistance does not mean the boundary is wrong; it means it is working.
+
+
+
+Boundaries are not about control; they are about responsibility. They protect energy, attention, and emotional availability. Without them, individuals may appear present everywhere but are truly available nowhere.
+
+
+
+One of the most powerful aspects of boundaries is that they improve quality rather than reduce quantity. When time and energy are protected, engagement becomes deeper. Work becomes more focused. Personal interactions become more meaningful.
+
+
+
+Boundaries also prevent resentment. When people overextend themselves without limits, frustration builds silently. Eventually, this resentment surfaces in passive ways. Clear boundaries prevent this by aligning capacity with commitment.
+
+
+
+Learning to set boundaries is a skill, not a personality trait. It requires practice, adjustment, and self-trust. Early attempts may feel awkward. Over time, they feel natural and necessary.
+
+
+
+This chapter is not about rigidity. Boundaries should be flexible enough to adapt but firm enough to protect. They should serve life, not isolate it.
+
+
+
+Professional and personal lives both require space to breathe. Boundaries create that space.
+
+
+
+They are not barriers between two lives.
+
+They are bridges that allow both lives to exist without harm.
+
+
+
+When boundaries are respected, balance becomes possible—not as a constant state, but as a sustainable direction.
+
+_________________________________________________
+
+Chapter 8: Relationships Without Deadlines
+
+
+
+Modern life runs on schedules. Meetings are timed, goals are tracked, and efficiency is celebrated. This structure works well for tasks, but relationships do not follow the same logic. When professional habits enter personal connections, relationships begin to suffer—not through conflict, but through quiet neglect.
+
+
+
+Relationships need time that is not measured. They grow through presence, not productivity. When conversations are rushed, when listening is partial, and when availability is conditional, emotional depth erodes. People may still interact regularly, but connection weakens.
+
+
+
+One of the clearest signs of professional thinking in personal relationships is impatience. There is an unspoken urgency to “get to the point.” Silence feels uncomfortable. Emotional conversations feel inconvenient. This impatience sends a subtle message: efficiency matters more than understanding.
+
+
+
+Relationships do not respond well to efficiency. They respond to attention. Attention that is undivided, unhurried, and sincere. When attention is constantly split between devices, thoughts, and obligations, relationships begin to feel transactional.
+
+
+
+Deadlines change how people listen. When time feels scarce, listening becomes selective. Responses are prepared while the other person is still speaking. Emotions are acknowledged quickly, then moved past. This creates the illusion of communication without real connection.
+
+
+
+Another consequence is emotional postponement. Difficult conversations are delayed because they feel time-consuming. Affection is expressed later. Appreciation is assumed rather than spoken. Over time, these delays accumulate into distance.
+
+
+
+Relationships without deadlines allow emotions to unfold naturally. They make room for pauses, repetition, and vulnerability. They do not demand immediate resolution. This patience builds trust and safety.
+
+
+
+The absence of deadlines does not mean absence of care. In fact, it signals the opposite. It tells the other person that their presence matters more than efficiency. That they are not an interruption, but a priority.
+
+
+
+When people carry professional urgency into personal relationships, they often mistake responsiveness for responsibility. Being constantly available but emotionally absent does not strengthen bonds. Presence, not speed, is what creates intimacy.
+
+
+
+This chapter is not about neglecting commitments. It is about redefining them. Emotional availability is a commitment. Listening without distraction is a commitment. Showing up without rushing is a commitment.
+
+
+
+Relationships thrive on continuity. Small, consistent moments of presence matter more than rare, grand gestures. Removing deadlines allows these moments to exist without pressure.
+
+
+
+The greatest gift in any relationship is time that is not counted.
+
+
+
+When relationships are freed from deadlines, they regain their natural rhythm. Conversations deepen. Trust strengthens. People feel seen rather than managed.
+
+
+
+Work can wait.
+
+Tasks can reschedule.
+
+But moments of connection do not repeat.
+
+
+
+Protecting relationships from professional urgency is not a luxury. It is a responsibility—to others and to oneself.
+
+_________________________________________________
+
+Chapter 9: When Balance Becomes Power
+
+
+
+Balance is often misunderstood as equal time or perfect harmony. In reality, balance is not about symmetry; it is about alignment. It is the ability to shift intentionally between effort and ease, discipline and freedom, presence and performance—without guilt or confusion.
+
+
+
+True balance is not static. It changes with seasons, responsibilities, and circumstances. Trying to maintain a fixed formula creates frustration. Power emerges not from rigid balance, but from conscious adjustment.
+
+
+
+When professional and personal lives are aligned rather than competing, energy stops leaking. Effort feels purposeful. Rest feels restorative. The individual no longer feels torn between roles because each role has its place.
+
+
+
+Balance becomes power because it creates clarity. Decisions are made from values rather than pressure. Time is allocated with intention rather than habit. Boundaries are respected because they are understood, not enforced.
+
+
+
+A balanced individual is not less ambitious; they are more sustainable. They know when to push and when to pause. This awareness prevents burnout and preserves long-term effectiveness.
+
+
+
+Balance also strengthens emotional resilience. When personal life is protected, stress from work has somewhere to dissolve. When work is contained, personal joy remains undisturbed. The nervous system learns that effort is followed by recovery.
+
+
+
+This rhythm builds confidence. Confidence that does not depend on constant achievement. Confidence that remains steady even during uncertainty. This inner stability is a quiet form of power.
+
+
+
+Balance improves relationships. Presence increases. Patience grows. Communication becomes more honest. People feel valued rather than accommodated. This emotional strength supports both personal and professional success.
+
+
+
+Importantly, balance reduces fear. Fear of failure, fear of judgment, fear of slowing down. When life is not defined by a single dimension, setbacks lose their ability to threaten identity.
+
+
+
+This chapter reframes balance as a skill rather than a state. A skill that requires awareness, adjustment, and practice. A skill that grows stronger with use.
+
+
+
+Power does not come from doing everything.
+
+It comes from doing the right things at the right time.
+
+
+
+When balance is understood this way, it stops feeling like a compromise and starts feeling like control—control over energy, attention, and direction.
+
+
+
+Balance is not weakness.
+
+It is mastery.
+
+
+
+And mastery is the foundation of a complete life.
+
+_________________________________________________
+
+Chapter 10: One Person, A Complete Life
+
+
+
+The journey through professional discipline and personal freedom leads to a singular realization: a person is not defined by work alone, nor by leisure alone. True completeness arises when both dimensions coexist with respect, boundaries, and awareness. One person can live two lives—one professional, one personal—and neither diminishes the other when approached intentionally.
+
+
+
+A complete life is not a life of perfection. It is a life of integration. Integration does not mean merging roles into one blurred existence; it means honoring the distinct nature of each life while allowing them to inform and support one another. The professional self provides structure, achievement, and growth. The personal self provides meaning, joy, and connection. Both are essential; neither can be ignored.
+
+
+
+The first step toward this completeness is self-awareness. One must recognize the demands of professional life, the needs of the personal self, and the invisible threads that connect them. Awareness allows intentional choices rather than reactive patterns. It becomes possible to decide when to perform, when to rest, and when to simply exist without expectation.
+
+
+
+Boundaries are the backbone of a complete life. They ensure that energy is preserved, that relationships flourish, and that emotional well-being is maintained. Without boundaries, one life inevitably consumes the other, leaving the individual fragmented and exhausted. Clear mental, emotional, and temporal lines allow each self to function fully in its space.
+
+
+
+Another cornerstone is flexibility. Life is unpredictable. Work deadlines shift, personal emergencies arise, emotions fluctuate. A complete life is not rigid; it adapts. Flexibility is the ability to adjust schedules, expectations, and priorities without guilt. It allows the professional self to perform without overwhelming the personal self and allows the personal self to thrive without neglecting responsibility.
+
+
+
+Equally important is authenticity. Masks, habits, and roles are necessary tools, but they must not replace the individual’s true self. Authenticity means expressing genuine thoughts, emotions, and values in appropriate spaces. It requires courage—the courage to be imperfect, vulnerable, and human. Authenticity strengthens both professional credibility and personal intimacy.
+
+
+
+Time management in a complete life is not about maximizing output but about intentional alignment. Work tasks are accomplished efficiently, but not at the expense of meaningful relationships. Rest is prioritized not as a luxury but as a necessity. Activities are chosen for purpose and pleasure, not simply for obligation.
+
+
+
+A complete life also cultivates emotional literacy. Feelings are noticed, understood, and processed rather than postponed or ignored. Stress from professional life is acknowledged and released in personal spaces. Joy, curiosity, and play are nurtured without judgment. Emotional balance is maintained because both lives are treated as integral, not competitive.
+
+
+
+The culmination of these practices is resilience. A person who lives intentionally in both worlds withstands challenges with steadiness. Professional setbacks do not dismantle identity. Personal struggles do not overwhelm functionality. Each self supports the other: the professional self brings discipline to personal goals, and the personal self brings perspective and meaning to professional efforts.
+
+
+
+Finally, a complete life recognizes that neither work nor leisure exists in isolation. Achievements are celebrated, relationships are cherished, and self-growth is continuous. Life is not a series of tasks but an experience of being fully present in each role, at each moment.
+
+
+
+A person who honors both lives experiences freedom, satisfaction, and strength. Work becomes purposeful, personal life becomes rich, and identity becomes expansive rather than confined.
+
+
+
+One person.
+
+Two lives.
+
+A complete life.
+
+
+
+This is the ultimate lesson of living intentionally: that balance, boundaries, discipline, and freedom are not opposites but partners. When managed wisely, they transform a divided existence into a life of wholeness, mastery, and fulfillment.
+
+_______________________________________
+
+- Manish Chaudhary
+
+
+
+
+
+    </script>
+
+    <!-- 1. TOP UTILITY BAR (DATE & TIME) -->
+    <div class="top-utility-bar">
+        <div class="utility-left">
+            <span class="utility-badge">100% FREE DIGITAL LIBRARY</span>
+            <span>Read & Listen Hindi & English E-Books Online Anytime</span>
+        </div>
+        <div class="top-utility-item">
+            <i class="fa-regular fa-clock"></i>
+            <span id="liveDateTime">Loading Date & Time...</span>
+        </div>
+    </div>
+
+    <!-- 2. MAIN STICKY HEADER -->
+    <header class="main-header">
+        <div class="header-inner">
+            <a href="https://www.manie-book.online/" id="headerLogoLink" class="site-logo">
+                <img id="siteLogoImg" src="" alt="Mani E-Book Logo">
+            </a>
+
+            <div class="nav-right-group">
+                <nav>
+                    <ul class="navbar-links" id="navbarLinks" aria-label="Main navigation">
+                        <li class="mobile-nav-close-row">
+                            <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close navigation">
+                                <i class="fa-solid fa-xmark"></i>
+                            </button>
+                        </li>
+                        <li><a href="https://www.manie-book.online/">Home</a></li>
+                        <li><a href="https://www.manie-book.online/about.html">About Us</a></li>
+                        <li><a href="https://www.manie-book.online/authors.html">Authors</a></li>
+                        <li><a href="https://www.manie-book.online/team.html">Our Team</a></li>
+                        <li><a href="https://www.manie-book.online/upload.html">Become A Author</a></li>
+                        <li><a href="https://www.manie-book.online/disclaimer.html">Disclaimer</a></li>
+                    </ul>
+                </nav>
+
+                <button class="saved-shelf-btn" onclick="openSavedShelf()" title="Your Saved Books">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span>My Shelf</span>
+                    <span class="saved-count-pill" id="savedCountBadge">0</span>
+                </button>
+
+                <button class="mobile-menu-toggle" onclick="toggleMobileNav()" aria-label="Toggle Menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE -->
+    <section class="full-bleed-header-banner" aria-label="Book Header Banner">
+        <img id="topHeaderBannerImg" src="" alt="Mani E-Book Header Banner">
+    </section>
+
+    <!-- 4. FULL-SCREEN BORDERED CONTENT SECTION -->
+    <main class="reader-main-wrapper">
+        <div class="reader-border-box theme-white" id="readerBorderBox">
+            <div class="reader-controls-bar">
+                <div class="ai-voice-toolbar" title="Listen Full Content in Clear AI Voice (Hindi & English)">
+                    <button type="button" class="ai-voice-btn" id="aiVoiceToggleBtn" onclick="toggleAIVoice()">
+                        <i class="fa-solid fa-volume-high" id="aiVoiceIcon"></i>
+                        <span id="aiVoiceLabel">Listen E-Book</span>
+                    </button>
+
+                    <div class="ai-audio-wave" id="aiAudioWave" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                    </div>
+
+                    <select id="aiVoiceRateSelect" class="ai-speed-select" onchange="changeAIVoiceSpeed()" title="Voice Speed">
+                        <option value="0.85">0.85x</option>
+                        <option value="1" selected>1.0x</option>
+                        <option value="1.15">1.15x</option>
+                        <option value="1.3">1.3x</option>
+                    </select>
+
+                    <button type="button" class="ai-voice-stop-btn" id="aiVoiceStopBtn" onclick="stopAIVoice(true)" title="Stop Voice">
+                        <i class="fa-solid fa-stop"></i> Stop
+                    </button>
+
+                    <span class="ai-voice-status-text" id="aiVoiceStatus">Listen Hindi &amp; English Voice</span>
+                </div>
+
+                <div class="theme-switcher-wrapper">
+                    <div class="desktop-theme-boxes" role="group" aria-label="Reading Theme">
+                        <button type="button" class="theme-box-btn box-white active-theme" id="themeBtnWhite" onclick="setReaderTheme('white')">
+                            <i class="fa-regular fa-sun"></i> White
+                        </button>
+                        <button type="button" class="theme-box-btn box-cream" id="themeBtnCream" onclick="setReaderTheme('cream')">
+                            <i class="fa-solid fa-book-open"></i> Cream
+                        </button>
+                        <button type="button" class="theme-box-btn box-dark" id="themeBtnDark" onclick="setReaderTheme('dark')">
+                            <i class="fa-solid fa-moon"></i> Dark
+                        </button>
+                    </div>
+
+                    <select id="mobileThemeDropdown" class="mobile-theme-dropdown" onchange="setReaderTheme(this.value)" aria-label="Select Reading Theme">
+                        <option value="white" selected>Theme: White</option>
+                        <option value="cream">Theme: Cream</option>
+                        <option value="dark">Theme: Dark</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- AUTO-FORMATTED LEFT-ALIGNED CONTENT AREA -->
+            <article class="story-content-area" id="storyContentArea">
+                <div class="story-book-header">
+                    <!-- Title & Views automatic BOOK_SETTINGS se load honge -->
+                    <h1 class="story-book-title" data-book-title></h1>
+                    <div class="story-book-meta">
+                        <span><i class="fa-solid fa-eye" style="color:#f17329;"></i> <span data-book-views></span> Views</span>
+                        <span><i class="fa-solid fa-language" style="color:#2563eb;"></i> Listen Hindi &amp; English Voice</span>
+                    </div>
+                </div>
+
+                <div id="formattedStoryBody"></div>
+
+                <div class="story-end-bar">
+                    <div style="font-weight:700; font-size:14px;">&copy; Mani E-Book Digital Edition</div>
+                    <button type="button" class="story-share-btn" onclick="shareThisBook()">
+                        <i class="fa-solid fa-share-nodes"></i> Share This Book
+                    </button>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- SAVED SHELF MODAL -->
+    <div class="lib-overlay" id="savedShelfOverlay" onclick="closeSavedShelf()">
+        <div class="lib-popup" onclick="event.stopPropagation()">
+            <span class="lib-close" onclick="closeSavedShelf()">&times;</span>
+            <h3 style="margin-bottom: 8px; color: #1e3a8a;"><i class="fa-solid fa-bookmark" style="color:#f17329;"></i> My Saved Reading Shelf</h3>
+            <p style="font-size:13px; color:#64748b; margin-bottom:14px;">Click below to bookmark this book anytime.</p>
+            <div id="savedShelfBody" style="padding:14px; border:1px solid #e2e8f0; border-radius:12px;"></div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Mani E-Book. All Rights Reserved.</p>
+        <p>Read Free Books Anytime, Anywhere</p>
+    </footer>
+
+    <div id="maniToast" class="mani-toast" role="status" aria-live="polite"></div>
+
+    <script>
+        /* ================= SINGLE-SOURCE SYNC FOR BOOK TITLE & VIEWS ================= */
+        function syncBookSettings() {
+            const title = (BOOK_SETTINGS.bookTitle || "").trim();
+            const views = (BOOK_SETTINGS.bookViews || "").trim();
+
+            document.querySelectorAll('[data-book-title]').forEach(el => {
+                el.textContent = title;
+            });
+
+            document.querySelectorAll('[data-book-views]').forEach(el => {
+                el.textContent = views;
+            });
+
+            const bannerEl = document.getElementById('topHeaderBannerImg');
+            if (bannerEl && BOOK_SETTINGS.headerBannerUrl) bannerEl.src = BOOK_SETTINGS.headerBannerUrl;
+
+            const logoEl = document.getElementById('siteLogoImg');
+            if (logoEl && BOOK_SETTINGS.siteLogoUrl) logoEl.src = BOOK_SETTINGS.siteLogoUrl;
+
+            document.title = title ? `${title} | Mani E-Book` : "Mani E-Book | Digital Reader";
+        }
+        syncBookSettings();
+
+        /* ================= LIVE DATE & TIME ================= */
+        function updateLiveClock() {
+            const now = new Date();
+            const clockEl = document.getElementById('liveDateTime');
+            if (clockEl) {
+                clockEl.textContent = now.toLocaleString('en-IN', {
+                    weekday: 'short',
+                    day: '2-digit',
+                    month: 'short',
+                    year: 'numeric',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                    second: '2-digit',
+                    hour12: true
+                });
+            }
+        }
+        setInterval(updateLiveClock, 1000);
+        updateLiveClock();
+
+        /* ================= MOBILE NAVIGATION ================= */
+        function toggleMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            const isOpen = nav.classList.toggle('open');
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', String(isOpen));
+        }
+
+        function closeMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            if (nav) nav.classList.remove('open');
+            document.body.style.overflow = '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', 'false');
+        }
+
+        /* ================= TOAST NOTIFICATION ================= */
+        let toastTimer = null;
+        function showManiToast(message) {
+            const toast = document.getElementById('maniToast');
+            if (!toast) return;
+            toast.innerHTML = `<i class="fa-solid fa-circle-check" style="color:#4ade80;"></i> <span>${message}</span>`;
+            toast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove('show'), 2800);
+        }
+
+        /* ================= THEME SWITCHER ================= */
+        function setReaderTheme(themeName) {
+            const box = document.getElementById('readerBorderBox');
+            if (!box) return;
+
+            box.classList.remove('theme-white', 'theme-cream', 'theme-dark');
+            if (themeName === 'cream') box.classList.add('theme-cream');
+            else if (themeName === 'dark') box.classList.add('theme-dark');
+            else {
+                themeName = 'white';
+                box.classList.add('theme-white');
+            }
+
+            const btnWhite = document.getElementById('themeBtnWhite');
+            const btnCream = document.getElementById('themeBtnCream');
+            const btnDark = document.getElementById('themeBtnDark');
+            if (btnWhite) btnWhite.classList.toggle('active-theme', themeName === 'white');
+            if (btnCream) btnCream.classList.toggle('active-theme', themeName === 'cream');
+            if (btnDark) btnDark.classList.toggle('active-theme', themeName === 'dark');
+
+            const mobileSelect = document.getElementById('mobileThemeDropdown');
+            if (mobileSelect && mobileSelect.value !== themeName) {
+                mobileSelect.value = themeName;
+            }
+        }
+
+        /* ================= MY SHELF BOOKMARK SYSTEM ================= */
+        function isCurrentBookSaved() {
+            try {
+                const list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                return list.includes(BOOK_SETTINGS.bookTitle);
+            } catch (e) {
+                return false;
+            }
+        }
+
+        function updateSavedBadge() {
+            const badge = document.getElementById('savedCountBadge');
+            if (badge) badge.textContent = isCurrentBookSaved() ? '1' : '0';
+        }
+
+        function toggleCurrentBookSave() {
+            try {
+                let list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                if (list.includes(BOOK_SETTINGS.bookTitle)) {
+                    list = list.filter(t => t !== BOOK_SETTINGS.bookTitle);
+                    showManiToast('Removed from My Shelf');
+                } else {
+                    list.push(BOOK_SETTINGS.bookTitle);
+                    showManiToast('Saved to My Shelf!');
+                }
+                localStorage.setItem('maniEbookSingleSaved', JSON.stringify(list));
+            } catch (e) {}
+            updateSavedBadge();
+            openSavedShelf();
+        }
+
+        function openSavedShelf() {
+            const body = document.getElementById('savedShelfBody');
+            const saved = isCurrentBookSaved();
+            body.innerHTML = `
+                <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; text-align:left;">
+                    <img src="${BOOK_SETTINGS.coverImageUrl}" alt="${BOOK_SETTINGS.bookTitle}" style="width:52px; height:76px; object-fit:cover; border-radius:6px;">
+                    <div style="flex:1;">
+                        <div style="font-weight:800; color:#0f172a; font-size:14px;">${BOOK_SETTINGS.bookTitle}</div>
+                        <div style="font-size:12px; color:#64748b; margin-top:2px;"><i class="fa-solid fa-eye" style="color:#f17329;"></i> ${BOOK_SETTINGS.bookViews} Views</div>
+                    </div>
+                    <button type="button" onclick="toggleCurrentBookSave()" style="padding:8px 14px; border-radius:8px; border:none; background:${saved ? '#dc2626' : '#1e3a8a'}; color:#fff; font-weight:700; font-size:12px; cursor:pointer;">
+                        ${saved ? 'Remove' : 'Save Book'}
+                    </button>
+                </div>
+            `;
+            document.getElementById('savedShelfOverlay').style.display = 'flex';
+        }
+
+        function closeSavedShelf() {
+            document.getElementById('savedShelfOverlay').style.display = 'none';
+        }
+        updateSavedBadge();
+
+        /* ================= AUTO-FORMATTER FOR RAW SIMPLE CONTENT ================= */
+        let formattedBlocks = [];
+
+        function escapeHTML(str) {
+            return str
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function buildFormattedStoryContent() {
+            const rawScript = document.getElementById('rawBookStoryText');
+            const container = document.getElementById('formattedStoryBody');
+            if (!rawScript || !container) return;
+
+            const rawText = rawScript.textContent || '';
+            const lines = rawText
+                .split(/\r?\n/)
+                .map(line => line.trim())
+                .filter(line => line.length > 0);
+
+            container.innerHTML = '';
+            formattedBlocks = [];
+
+            lines.forEach((line, index) => {
+                if (index === 0 && /^\d+[kKmM]?\s*Views$/i.test(line)) {
+                    return;
+                }
+
+                if (/^[_\-*=]{5,}$/.test(line)) {
+                    const hr = document.createElement('hr');
+                    hr.className = 'story-divider';
+                    container.appendChild(hr);
+                    return;
+                }
+
+                const isChapterHeading = /^(अध्याय\s*[-–—:.\d]*|chapter\s*[-–—:.\d]*)/i.test(line);
+
+                let el;
+                if (isChapterHeading) {
+                    el = document.createElement('h2');
+                    el.className = 'story-chapter-heading';
+                    el.innerHTML = escapeHTML(line);
+                } else {
+                    el = document.createElement('p');
+                    el.className = 'story-paragraph';
+                    el.innerHTML = escapeHTML(line);
+                }
+
+                const blockIndex = formattedBlocks.length;
+                el.setAttribute('data-block-index', String(blockIndex));
+                container.appendChild(el);
+
+                formattedBlocks.push({
+                    index: blockIndex,
+                    text: line,
+                    element: el
+                });
+            });
+        }
+
+        buildFormattedStoryContent();
+
+        function shareThisBook() {
+            const pageUrl = window.location.href;
+            const shareText = `पढ़ें "${BOOK_SETTINGS.bookTitle}" पूरी किताब मुफ्त में Mani E-Book पर: ${pageUrl}`;
+            if (navigator.share) {
+                navigator.share({
+                    title: BOOK_SETTINGS.bookTitle,
+                    text: shareText,
+                    url: pageUrl
+                }).catch(() => {});
+            } else if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(shareText).then(() => {
+                    showManiToast('Book link copied! Share with your friends.');
+                });
+            } else {
+                showManiToast('Share link ready: ' + pageUrl);
+            }
+        }
+
+        /* ================= ZERO-ERROR AI VOICE ENGINE ================= */
+        const voiceEngine = {
+            isPlaying: false,
+            isPaused: false,
+            sentenceQueue: [],
+            currentIndex: 0,
+            sessionToken: 0,
+            keepAliveTimer: null,
+            voices: []
+        };
+
+        function loadSystemVoices() {
+            if (!('speechSynthesis' in window)) return;
+            const list = window.speechSynthesis.getVoices();
+            if (list && list.length > 0) {
+                voiceEngine.voices = list;
+            }
+        }
+
+        if ('speechSynthesis' in window) {
+            loadSystemVoices();
+            window.speechSynthesis.onvoiceschanged = loadSystemVoices;
+        }
+
+        function detectTextLanguage(text) {
+            const hindiChars = text.match(/[\u0900-\u097F]/g) || [];
+            const englishChars = text.match(/[A-Za-z]/g) || [];
+            return hindiChars.length >= englishChars.length ? 'hi-IN' : 'en-IN';
+        }
+
+        function getBestVoiceForLang(langCode) {
+            if (!voiceEngine.voices || voiceEngine.voices.length === 0) {
+                loadSystemVoices();
+            }
+            const voices = voiceEngine.voices || [];
+            if (voices.length === 0) return null;
+
+            const isHindi = langCode.startsWith('hi');
+            const preferredNames = isHindi
+                ? ['natural', 'neural', 'swara', 'madhur', 'google हिन्दी', 'google hindi', 'hindi', 'hi-in', 'lekha', 'hemant', 'kalpana']
+                : ['natural', 'neural', 'aria', 'jenny', 'guy', 'neerja', 'prabhat', 'google uk english', 'google us english', 'samantha', 'daniel', 'en-in', 'en-us', 'en-gb'];
+
+            for (const kw of preferredNames) {
+                const match = voices.find(v => {
+                    const nameLow = (v.name || '').toLowerCase();
+                    const langLow = (v.lang || '').toLowerCase();
+                    const langOk = isHindi ? langLow.startsWith('hi') : langLow.startsWith('en');
+                    return langOk && nameLow.includes(kw);
+                });
+                if (match) return match;
+            }
+
+            const fallback = voices.find(v => (v.lang || '').toLowerCase().startsWith(isHindi ? 'hi' : 'en'));
+            return fallback || voices[0];
+        }
+
+        function buildSentenceQueue() {
+            const queue = [];
+            for (const block of formattedBlocks) {
+                const cleaned = block.text
+                    .replace(/[—–]+/g, ', ')
+                    .replace(/\s+/g, ' ')
+                    .trim();
+                if (!cleaned) continue;
+
+                const sentences = cleaned.match(/[^।.!?]+[।.!?]*|[^।.!?]+$/g) || [cleaned];
+                for (let s of sentences) {
+                    s = s.trim();
+                    if (!s) continue;
+                    if (s.length <= 155) {
+                        queue.push({ text: s, blockIndex: block.index });
+                    } else {
+                        const parts = s.split(/([,;:])/);
+                        let buf = '';
+                        for (const p of parts) {
+                            if ((buf + p).length > 155 && buf.trim().length > 0) {
+                                queue.push({ text: buf.trim(), blockIndex: block.index });
+                                buf = p;
+                            } else {
+                                buf += p;
+                            }
+                        }
+                        if (buf.trim()) {
+                            queue.push({ text: buf.trim(), blockIndex: block.index });
+                        }
+                    }
+                }
+            }
+            return queue;
+        }
+
+        function highlightCurrentBlock(blockIndex) {
+            document.querySelectorAll('.speaking-now').forEach(el => el.classList.remove('speaking-now'));
+            if (blockIndex === null || blockIndex === undefined) return;
+            const block = formattedBlocks[blockIndex];
+            if (block && block.element) {
+                block.element.classList.add('speaking-now');
+                const rect = block.element.getBoundingClientRect();
+                const inView = rect.top >= 90 && rect.bottom <= (window.innerHeight - 60);
+                if (!inView) {
+                    block.element.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+            }
+        }
+
+        function updateAIVoiceUI() {
+            const btn = document.getElementById('aiVoiceToggleBtn');
+            const icon = document.getElementById('aiVoiceIcon');
+            const label = document.getElementById('aiVoiceLabel');
+            const wave = document.getElementById('aiAudioWave');
+            const stopBtn = document.getElementById('aiVoiceStopBtn');
+            const statusText = document.getElementById('aiVoiceStatus');
+
+            if (!btn) return;
+
+            btn.classList.remove('playing', 'paused');
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                btn.classList.add('playing');
+                icon.className = 'fa-solid fa-pause';
+                label.textContent = 'Pause Voice';
+                wave.classList.add('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Reading aloud...';
+            } else if (voiceEngine.isPlaying && voiceEngine.isPaused) {
+                btn.classList.add('paused');
+                icon.className = 'fa-solid fa-play';
+                label.textContent = 'Resume Voice';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Paused (Click Resume to continue)';
+            } else {
+                icon.className = 'fa-solid fa-volume-high';
+                label.textContent = 'Listen E-Book';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'none';
+                if (statusText) statusText.textContent = 'Listen Hindi & English Voice';
+            }
+        }
+
+        function startKeepAlive() {
+            stopKeepAlive();
+            voiceEngine.keepAliveTimer = setInterval(() => {
+                if (voiceEngine.isPlaying && !voiceEngine.isPaused && 'speechSynthesis' in window) {
+                    if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+                        window.speechSynthesis.pause();
+                        window.speechSynthesis.resume();
+                    }
+                }
+            }, 8500);
+        }
+
+        function stopKeepAlive() {
+            if (voiceEngine.keepAliveTimer) {
+                clearInterval(voiceEngine.keepAliveTimer);
+                voiceEngine.keepAliveTimer = null;
+            }
+        }
+
+        function cancelSpeechSynthesis() {
+            voiceEngine.sessionToken++;
+            stopKeepAlive();
+            if ('speechSynthesis' in window) {
+                try {
+                    window.speechSynthesis.cancel();
+                } catch (e) {}
+            }
+        }
+
+        function speakFromCurrentIndex(token) {
+            if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+
+            if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                stopAIVoice(false);
+                showManiToast('Complete E-Book Audio Finished');
+                return;
+            }
+
+            const item = voiceEngine.sentenceQueue[voiceEngine.currentIndex];
+            highlightCurrentBlock(item.blockIndex);
+
+            const langCode = detectTextLanguage(item.text);
+            const utterance = new SpeechSynthesisUtterance(item.text);
+            const selectedVoice = getBestVoiceForLang(langCode);
+
+            if (selectedVoice) {
+                utterance.voice = selectedVoice;
+                utterance.lang = selectedVoice.lang || langCode;
+            } else {
+                utterance.lang = langCode;
+            }
+
+            const rateSelect = document.getElementById('aiVoiceRateSelect');
+            utterance.rate = rateSelect ? parseFloat(rateSelect.value) || 1.0 : 1.0;
+            utterance.pitch = 1.0;
+            utterance.volume = 1.0;
+
+            utterance.onend = function () {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                voiceEngine.currentIndex++;
+                speakFromCurrentIndex(token);
+            };
+
+            utterance.onerror = function (event) {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                if (event && (event.error === 'interrupted' || event.error === 'canceled')) return;
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 120);
+            };
+
+            try {
+                window.speechSynthesis.speak(utterance);
+            } catch (e) {
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 150);
+            }
+        }
+
+        function toggleAIVoice() {
+            if (!('speechSynthesis' in window)) {
+                showManiToast('आपके ब्राउज़र में AI Voice उपलब्ध नहीं है।');
+                return;
+            }
+
+            if (!voiceEngine.isPlaying) {
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    voiceEngine.sentenceQueue = buildSentenceQueue();
+                }
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    showManiToast('पढ़ने के लिए कोई कंटेंट नहीं मिला।');
+                    return;
+                }
+                if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                    voiceEngine.currentIndex = 0;
+                }
+
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                voiceEngine.isPlaying = true;
+                voiceEngine.isPaused = false;
+                updateAIVoiceUI();
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+                showManiToast('Start Reading');
+                return;
+            }
+
+            if (!voiceEngine.isPaused) {
+                voiceEngine.isPaused = true;
+                cancelSpeechSynthesis();
+                updateAIVoiceUI();
+                showManiToast('Pause Reading');
+                return;
+            }
+
+            voiceEngine.isPaused = false;
+            const token = ++voiceEngine.sessionToken;
+            updateAIVoiceUI();
+            startKeepAlive();
+            speakFromCurrentIndex(token);
+            showManiToast('Start Again Reading');
+        }
+
+        function changeAIVoiceSpeed() {
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+            }
+        }
+
+        function stopAIVoice(showMsg) {
+            cancelSpeechSynthesis();
+            voiceEngine.isPlaying = false;
+            voiceEngine.isPaused = false;
+            voiceEngine.currentIndex = 0;
+            highlightCurrentBlock(null);
+            updateAIVoiceUI();
+            if (showMsg) {
+                showManiToast('Stop Reading');
+            }
+        }
+
+        window.addEventListener('beforeunload', () => {
+            cancelSpeechSynthesis();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeMobileNav();
+                closeSavedShelf();
+            }
+        });
+
+        /* ================= STRICT SECURITY ================= */
+        (function enforceStrictSecurity() {
+            document.addEventListener('contextmenu', function (e) {
+                e.preventDefault();
+                return false;
+            }, { capture: true });
+
+            ['copy', 'cut', 'dragstart', 'drop', 'dragover', 'selectstart'].forEach(function (evt) {
+                document.addEventListener(evt, function (e) {
+                    e.preventDefault();
+                    return false;
+                }, { capture: true });
+            });
+
+            document.addEventListener('keydown', function (e) {
+                const key = (e.key || '').toLowerCase();
+                const ctrlOrMeta = e.ctrlKey || e.metaKey;
+
+                if (e.key === 'F12' || e.keyCode === 123) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && e.shiftKey && ['i', 'j', 'c', 'k', 'm'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && ['u', 's', 'p', 'c', 'x', 'a', '+', '-', '=', '_', '0'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+            }, { capture: true });
+
+            window.addEventListener('wheel', function (e) {
+                if (e.ctrlKey || e.metaKey) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+
+            ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (gEvt) {
+                document.addEventListener(gEvt, function (e) {
+                    e.preventDefault();
+                }, { passive: false, capture: true });
+            });
+
+            document.addEventListener('touchmove', function (e) {
+                if (e.touches && e.touches.length > 1) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+        })();
+    </script>
+</body>
+</html>
