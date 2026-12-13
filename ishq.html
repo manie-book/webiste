@@ -1,0 +1,4366 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Mani E-Book — Read Full Digital Book Online">
+    <meta name="author" content="Mani E-Book">
+    <title>Mani E-Book</title>
+
+    <!-- Website Favicon Icon -->
+    <link rel="icon" type="image/jpeg" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+    <link rel="apple-touch-icon" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- =========================================================================
+         YAHAN SE EK HI JAGAH PAR BOOK TITLE AUR VIEWS BADLEIN (SIRF YAHI EDIT KAREIN)
+         ========================================================================= -->
+    <script>
+        const BOOK_SETTINGS = {
+            bookTitle: "इश्क़ अधूरा सा",   // <-- Book Title yahan badlein
+            bookViews: "22K",                        // <-- Views yahan badlein (jaise "250K" ya "1.2M")
+            coverImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNr5383ulUBhDpqRe_LAgxXpgpsrvOD2XsC2kS3RwwnTREI0f_fuKrWhyeuuUpcs1DSUCY5M011NMAd_NojYjN0DzSJq7OoXJ86FncYv_Y197UlPd-sku6ltVrQEbZh49DVr6gD4WkkdXnFaEcnF1muxKbi66akjcVwnh1arjkX-jJBGPs8XECLkAkkpH5/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg",
+            headerBannerUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0abkHZK3GUaez6mw3pOI7LBx62_3ygUasiWWg0lxcjqzSXCwqlXwflBcPvo30bzIJTX5slboY2LFtcqW-0b6vrvIDlBSsFSlT8nuTpf11u7GK_uFqx1KYzcAEK0aFC9FxOb95j6EwrfuAvOkFyep_OWRGWJLyCjosEfK89LzK9_wuZvbx1t00-aeXtiRm/s1600/start.jpg",
+            siteLogoUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipa2JUqgSdfGTpJvsbhv3CLA1a_r4ReqpLK3Np6aKsQIePitUtvcLnunyfpVeOg5Enuu9LiVwHsuX4hWeq_bokbSE3aB5SHxcWEId95mIul4-Rn_daTv7aInRcR-PP3eKcbnjeDM3qR5OOVAnHp2hX47ZmYfr3kgPd7CEjSyf6DGUb17pVWpPy7i7JLxQ3/s1600/Add%20a%20heading.png"
+        };
+    </script>
+
+    <style>
+        /* ================= GLOBAL RESET & STRICT SECURITY LOCK ================= */
+        :root {
+            --primary-navy: #1e3a8a;
+            --primary-blue: #2563eb;
+            --accent-orange: #f17329;
+            --accent-gold: #d97706;
+            --surface-bg: #f1f5f9;
+            --text-dark: #0f172a;
+            --text-muted: #475569;
+            --footer-red: #d32f2f;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Segoe UI', sans-serif;
+            background-color: var(--surface-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+            touch-action: pan-x pan-y !important;
+            -ms-touch-action: pan-x pan-y !important;
+            -webkit-text-size-adjust: 100% !important;
+            -webkit-user-select: none !important;
+            -moz-user-select: none !important;
+            -ms-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+        }
+
+        img, svg {
+            max-width: 100%;
+            display: block;
+            -webkit-user-drag: none !important;
+            user-drag: none !important;
+            -webkit-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+            pointer-events: none !important;
+        }
+
+        /* ================= 1. TOP UTILITY BAR (DATE & TIME) ================= */
+        .top-utility-bar {
+            width: 100%;
+            background: linear-gradient(90deg, #0f172a 0%, #1e3a8a 100%);
+            color: #ffffff;
+            padding: 8px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12.5px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .utility-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #e2e8f0;
+        }
+
+        .utility-badge {
+            background: rgba(241, 115, 41, 0.22);
+            border: 1px solid rgba(241, 115, 41, 0.55);
+            color: #fdba74;
+            padding: 2px 10px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 11px;
+        }
+
+        .top-utility-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 600;
+        }
+
+        /* ================= 2. MAIN STICKY HEADER ================= */
+        .main-header {
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+            position: sticky;
+            top: 0;
+            z-index: 9990;
+        }
+
+        .header-inner {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 8px 22px;
+            min-height: 64px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .site-logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .site-logo img {
+            height: 46px;
+            width: auto;
+            border-radius: 6px;
+            object-fit: contain;
+        }
+
+        .nav-right-group {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-left: auto;
+        }
+
+        .navbar-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            list-style: none;
+        }
+
+        .navbar-links a {
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 600;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+
+        .navbar-links a:hover {
+            color: var(--accent-orange);
+        }
+
+        .saved-shelf-btn {
+            background: #eff6ff;
+            color: var(--primary-navy);
+            border: 1px solid #bfdbfe;
+            padding: 8px 13px;
+            border-radius: 999px;
+            font-size: 12.5px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            white-space: nowrap;
+            transition: all 0.2s;
+        }
+
+        .saved-shelf-btn:hover {
+            background: var(--primary-navy);
+            color: #ffffff;
+        }
+
+        .saved-count-pill {
+            background: var(--accent-orange);
+            color: #fff;
+            font-size: 11px;
+            padding: 1px 7px;
+            border-radius: 999px;
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 23px;
+            color: #1e293b;
+            cursor: pointer;
+        }
+
+        .mobile-nav-close-row { display: none; }
+
+        /* ================= 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE ================= */
+        .full-bleed-header-banner {
+            width: 100vw;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: linear-gradient(90deg, #1b100a 0%, #2d1a10 50%, #1b100a 100%);
+            line-height: 0;
+            position: relative;
+        }
+
+        .full-bleed-header-banner img {
+            width: 100%;
+            height: clamp(82px, 21vw, 300px);
+            max-height: 300px;
+            object-fit: fill;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .full-bleed-header-banner img {
+                width: 100%;
+                height: clamp(78px, 21vw, 155px);
+                max-height: 155px;
+                object-fit: fill;
+                display: block;
+            }
+        }
+
+        /* ================= 4. FULL-SCREEN BORDERED CONTENT READER CONTAINER ================= */
+        .reader-main-wrapper {
+            width: 100%;
+            padding: 18px 18px 28px 18px;
+        }
+
+        .reader-border-box {
+            width: 100%;
+            background: #ffffff;
+            color: #0f172a;
+            border: 2px solid #cbd5e1;
+            border-radius: 14px;
+            box-shadow: 0 10px 32px rgba(15, 23, 42, 0.08);
+            overflow: hidden;
+            transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+        }
+
+        .reader-border-box.theme-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .reader-border-box.theme-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .reader-border-box.theme-dark {
+            background-color: #0f172a;
+            color: #f1f5f9;
+            border-color: #334155;
+        }
+
+        /* ================= TOP BAR ABOVE TEXT: AI VOICE + THEME BOXES ================= */
+        .reader-controls-bar {
+            width: 100%;
+            padding: 14px 24px;
+            background: rgba(15, 23, 42, 0.04);
+            border-bottom: 1.5px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .reader-border-box.theme-cream .reader-controls-bar {
+            background: rgba(180, 145, 85, 0.12);
+            border-bottom-color: rgba(180, 145, 85, 0.35);
+        }
+
+        .reader-border-box.theme-dark .reader-controls-bar {
+            background: #1e293b;
+            border-bottom-color: #334155;
+        }
+
+        .ai-voice-toolbar {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .ai-voice-btn {
+            background: linear-gradient(135deg, #f17329 0%, #ea580c 100%);
+            color: #ffffff;
+            border: none;
+            padding: 9px 18px;
+            border-radius: 8px;
+            font-size: 13.5px;
+            font-weight: 800;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(234, 88, 12, 0.28);
+            transition: transform 0.15s ease, background 0.2s ease;
+        }
+
+        .ai-voice-btn:hover { transform: translateY(-1px); }
+
+        .ai-voice-btn.playing {
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            box-shadow: 0 4px 12px rgba(22, 163, 74, 0.32);
+        }
+
+        .ai-voice-btn.paused {
+            background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.32);
+        }
+
+        .ai-voice-stop-btn {
+            background: #dc2626;
+            color: #ffffff;
+            border: none;
+            padding: 9px 13px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .ai-voice-stop-btn:hover { background: #b91c1c; }
+
+        .ai-speed-select {
+            background: #ffffff;
+            color: #0f172a;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .ai-speed-select {
+            background: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        .ai-audio-wave {
+            display: none;
+            align-items: flex-end;
+            gap: 3px;
+            height: 16px;
+            padding: 0 4px;
+        }
+
+        .ai-audio-wave.active { display: inline-flex; }
+
+        .ai-audio-wave span {
+            width: 3px;
+            height: 100%;
+            background: #16a34a;
+            border-radius: 2px;
+            animation: audioWaveBounce 0.7s ease-in-out infinite;
+        }
+
+        .ai-audio-wave span:nth-child(2) { animation-delay: 0.15s; }
+        .ai-audio-wave span:nth-child(3) { animation-delay: 0.3s; }
+
+        @keyframes audioWaveBounce {
+            0%, 100% { height: 4px; }
+            50% { height: 16px; }
+        }
+
+        .ai-voice-status-text {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #475569;
+        }
+
+        .reader-border-box.theme-dark .ai-voice-status-text { color: #cbd5e1; }
+
+        .theme-switcher-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .desktop-theme-boxes {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .theme-box-btn {
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+            border: 2px solid transparent;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+        }
+
+        .theme-box-btn:hover { transform: translateY(-1px); }
+
+        .theme-box-btn.box-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .theme-box-btn.box-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .theme-box-btn.box-dark {
+            background-color: #0f172a;
+            color: #ffffff;
+            border-color: #475569;
+        }
+
+        .theme-box-btn.active-theme {
+            border-color: var(--accent-orange) !important;
+            box-shadow: 0 0 0 2px rgba(241, 115, 41, 0.28);
+        }
+
+        .mobile-theme-dropdown {
+            display: none;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            border: 1.5px solid #cbd5e1;
+            background-color: #ffffff;
+            color: #0f172a;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .mobile-theme-dropdown {
+            background-color: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        /* ================= FORMATTED STORY CONTENT AREA ================= */
+        .story-content-area {
+            width: 100%;
+            padding: 28px 34px 36px 34px;
+            text-align: left !important;
+            font-size: 18.5px;
+            line-height: 1.85;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        .story-book-header {
+            text-align: left;
+            padding-bottom: 18px;
+            margin-bottom: 24px;
+            border-bottom: 2px solid rgba(148, 163, 184, 0.35);
+        }
+
+        .story-book-title {
+            font-size: clamp(24px, 3vw, 34px);
+            font-weight: 800;
+            color: var(--primary-navy);
+            line-height: 1.3;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-book-title { color: #fde68a; }
+
+        .story-book-meta {
+            margin-top: 6px;
+            font-size: 13.5px;
+            font-weight: 700;
+            opacity: 0.78;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .story-chapter-heading {
+            font-size: clamp(20px, 2.4vw, 25px);
+            font-weight: 800;
+            color: #b45309;
+            margin-top: 34px;
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 1.5px solid rgba(217, 119, 6, 0.35);
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-chapter-heading {
+            color: #fbbf24;
+            border-bottom-color: rgba(251, 191, 36, 0.35);
+        }
+
+        .story-sub-heading {
+            font-size: clamp(17.5px, 2vw, 20.5px);
+            font-weight: 800;
+            color: #1e3a8a;
+            margin-top: 24px;
+            margin-bottom: 10px;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-sub-heading { color: #93c5fd; }
+
+        .story-divider {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(148, 163, 184, 0.6), rgba(148, 163, 184, 0.1));
+            margin: 26px 0;
+        }
+
+        .story-paragraph {
+            margin-bottom: 14px;
+            text-align: left !important;
+            font-weight: 400;
+            padding: 3px 6px;
+            border-radius: 6px;
+            transition: background-color 0.2s ease;
+        }
+
+        .story-paragraph.dialogue-line { font-weight: 400; }
+
+        .story-paragraph.speaking-now,
+        .story-chapter-heading.speaking-now,
+        .story-sub-heading.speaking-now {
+            background-color: rgba(241, 115, 41, 0.16);
+            box-shadow: -3px 0 0 #f17329;
+        }
+
+        .reader-border-box.theme-dark .story-paragraph.speaking-now,
+        .reader-border-box.theme-dark .story-chapter-heading.speaking-now,
+        .reader-border-box.theme-dark .story-sub-heading.speaking-now {
+            background-color: rgba(251, 191, 36, 0.18);
+            box-shadow: -3px 0 0 #fbbf24;
+        }
+
+        .story-end-bar {
+            margin-top: 32px;
+            padding-top: 20px;
+            border-top: 2px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            text-align: left;
+        }
+
+        .story-share-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 11px 22px;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(22, 163, 74, 0.28);
+        }
+
+        .story-share-btn:hover { opacity: 0.94; }
+
+        /* ================= SAVED SHELF MODAL ================= */
+        .lib-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.82);
+            backdrop-filter: blur(6px);
+            z-index: 99995;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+        }
+
+        .lib-popup {
+            background: #ffffff;
+            width: 95%;
+            max-width: 520px;
+            padding: 24px;
+            border-radius: 16px;
+            position: relative;
+            text-align: center;
+            max-height: 82vh;
+            overflow-y: auto;
+        }
+
+        .lib-close {
+            position: absolute;
+            top: 10px;
+            right: 16px;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* ================= FOOTER ================= */
+        .site-footer {
+            width: 100%;
+            background-color: var(--footer-red);
+            color: #ffffff;
+            text-align: center;
+            padding: 26px 16px;
+            margin-top: 20px;
+            font-size: 14.5px;
+            font-weight: 600;
+        }
+
+        .site-footer p {
+            margin: 4px 0;
+            color: #ffffff;
+        }
+
+        .mani-toast {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%) translateY(90px);
+            background: #0f172a;
+            color: #ffffff;
+            padding: 11px 20px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 700;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+            z-index: 999999;
+            opacity: 0;
+            transition: transform 0.35s ease, opacity 0.35s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .mani-toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+
+        @media (max-width: 768px) {
+            .utility-left { display: none; }
+            .top-utility-bar { justify-content: center; padding: 7px 12px; }
+            .header-inner { padding: 7px 12px; min-height: 56px; }
+            .site-logo img { height: 38px; }
+            .mobile-menu-toggle { display: inline-flex; position: relative; z-index: 10051; }
+
+            .navbar-links {
+                display: none;
+                position: fixed !important;
+                inset: 0 !important;
+                width: 100vw !important;
+                height: 100dvh !important;
+                background: rgba(5, 8, 15, 0.96) !important;
+                backdrop-filter: blur(14px);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 22px;
+                z-index: 10050 !important;
+            }
+            .navbar-links.open { display: flex !important; }
+            .navbar-links li a { color: #ffffff !important; font-size: 22px !important; font-weight: 800; }
+            .mobile-nav-close-row {
+                display: block !important;
+                position: absolute;
+                top: 16px;
+                right: 20px;
+            }
+            .mobile-nav-close {
+                background: none;
+                border: none;
+                color: #ffffff;
+                font-size: 34px;
+                cursor: pointer;
+            }
+
+            .reader-main-wrapper { padding: 10px 10px 20px 10px; }
+            .reader-border-box { border-radius: 10px; }
+            .reader-controls-bar { padding: 10px 12px; gap: 8px; }
+            .desktop-theme-boxes { display: none !important; }
+            .mobile-theme-dropdown { display: inline-block !important; }
+            .ai-voice-btn { padding: 8px 12px; font-size: 12.5px; }
+            .ai-speed-select { padding: 7px 8px; font-size: 12px; }
+            .story-content-area { padding: 18px 16px 26px 16px; font-size: 16.5px; line-height: 1.78; }
+        }
+    </style>
+</head>
+<body>
+
+    <script type="text/plain" id="rawBookStoryText">
+
+
+
+
+
+
+
+ 
+(Introduction)
+
+
+
+कुछ कहानियाँ ऐसी होती हैं, जो पूरी होकर भी अधूरी लगती हैं… और कुछ अधूरी रहकर भी दिल में हमेशा के लिए पूरी हो जाती हैं।
+
+“इश्क़ अधूरा सा” ऐसी ही एक कहानी है—एहसासों की, खामोशियों की, और उस मोहब्बत की जो कभी खत्म नहीं होती।
+
+
+
+यह कहानी आरव और नायरा की है—दो ऐसे लोगों की, जो एक-दूसरे से मिले तो बस यूँ ही… बिना किसी योजना के, बिना किसी उम्मीद के। लेकिन उनकी मुलाकात ने उनकी ज़िंदगी को एक नया मतलब दे दिया।
+
+उनकी बातें कम थीं, लेकिन समझ गहरी थी। उनके बीच शब्द कम थे, लेकिन एहसास बहुत सच्चे थे।
+
+
+
+यह कोई साधारण प्रेम कहानी नहीं है, जहाँ सब कुछ आसान हो, या जहाँ अंत खुशियों से भरा हो।
+
+यह एक ऐसी कहानी है, जहाँ इश्क़ है… लेकिन साथ नहीं।
+
+जहाँ चाहत है… लेकिन वक्त नहीं।
+
+और जहाँ जुदाई है… लेकिन फिर भी मोहब्बत खत्म नहीं होती।
+
+
+
+“इश्क़ अधूरा सा” हमें यह सिखाती है कि सच्चा प्यार हमेशा पाने में नहीं, बल्कि महसूस करने में होता है।
+
+कभी-कभी, कोई हमारे जीवन में सिर्फ इसलिए आता है, ताकि वह हमें खुद से मिलवा सके… और फिर चुपचाप चला जाए।
+
+
+
+इस कहानी के हर अध्याय में एक एहसास छुपा है—पहली नज़र का सुकून, अनकही शुरुआत, खामोशियों की बातें, जुदाई का दर्द, और यादों में ज़िंदा रहने वाली मोहब्बत।
+
+यह कहानी आपको शायद रुलाएगी, शायद मुस्कुराएगी… और शायद आपको किसी ऐसे एहसास से रूबरू कराएगी, जिसे आपने कभी शब्दों में नहीं कहा।
+
+
+
+अगर आपने कभी किसी को सच्चे दिल से चाहा है…
+
+अगर आपने कभी किसी को खोकर भी उसे अपने दिल में जिंदा रखा है…
+
+तो यह कहानी आपको अपनी लगेगी।
+
+
+
+क्योंकि…
+
+
+
+कुछ इश्क़ पूरे नहीं होते…
+
+फिर भी, सबसे खूबसूरत होते हैं।
+
+_____________________________________
+
+
+
+अध्याय 1: पहली नज़र का सुकून
+
+
+
+शहर की सुबह हमेशा की तरह व्यस्त थी, लेकिन उस दिन की हवा में कुछ अलग था—जैसे कोई अनदेखा एहसास धीरे-धीरे आकार ले रहा हो। सड़कों पर गाड़ियों की आवाज़, लोगों की भीड़, और रोज़मर्रा की भागदौड़ के बीच भी कहीं एक सुकून छिपा हुआ था, जो बस सही पल का इंतज़ार कर रहा था।
+
+
+
+आरव ने अपनी घड़ी पर नज़र डाली और तेज़ कदमों से कॉलेज की ओर बढ़ने लगा। वह हमेशा समय का पाबंद रहा था, लेकिन आज कुछ अजीब-सा था—दिल में हल्की-सी बेचैनी, जैसे कुछ होने वाला हो, कुछ ऐसा जो उसकी ज़िंदगी को एक नया मोड़ दे सकता है। उसने इस एहसास को नज़रअंदाज़ करने की कोशिश की, लेकिन दिल की हलचल को समझ पाना इतना आसान नहीं था।
+
+
+
+कॉलेज का गेट सामने था। जैसे ही वह अंदर दाखिल हुआ, उसके कदम अपने-आप धीमे हो गए। चारों तरफ़ वही जाना-पहचाना माहौल था—छात्रों की हँसी, दोस्तों की बातें, और क्लास के लिए भागते हुए चेहरे। लेकिन उस दिन, इस भीड़ में कुछ अलग था।
+
+
+
+और फिर… वह पल आया।
+
+
+
+सीढ़ियों के पास खड़ी एक लड़की, सफेद और हल्के नीले रंग के सूट में, अपने बालों को हवा से संभालने की कोशिश कर रही थी। उसकी आँखों में एक अजीब-सी मासूमियत थी, और चेहरे पर ऐसी शांति, जो भीड़ में भी उसे अलग बना रही थी। वह किसी से बात नहीं कर रही थी, फिर भी उसके आसपास जैसे एक अलग ही दुनिया थी।
+
+
+
+आरव की नज़र उस पर पड़ी… और वहीं ठहर गई।
+
+
+
+वह पल कुछ सेकंड का था, लेकिन ऐसा लगा जैसे समय रुक गया हो। आस-पास की आवाज़ें धीमी पड़ गईं, और दिल की धड़कनें अचानक तेज़ हो गईं। उसने पहले कभी ऐसा महसूस नहीं किया था—ना किसी के लिए, ना किसी पल के लिए।
+
+
+
+लड़की ने भी जैसे ही ऊपर देखा, उनकी नज़रें मिलीं।
+
+
+
+बस एक पल के लिए।
+
+
+
+लेकिन उस एक पल में जैसे बहुत कुछ कह दिया गया। कोई शब्द नहीं थे, फिर भी एक अनकही बातचीत हो रही थी—आँखों के ज़रिए, दिल की धड़कनों के ज़रिए। और फिर… उसने नज़रें झुका लीं।
+
+
+
+आरव जैसे अचानक हकीकत में लौटा। उसने गहरी साँस ली, लेकिन दिल अब भी उसी पल में अटका हुआ था। वह समझ नहीं पा रहा था कि यह क्या था—सिर्फ एक नजर, या कुछ और?
+
+
+
+वह अपने दोस्तों के पास चला गया, लेकिन उसका ध्यान कहीं और था। उसके दोस्त बातें कर रहे थे, हँस रहे थे, लेकिन आरव की दुनिया जैसे उस सीढ़ियों के पास ही रुक गई थी। उसकी नज़र बार-बार उसी दिशा में चली जाती, जहाँ उसने उसे देखा था।
+
+
+
+लेकिन वह अब वहाँ नहीं थी।
+
+
+
+एक अजीब-सी खालीपन की भावना उसके अंदर घर करने लगी। जैसे कुछ मिला भी नहीं, और खो भी गया। वह खुद पर हँस पड़ा—“एक अजनबी के लिए इतना सोच रहा हूँ?”—लेकिन दिल को समझाना इतना आसान नहीं था।
+
+
+
+दिन धीरे-धीरे बीतता गया। क्लासेस, लेक्चर्स, असाइनमेंट—सब कुछ पहले जैसा ही था, लेकिन उसके लिए सब कुछ बदल चुका था। हर चीज़ में अब एक कमी थी, जैसे किसी अधूरी कहानी का पहला पन्ना लिखा जा चुका हो, लेकिन बाकी अभी बाकी हो।
+
+
+
+लंच ब्रेक में वह कैंटीन की ओर गया। वहाँ हमेशा की तरह भीड़ थी, लेकिन आज उसे भीड़ से कोई मतलब नहीं था। वह बस एक ही चीज़ ढूंढ रहा था—वही चेहरा, वही आँखें, वही सुकून।
+
+
+
+और फिर…
+
+
+
+उसने उसे देखा।
+
+
+
+कैंटीन के एक कोने में, खिड़की के पास बैठी हुई। वही सादगी, वही मासूमियत। वह अपने दोस्तों के साथ थी, लेकिन फिर भी अलग लग रही थी। जैसे शोर में भी खामोश, भीड़ में भी अकेली।
+
+
+
+आरव के कदम वहीं रुक गए।
+
+
+
+उसने सोचा कि वह उसके पास जाए, कुछ कहे—कम से कम उसका नाम पूछे। लेकिन जैसे ही उसने एक कदम आगे बढ़ाया, दिल की धड़कनें और तेज़ हो गईं। शब्द जैसे गले में अटक गए।
+
+
+
+“क्या कहूँगा?” उसने खुद से पूछा।
+
+
+
+“हाय?”—बहुत साधारण।
+
+
+
+“तुमसे कुछ बात करनी थी?”—बहुत अजीब।
+
+
+
+या फिर बस… कुछ ना कहे?
+
+
+
+वह वहीं खड़ा रहा, खुद से लड़ता हुआ। और फिर, उसने देखा कि वह लड़की हँस रही थी—अपने दोस्तों के साथ, किसी बात पर। उसकी हँसी में एक सच्चाई थी, एक सुकून था, जो सीधे दिल तक पहुँच रहा था।
+
+
+
+आरव मुस्कुरा दिया।
+
+
+
+शायद उसे कुछ कहने की ज़रूरत नहीं थी। शायद कुछ एहसास ऐसे होते हैं, जिन्हें शब्दों की ज़रूरत नहीं होती।
+
+
+
+वह चुपचाप एक टेबल पर बैठ गया, लेकिन उसकी नज़रें बार-बार उसी तरफ़ चली जातीं। वह उसे देख रहा था, बिना उसे बताए। और अजीब बात यह थी कि उसे यह चोरी-छुपे देखना भी अच्छा लग रहा था।
+
+
+
+जैसे वह किसी कहानी का हिस्सा बन रहा हो, जो अभी शुरू ही हुई है।
+
+
+
+कुछ देर बाद, वह लड़की उठी और अपने दोस्तों के साथ बाहर जाने लगी। जाते-जाते, उसने एक बार फिर मुड़कर देखा।
+
+
+
+सीधे आरव की तरफ़।
+
+
+
+इस बार, नज़रें कुछ सेकंड ज़्यादा टिकी रहीं।
+
+
+
+और फिर… एक हल्की-सी मुस्कान।
+
+
+
+बस इतनी-सी बात थी।
+
+
+
+लेकिन आरव के लिए, वह मुस्कान किसी पूरी दुनिया से कम नहीं थी। जैसे किसी ने उसके दिल के किसी कोने को छू लिया हो, जिसे वह खुद भी नहीं जानता था।
+
+
+
+उस दिन के बाद, सब कुछ वैसा ही था—कॉलेज, क्लासेस, दोस्त—लेकिन आरव के अंदर कुछ बदल चुका था। अब हर सुबह उसे एक उम्मीद के साथ जगाती थी, हर दिन में एक इंतज़ार था।
+
+
+
+वह अब सिर्फ कॉलेज नहीं जा रहा था।
+
+
+
+वह जा रहा था… उसे देखने।
+
+
+
+और शायद, खुद को समझने।
+
+
+
+उस एक नज़र ने, उस एक मुस्कान ने, उसकी ज़िंदगी में एक नई कहानी की शुरुआत कर दी थी—एक ऐसी कहानी, जो शायद पूरी ना हो… लेकिन फिर भी सबसे खूबसूरत हो।
+
+
+
+क्योंकि कुछ कहानियाँ शुरू होते ही यह एहसास दे देती हैं कि उनका अंत कैसा होगा।
+
+
+
+और यह वही कहानी थी।
+
+
+
+एक अधूरी… लेकिन बेहद खूबसूरत कहानी की शुरुआत।
+
+_________________________________________________
+
+अध्याय 2: अनकही शुरुआत
+
+
+
+उस एक मुस्कान के बाद जैसे सब कुछ बदल गया था। आरव के लिए अब हर दिन पहले जैसा नहीं रहा था। सुबह उठते ही सबसे पहला ख्याल उसी का आता—वही चेहरा, वही आँखें, और वही हल्की-सी मुस्कान, जिसने बिना कुछ कहे बहुत कुछ कह दिया था।
+
+
+
+उस दिन के बाद से आरव ने एक अजीब-सी आदत बना ली थी—वह हर रोज़ थोड़ा जल्दी कॉलेज पहुँचने लगा। पहले जहाँ वह समय से बस कुछ मिनट पहले आता था, अब वह आधे घंटे पहले गेट के पास खड़ा मिल जाता। खुद को वह बहाना देता—“बस यूँ ही… टाइम मिल गया था”—लेकिन दिल जानता था कि वह किसका इंतज़ार कर रहा है।
+
+
+
+कभी-कभी वह खुद पर हँसता भी था—“नाम तक नहीं पता, और इंतज़ार देखो…” लेकिन कुछ एहसास ऐसे होते हैं, जिन्हें समझाने की ज़रूरत नहीं होती, बस महसूस किया जाता है।
+
+
+
+तीसरे दिन, जब वह हमेशा की तरह गेट के पास खड़ा था, तभी उसने उसे आते देखा।
+
+
+
+वह धीरे-धीरे कॉलेज के अंदर आ रही थी, अपने बैग को कंधे पर संभालते हुए। उसके चेहरे पर वही शांति थी, जैसे उसे किसी बात की जल्दी नहीं थी। दुनिया चाहे जितनी भाग रही हो, वह अपनी ही रफ्तार में थी।
+
+
+
+आरव का दिल अचानक तेज़ धड़कने लगा।
+
+
+
+वह उसे आते हुए देख रहा था, लेकिन इस बार कुछ अलग था—इस बार उसने नज़रें नहीं हटाईं।
+
+
+
+और शायद उसने भी नहीं।
+
+
+
+जैसे ही वह पास आई, उनकी नज़रें मिलीं। इस बार वह पल पहले से थोड़ा लंबा था। और फिर… उसने हल्के से सिर झुका दिया, जैसे एक खामोश-सा अभिवादन हो।
+
+
+
+आरव ने भी वैसा ही किया।
+
+
+
+कोई शब्द नहीं थे, लेकिन एक शुरुआत हो चुकी थी।
+
+
+
+उस दिन पूरे कॉलेज में आरव का ध्यान कहीं और नहीं था। हर क्लास में, हर लेक्चर में, वह बस उसी के बारे में सोचता रहा। अब वह सिर्फ एक चेहरा नहीं थी, वह एक एहसास बन चुकी थी—ऐसा एहसास जो हर पल साथ रहता है।
+
+
+
+कुछ दिनों में यह सिलसिला एक आदत बन गया। गेट पर मिलना, नज़रों का मिलना, हल्की-सी मुस्कान… और फिर अपने-अपने रास्तों पर चल देना।
+
+
+
+उनके बीच अब भी कोई बात नहीं हुई थी, लेकिन फिर भी जैसे बहुत कुछ जुड़ चुका था। यह रिश्ता शब्दों से नहीं, एहसासों से बन रहा था—धीरे-धीरे, बिना किसी जल्दबाज़ी के।
+
+
+
+एक दिन, लाइब्रेरी में बैठा हुआ आरव अपनी किताब खोलकर बैठा था, लेकिन उसकी नज़रें बार-बार दरवाज़े की ओर चली जातीं। जैसे वह किसी का इंतज़ार कर रहा हो।
+
+
+
+और फिर… वह आई।
+
+
+
+वह धीरे से अंदर आई और एक कोने की टेबल पर बैठ गई। आज वह अकेली थी। उसके चेहरे पर एक हल्की-सी गंभीरता थी, जैसे वह किसी गहरी सोच में हो।
+
+
+
+आरव का दिल फिर से बेचैन हो गया।
+
+
+
+उसने सोचा—“आज बात कर लेता हूँ।”
+
+
+
+उसने किताब बंद की और धीरे-धीरे उसकी तरफ़ बढ़ने लगा। हर कदम के साथ दिल की धड़कन तेज़ होती जा रही थी।
+
+
+
+वह उसके सामने पहुँच गया।
+
+
+
+कुछ सेकंड तक वह बस खड़ा रहा। शब्द जैसे फिर से गले में अटक गए।
+
+
+
+लड़की ने ऊपर देखा।
+
+
+
+उनकी नज़रें मिलीं।
+
+
+
+और इस बार… दोनों थोड़े घबरा गए।
+
+
+
+“वो… मैं…” आरव ने कुछ कहने की कोशिश की, लेकिन शब्द पूरे नहीं हो पाए।
+
+
+
+लड़की ने हल्के से मुस्कुराया। उसकी मुस्कान में झिझक भी थी और अपनापन भी।
+
+
+
+“हाँ?” उसने धीमी आवाज़ में कहा।
+
+
+
+बस एक शब्द… लेकिन आरव के लिए वह काफी था।
+
+
+
+“यह सीट… खाली है?” उसने आखिरकार कह ही दिया।
+
+
+
+लड़की ने सामने की कुर्सी की ओर देखा, फिर उसकी तरफ़, और धीरे से सिर हिला दिया—“हाँ।”
+
+
+
+आरव बैठ गया।
+
+
+
+दोनों के बीच खामोशी थी।
+
+
+
+लेकिन यह खामोशी अजीब नहीं थी। यह वही खामोशी थी, जिसमें बहुत कुछ महसूस किया जा सकता है।
+
+
+
+कुछ मिनट तक दोनों अपनी-अपनी किताबों में खोए रहे, लेकिन असल में दोनों का ध्यान कहीं और था।
+
+
+
+आरव बार-बार उसे देखता, और फिर जल्दी से नज़रें हटा लेता। और शायद वह भी यही कर रही थी।
+
+
+
+“तुम… रोज़ गेट पर होते हो ना?” अचानक उसने पूछा।
+
+
+
+आरव थोड़ा चौंका।
+
+
+
+“हाँ… मतलब… हाँ,” वह हकलाया।
+
+
+
+“मैंने देखा है,” उसने हल्के से मुस्कुराते हुए कहा।
+
+
+
+आरव के चेहरे पर भी मुस्कान आ गई।
+
+
+
+“और तुम… रोज़ थोड़ी देर से आती हो,” उसने जवाब दिया।
+
+
+
+“हम्म… आदत है,” उसने हँसते हुए कहा।
+
+
+
+उसकी हँसी फिर वही सुकून लेकर आई।
+
+
+
+“वैसे… मैं आरव,” उसने हाथ बढ़ाते हुए कहा।
+
+
+
+लड़की ने एक पल के लिए उसके हाथ को देखा, फिर धीरे से अपना हाथ बढ़ाया।
+
+
+
+“नायरा,” उसने कहा।
+
+
+
+उसका नाम जैसे उसके दिल में उतर गया।
+
+
+
+“नायरा…” उसने धीरे से दोहराया।
+
+
+
+“अच्छा नाम है,” उसने मुस्कुराते हुए कहा।
+
+
+
+“थैंक यू,” उसने जवाब दिया।
+
+
+
+अब बातचीत धीरे-धीरे शुरू हो चुकी थी। छोटी-छोटी बातें—क्लासेस, टीचर्स, पसंद-नापसंद—सब कुछ। लेकिन हर बात के पीछे एक नया एहसास जुड़ता जा रहा था।
+
+
+
+समय कैसे बीत गया, उन्हें पता ही नहीं चला।
+
+
+
+जब लाइब्रेरी का समय खत्म हुआ, तो दोनों एक साथ बाहर निकले।
+
+
+
+बाहर की हवा थोड़ी ठंडी थी। शाम होने लगी थी, और आसमान में हल्का-सा सुनहरा रंग फैल रहा था।
+
+
+
+“तो… कल मिलते हैं?” आरव ने पूछा।
+
+
+
+नायरा ने एक पल के लिए उसकी तरफ़ देखा, फिर मुस्कुरा दी।
+
+
+
+“शायद,” उसने कहा।
+
+
+
+और फिर वह चली गई।
+
+
+
+आरव वहीं खड़ा रहा, उसे जाते हुए देखता हुआ।
+
+
+
+उसके चेहरे पर एक अजीब-सी खुशी थी—जैसे उसने कुछ पा लिया हो, जो उसे खुद भी समझ नहीं आ रहा था।
+
+
+
+अब यह सिर्फ एक नज़र या मुस्कान नहीं थी।
+
+
+
+यह एक शुरुआत थी।
+
+
+
+एक अनकही, लेकिन खूबसूरत शुरुआत।
+
+
+
+जहाँ शब्द कम थे, लेकिन एहसास गहरे थे।
+
+
+
+और शायद… यही सबसे सच्चा इश्क़ होता है।
+
+________________________________________________
+
+अध्याय 3: मुस्कानों के पीछे छुपे राज़
+
+
+
+नायरा… अब यह नाम सिर्फ एक पहचान नहीं रहा था, बल्कि आरव की हर सोच का हिस्सा बन चुका था। वह जब भी अकेला होता, अनजाने में उसके होंठों पर यही नाम आ जाता—धीरे से, जैसे कोई राज़ हो जिसे वह खुद से भी छुपाना चाहता हो।
+
+
+
+लाइब्रेरी में हुई उस पहली बातचीत के बाद सब कुछ बदल गया था। अब गेट पर खड़े होकर सिर्फ नज़रें मिलाने का सिलसिला नहीं रहा, बल्कि हल्की-हल्की बातचीत, साथ चलना, और एक-दूसरे के साथ बिताए छोटे-छोटे पल उनकी दिनचर्या का हिस्सा बन चुके थे।
+
+
+
+लेकिन इन सबके बीच कुछ ऐसा भी था… जो अब भी अनकहा था।
+
+
+
+अगले दिन, आरव हमेशा की तरह गेट के पास खड़ा था। उसकी नज़रें हर आने वाले चेहरे को देखतीं, लेकिन तलाश सिर्फ एक की थी। कुछ मिनटों बाद, वह आई।
+
+
+
+आज उसने हल्का गुलाबी रंग का सूट पहना हुआ था। हवा में उड़ते उसके बाल और चेहरे पर वही शांत मुस्कान—जैसे हर दिन कुछ नया लेकर आती हो, लेकिन खुद कभी नहीं बदलती।
+
+
+
+जैसे ही वह पास आई, दोनों की नज़रें मिलीं।
+
+
+
+“हाय,” इस बार नायरा ने पहले कहा।
+
+
+
+आरव हल्का-सा मुस्कुराया, “हाय।”
+
+
+
+बस इतना-सा संवाद… लेकिन दोनों के दिलों में हलचल उतनी ही गहरी थी।
+
+
+
+“आज जल्दी आ गए?” नायरा ने पूछा।
+
+
+
+“हम्म… आदत बन गई है शायद,” आरव ने हल्के मज़ाक में कहा।
+
+
+
+नायरा ने मुस्कुराकर उसकी बात को टाल दिया, लेकिन उसकी आँखों में कुछ और था—जैसे वह भी इस आदत का हिस्सा बन चुकी हो।
+
+
+
+दोनों साथ-साथ कॉलेज के अंदर चले। रास्ते में बहुत ज़्यादा बातें नहीं हुईं, लेकिन खामोशी अब भी बोझिल नहीं थी। वह खामोशी अब एक रिश्ता बन चुकी थी—जहाँ बिना बोले भी बहुत कुछ समझा जा सकता था।
+
+
+
+दिन बीतता गया, और जैसे-जैसे समय आगे बढ़ रहा था, उनके बीच की दूरी कम होती जा रही थी।
+
+
+
+कभी कैंटीन में साथ बैठना, कभी लाइब्रेरी में एक ही टेबल पर पढ़ना, और कभी बस यूँ ही कॉलेज के गार्डन में टहलना—ये सब अब आम हो चुका था।
+
+
+
+लेकिन हर मुस्कान के पीछे कुछ ऐसा भी था, जो अब तक सामने नहीं आया था।
+
+
+
+एक दिन, जब दोनों कैंटीन में बैठे थे, नायरा अचानक चुप हो गई। उसकी आँखें कहीं खो-सी गई थीं, जैसे वह किसी पुराने ख्याल में डूब गई हो।
+
+
+
+आरव ने उसे ध्यान से देखा।
+
+
+
+“क्या हुआ?” उसने धीरे से पूछा।
+
+
+
+नायरा ने तुरंत खुद को संभाल लिया और मुस्कुरा दी, “कुछ नहीं… बस यूँ ही।”
+
+
+
+“तुम हमेशा ‘कुछ नहीं’ कहकर बात टाल देती हो,” आरव ने हल्के-से शिकायत भरे अंदाज़ में कहा।
+
+
+
+नायरा ने उसकी तरफ़ देखा, लेकिन इस बार उसकी मुस्कान थोड़ी फीकी थी।
+
+
+
+“हर बात बतानी ज़रूरी नहीं होती, आरव,” उसने धीमे से कहा।
+
+
+
+उसकी आवाज़ में एक अजीब-सी गहराई थी—जैसे वह सिर्फ एक जवाब नहीं, बल्कि अपनी किसी सच्चाई को छुपा रही हो।
+
+
+
+आरव कुछ पल के लिए चुप हो गया।
+
+
+
+वह समझ नहीं पा रहा था कि क्या कहे। उसने महसूस किया कि नायरा के अंदर कुछ ऐसा है, जो वह किसी से साझा नहीं करना चाहती। लेकिन वह यह भी जानता था कि हर इंसान के पास कुछ राज़ होते हैं—ऐसे राज़, जिन्हें समय ही खोलता है।
+
+
+
+“ठीक है,” उसने मुस्कुराकर कहा, “जब मन करे, तब बता देना।”
+
+
+
+नायरा ने उसकी तरफ़ देखा।
+
+
+
+इस बार उसकी आँखों में हल्की-सी नमी थी… लेकिन वह मुस्कुरा रही थी।
+
+
+
+“तुम अच्छे हो,” उसने अचानक कहा।
+
+
+
+आरव थोड़ा चौंका, “अच्छे? मतलब?”
+
+
+
+“मतलब… अलग हो,” उसने जवाब दिया।
+
+
+
+“अच्छा या बुरा?” आरव ने मज़ाक में पूछा।
+
+
+
+“अच्छा… बहुत अच्छा,” नायरा ने कहा।
+
+
+
+उसके शब्दों में सच्चाई थी, लेकिन उसके पीछे छुपा दर्द भी साफ़ झलक रहा था।
+
+
+
+उस दिन के बाद, आरव ने नायरा को थोड़ा और ध्यान से देखना शुरू किया। उसने महसूस किया कि नायरा हमेशा मुस्कुराती है, लेकिन उसकी मुस्कान में एक खालीपन है—जैसे वह कुछ छुपा रही हो।
+
+
+
+कभी-कभी वह अचानक चुप हो जाती, किसी गहरी सोच में खो जाती। और जब भी आरव उससे कुछ पूछता, वह बात को बदल देती या मुस्कान के पीछे छुपा लेती।
+
+
+
+यह सब देखकर आरव के दिल में एक अजीब-सी बेचैनी होने लगी।
+
+
+
+वह उसे खुश देखना चाहता था, लेकिन उसे समझ नहीं आ रहा था कि वह कैसे उसकी मदद करे।
+
+
+
+एक शाम, कॉलेज के गार्डन में दोनों साथ बैठे थे। सूरज धीरे-धीरे ढल रहा था, और आसमान नारंगी रंग में रंगा हुआ था।
+
+
+
+कुछ देर तक दोनों चुप रहे।
+
+
+
+फिर अचानक नायरा ने कहा, “आरव… अगर किसी दिन मैं अचानक चली जाऊँ, तो… क्या तुम मुझे याद करोगे?”
+
+
+
+उसका सवाल सुनकर आरव का दिल जैसे रुक गया।
+
+
+
+“यह कैसा सवाल है?” उसने थोड़ा गंभीर होकर कहा।
+
+
+
+“बस ऐसे ही… जवाब दो,” नायरा ने उसकी तरफ़ देखते हुए कहा।
+
+
+
+आरव ने कुछ पल सोचा, फिर उसकी आँखों में देखते हुए बोला, “शायद… भूल ही ना पाऊँ।”
+
+
+
+नायरा की आँखें एक पल के लिए झिलमिला उठीं।
+
+
+
+“इतना याद रखोगे?” उसने धीमे से पूछा।
+
+
+
+“इतना कि… भूलना चाहूँ भी तो ना भूल पाऊँ,” आरव ने सच कहा।
+
+
+
+नायरा मुस्कुरा दी… लेकिन इस बार उसकी मुस्कान के साथ एक आँसू भी था, जो उसने जल्दी से छुपा लिया।
+
+
+
+“अजीब हो तुम,” उसने कहा।
+
+
+
+“और तुम?” आरव ने पूछा।
+
+
+
+नायरा ने आसमान की तरफ़ देखा।
+
+
+
+“मैं… बस एक कहानी हूँ,” उसने धीरे से कहा।
+
+
+
+“कैसी कहानी?” आरव ने पूछा।
+
+
+
+“अधूरी,” उसने मुस्कुराते हुए जवाब दिया।
+
+
+
+उसका यह जवाब सुनकर आरव के दिल में एक अजीब-सी कसक उठी।
+
+
+
+वह समझ गया था कि नायरा सिर्फ एक साधारण लड़की नहीं है। उसके अंदर बहुत कुछ छुपा हुआ है—कुछ ऐसा, जो उसे हर पल मुस्कुराने के बावजूद अंदर से तोड़ रहा है।
+
+
+
+लेकिन उसने कुछ नहीं कहा।
+
+
+
+क्योंकि कभी-कभी, किसी के पास बैठना ही काफी होता है—बिना सवाल किए, बिना जवाब माँगे।
+
+
+
+उस दिन के बाद, आरव के लिए नायरा सिर्फ एक पसंद नहीं रही।
+
+
+
+वह अब एक जिम्मेदारी बन चुकी थी—एक ऐसा एहसास, जिसे वह हर हाल में संभालना चाहता था।
+
+
+
+लेकिन उसे यह नहीं पता था कि नायरा की मुस्कानों के पीछे जो राज़ छुपे हैं…
+
+
+
+वो एक दिन उसकी पूरी दुनिया बदल देंगे।
+
+
+
+और शायद… उसी दिन से उनकी कहानी सच में “अधूरी” होने लगेगी।
+
+________________________________________________
+
+अध्याय 4: धीरे-धीरे बढ़ता इश्क़
+
+
+
+समय अपनी रफ़्तार से आगे बढ़ रहा था, लेकिन आरव और नायरा के लिए हर दिन जैसे कुछ नया लेकर आता था। अब उनके बीच की झिझक लगभग खत्म हो चुकी थी। बातचीत अब सिर्फ औपचारिक नहीं रही थी—उसमें अपनापन था, सहजता थी, और कहीं गहराई में एक ऐसा रिश्ता पनप रहा था, जिसे दोनों महसूस तो कर रहे थे… लेकिन नाम देने से अब भी हिचक रहे थे।
+
+
+
+सुबह की शुरुआत अब पहले जैसी नहीं रही थी। आरव के लिए दिन तब शुरू होता था, जब वह कॉलेज गेट पर नायरा को आते हुए देखता। और नायरा… वह भी अब बिना कुछ कहे उसके इंतज़ार का हिस्सा बन चुकी थी। कभी-कभी वह थोड़ी जल्दी आ जाती, और जब आरव उसे पहले से खड़ा मिलता, तो उसकी आँखों में एक हल्की-सी चमक आ जाती—जैसे किसी ने उसके दिन को खास बना दिया हो।
+
+
+
+“आज तुम पहले?” आरव ने एक दिन मुस्कुराते हुए पूछा।
+
+
+
+“कभी-कभी दूसरों को इंतज़ार कराने का मन करता है,” नायरा ने हल्के मज़ाक में कहा।
+
+
+
+“और खुद इंतज़ार करना?” आरव ने तुरंत जवाब दिया।
+
+
+
+नायरा ने उसकी तरफ़ देखा, कुछ पल चुप रही, फिर धीरे से बोली—“वो… अच्छा लगता है।”
+
+
+
+उसके इस जवाब ने आरव के दिल में कुछ और गहरा कर दिया। अब यह सिर्फ साथ रहने का एहसास नहीं था, बल्कि एक-दूसरे के होने की आदत बन चुकी थी।
+
+
+
+दिन बीतते गए, और उनके बीच की दूरी हर दिन कम होती गई। कैंटीन में अब उनकी एक तय टेबल थी, जहाँ बिना बोले भी दोनों एक-दूसरे की मौजूदगी को महसूस करते। लाइब्रेरी में अब किताबों से ज़्यादा एक-दूसरे की चुप्पी पढ़ी जाती। और कॉलेज के गार्डन में बैठकर वे अक्सर यूँ ही आसमान को देखते रहते—जैसे दोनों अपने-अपने ख्यालों में खोए हों, लेकिन फिर भी साथ हों।
+
+
+
+एक दिन, हल्की बारिश हो रही थी। कॉलेज के गार्डन में भीड़ कम थी, और हवा में मिट्टी की खुशबू घुली हुई थी। आरव और नायरा एक शेड के नीचे खड़े थे।
+
+
+
+“तुम्हें बारिश पसंद है?” आरव ने पूछा।
+
+
+
+“बहुत,” नायरा ने तुरंत कहा, “बारिश में सब कुछ साफ़ लगता है… जैसे दिल भी।”
+
+
+
+आरव ने उसकी तरफ़ देखा।
+
+
+
+“और तुम्हारा दिल?” उसने हल्के से पूछा।
+
+
+
+नायरा कुछ पल के लिए चुप हो गई। उसने बारिश की बूंदों को गिरते हुए देखा, फिर धीरे से बोली—“कुछ चीज़ें साफ़ नहीं होतीं… बस और गहरी हो जाती हैं।”
+
+
+
+उसके शब्दों में फिर वही गहराई थी, वही अनकहा दर्द। लेकिन इस बार आरव ने उस बात को वहीं छोड़ दिया। उसने सीखा था कि नायरा को समझने के लिए जल्दबाज़ी नहीं करनी चाहिए।
+
+
+
+अचानक एक तेज़ हवा का झोंका आया, और नायरा के बाल उसके चेहरे पर आ गए। वह उन्हें हटाने लगी, लेकिन कुछ लटें फिर भी उसके चेहरे को ढक रही थीं।
+
+
+
+आरव ने बिना सोचे हाथ बढ़ाया… और धीरे से उसके बालों को हटाया।
+
+
+
+दोनों एक पल के लिए ठहर गए।
+
+
+
+उनकी नज़रें मिलीं।
+
+
+
+दिल की धड़कनें तेज़ हो गईं।
+
+
+
+वह पल बहुत छोटा था… लेकिन उसमें बहुत कुछ था।
+
+
+
+नायरा ने हल्के से नज़रें झुका लीं। उसके गालों पर हल्की-सी लाली थी।
+
+
+
+“थैंक यू,” उसने धीरे से कहा।
+
+
+
+आरव ने कुछ नहीं कहा… बस मुस्कुरा दिया।
+
+
+
+उस दिन के बाद, उनके बीच की नज़दीकियाँ और बढ़ गईं। अब बातचीत में हल्की-सी छेड़छाड़ भी शामिल हो गई थी, और एक-दूसरे के बिना दिन अधूरा लगने लगा था।
+
+
+
+लेकिन इस बढ़ते हुए इश्क़ के साथ-साथ, एक अनजाना डर भी धीरे-धीरे पनपने लगा था।
+
+
+
+आरव को अब महसूस होने लगा था कि नायरा उससे कुछ छुपा रही है। उसकी आँखों में कभी-कभी एक अजीब-सी उदासी झलकती, जो वह हर बार मुस्कान के पीछे छुपा लेती।
+
+
+
+एक शाम, जब दोनों कॉलेज के पीछे वाले रास्ते पर टहल रहे थे, अचानक नायरा रुक गई।
+
+
+
+“आरव,” उसने धीमी आवाज़ में कहा।
+
+
+
+“हम्म?” आरव ने उसकी तरफ़ देखा।
+
+
+
+“अगर… अगर मैं तुम्हारी ज़िंदगी में ना रहूँ, तो… क्या तुम ठीक रहोगे?”
+
+
+
+यह सवाल फिर से।
+
+
+
+आरव के चेहरे पर हल्की-सी नाराज़गी आ गई।
+
+
+
+“तुम बार-बार ऐसा क्यों पूछती हो?” उसने थोड़ा गंभीर होकर कहा।
+
+
+
+नायरा ने उसकी आँखों में देखा।
+
+
+
+“बस जानना चाहती हूँ,” उसने कहा।
+
+
+
+आरव कुछ पल चुप रहा, फिर धीरे से बोला—“शायद… नहीं।”
+
+
+
+नायरा की आँखें एक पल के लिए भर आईं, लेकिन उसने तुरंत मुस्कुराकर उन्हें छुपा लिया।
+
+
+
+“इतना मत सोचो,” उसने हल्के अंदाज़ में कहा, “मैं कहीं नहीं जा रही।”
+
+
+
+लेकिन उसकी आवाज़ में यकीन नहीं था।
+
+
+
+आरव ने उस पल को महसूस किया।
+
+
+
+उसने पहली बार नायरा के हाथ को हल्के से थाम लिया।
+
+
+
+“फिर ऐसे सवाल मत किया करो,” उसने धीरे से कहा।
+
+
+
+नायरा ने उसकी तरफ़ देखा।
+
+
+
+उसकी आँखों में अब डर कम था… और अपनापन ज़्यादा।
+
+
+
+“ठीक है,” उसने धीरे से कहा।
+
+
+
+उनके हाथ अब भी एक-दूसरे में थे।
+
+
+
+वह एहसास नया था, लेकिन सच्चा था। जैसे दोनों ने बिना कहे एक-दूसरे को अपना लिया हो।
+
+
+
+उस दिन के बाद, सब कुछ और भी खूबसूरत लगने लगा।
+
+
+
+हर मुस्कान में अब एक खास वजह थी, हर मुलाकात में एक अलग ही खुशी। यह इश्क़ अब सिर्फ दिल में नहीं था, बल्कि उनकी हर बात, हर नज़र, हर पल में दिखने लगा था।
+
+
+
+लेकिन… शायद यही वह मोड़ था, जहाँ कहानी और गहरी होने वाली थी।
+
+
+
+क्योंकि कभी-कभी, जब इश्क़ अपनी सबसे खूबसूरत अवस्था में होता है…
+
+
+
+तभी उसकी सबसे बड़ी परीक्षा शुरू होती है।
+
+
+
+और आरव और नायरा की कहानी भी अब उसी मोड़ की ओर बढ़ रही थी—
+
+
+
+जहाँ इश्क़ बढ़ तो रहा था…
+
+
+
+लेकिन साथ ही, कुछ अनजाने साए भी उनके साथ चलने लगे थे।
+
+________________________________________________
+
+अध्याय 5: खामोशियों की बातें
+
+
+
+कभी-कभी रिश्ते शब्दों से नहीं, खामोशियों से गहरे होते हैं। आरव और नायरा की कहानी अब उसी मोड़ पर आ चुकी थी, जहाँ बातों से ज़्यादा उनकी चुप्पी बोलने लगी थी।
+
+
+
+अब उनके बीच हर दिन मिलना, साथ बैठना, साथ चलना—सब कुछ आम हो गया था। लेकिन इन सबके बीच एक अजीब-सी खामोशी भी थी, जो हर मुलाकात में उनके साथ रहती। यह खामोशी बोझिल नहीं थी, बल्कि सुकून देने वाली थी—जैसे दो लोग बिना कुछ कहे भी एक-दूसरे को पूरी तरह समझ रहे हों।
+
+
+
+एक दिन, लाइब्रेरी के उसी कोने में दोनों बैठे थे, जहाँ उनकी पहली बातचीत हुई थी। सामने किताबें खुली थीं, लेकिन दोनों का ध्यान उन पर नहीं था।
+
+
+
+नायरा खिड़की के बाहर देख रही थी। हवा धीरे-धीरे अंदर आ रही थी, उसके बालों को छूती हुई। उसकी आँखों में वही गहराई थी—जैसे वह कहीं दूर, बहुत दूर खोई हुई हो।
+
+
+
+आरव उसे देख रहा था।
+
+
+
+“तुम फिर से कहीं खो गई हो,” उसने धीरे से कहा।
+
+
+
+नायरा ने उसकी तरफ़ देखा और हल्की-सी मुस्कान दी।
+
+
+
+“तुम्हें कैसे पता चल जाता है?” उसने पूछा।
+
+
+
+“क्योंकि जब तुम चुप होती हो, तब सबसे ज़्यादा बोलती हो,” आरव ने जवाब दिया।
+
+
+
+नायरा कुछ पल उसे देखती रही। उसकी आँखों में एक अजीब-सी चमक थी—जैसे उसने कुछ महसूस किया हो, जो शब्दों में नहीं कहा जा सकता।
+
+
+
+“और क्या कहती हूँ मैं?” उसने धीरे से पूछा।
+
+
+
+आरव थोड़ा मुस्कुराया।
+
+
+
+“यह कि… तुम खुश हो, लेकिन पूरी तरह नहीं,” उसने कहा, “तुम हँसती हो, लेकिन दिल से नहीं… और सबसे ज़्यादा… तुम कुछ छुपा रही हो।”
+
+
+
+उसके शब्द सीधे दिल तक पहुँचे।
+
+
+
+नायरा की मुस्कान धीरे-धीरे फीकी पड़ गई।
+
+
+
+कुछ पल के लिए दोनों के बीच गहरी खामोशी छा गई।
+
+
+
+“हर किसी के पास कुछ बातें होती हैं… जो वो किसी से नहीं कहता,” नायरा ने धीरे से कहा।
+
+
+
+“लेकिन कभी-कभी, किसी एक को बता देना चाहिए,” आरव ने उसकी आँखों में देखते हुए कहा।
+
+
+
+नायरा ने नज़रें झुका लीं।
+
+
+
+“अगर बता दिया… तो शायद सब बदल जाएगा,” उसने कहा।
+
+
+
+“और अगर नहीं बताया… तो?” आरव ने पूछा।
+
+
+
+नायरा ने कोई जवाब नहीं दिया।
+
+
+
+उसकी चुप्पी ही उसका जवाब थी।
+
+
+
+आरव ने महसूस किया कि वह उसे मजबूर नहीं कर सकता। कुछ बातें ऐसी होती हैं, जिन्हें वक्त पर ही बाहर आना होता है। उसने धीरे से विषय बदल दिया।
+
+
+
+“चलो बाहर चलते हैं,” उसने कहा।
+
+
+
+दोनों लाइब्रेरी से बाहर निकलकर गार्डन की ओर चले गए। शाम का समय था, और आसमान हल्के नीले से सुनहरे रंग में बदल रहा था।
+
+
+
+वे एक बेंच पर बैठ गए।
+
+
+
+कुछ देर तक दोनों चुप रहे।
+
+
+
+फिर अचानक, नायरा ने अपना सिर आरव के कंधे पर रख दिया।
+
+
+
+आरव एक पल के लिए चौंका… लेकिन उसने कुछ नहीं कहा।
+
+
+
+बस चुपचाप बैठा रहा।
+
+
+
+उस पल में एक अजीब-सा सुकून था—जैसे दोनों को किसी शब्द की ज़रूरत ही नहीं थी। नायरा की साँसों की हल्की-सी गर्माहट और उसकी मौजूदगी… सब कुछ एक एहसास में बदल गया था।
+
+
+
+“आरव…” उसने धीरे से कहा।
+
+
+
+“हम्म…” उसने जवाब दिया।
+
+
+
+“तुम्हें कभी डर लगता है?” उसने पूछा।
+
+
+
+“किससे?” आरव ने पूछा।
+
+
+
+“किसी को खो देने से,” नायरा की आवाज़ बहुत धीमी थी।
+
+
+
+आरव ने कुछ पल सोचा।
+
+
+
+“हाँ… अब लगता है,” उसने सच कहा।
+
+
+
+नायरा ने अपनी आँखें बंद कर लीं।
+
+
+
+“मुझे हमेशा से लगता है,” उसने कहा।
+
+
+
+उसकी आवाज़ में एक दर्द था—साफ़, सच्चा, और गहरा।
+
+
+
+आरव ने धीरे से उसका हाथ थाम लिया।
+
+
+
+“मैं कहीं नहीं जाऊँगा,” उसने कहा।
+
+
+
+नायरा हल्का-सा मुस्कुराई।
+
+
+
+“कभी-कभी… जाना पड़ता है,” उसने जवाब दिया।
+
+
+
+“तो मत जाओ,” आरव ने तुरंत कहा।
+
+
+
+नायरा ने उसकी तरफ़ देखा।
+
+
+
+उसकी आँखों में अब सिर्फ मुस्कान नहीं थी… वहाँ एक सच्चाई थी, जिसे वह अब और छुपा नहीं पा रही थी।
+
+
+
+“सब कुछ हमारे हाथ में नहीं होता, आरव,” उसने धीरे से कहा।
+
+
+
+उसकी बात सुनकर आरव के दिल में एक अजीब-सी बेचैनी फिर से जाग उठी।
+
+
+
+वह समझ नहीं पा रहा था कि नायरा किस बारे में बात कर रही है, लेकिन इतना जरूर महसूस कर रहा था कि कुछ बहुत गहरा है—कुछ ऐसा, जो धीरे-धीरे उनकी इस खूबसूरत कहानी को किसी और दिशा में ले जा रहा है।
+
+
+
+शाम और गहरी हो गई थी।
+
+
+
+हवा अब थोड़ी ठंडी हो चुकी थी।
+
+
+
+नायरा अब भी उसके कंधे पर सिर रखे बैठी थी, लेकिन उसकी पकड़ थोड़ी मजबूत हो गई थी—जैसे वह इस पल को रोक लेना चाहती हो।
+
+
+
+“काश… ये वक्त यहीं रुक जाए,” उसने धीरे से कहा।
+
+
+
+आरव ने उसकी तरफ़ देखा।
+
+
+
+“रुक सकता है… अगर हम चाहें,” उसने कहा।
+
+
+
+नायरा ने हल्के से सिर हिलाया।
+
+
+
+“नहीं… वक्त कभी नहीं रुकता,” उसने कहा, “बस… यादें छोड़ जाता है।”
+
+
+
+उसकी बात सुनकर आरव चुप हो गया।
+
+
+
+उसने महसूस किया कि यह सिर्फ एक सामान्य बातचीत नहीं है। यह किसी आने वाले तूफ़ान की आहट थी—एक ऐसा तूफ़ान, जो शायद उनकी दुनिया को बदल देने वाला था।
+
+
+
+लेकिन उस पल में, उसने सब कुछ भूलकर सिर्फ एक चीज़ को पकड़े रखा—
+
+
+
+नायरा का हाथ।
+
+
+
+उसकी मौजूदगी।
+
+
+
+उसकी खामोशी।
+
+
+
+क्योंकि कभी-कभी, खामोशियाँ ही सबसे सच्ची बातें कहती हैं।
+
+
+
+और उस दिन, उनकी खामोशियाँ बहुत कुछ कह चुकी थीं—
+
+
+
+ऐसा बहुत कुछ… जिसे सुनने के बाद भी दोनों अनसुना करना चाहते थे।
+
+
+
+क्योंकि सच का सामना करना आसान नहीं होता।
+
+
+
+और उनकी कहानी अब उस सच के बहुत करीब पहुँच चुकी थी…
+
+जहाँ इश्क़ था, सुकून था…
+
+
+
+लेकिन साथ ही, एक अधूरापन भी… जो धीरे-धीरे सामने आने वाला था।
+
+_________________________________________________
+
+अध्याय 6: वो अधूरी मुलाकात
+
+
+
+कभी-कभी ज़िंदगी हमें ऐसे मोड़ पर लाकर खड़ा कर देती है, जहाँ सब कुछ होते हुए भी कुछ अधूरा-सा रह जाता है। आरव और नायरा की कहानी अब उसी मोड़ की ओर बढ़ रही थी—जहाँ एहसास गहरे थे, पर सच्चाइयाँ उससे भी ज़्यादा भारी।
+
+
+
+पिछले कुछ दिनों से नायरा पहले जैसी नहीं रही थी। उसकी मुस्कान अब भी थी, लेकिन उसमें वो चमक नहीं थी जो पहले हुआ करती थी। उसकी बातें अब भी चलती थीं, लेकिन उनके बीच लंबे-लंबे विराम आ जाते थे। और सबसे ज़्यादा… उसकी आँखें अब कुछ कहती नहीं थीं, बस छुपाती थीं।
+
+
+
+आरव यह सब देख रहा था। हर दिन, हर पल। वह समझ रहा था कि कुछ है जो बदल रहा है, लेकिन क्या—यह अब भी उसके लिए एक सवाल था।
+
+
+
+उस दिन सुबह से ही कुछ अलग था।
+
+
+
+आसमान में हल्के बादल थे, हवा थोड़ी भारी-सी लग रही थी, जैसे कोई अनकहा बोझ अपने साथ लिए घूम रही हो। आरव कॉलेज पहुँचा, लेकिन आज गेट के पास खड़े होकर भी उसे वही सुकून नहीं मिल रहा था। उसकी नज़रें बार-बार रास्ते पर जातीं… और हर बार लौट आतीं।
+
+
+
+नायरा नहीं आई थी।
+
+
+
+कुछ मिनट बीते… फिर कुछ और।
+
+
+
+लेकिन वह नहीं आई।
+
+
+
+आरव के दिल में बेचैनी बढ़ने लगी। उसने सोचा—शायद देर हो गई होगी। लेकिन आज की देरी अलग थी… जैसे सिर्फ समय की नहीं, किसी और चीज़ की भी।
+
+
+
+पूरे दिन उसने हर जगह उसे ढूंढा—क्लासरूम, लाइब्रेरी, कैंटीन, गार्डन। लेकिन हर जगह एक खालीपन था, जो हर बार उसे और बेचैन कर देता।
+
+
+
+शाम तक आते-आते, उसका धैर्य जवाब देने लगा।
+
+
+
+“क्या हुआ होगा?” यह सवाल उसके मन में बार-बार घूम रहा था।
+
+
+
+तभी, उसके फोन पर एक मैसेज आया।
+
+
+
+अनजान नंबर।
+
+
+
+उसने जल्दी से फोन खोला।
+
+
+
+“आज शाम 5 बजे… पुराने रेलवे स्टेशन के पास मिलो। — नायरा”
+
+
+
+बस इतना ही।
+
+
+
+न कोई कारण, न कोई और बात।
+
+
+
+लेकिन उस एक मैसेज ने आरव के अंदर एक अजीब-सी घबराहट भर दी।
+
+
+
+पुराना रेलवे स्टेशन… वह जगह जहाँ अब शायद ही कोई जाता हो। शहर के शोर से दूर, एक सुनसान-सी जगह।
+
+
+
+“वह वहाँ क्यों बुला रही है?”—यह सवाल उसके मन में गूंजता रहा।
+
+
+
+लेकिन वह जानता था—उसे जाना ही होगा।
+
+
+
+शाम के ठीक पाँच बजे, आरव वहाँ पहुँच गया।
+
+
+
+पुराना रेलवे स्टेशन अब लगभग वीरान था। टूटी हुई बेंचें, जंग लगे ट्रैक, और चारों तरफ़ फैली खामोशी। हवा में एक अजीब-सी ठंडक थी, जैसे वह जगह खुद किसी कहानी की गवाह हो—एक ऐसी कहानी, जो अधूरी रह गई हो।
+
+
+
+आरव की नज़रें उसे ढूंढ रही थीं।
+
+
+
+और फिर… वह दिखी।
+
+
+
+प्लेटफॉर्म के एक कोने में खड़ी, सफेद दुपट्टे को हल्के से पकड़े हुए। आज वह पहले से अलग लग रही थी—जैसे उसके चेहरे पर कोई गहरी थकान हो, या शायद… कोई फैसला।
+
+
+
+आरव धीरे-धीरे उसकी तरफ़ बढ़ा।
+
+
+
+“नायरा…” उसने पुकारा।
+
+
+
+नायरा ने उसकी तरफ़ देखा।
+
+
+
+उसकी आँखों में वो सब कुछ था, जो वह अब तक छुपाती आई थी—दर्द, डर, और एक अजीब-सी मजबूरी।
+
+
+
+“तुम ठीक हो?” आरव ने जल्दी से पूछा।
+
+
+
+नायरा कुछ पल चुप रही।
+
+
+
+फिर धीरे से बोली—“मुझे तुमसे कुछ कहना है।”
+
+
+
+उसकी आवाज़ काँप रही थी।
+
+
+
+आरव का दिल और तेज़ धड़कने लगा।
+
+
+
+“क्या हुआ?” उसने पूछा।
+
+
+
+नायरा ने गहरी साँस ली, जैसे वह खुद को संभालने की कोशिश कर रही हो।
+
+
+
+“आरव… मैं…” वह रुक गई।
+
+
+
+शब्द जैसे उसके साथ छोड़ रहे थे।
+
+
+
+“तुम…?” आरव ने उसकी बात पूरी करने की कोशिश की।
+
+
+
+नायरा ने उसकी आँखों में देखा।
+
+
+
+“मैं जा रही हूँ,” उसने आखिरकार कहा।
+
+
+
+उस एक वाक्य ने जैसे सब कुछ रोक दिया।
+
+
+
+आरव कुछ पल के लिए समझ ही नहीं पाया।
+
+
+
+“क… कहाँ?” उसने मुश्किल से पूछा।
+
+
+
+“बहुत दूर,” नायरा ने कहा।
+
+
+
+“क्यों?” आरव की आवाज़ अब थोड़ी भारी हो गई थी।
+
+
+
+नायरा ने नज़रें झुका लीं।
+
+
+
+“क्योंकि… मुझे जाना पड़ेगा,” उसने धीमे से कहा।
+
+
+
+“लेकिन क्यों? अचानक? क्या हुआ है?” आरव अब बेचैन हो चुका था।
+
+
+
+नायरा चुप रही।
+
+
+
+उसकी आँखों से एक आँसू गिरा।
+
+
+
+“कुछ बातें… ऐसी होती हैं, जिन्हें हम बदल नहीं सकते,” उसने कहा।
+
+
+
+“तो मुझे बताओ! मैं समझ लूँगा… हम साथ में कुछ करेंगे,” आरव ने लगभग विनती करते हुए कहा।
+
+
+
+नायरा ने सिर हिलाया।
+
+
+
+“नहीं, आरव… यह वो चीज़ नहीं है जिसे हम बदल सकते हैं,” उसने कहा।
+
+
+
+“तो कम से कम मुझे यह तो बताओ कि क्या हो रहा है!” आरव की आवाज़ अब ऊँची हो गई थी।
+
+
+
+नायरा ने उसकी तरफ़ देखा।
+
+
+
+उसकी आँखों में अब सिर्फ दर्द था।
+
+
+
+“अगर मैंने सब बता दिया… तो तुम और टूट जाओगे,” उसने कहा।
+
+
+
+“और अभी मैं क्या हूँ?” आरव ने जवाब दिया।
+
+
+
+दोनों के बीच खामोशी छा गई।
+
+
+
+वह खामोशी, जो अब सुकून नहीं, बल्कि दर्द से भरी थी।
+
+
+
+कुछ देर बाद, नायरा धीरे-धीरे उसके पास आई।
+
+
+
+“मैं तुम्हें दुखी नहीं देख सकती,” उसने कहा।
+
+
+
+“तो मत जाओ,” आरव ने तुरंत कहा।
+
+
+
+नायरा हल्के से मुस्कुराई—एक बहुत ही कमजोर मुस्कान।
+
+
+
+“काश… इतना आसान होता,” उसने कहा।
+
+
+
+आरव ने उसका हाथ पकड़ लिया।
+
+
+
+“मत जाओ,” उसने फिर से कहा।
+
+
+
+नायरा ने उसका हाथ धीरे से अपने हाथों में लिया।
+
+
+
+उसकी पकड़ नरम थी… लेकिन उसमें एक अंतिमता थी।
+
+
+
+“तुम्हें याद है… तुमने कहा था कि तुम मुझे कभी नहीं भूलोगे?” उसने पूछा।
+
+
+
+आरव की आँखें भर आईं।
+
+
+
+“हाँ,” उसने धीमे से कहा।
+
+
+
+“तो… बस वही याद रखना,” नायरा ने कहा।
+
+
+
+“और तुम?” आरव ने पूछा।
+
+
+
+नायरा ने उसकी आँखों में देखा।
+
+
+
+“मैं… कोशिश करूँगी,” उसने कहा।
+
+
+
+उसका जवाब अधूरा था… जैसे उनकी कहानी।
+
+
+
+अचानक दूर से ट्रेन की आवाज़ आई।
+
+
+
+आरव ने उस आवाज़ की तरफ़ देखा… फिर नायरा की तरफ़।
+
+
+
+“तुम… अभी जा रही हो?” उसने घबराकर पूछा।
+
+
+
+नायरा ने धीरे से सिर हिला दिया।
+
+
+
+आरव का दिल जैसे टूट गया।
+
+
+
+“नायरा… प्लीज़…” उसके पास अब शब्द नहीं थे।
+
+
+
+नायरा ने उसके गाल को हल्के से छुआ।
+
+
+
+“तुम बहुत अच्छे हो, आरव,” उसने कहा, “और शायद… यही सबसे बड़ी वजह है कि मैं तुम्हें और दर्द नहीं देना चाहती।”
+
+
+
+उसकी आँखों से आँसू बहने लगे।
+
+
+
+“लेकिन तुम दे रही हो…” आरव ने कहा।
+
+
+
+नायरा कुछ नहीं बोली।
+
+
+
+बस एक कदम पीछे हट गई।
+
+
+
+फिर एक और।
+
+
+
+और फिर… वह मुड़ गई।
+
+
+
+आरव वहीं खड़ा रहा।
+
+
+
+उसकी आँखों के सामने वह दूर होती जा रही थी—हर कदम के साथ, हर सांस के साथ।
+
+
+
+वह कुछ कहना चाहता था, कुछ रोकना चाहता था… लेकिन जैसे सब कुछ उसके हाथ से निकल चुका था।
+
+
+
+ट्रेन की आवाज़ और तेज़ हो गई।
+
+
+
+और फिर… वह भीड़ में खो गई।
+
+
+
+आरव वहीं खड़ा रहा, उस खाली प्लेटफॉर्म पर।
+
+
+
+जहाँ कुछ देर पहले उसकी पूरी दुनिया खड़ी थी।
+
+
+
+अब सिर्फ खामोशी थी।
+
+
+
+और एक अधूरी मुलाकात।
+
+
+
+जो शायद… उनकी आखिरी मुलाकात थी।
+
+_________________________________________________
+
+अध्याय 7: हालातों का मोड़
+
+
+
+पुराने रेलवे स्टेशन की उस शाम के बाद जैसे आरव की ज़िंदगी एकदम बदल गई थी। सब कुछ वैसा ही था—कॉलेज, वही क्लासेस, वही दोस्त, वही रास्ते… लेकिन अब उन सबमें कोई मतलब नहीं बचा था। हर चीज़ अधूरी लगने लगी थी, जैसे उसकी दुनिया का कोई सबसे ज़रूरी हिस्सा अचानक उससे छीन लिया गया हो।
+
+
+
+अगले दिन भी वह कॉलेज गया, आदत के कारण… या शायद उम्मीद के कारण।
+
+
+
+गेट के पास खड़ा रहा।
+
+
+
+वही जगह, जहाँ से सब शुरू हुआ था।
+
+
+
+उसकी नज़रें हर आते-जाते चेहरे को देखती रहीं… लेकिन अब वह चेहरा कहीं नहीं था। हर बार दिल एक उम्मीद करता, और हर बार वही खालीपन लौट आता।
+
+
+
+वह समझ चुका था—नायरा जा चुकी है।
+
+
+
+लेकिन दिल मानने को तैयार नहीं था।
+
+
+
+दिन बीतते गए, लेकिन आरव का इंतज़ार खत्म नहीं हुआ। वह अब भी हर सुबह गेट पर खड़ा रहता, जैसे किसी चमत्कार का इंतज़ार कर रहा हो। उसे लगता—शायद आज वह आ जाए… शायद यह सब एक सपना हो… शायद वह फिर से मुस्कुराते हुए उसके सामने खड़ी हो।
+
+
+
+लेकिन हर दिन उसे यही एहसास दिलाता कि कुछ चीज़ें वापस नहीं आतीं।
+
+
+
+कॉलेज अब उसके लिए एक याद बन चुका था—हर कोना, हर जगह, हर रास्ता उसे नायरा की याद दिलाता। लाइब्रेरी का वह कोना, जहाँ पहली बार बात हुई थी… कैंटीन की वह टेबल, जहाँ वह हँसी थी… गार्डन की वह बेंच, जहाँ उसने सिर उसके कंधे पर रखा था…
+
+
+
+सब कुछ अब भी वहीं था।
+
+
+
+बस… वह नहीं थी।
+
+
+
+आरव धीरे-धीरे खुद में सिमटने लगा। दोस्तों से बात कम हो गई, हँसी कहीं खो गई। उसकी आँखों में अब हमेशा एक खालीपन रहता—जैसे वह हर पल कुछ ढूंढ रहा हो, जो अब कहीं नहीं था।
+
+
+
+एक दिन, जब वह लाइब्रेरी में बैठा था, उसकी नज़र उस टेबल पर गई जहाँ वे दोनों साथ बैठते थे। वह कुर्सी अब भी खाली थी।
+
+
+
+वह उठकर वहाँ गया… और धीरे से बैठ गया।
+
+
+
+उसने अपनी उँगलियों को टेबल पर रखा—जैसे वह उस एहसास को फिर से महसूस करना चाहता हो।
+
+
+
+और तभी…
+
+
+
+उसकी नज़र एक किताब के नीचे रखे एक छोटे-से कागज़ पर पड़ी।
+
+
+
+उसने उसे उठाया।
+
+
+
+दिल की धड़कन अचानक तेज़ हो गई।
+
+
+
+कागज़ पर साफ-सुथरी लिखावट में कुछ लिखा था।
+
+
+
+“शायद तुम यह पढ़ रहे हो… और अगर पढ़ रहे हो, तो इसका मतलब है कि मैं जा चुकी हूँ।”
+
+
+
+आरव की साँसें रुक-सी गईं।
+
+
+
+यह नायरा की लिखावट थी।
+
+
+
+उसने जल्दी-जल्दी आगे पढ़ना शुरू किया।
+
+
+
+“मुझे पता है कि तुम बहुत सारे सवालों के साथ रह गए हो… और शायद मैं उन सवालों का जवाब देने की हिम्मत कभी नहीं जुटा पाई। लेकिन आज… जब मैं यहाँ नहीं हूँ, तो कुछ बातें तुम्हें बताना ज़रूरी लग रहा है।
+
+
+
+तुमसे मिलना… मेरे लिए किसी चमत्कार से कम नहीं था। मैंने कभी नहीं सोचा था कि कोई इतना सच्चा हो सकता है, इतना समझने वाला… बिना कुछ माँगे, बिना कुछ कहे।
+
+
+
+तुम्हारे साथ बिताया हर पल… मेरे लिए एक खूबसूरत सपना था। ऐसा सपना, जिसे मैं जी तो रही थी… लेकिन जानती थी कि वह हमेशा नहीं रहेगा।
+
+
+
+आरव… मैं बीमार हूँ।
+
+
+
+बहुत समय से।
+
+
+
+और यह ऐसी बीमारी है… जिसका कोई इलाज नहीं है।”
+
+
+
+कागज़ उसके हाथों में काँपने लगा।
+
+
+
+उसकी आँखें धुंधली हो गईं।
+
+
+
+वह आगे पढ़ना चाहता था… लेकिन दिल जैसे रुक गया था।
+
+
+
+कुछ पल बाद, उसने खुद को संभाला और आगे पढ़ा।
+
+
+
+“डॉक्टर्स ने कहा है कि मेरे पास ज़्यादा समय नहीं है। इसलिए… मुझे जाना पड़ा।
+
+
+
+मैं नहीं चाहती थी कि तुम मुझे इस हालत में देखो… या मेरे जाने के बाद टूट जाओ।
+
+
+
+तुम्हारे साथ रहकर… मैंने पहली बार जीना सीखा। लेकिन शायद मेरी कहानी यहीं तक थी।
+
+
+
+मैं चाहती थी कि तुम मुझे हमेशा वैसे ही याद रखो—मुस्कुराते हुए, हँसते हुए… न कि एक ऐसी लड़की के रूप में, जो धीरे-धीरे खत्म हो रही थी।
+
+
+
+मुझे माफ़ कर देना… बिना बताए जाने के लिए।
+
+
+
+लेकिन अगर रुक जाती… तो शायद जा नहीं पाती।
+
+
+
+और तुम्हें छोड़ना… मेरे लिए सबसे मुश्किल था।
+
+
+
+तुम्हारी नायरा।”
+
+
+
+कागज़ उसके हाथों से गिर गया।
+
+
+
+आरव की आँखों से आँसू बहने लगे—बिना रुके, बिना थमे।
+
+
+
+अब सब कुछ साफ़ था।
+
+
+
+नायरा की खामोशियाँ, उसके सवाल, उसकी आँखों का दर्द… सब कुछ।
+
+
+
+वह सब कुछ जानती थी… और फिर भी मुस्कुराती रही।
+
+
+
+उसने कभी अपने दर्द को सामने नहीं आने दिया।
+
+
+
+आरव वहीं बैठा रहा—जैसे उसकी दुनिया एक ही पल में टूट गई हो।
+
+
+
+उसने सोचा था कि वह उसे छोड़कर चली गई…
+
+
+
+लेकिन सच यह था कि वह उसे बचाने के लिए गई थी।
+
+
+
+उसकी यादों को बचाने के लिए।
+
+
+
+उसके इश्क़ को अधूरा… लेकिन खूबसूरत बनाए रखने के लिए।
+
+
+
+आरव ने उस कागज़ को उठाया और अपने सीने से लगा लिया।
+
+
+
+उसके अंदर अब सिर्फ दर्द नहीं था… एक अजीब-सा सुकून भी था।
+
+
+
+क्योंकि अब वह समझ गया था—
+
+
+
+नायरा उसे छोड़कर नहीं गई थी।
+
+
+
+वह बस… हालातों के आगे झुक गई थी।
+
+
+
+और यही था उनकी कहानी का असली मोड़।
+
+
+
+जहाँ इश्क़ था… लेकिन साथ नहीं।
+
+
+
+जहाँ सच्चाई थी… लेकिन समय नहीं।
+
+
+
+और जहाँ सब कुछ होते हुए भी…
+
+
+
+सब कुछ अधूरा रह गया।
+
+_________________________________________________
+
+अध्याय 8: जुदाई की आहट
+
+
+
+कुछ जुदाइयाँ अचानक नहीं होतीं…
+
+उनकी आहट बहुत पहले से शुरू हो जाती है—धीरे-धीरे, खामोशी से… और जब तक हम समझते हैं, तब तक बहुत देर हो चुकी होती है।
+
+
+
+नायरा का वह खत पढ़ने के बाद, आरव की दुनिया जैसे दो हिस्सों में बंट गई थी—एक वो, जो वह जी रहा था… और एक वो, जो वह खो चुका था।
+
+
+
+अब उसे हर बात समझ आने लगी थी।
+
+नायरा का बार-बार पूछना—“अगर मैं चली जाऊँ तो?”
+
+उसकी अधूरी बातें… उसकी मुस्कान के पीछे छुपा दर्द…
+
+सब कुछ जैसे एक-एक करके साफ़ हो रहा था।
+
+
+
+लेकिन यह समझ… सुकून नहीं दे रही थी।
+
+
+
+यह और तोड़ रही थी।
+
+
+
+क्योंकि अब उसे पता था—वह उसे ढूंढ भी नहीं सकता।
+
+
+
+उस दिन के बाद, आरव ने कॉलेज जाना लगभग छोड़ दिया।
+
+वह उसी शहर में था, लेकिन उसकी दुनिया कहीं और अटक गई थी—वहीं, उस पुराने रेलवे स्टेशन पर… उस आखिरी मुलाकात में… उस एक अधूरे “रुक जाओ” में।
+
+
+
+रातें अब लंबी हो गई थीं।
+
+
+
+नींद जैसे उससे नाराज़ हो गई थी।
+
+वह अक्सर अपने कमरे की खिड़की के पास बैठा रहता, आसमान को देखते हुए। हर तारा उसे नायरा की याद दिलाता—जैसे वह कहीं दूर से उसे देख रही हो।
+
+
+
+“तुमने बताया क्यों नहीं…” वह अक्सर खुद से कहता।
+
+
+
+लेकिन जवाब अब कहीं नहीं था।
+
+
+
+एक रात, वह अपने फोन में पुरानी तस्वीरें देख रहा था। नायरा की कोई तस्वीर नहीं थी—क्योंकि उन्होंने कभी तस्वीरें ली ही नहीं।
+
+अजीब बात थी… इतनी यादें थीं, लेकिन एक भी तस्वीर नहीं।
+
+
+
+शायद इसलिए… क्योंकि कुछ रिश्ते कैमरे में नहीं, सिर्फ दिल में बसते हैं।
+
+
+
+वह मुस्कुरा दिया… और उसी मुस्कान के साथ उसकी आँखों से आँसू गिर पड़े।
+
+
+
+अगले दिन, बहुत दिनों बाद वह फिर से कॉलेज गया।
+
+
+
+सब कुछ पहले जैसा ही था।
+
+
+
+लेकिन उसके लिए कुछ भी पहले जैसा नहीं था।
+
+
+
+वह गेट के पास जाकर खड़ा हो गया—वही जगह, जहाँ से सब शुरू हुआ था।
+
+कुछ पल के लिए उसने आँखें बंद कर लीं।
+
+
+
+और फिर… जैसे उसे वह दिखाई दी।
+
+
+
+वही हल्की मुस्कान, वही मासूम चेहरा…
+
+
+
+लेकिन जैसे ही उसने आँखें खोलीं—वहाँ कोई नहीं था।
+
+
+
+सिर्फ भीड़ थी… और उसके बीच उसका अकेलापन।
+
+
+
+वह धीरे-धीरे अंदर चला गया।
+
+
+
+लाइब्रेरी के उस कोने में जाकर बैठा, जहाँ कभी वह और नायरा साथ बैठते थे।
+
+उसने हाथ टेबल पर रखा… जैसे वह अब भी उसके स्पर्श को महसूस कर सकता हो।
+
+
+
+“तुम सच में चली गई हो…” उसने धीरे से कहा।
+
+
+
+उसकी आवाज़ में शिकायत नहीं थी… बस एक खालीपन था।
+
+
+
+उसी वक्त, लाइब्रेरी की खिड़की से हवा का एक झोंका आया। टेबल पर रखा कागज़ हल्का-सा हिल गया।
+
+
+
+आरव ने उसे थाम लिया।
+
+
+
+वही खत।
+
+
+
+वही आखिरी शब्द।
+
+
+
+उसने उसे फिर से पढ़ा… और इस बार, हर शब्द दिल में और गहराई तक उतर गया।
+
+
+
+“तुम्हारी नायरा…”
+
+
+
+वह इस एक लाइन पर आकर रुक गया।
+
+
+
+“तुम्हारी…”
+
+
+
+उसने धीरे से दोहराया।
+
+
+
+“अगर तुम मेरी थी… तो गई क्यों?” उसने खाली हवा से पूछा।
+
+
+
+लेकिन जवाब अब भी खामोशी ही था।
+
+
+
+दिन बीतते गए, लेकिन आरव का दर्द कम नहीं हुआ।
+
+हाँ… वह अब उसे समझने लगा था।
+
+
+
+उसे महसूस होने लगा था कि नायरा ने जो किया… वह मजबूरी थी, बेवफाई नहीं।
+
+
+
+वह उसे छोड़कर नहीं गई थी…
+
+
+
+वह उसे बचाने के लिए गई थी।
+
+
+
+लेकिन यह समझ… उसके दिल को पूरी तरह नहीं भर पा रही थी।
+
+
+
+क्योंकि कुछ खालीपन ऐसे होते हैं, जो कभी नहीं भरते।
+
+
+
+एक शाम, वह फिर से उसी पुराने रेलवे स्टेशन पर गया।
+
+
+
+वही टूटी बेंच… वही सुनसान प्लेटफॉर्म… वही ठंडी हवा…
+
+
+
+सब कुछ वैसा ही था।
+
+
+
+बस इस बार… वह अकेला था।
+
+
+
+वह उसी जगह खड़ा हो गया, जहाँ आखिरी बार नायरा उसके सामने थी।
+
+
+
+“तुम यहीं खड़ी थी…” उसने धीरे से कहा।
+
+
+
+उसकी आँखें उस जगह को देख रही थीं, जैसे वह अब भी वहाँ हो।
+
+
+
+“और मैं… तुम्हें रोक नहीं पाया…” उसकी आवाज़ टूट गई।
+
+
+
+वह कुछ पल चुप रहा।
+
+
+
+फिर धीरे-धीरे उसने आँखें बंद कर लीं।
+
+
+
+और उस पल में… उसने उसे फिर से महसूस किया।
+
+
+
+जैसे नायरा उसके पास खड़ी हो… जैसे वह मुस्कुरा रही हो… जैसे वह कह रही हो—“सब ठीक हो जाएगा…”
+
+
+
+आरव की आँखों से आँसू बहने लगे।
+
+
+
+“नहीं… सब ठीक नहीं है,” उसने धीरे से कहा।
+
+
+
+हवा तेज़ हो गई।
+
+
+
+जैसे वह उसकी बात का जवाब दे रही हो।
+
+
+
+कुछ देर बाद, उसने जेब से वह खत निकाला।
+
+
+
+उसे देखा…
+
+
+
+और फिर अपने दिल से लगा लिया।
+
+
+
+“तुमने कहा था… याद रखना,” उसने कहा।
+
+
+
+“मैं भूलना भी चाहूँ… तो नहीं भूल सकता।”
+
+
+
+उसकी आवाज़ में अब दर्द के साथ-साथ एक स्वीकार भी था।
+
+
+
+वह समझ चुका था कि यह जुदाई स्थायी है।
+
+
+
+यह कोई दूरी नहीं… एक अंत है।
+
+
+
+लेकिन फिर भी… यह अंत अधूरा है।
+
+
+
+क्योंकि नायरा ने जाते-जाते उसे सिर्फ दर्द नहीं दिया…
+
+
+
+उसने उसे एक एहसास दिया—सच्चे इश्क़ का।
+
+
+
+और शायद यही वजह थी कि यह जुदाई इतनी गहरी थी।
+
+
+
+आरव ने आखिरी बार उस प्लेटफॉर्म को देखा…
+
+
+
+और धीरे-धीरे वहाँ से चल दिया।
+
+
+
+पीछे छोड़ते हुए—वो जगह, वो पल… और अपनी अधूरी कहानी का सबसे दर्दनाक हिस्सा।
+
+
+
+अब वह आगे बढ़ रहा था…
+
+
+
+लेकिन उसके अंदर… कुछ हमेशा के लिए रुक चुका था।
+
+
+
+और यही थी जुदाई की असली आहट—
+
+
+
+जब इंसान आगे तो बढ़ता है…
+
+
+
+लेकिन उसका दिल… वहीं कहीं पीछे छूट जाता है।
+
+_________________________________________________
+
+अध्याय 9: यादों में ज़िंदा मोहब्बत
+
+
+
+समय… धीरे-धीरे सब कुछ बदल देता है—कहते हैं लोग।
+
+लेकिन कुछ चीज़ें ऐसी भी होती हैं, जिन पर समय का कोई असर नहीं होता।
+
+आरव के लिए नायरा वही चीज़ थी—एक एहसास, जो हर दिन के साथ और गहरा होता जा रहा था।
+
+
+
+महीने बीत चुके थे।
+
+
+
+कॉलेज अब उसके लिए सिर्फ एक ज़िम्मेदारी बन गया था। वह आता, अपनी क्लास करता, और बिना किसी से ज़्यादा बात किए वापस चला जाता। उसके दोस्तों ने कई बार उसे समझाने की कोशिश की, हँसाने की कोशिश की… लेकिन कुछ दर्द ऐसे होते हैं, जिन तक कोई और पहुँच ही नहीं सकता।
+
+
+
+अब उसने इंतज़ार करना छोड़ दिया था।
+
+
+
+लेकिन याद करना… नहीं।
+
+
+
+यादें अब उसके दिन का हिस्सा बन चुकी थीं—हर सुबह, हर शाम, हर खामोश रात में।
+
+
+
+वह अब अक्सर उस लाइब्रेरी में बैठता था, उसी कोने में।
+
+किताबें खुली होतीं, लेकिन उसकी नज़रें अक्सर उस खाली कुर्सी पर टिक जातीं, जहाँ कभी नायरा बैठा करती थी।
+
+
+
+कभी-कभी, वह यूँ ही मुस्कुरा देता… जैसे उसे वहाँ बैठे हुए देख रहा हो।
+
+
+
+“तुम फिर से पढ़ नहीं रही हो…” वह धीरे से कहता।
+
+
+
+और फिर खुद ही चुप हो जाता।
+
+
+
+क्योंकि अब जवाब देने वाला कोई नहीं था।
+
+
+
+एक दिन, लाइब्रेरी में बैठे-बैठे उसने अपनी नोटबुक खोली।
+
+पन्ने खाली थे।
+
+
+
+उसने पेन उठाया… और लिखना शुरू किया।
+
+
+
+“इश्क़ अधूरा सा…”
+
+
+
+शब्द अपने-आप उतरते गए।
+
+
+
+वह लिखता गया—हर वो पल, जो उसने नायरा के साथ बिताया था।
+
+गेट पर पहली नज़र… लाइब्रेरी की पहली बातचीत… बारिश वाला दिन… गार्डन की वो शाम… और वो आखिरी मुलाकात…
+
+
+
+हर याद को उसने शब्दों में ढालना शुरू कर दिया।
+
+
+
+शायद यही उसका तरीका था… उसे अपने पास रखने का।
+
+
+
+अब वह सिर्फ यादों में नहीं, शब्दों में भी ज़िंदा हो रही थी।
+
+
+
+दिनों-दिन, उसकी नोटबुक भरने लगी।
+
+
+
+हर पन्ना एक कहानी था… हर लाइन एक एहसास।
+
+
+
+और हर शब्द में… नायरा थी।
+
+
+
+एक शाम, वह फिर से उसी पुराने रेलवे स्टेशन पर गया।
+
+अब यह उसकी आदत बन चुकी थी—जब भी दिल ज़्यादा भारी होता, वह वहीं चला आता।
+
+
+
+वह उसी बेंच पर बैठ गया।
+
+
+
+हवा आज भी वैसी ही थी—ठंडी, खामोश, और थोड़ी उदास।
+
+
+
+उसने अपनी नोटबुक निकाली… और पढ़ना शुरू किया।
+
+
+
+“तुम्हारी मुस्कान में एक सुकून था… जो मुझे हर बार खुद से मिला देता था…”
+
+
+
+उसकी आवाज़ हल्की-सी काँप रही थी।
+
+
+
+“तुम्हारी खामोशियों में भी इतनी बातें थीं… कि मैं खुद को उनमें खो देता था…”
+
+
+
+वह पढ़ता गया…
+
+
+
+और हर शब्द के साथ उसकी आँखें नम होती गईं।
+
+
+
+“तुम गई नहीं हो… बस दिखती नहीं हो,” उसने आखिरी लाइन पढ़ी।
+
+
+
+वह चुप हो गया।
+
+
+
+कुछ देर तक बस हवा चलती रही।
+
+
+
+और फिर… उसने हल्के से मुस्कुरा दिया।
+
+
+
+“तुम सुन रही हो ना?” उसने आसमान की तरफ़ देखते हुए कहा।
+
+
+
+जैसे उसे यकीन हो… कि वह कहीं ना कहीं, उसकी हर बात सुन रही है।
+
+
+
+उस दिन पहली बार… उसके आँसुओं में सिर्फ दर्द नहीं था।
+
+
+
+थोड़ा सुकून भी था।
+
+
+
+क्योंकि अब वह समझ चुका था—
+
+
+
+मोहब्बत सिर्फ साथ रहने का नाम नहीं है।
+
+
+
+मोहब्बत वो होती है… जो जुदाई के बाद भी ज़िंदा रहती है।
+
+
+
+जो किसी की यादों में बसकर भी उतनी ही सच्ची होती है… जितनी उसके साथ होने पर थी।
+
+
+
+आरव ने अब जीना सीख लिया था।
+
+
+
+नायरा के बिना… लेकिन नायरा के साथ।
+
+
+
+उसकी यादों के साथ।
+
+
+
+उसकी मुस्कान के साथ।
+
+
+
+उसके उस अधूरे इश्क़ के साथ… जो कभी खत्म नहीं हुआ।
+
+
+
+अब जब भी वह गेट से गुजरता, वह रुकता नहीं था।
+
+
+
+बस हल्के से मुस्कुरा देता था—जैसे किसी को सलाम कर रहा हो।
+
+
+
+लाइब्रेरी में अब वह उस कुर्सी को खाली नहीं समझता था।
+
+
+
+वह जानता था—वह वहीं है… बस दिखाई नहीं देती।
+
+
+
+और पुराने रेलवे स्टेशन पर…
+
+
+
+अब वह रोता नहीं था।
+
+
+
+बस बैठकर अपनी कहानी पढ़ता था।
+
+
+
+क्योंकि अब उसकी मोहब्बत दर्द नहीं थी…
+
+
+
+एक याद बन चुकी थी।
+
+
+
+और कुछ यादें…
+
+
+
+हमेशा ज़िंदा रहती हैं।
+
+
+
+चाहे इंसान चला जाए…
+
+
+
+लेकिन उसका एहसास कभी नहीं जाता।
+
+
+
+और शायद यही इश्क़ की सबसे खूबसूरत सच्चाई है—
+
+
+
+वो कभी पूरी नहीं होती…
+
+
+
+फिर भी, सबसे खूबसूरत होती है।
+
+_________________________________________________
+
+अध्याय 10: अधूरा… पर सबसे खूबसूरत
+
+
+
+समय बीत चुका था… इतना कि लोग कहने लगे थे—“अब सब ठीक हो गया होगा।”
+
+लेकिन कुछ कहानियाँ ठीक नहीं होतीं… बस ठहर जाती हैं—दिल के किसी कोने में, हमेशा के लिए।
+
+
+
+आरव अब पहले जैसा नहीं रहा था।
+
+वह बदल गया था—बाहरी तौर पर नहीं, लेकिन अंदर से बहुत गहरा। उसकी आँखों में अब एक अजीब-सी शांति थी, जैसे उसने दर्द को स्वीकार कर लिया हो। उसकी मुस्कान अब भी थी… लेकिन उसमें एक अधूरापन हमेशा झलकता था।
+
+
+
+कॉलेज के आखिरी दिन थे।
+
+
+
+वही जगह… जहाँ से उसकी कहानी शुरू हुई थी।
+
+वही गेट… वही लाइब्रेरी… वही गार्डन…
+
+
+
+सब कुछ वैसा ही था।
+
+
+
+बस अब, यह सब पीछे छूटने वाला था।
+
+
+
+उस दिन, आरव अकेले कॉलेज के हर कोने में गया।
+
+गेट के पास कुछ देर खड़ा रहा… जैसे किसी का इंतज़ार कर रहा हो—आखिरी बार।
+
+
+
+फिर हल्के से मुस्कुराया।
+
+
+
+“तुम हमेशा यहीं मिलती थी…” उसने धीरे से कहा।
+
+
+
+कोई जवाब नहीं आया।
+
+
+
+लेकिन उसे अब जवाब की ज़रूरत भी नहीं थी।
+
+
+
+वह लाइब्रेरी गया।
+
+उसी कोने में बैठा, जहाँ कभी नायरा के साथ घंटों बिताए थे।
+
+
+
+उसने अपनी नोटबुक निकाली।
+
+
+
+वही नोटबुक… जिसमें उसने अपनी पूरी कहानी लिखी थी—उनकी कहानी।
+
+
+
+उसने आखिरी पन्ना खोला।
+
+
+
+कुछ देर तक उसे खाली देखता रहा…
+
+
+
+और फिर लिखना शुरू किया—
+
+
+
+“कुछ लोग हमारी ज़िंदगी में आते हैं… सिर्फ रहने के लिए नहीं, बल्कि हमें बदलने के लिए।
+
+तुम भी आई थी… और सब कुछ बदल कर चली गई।
+
+
+
+तुमने मुझे सिखाया कि इश्क़ क्या होता है—बिना शर्त, बिना उम्मीद, बिना किसी अंत के डर के।
+
+
+
+तुम गई… लेकिन अपने साथ मेरा एक हिस्सा ले गई।
+
+और जो हिस्सा यहाँ रह गया… वो हमेशा तुम्हारा रहेगा।
+
+
+
+शायद हम साथ नहीं रह पाए…
+
+शायद हमारी कहानी पूरी नहीं हुई…
+
+
+
+लेकिन जो भी था… जितना भी था…
+
+
+
+वो सबसे खूबसूरत था।
+
+
+
+इश्क़ अधूरा था…
+
+पर सबसे सच्चा था।”
+
+
+
+उसने पेन बंद किया।
+
+
+
+कुछ देर तक उस पन्ने को देखता रहा… जैसे वह सिर्फ शब्द नहीं, उसकी पूरी जिंदगी हो।
+
+
+
+फिर उसने धीरे से नोटबुक बंद की… और अपनी आँखें बंद कर लीं।
+
+
+
+उस पल में… उसने उसे फिर से महसूस किया।
+
+
+
+वही मुस्कान… वही सुकून… वही एहसास…
+
+
+
+“तुम अब भी यहीं हो…” उसने धीरे से कहा।
+
+
+
+और शायद… वह सच ही था।
+
+
+
+क्योंकि कुछ लोग जाते नहीं…
+
+
+
+बस दिखना बंद हो जाते हैं।
+
+
+
+कॉलेज से निकलने के बाद, आरव एक बार फिर उसी पुराने रेलवे स्टेशन पर गया।
+
+
+
+यह उसकी आखिरी मुलाकात थी उस जगह से… जहाँ उसने उसे आखिरी बार देखा था।
+
+
+
+वह उसी प्लेटफॉर्म पर खड़ा हो गया।
+
+
+
+हवा आज भी वैसी ही थी।
+
+
+
+लेकिन इस बार… उसके अंदर कोई तूफ़ान नहीं था।
+
+
+
+बस एक सुकून था।
+
+
+
+उसने जेब से वह पुराना खत निकाला।
+
+
+
+उसे आखिरी बार पढ़ा।
+
+
+
+“तुम्हारी नायरा…”
+
+
+
+उसने हल्के से मुस्कुराया।
+
+
+
+“हमेशा,” उसने धीरे से कहा।
+
+
+
+फिर उसने उस खत को मोड़ा… और अपने बैग में रख लिया।
+
+
+
+क्योंकि अब वह उसे छोड़ना नहीं चाहता था…
+
+
+
+लेकिन उससे बंधकर भी नहीं रहना चाहता था।
+
+
+
+वह आगे बढ़ चुका था…
+
+
+
+लेकिन उसे पीछे छोड़कर नहीं।
+
+
+
+बल्कि उसे अपने साथ लेकर।
+
+
+
+आरव ने आसमान की तरफ़ देखा।
+
+
+
+सूरज ढल रहा था… और आसमान में सुनहरी रोशनी फैल रही थी।
+
+
+
+उसे याद आया—नायरा को शामें बहुत पसंद थीं।
+
+
+
+“देखो… तुम्हारी पसंद की शाम,” उसने मुस्कुराते हुए कहा।
+
+
+
+हवा हल्के से चली…
+
+
+
+जैसे कोई जवाब दे रही हो।
+
+
+
+आरव ने आखिरी बार उस जगह को देखा…
+
+
+
+और फिर मुड़ गया।
+
+
+
+धीरे-धीरे चलता हुआ…
+
+
+
+एक नई ज़िंदगी की ओर।
+
+
+
+लेकिन इस बार… वह अकेला नहीं था।
+
+
+
+उसके साथ उसकी यादें थीं।
+
+
+
+उसकी कहानी थी।
+
+
+
+और एक अधूरा इश्क़ था…
+
+
+
+जो अधूरा होकर भी पूरा था।
+
+
+
+क्योंकि हर कहानी का अंत “खुशी” नहीं होता…
+
+
+
+लेकिन कुछ कहानियाँ… बिना अंत के भी सबसे खूबसूरत होती हैं।
+
+
+
+और यह भी वैसी ही एक कहानी थी—
+
+
+
+“इश्क़ अधूरा सा…”
+
+
+
+जो कभी पूरी नहीं हुई…
+
+
+
+फिर भी, हमेशा के लिए दिल में बस गई।
+
+_________________________________________________
+
+रचना चौधरी, छत्तीसगढ़
+
+
+
+
+
+    </script>
+
+    <!-- 1. TOP UTILITY BAR (DATE & TIME) -->
+    <div class="top-utility-bar">
+        <div class="utility-left">
+            <span class="utility-badge">100% FREE DIGITAL LIBRARY</span>
+            <span>Read & Listen Hindi & English E-Books Online Anytime</span>
+        </div>
+        <div class="top-utility-item">
+            <i class="fa-regular fa-clock"></i>
+            <span id="liveDateTime">Loading Date & Time...</span>
+        </div>
+    </div>
+
+    <!-- 2. MAIN STICKY HEADER -->
+    <header class="main-header">
+        <div class="header-inner">
+            <a href="https://www.manie-book.online/" id="headerLogoLink" class="site-logo">
+                <img id="siteLogoImg" src="" alt="Mani E-Book Logo">
+            </a>
+
+            <div class="nav-right-group">
+                <nav>
+                    <ul class="navbar-links" id="navbarLinks" aria-label="Main navigation">
+                        <li class="mobile-nav-close-row">
+                            <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close navigation">
+                                <i class="fa-solid fa-xmark"></i>
+                            </button>
+                        </li>
+                        <li><a href="https://www.manie-book.online/">Home</a></li>
+                        <li><a href="https://www.manie-book.online/about.html">About Us</a></li>
+                        <li><a href="https://www.manie-book.online/authors.html">Authors</a></li>
+                        <li><a href="https://www.manie-book.online/team.html">Our Team</a></li>
+                        <li><a href="https://www.manie-book.online/upload.html">Become A Author</a></li>
+                        <li><a href="https://www.manie-book.online/disclaimer.html">Disclaimer</a></li>
+                    </ul>
+                </nav>
+
+                <button class="saved-shelf-btn" onclick="openSavedShelf()" title="Your Saved Books">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span>My Shelf</span>
+                    <span class="saved-count-pill" id="savedCountBadge">0</span>
+                </button>
+
+                <button class="mobile-menu-toggle" onclick="toggleMobileNav()" aria-label="Toggle Menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE -->
+    <section class="full-bleed-header-banner" aria-label="Book Header Banner">
+        <img id="topHeaderBannerImg" src="" alt="Mani E-Book Header Banner">
+    </section>
+
+    <!-- 4. FULL-SCREEN BORDERED CONTENT SECTION -->
+    <main class="reader-main-wrapper">
+        <div class="reader-border-box theme-white" id="readerBorderBox">
+            <div class="reader-controls-bar">
+                <div class="ai-voice-toolbar" title="Listen Full Content in Clear AI Voice (Hindi & English)">
+                    <button type="button" class="ai-voice-btn" id="aiVoiceToggleBtn" onclick="toggleAIVoice()">
+                        <i class="fa-solid fa-volume-high" id="aiVoiceIcon"></i>
+                        <span id="aiVoiceLabel">Listen E-Book</span>
+                    </button>
+
+                    <div class="ai-audio-wave" id="aiAudioWave" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                    </div>
+
+                    <select id="aiVoiceRateSelect" class="ai-speed-select" onchange="changeAIVoiceSpeed()" title="Voice Speed">
+                        <option value="0.85">0.85x</option>
+                        <option value="1" selected>1.0x</option>
+                        <option value="1.15">1.15x</option>
+                        <option value="1.3">1.3x</option>
+                    </select>
+
+                    <button type="button" class="ai-voice-stop-btn" id="aiVoiceStopBtn" onclick="stopAIVoice(true)" title="Stop Voice">
+                        <i class="fa-solid fa-stop"></i> Stop
+                    </button>
+
+                    <span class="ai-voice-status-text" id="aiVoiceStatus">Listen Hindi &amp; English Voice</span>
+                </div>
+
+                <div class="theme-switcher-wrapper">
+                    <div class="desktop-theme-boxes" role="group" aria-label="Reading Theme">
+                        <button type="button" class="theme-box-btn box-white active-theme" id="themeBtnWhite" onclick="setReaderTheme('white')">
+                            <i class="fa-regular fa-sun"></i> White
+                        </button>
+                        <button type="button" class="theme-box-btn box-cream" id="themeBtnCream" onclick="setReaderTheme('cream')">
+                            <i class="fa-solid fa-book-open"></i> Cream
+                        </button>
+                        <button type="button" class="theme-box-btn box-dark" id="themeBtnDark" onclick="setReaderTheme('dark')">
+                            <i class="fa-solid fa-moon"></i> Dark
+                        </button>
+                    </div>
+
+                    <select id="mobileThemeDropdown" class="mobile-theme-dropdown" onchange="setReaderTheme(this.value)" aria-label="Select Reading Theme">
+                        <option value="white" selected>Theme: White</option>
+                        <option value="cream">Theme: Cream</option>
+                        <option value="dark">Theme: Dark</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- AUTO-FORMATTED LEFT-ALIGNED CONTENT AREA -->
+            <article class="story-content-area" id="storyContentArea">
+                <div class="story-book-header">
+                    <!-- Title & Views automatic BOOK_SETTINGS se load honge -->
+                    <h1 class="story-book-title" data-book-title></h1>
+                    <div class="story-book-meta">
+                        <span><i class="fa-solid fa-eye" style="color:#f17329;"></i> <span data-book-views></span> Views</span>
+                        <span><i class="fa-solid fa-language" style="color:#2563eb;"></i> Listen Hindi &amp; English Voice</span>
+                    </div>
+                </div>
+
+                <div id="formattedStoryBody"></div>
+
+                <div class="story-end-bar">
+                    <div style="font-weight:700; font-size:14px;">&copy; Mani E-Book Digital Edition</div>
+                    <button type="button" class="story-share-btn" onclick="shareThisBook()">
+                        <i class="fa-solid fa-share-nodes"></i> Share This Book
+                    </button>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- SAVED SHELF MODAL -->
+    <div class="lib-overlay" id="savedShelfOverlay" onclick="closeSavedShelf()">
+        <div class="lib-popup" onclick="event.stopPropagation()">
+            <span class="lib-close" onclick="closeSavedShelf()">&times;</span>
+            <h3 style="margin-bottom: 8px; color: #1e3a8a;"><i class="fa-solid fa-bookmark" style="color:#f17329;"></i> My Saved Reading Shelf</h3>
+            <p style="font-size:13px; color:#64748b; margin-bottom:14px;">Click below to bookmark this book anytime.</p>
+            <div id="savedShelfBody" style="padding:14px; border:1px solid #e2e8f0; border-radius:12px;"></div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Mani E-Book. All Rights Reserved.</p>
+        <p>Read Free Books Anytime, Anywhere</p>
+    </footer>
+
+    <div id="maniToast" class="mani-toast" role="status" aria-live="polite"></div>
+
+    <script>
+        /* ================= SINGLE-SOURCE SYNC FOR BOOK TITLE & VIEWS ================= */
+        function syncBookSettings() {
+            const title = (BOOK_SETTINGS.bookTitle || "").trim();
+            const views = (BOOK_SETTINGS.bookViews || "").trim();
+
+            document.querySelectorAll('[data-book-title]').forEach(el => {
+                el.textContent = title;
+            });
+
+            document.querySelectorAll('[data-book-views]').forEach(el => {
+                el.textContent = views;
+            });
+
+            const bannerEl = document.getElementById('topHeaderBannerImg');
+            if (bannerEl && BOOK_SETTINGS.headerBannerUrl) bannerEl.src = BOOK_SETTINGS.headerBannerUrl;
+
+            const logoEl = document.getElementById('siteLogoImg');
+            if (logoEl && BOOK_SETTINGS.siteLogoUrl) logoEl.src = BOOK_SETTINGS.siteLogoUrl;
+
+            document.title = title ? `${title} | Mani E-Book` : "Mani E-Book | Digital Reader";
+        }
+        syncBookSettings();
+
+        /* ================= LIVE DATE & TIME ================= */
+        function updateLiveClock() {
+            const now = new Date();
+            const clockEl = document.getElementById('liveDateTime');
+            if (clockEl) {
+                clockEl.textContent = now.toLocaleString('en-IN', {
+                    weekday: 'short',
+                    day: '2-digit',
+                    month: 'short',
+                    year: 'numeric',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                    second: '2-digit',
+                    hour12: true
+                });
+            }
+        }
+        setInterval(updateLiveClock, 1000);
+        updateLiveClock();
+
+        /* ================= MOBILE NAVIGATION ================= */
+        function toggleMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            const isOpen = nav.classList.toggle('open');
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', String(isOpen));
+        }
+
+        function closeMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            if (nav) nav.classList.remove('open');
+            document.body.style.overflow = '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', 'false');
+        }
+
+        /* ================= TOAST NOTIFICATION ================= */
+        let toastTimer = null;
+        function showManiToast(message) {
+            const toast = document.getElementById('maniToast');
+            if (!toast) return;
+            toast.innerHTML = `<i class="fa-solid fa-circle-check" style="color:#4ade80;"></i> <span>${message}</span>`;
+            toast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove('show'), 2800);
+        }
+
+        /* ================= THEME SWITCHER ================= */
+        function setReaderTheme(themeName) {
+            const box = document.getElementById('readerBorderBox');
+            if (!box) return;
+
+            box.classList.remove('theme-white', 'theme-cream', 'theme-dark');
+            if (themeName === 'cream') box.classList.add('theme-cream');
+            else if (themeName === 'dark') box.classList.add('theme-dark');
+            else {
+                themeName = 'white';
+                box.classList.add('theme-white');
+            }
+
+            const btnWhite = document.getElementById('themeBtnWhite');
+            const btnCream = document.getElementById('themeBtnCream');
+            const btnDark = document.getElementById('themeBtnDark');
+            if (btnWhite) btnWhite.classList.toggle('active-theme', themeName === 'white');
+            if (btnCream) btnCream.classList.toggle('active-theme', themeName === 'cream');
+            if (btnDark) btnDark.classList.toggle('active-theme', themeName === 'dark');
+
+            const mobileSelect = document.getElementById('mobileThemeDropdown');
+            if (mobileSelect && mobileSelect.value !== themeName) {
+                mobileSelect.value = themeName;
+            }
+        }
+
+        /* ================= MY SHELF BOOKMARK SYSTEM ================= */
+        function isCurrentBookSaved() {
+            try {
+                const list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                return list.includes(BOOK_SETTINGS.bookTitle);
+            } catch (e) {
+                return false;
+            }
+        }
+
+        function updateSavedBadge() {
+            const badge = document.getElementById('savedCountBadge');
+            if (badge) badge.textContent = isCurrentBookSaved() ? '1' : '0';
+        }
+
+        function toggleCurrentBookSave() {
+            try {
+                let list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                if (list.includes(BOOK_SETTINGS.bookTitle)) {
+                    list = list.filter(t => t !== BOOK_SETTINGS.bookTitle);
+                    showManiToast('Removed from My Shelf');
+                } else {
+                    list.push(BOOK_SETTINGS.bookTitle);
+                    showManiToast('Saved to My Shelf!');
+                }
+                localStorage.setItem('maniEbookSingleSaved', JSON.stringify(list));
+            } catch (e) {}
+            updateSavedBadge();
+            openSavedShelf();
+        }
+
+        function openSavedShelf() {
+            const body = document.getElementById('savedShelfBody');
+            const saved = isCurrentBookSaved();
+            body.innerHTML = `
+                <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; text-align:left;">
+                    <img src="${BOOK_SETTINGS.coverImageUrl}" alt="${BOOK_SETTINGS.bookTitle}" style="width:52px; height:76px; object-fit:cover; border-radius:6px;">
+                    <div style="flex:1;">
+                        <div style="font-weight:800; color:#0f172a; font-size:14px;">${BOOK_SETTINGS.bookTitle}</div>
+                        <div style="font-size:12px; color:#64748b; margin-top:2px;"><i class="fa-solid fa-eye" style="color:#f17329;"></i> ${BOOK_SETTINGS.bookViews} Views</div>
+                    </div>
+                    <button type="button" onclick="toggleCurrentBookSave()" style="padding:8px 14px; border-radius:8px; border:none; background:${saved ? '#dc2626' : '#1e3a8a'}; color:#fff; font-weight:700; font-size:12px; cursor:pointer;">
+                        ${saved ? 'Remove' : 'Save Book'}
+                    </button>
+                </div>
+            `;
+            document.getElementById('savedShelfOverlay').style.display = 'flex';
+        }
+
+        function closeSavedShelf() {
+            document.getElementById('savedShelfOverlay').style.display = 'none';
+        }
+        updateSavedBadge();
+
+        /* ================= AUTO-FORMATTER FOR RAW SIMPLE CONTENT ================= */
+        let formattedBlocks = [];
+
+        function escapeHTML(str) {
+            return str
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function buildFormattedStoryContent() {
+            const rawScript = document.getElementById('rawBookStoryText');
+            const container = document.getElementById('formattedStoryBody');
+            if (!rawScript || !container) return;
+
+            const rawText = rawScript.textContent || '';
+            const lines = rawText
+                .split(/\r?\n/)
+                .map(line => line.trim())
+                .filter(line => line.length > 0);
+
+            container.innerHTML = '';
+            formattedBlocks = [];
+
+            lines.forEach((line, index) => {
+                if (index === 0 && /^\d+[kKmM]?\s*Views$/i.test(line)) {
+                    return;
+                }
+
+                if (/^[_\-*=]{5,}$/.test(line)) {
+                    const hr = document.createElement('hr');
+                    hr.className = 'story-divider';
+                    container.appendChild(hr);
+                    return;
+                }
+
+                const isChapterHeading = /^(अध्याय\s*[-–—:.\d]*|chapter\s*[-–—:.\d]*)/i.test(line);
+
+                let el;
+                if (isChapterHeading) {
+                    el = document.createElement('h2');
+                    el.className = 'story-chapter-heading';
+                    el.innerHTML = escapeHTML(line);
+                } else {
+                    el = document.createElement('p');
+                    el.className = 'story-paragraph';
+                    el.innerHTML = escapeHTML(line);
+                }
+
+                const blockIndex = formattedBlocks.length;
+                el.setAttribute('data-block-index', String(blockIndex));
+                container.appendChild(el);
+
+                formattedBlocks.push({
+                    index: blockIndex,
+                    text: line,
+                    element: el
+                });
+            });
+        }
+
+        buildFormattedStoryContent();
+
+        function shareThisBook() {
+            const pageUrl = window.location.href;
+            const shareText = `पढ़ें "${BOOK_SETTINGS.bookTitle}" पूरी किताब मुफ्त में Mani E-Book पर: ${pageUrl}`;
+            if (navigator.share) {
+                navigator.share({
+                    title: BOOK_SETTINGS.bookTitle,
+                    text: shareText,
+                    url: pageUrl
+                }).catch(() => {});
+            } else if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(shareText).then(() => {
+                    showManiToast('Book link copied! Share with your friends.');
+                });
+            } else {
+                showManiToast('Share link ready: ' + pageUrl);
+            }
+        }
+
+        /* ================= ZERO-ERROR AI VOICE ENGINE ================= */
+        const voiceEngine = {
+            isPlaying: false,
+            isPaused: false,
+            sentenceQueue: [],
+            currentIndex: 0,
+            sessionToken: 0,
+            keepAliveTimer: null,
+            voices: []
+        };
+
+        function loadSystemVoices() {
+            if (!('speechSynthesis' in window)) return;
+            const list = window.speechSynthesis.getVoices();
+            if (list && list.length > 0) {
+                voiceEngine.voices = list;
+            }
+        }
+
+        if ('speechSynthesis' in window) {
+            loadSystemVoices();
+            window.speechSynthesis.onvoiceschanged = loadSystemVoices;
+        }
+
+        function detectTextLanguage(text) {
+            const hindiChars = text.match(/[\u0900-\u097F]/g) || [];
+            const englishChars = text.match(/[A-Za-z]/g) || [];
+            return hindiChars.length >= englishChars.length ? 'hi-IN' : 'en-IN';
+        }
+
+        function getBestVoiceForLang(langCode) {
+            if (!voiceEngine.voices || voiceEngine.voices.length === 0) {
+                loadSystemVoices();
+            }
+            const voices = voiceEngine.voices || [];
+            if (voices.length === 0) return null;
+
+            const isHindi = langCode.startsWith('hi');
+            const preferredNames = isHindi
+                ? ['natural', 'neural', 'swara', 'madhur', 'google हिन्दी', 'google hindi', 'hindi', 'hi-in', 'lekha', 'hemant', 'kalpana']
+                : ['natural', 'neural', 'aria', 'jenny', 'guy', 'neerja', 'prabhat', 'google uk english', 'google us english', 'samantha', 'daniel', 'en-in', 'en-us', 'en-gb'];
+
+            for (const kw of preferredNames) {
+                const match = voices.find(v => {
+                    const nameLow = (v.name || '').toLowerCase();
+                    const langLow = (v.lang || '').toLowerCase();
+                    const langOk = isHindi ? langLow.startsWith('hi') : langLow.startsWith('en');
+                    return langOk && nameLow.includes(kw);
+                });
+                if (match) return match;
+            }
+
+            const fallback = voices.find(v => (v.lang || '').toLowerCase().startsWith(isHindi ? 'hi' : 'en'));
+            return fallback || voices[0];
+        }
+
+        function buildSentenceQueue() {
+            const queue = [];
+            for (const block of formattedBlocks) {
+                const cleaned = block.text
+                    .replace(/[—–]+/g, ', ')
+                    .replace(/\s+/g, ' ')
+                    .trim();
+                if (!cleaned) continue;
+
+                const sentences = cleaned.match(/[^।.!?]+[।.!?]*|[^।.!?]+$/g) || [cleaned];
+                for (let s of sentences) {
+                    s = s.trim();
+                    if (!s) continue;
+                    if (s.length <= 155) {
+                        queue.push({ text: s, blockIndex: block.index });
+                    } else {
+                        const parts = s.split(/([,;:])/);
+                        let buf = '';
+                        for (const p of parts) {
+                            if ((buf + p).length > 155 && buf.trim().length > 0) {
+                                queue.push({ text: buf.trim(), blockIndex: block.index });
+                                buf = p;
+                            } else {
+                                buf += p;
+                            }
+                        }
+                        if (buf.trim()) {
+                            queue.push({ text: buf.trim(), blockIndex: block.index });
+                        }
+                    }
+                }
+            }
+            return queue;
+        }
+
+        function highlightCurrentBlock(blockIndex) {
+            document.querySelectorAll('.speaking-now').forEach(el => el.classList.remove('speaking-now'));
+            if (blockIndex === null || blockIndex === undefined) return;
+            const block = formattedBlocks[blockIndex];
+            if (block && block.element) {
+                block.element.classList.add('speaking-now');
+                const rect = block.element.getBoundingClientRect();
+                const inView = rect.top >= 90 && rect.bottom <= (window.innerHeight - 60);
+                if (!inView) {
+                    block.element.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+            }
+        }
+
+        function updateAIVoiceUI() {
+            const btn = document.getElementById('aiVoiceToggleBtn');
+            const icon = document.getElementById('aiVoiceIcon');
+            const label = document.getElementById('aiVoiceLabel');
+            const wave = document.getElementById('aiAudioWave');
+            const stopBtn = document.getElementById('aiVoiceStopBtn');
+            const statusText = document.getElementById('aiVoiceStatus');
+
+            if (!btn) return;
+
+            btn.classList.remove('playing', 'paused');
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                btn.classList.add('playing');
+                icon.className = 'fa-solid fa-pause';
+                label.textContent = 'Pause Voice';
+                wave.classList.add('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Reading aloud...';
+            } else if (voiceEngine.isPlaying && voiceEngine.isPaused) {
+                btn.classList.add('paused');
+                icon.className = 'fa-solid fa-play';
+                label.textContent = 'Resume Voice';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Paused (Click Resume to continue)';
+            } else {
+                icon.className = 'fa-solid fa-volume-high';
+                label.textContent = 'Listen E-Book';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'none';
+                if (statusText) statusText.textContent = 'Listen Hindi & English Voice';
+            }
+        }
+
+        function startKeepAlive() {
+            stopKeepAlive();
+            voiceEngine.keepAliveTimer = setInterval(() => {
+                if (voiceEngine.isPlaying && !voiceEngine.isPaused && 'speechSynthesis' in window) {
+                    if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+                        window.speechSynthesis.pause();
+                        window.speechSynthesis.resume();
+                    }
+                }
+            }, 8500);
+        }
+
+        function stopKeepAlive() {
+            if (voiceEngine.keepAliveTimer) {
+                clearInterval(voiceEngine.keepAliveTimer);
+                voiceEngine.keepAliveTimer = null;
+            }
+        }
+
+        function cancelSpeechSynthesis() {
+            voiceEngine.sessionToken++;
+            stopKeepAlive();
+            if ('speechSynthesis' in window) {
+                try {
+                    window.speechSynthesis.cancel();
+                } catch (e) {}
+            }
+        }
+
+        function speakFromCurrentIndex(token) {
+            if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+
+            if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                stopAIVoice(false);
+                showManiToast('Complete E-Book Audio Finished');
+                return;
+            }
+
+            const item = voiceEngine.sentenceQueue[voiceEngine.currentIndex];
+            highlightCurrentBlock(item.blockIndex);
+
+            const langCode = detectTextLanguage(item.text);
+            const utterance = new SpeechSynthesisUtterance(item.text);
+            const selectedVoice = getBestVoiceForLang(langCode);
+
+            if (selectedVoice) {
+                utterance.voice = selectedVoice;
+                utterance.lang = selectedVoice.lang || langCode;
+            } else {
+                utterance.lang = langCode;
+            }
+
+            const rateSelect = document.getElementById('aiVoiceRateSelect');
+            utterance.rate = rateSelect ? parseFloat(rateSelect.value) || 1.0 : 1.0;
+            utterance.pitch = 1.0;
+            utterance.volume = 1.0;
+
+            utterance.onend = function () {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                voiceEngine.currentIndex++;
+                speakFromCurrentIndex(token);
+            };
+
+            utterance.onerror = function (event) {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                if (event && (event.error === 'interrupted' || event.error === 'canceled')) return;
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 120);
+            };
+
+            try {
+                window.speechSynthesis.speak(utterance);
+            } catch (e) {
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 150);
+            }
+        }
+
+        function toggleAIVoice() {
+            if (!('speechSynthesis' in window)) {
+                showManiToast('आपके ब्राउज़र में AI Voice उपलब्ध नहीं है।');
+                return;
+            }
+
+            if (!voiceEngine.isPlaying) {
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    voiceEngine.sentenceQueue = buildSentenceQueue();
+                }
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    showManiToast('पढ़ने के लिए कोई कंटेंट नहीं मिला।');
+                    return;
+                }
+                if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                    voiceEngine.currentIndex = 0;
+                }
+
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                voiceEngine.isPlaying = true;
+                voiceEngine.isPaused = false;
+                updateAIVoiceUI();
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+                showManiToast('Start Reading');
+                return;
+            }
+
+            if (!voiceEngine.isPaused) {
+                voiceEngine.isPaused = true;
+                cancelSpeechSynthesis();
+                updateAIVoiceUI();
+                showManiToast('Pause Reading');
+                return;
+            }
+
+            voiceEngine.isPaused = false;
+            const token = ++voiceEngine.sessionToken;
+            updateAIVoiceUI();
+            startKeepAlive();
+            speakFromCurrentIndex(token);
+            showManiToast('Start Again Reading');
+        }
+
+        function changeAIVoiceSpeed() {
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+            }
+        }
+
+        function stopAIVoice(showMsg) {
+            cancelSpeechSynthesis();
+            voiceEngine.isPlaying = false;
+            voiceEngine.isPaused = false;
+            voiceEngine.currentIndex = 0;
+            highlightCurrentBlock(null);
+            updateAIVoiceUI();
+            if (showMsg) {
+                showManiToast('Stop Reading');
+            }
+        }
+
+        window.addEventListener('beforeunload', () => {
+            cancelSpeechSynthesis();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeMobileNav();
+                closeSavedShelf();
+            }
+        });
+
+        /* ================= STRICT SECURITY ================= */
+        (function enforceStrictSecurity() {
+            document.addEventListener('contextmenu', function (e) {
+                e.preventDefault();
+                return false;
+            }, { capture: true });
+
+            ['copy', 'cut', 'dragstart', 'drop', 'dragover', 'selectstart'].forEach(function (evt) {
+                document.addEventListener(evt, function (e) {
+                    e.preventDefault();
+                    return false;
+                }, { capture: true });
+            });
+
+            document.addEventListener('keydown', function (e) {
+                const key = (e.key || '').toLowerCase();
+                const ctrlOrMeta = e.ctrlKey || e.metaKey;
+
+                if (e.key === 'F12' || e.keyCode === 123) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && e.shiftKey && ['i', 'j', 'c', 'k', 'm'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && ['u', 's', 'p', 'c', 'x', 'a', '+', '-', '=', '_', '0'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+            }, { capture: true });
+
+            window.addEventListener('wheel', function (e) {
+                if (e.ctrlKey || e.metaKey) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+
+            ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (gEvt) {
+                document.addEventListener(gEvt, function (e) {
+                    e.preventDefault();
+                }, { passive: false, capture: true });
+            });
+
+            document.addEventListener('touchmove', function (e) {
+                if (e.touches && e.touches.length > 1) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+        })();
+    </script>
+</body>
+</html>
