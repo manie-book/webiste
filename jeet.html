@@ -1,0 +1,2982 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Mani E-Book — Read Full Digital Book Online">
+    <meta name="author" content="Mani E-Book">
+    <title>Mani E-Book</title>
+
+    <!-- Website Favicon Icon -->
+    <link rel="icon" type="image/jpeg" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+    <link rel="apple-touch-icon" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- =========================================================================
+         YAHAN SE EK HI JAGAH PAR BOOK TITLE AUR VIEWS BADLEIN (SIRF YAHI EDIT KAREIN)
+         ========================================================================= -->
+    <script>
+        const BOOK_SETTINGS = {
+            bookTitle: "खुद से जीत",   // <-- Book Title yahan badlein
+            bookViews: "954",                        // <-- Views yahan badlein (jaise "250K" ya "1.2M")
+            coverImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNr5383ulUBhDpqRe_LAgxXpgpsrvOD2XsC2kS3RwwnTREI0f_fuKrWhyeuuUpcs1DSUCY5M011NMAd_NojYjN0DzSJq7OoXJ86FncYv_Y197UlPd-sku6ltVrQEbZh49DVr6gD4WkkdXnFaEcnF1muxKbi66akjcVwnh1arjkX-jJBGPs8XECLkAkkpH5/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg",
+            headerBannerUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0abkHZK3GUaez6mw3pOI7LBx62_3ygUasiWWg0lxcjqzSXCwqlXwflBcPvo30bzIJTX5slboY2LFtcqW-0b6vrvIDlBSsFSlT8nuTpf11u7GK_uFqx1KYzcAEK0aFC9FxOb95j6EwrfuAvOkFyep_OWRGWJLyCjosEfK89LzK9_wuZvbx1t00-aeXtiRm/s1600/start.jpg",
+            siteLogoUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipa2JUqgSdfGTpJvsbhv3CLA1a_r4ReqpLK3Np6aKsQIePitUtvcLnunyfpVeOg5Enuu9LiVwHsuX4hWeq_bokbSE3aB5SHxcWEId95mIul4-Rn_daTv7aInRcR-PP3eKcbnjeDM3qR5OOVAnHp2hX47ZmYfr3kgPd7CEjSyf6DGUb17pVWpPy7i7JLxQ3/s1600/Add%20a%20heading.png"
+        };
+    </script>
+
+    <style>
+        /* ================= GLOBAL RESET & STRICT SECURITY LOCK ================= */
+        :root {
+            --primary-navy: #1e3a8a;
+            --primary-blue: #2563eb;
+            --accent-orange: #f17329;
+            --accent-gold: #d97706;
+            --surface-bg: #f1f5f9;
+            --text-dark: #0f172a;
+            --text-muted: #475569;
+            --footer-red: #d32f2f;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Segoe UI', sans-serif;
+            background-color: var(--surface-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+            touch-action: pan-x pan-y !important;
+            -ms-touch-action: pan-x pan-y !important;
+            -webkit-text-size-adjust: 100% !important;
+            -webkit-user-select: none !important;
+            -moz-user-select: none !important;
+            -ms-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+        }
+
+        img, svg {
+            max-width: 100%;
+            display: block;
+            -webkit-user-drag: none !important;
+            user-drag: none !important;
+            -webkit-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+            pointer-events: none !important;
+        }
+
+        /* ================= 1. TOP UTILITY BAR (DATE & TIME) ================= */
+        .top-utility-bar {
+            width: 100%;
+            background: linear-gradient(90deg, #0f172a 0%, #1e3a8a 100%);
+            color: #ffffff;
+            padding: 8px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12.5px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .utility-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #e2e8f0;
+        }
+
+        .utility-badge {
+            background: rgba(241, 115, 41, 0.22);
+            border: 1px solid rgba(241, 115, 41, 0.55);
+            color: #fdba74;
+            padding: 2px 10px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 11px;
+        }
+
+        .top-utility-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 600;
+        }
+
+        /* ================= 2. MAIN STICKY HEADER ================= */
+        .main-header {
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+            position: sticky;
+            top: 0;
+            z-index: 9990;
+        }
+
+        .header-inner {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 8px 22px;
+            min-height: 64px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .site-logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .site-logo img {
+            height: 46px;
+            width: auto;
+            border-radius: 6px;
+            object-fit: contain;
+        }
+
+        .nav-right-group {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-left: auto;
+        }
+
+        .navbar-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            list-style: none;
+        }
+
+        .navbar-links a {
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 600;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+
+        .navbar-links a:hover {
+            color: var(--accent-orange);
+        }
+
+        .saved-shelf-btn {
+            background: #eff6ff;
+            color: var(--primary-navy);
+            border: 1px solid #bfdbfe;
+            padding: 8px 13px;
+            border-radius: 999px;
+            font-size: 12.5px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            white-space: nowrap;
+            transition: all 0.2s;
+        }
+
+        .saved-shelf-btn:hover {
+            background: var(--primary-navy);
+            color: #ffffff;
+        }
+
+        .saved-count-pill {
+            background: var(--accent-orange);
+            color: #fff;
+            font-size: 11px;
+            padding: 1px 7px;
+            border-radius: 999px;
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 23px;
+            color: #1e293b;
+            cursor: pointer;
+        }
+
+        .mobile-nav-close-row { display: none; }
+
+        /* ================= 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE ================= */
+        .full-bleed-header-banner {
+            width: 100vw;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: linear-gradient(90deg, #1b100a 0%, #2d1a10 50%, #1b100a 100%);
+            line-height: 0;
+            position: relative;
+        }
+
+        .full-bleed-header-banner img {
+            width: 100%;
+            height: clamp(82px, 21vw, 300px);
+            max-height: 300px;
+            object-fit: fill;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .full-bleed-header-banner img {
+                width: 100%;
+                height: clamp(78px, 21vw, 155px);
+                max-height: 155px;
+                object-fit: fill;
+                display: block;
+            }
+        }
+
+        /* ================= 4. FULL-SCREEN BORDERED CONTENT READER CONTAINER ================= */
+        .reader-main-wrapper {
+            width: 100%;
+            padding: 18px 18px 28px 18px;
+        }
+
+        .reader-border-box {
+            width: 100%;
+            background: #ffffff;
+            color: #0f172a;
+            border: 2px solid #cbd5e1;
+            border-radius: 14px;
+            box-shadow: 0 10px 32px rgba(15, 23, 42, 0.08);
+            overflow: hidden;
+            transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+        }
+
+        .reader-border-box.theme-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .reader-border-box.theme-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .reader-border-box.theme-dark {
+            background-color: #0f172a;
+            color: #f1f5f9;
+            border-color: #334155;
+        }
+
+        /* ================= TOP BAR ABOVE TEXT: AI VOICE + THEME BOXES ================= */
+        .reader-controls-bar {
+            width: 100%;
+            padding: 14px 24px;
+            background: rgba(15, 23, 42, 0.04);
+            border-bottom: 1.5px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .reader-border-box.theme-cream .reader-controls-bar {
+            background: rgba(180, 145, 85, 0.12);
+            border-bottom-color: rgba(180, 145, 85, 0.35);
+        }
+
+        .reader-border-box.theme-dark .reader-controls-bar {
+            background: #1e293b;
+            border-bottom-color: #334155;
+        }
+
+        .ai-voice-toolbar {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .ai-voice-btn {
+            background: linear-gradient(135deg, #f17329 0%, #ea580c 100%);
+            color: #ffffff;
+            border: none;
+            padding: 9px 18px;
+            border-radius: 8px;
+            font-size: 13.5px;
+            font-weight: 800;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(234, 88, 12, 0.28);
+            transition: transform 0.15s ease, background 0.2s ease;
+        }
+
+        .ai-voice-btn:hover { transform: translateY(-1px); }
+
+        .ai-voice-btn.playing {
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            box-shadow: 0 4px 12px rgba(22, 163, 74, 0.32);
+        }
+
+        .ai-voice-btn.paused {
+            background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.32);
+        }
+
+        .ai-voice-stop-btn {
+            background: #dc2626;
+            color: #ffffff;
+            border: none;
+            padding: 9px 13px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .ai-voice-stop-btn:hover { background: #b91c1c; }
+
+        .ai-speed-select {
+            background: #ffffff;
+            color: #0f172a;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .ai-speed-select {
+            background: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        .ai-audio-wave {
+            display: none;
+            align-items: flex-end;
+            gap: 3px;
+            height: 16px;
+            padding: 0 4px;
+        }
+
+        .ai-audio-wave.active { display: inline-flex; }
+
+        .ai-audio-wave span {
+            width: 3px;
+            height: 100%;
+            background: #16a34a;
+            border-radius: 2px;
+            animation: audioWaveBounce 0.7s ease-in-out infinite;
+        }
+
+        .ai-audio-wave span:nth-child(2) { animation-delay: 0.15s; }
+        .ai-audio-wave span:nth-child(3) { animation-delay: 0.3s; }
+
+        @keyframes audioWaveBounce {
+            0%, 100% { height: 4px; }
+            50% { height: 16px; }
+        }
+
+        .ai-voice-status-text {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #475569;
+        }
+
+        .reader-border-box.theme-dark .ai-voice-status-text { color: #cbd5e1; }
+
+        .theme-switcher-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .desktop-theme-boxes {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .theme-box-btn {
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+            border: 2px solid transparent;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+        }
+
+        .theme-box-btn:hover { transform: translateY(-1px); }
+
+        .theme-box-btn.box-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .theme-box-btn.box-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .theme-box-btn.box-dark {
+            background-color: #0f172a;
+            color: #ffffff;
+            border-color: #475569;
+        }
+
+        .theme-box-btn.active-theme {
+            border-color: var(--accent-orange) !important;
+            box-shadow: 0 0 0 2px rgba(241, 115, 41, 0.28);
+        }
+
+        .mobile-theme-dropdown {
+            display: none;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            border: 1.5px solid #cbd5e1;
+            background-color: #ffffff;
+            color: #0f172a;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .mobile-theme-dropdown {
+            background-color: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        /* ================= FORMATTED STORY CONTENT AREA ================= */
+        .story-content-area {
+            width: 100%;
+            padding: 28px 34px 36px 34px;
+            text-align: left !important;
+            font-size: 18.5px;
+            line-height: 1.85;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        .story-book-header {
+            text-align: left;
+            padding-bottom: 18px;
+            margin-bottom: 24px;
+            border-bottom: 2px solid rgba(148, 163, 184, 0.35);
+        }
+
+        .story-book-title {
+            font-size: clamp(24px, 3vw, 34px);
+            font-weight: 800;
+            color: var(--primary-navy);
+            line-height: 1.3;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-book-title { color: #fde68a; }
+
+        .story-book-meta {
+            margin-top: 6px;
+            font-size: 13.5px;
+            font-weight: 700;
+            opacity: 0.78;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .story-chapter-heading {
+            font-size: clamp(20px, 2.4vw, 25px);
+            font-weight: 800;
+            color: #b45309;
+            margin-top: 34px;
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 1.5px solid rgba(217, 119, 6, 0.35);
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-chapter-heading {
+            color: #fbbf24;
+            border-bottom-color: rgba(251, 191, 36, 0.35);
+        }
+
+        .story-sub-heading {
+            font-size: clamp(17.5px, 2vw, 20.5px);
+            font-weight: 800;
+            color: #1e3a8a;
+            margin-top: 24px;
+            margin-bottom: 10px;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-sub-heading { color: #93c5fd; }
+
+        .story-divider {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(148, 163, 184, 0.6), rgba(148, 163, 184, 0.1));
+            margin: 26px 0;
+        }
+
+        .story-paragraph {
+            margin-bottom: 14px;
+            text-align: left !important;
+            font-weight: 400;
+            padding: 3px 6px;
+            border-radius: 6px;
+            transition: background-color 0.2s ease;
+        }
+
+        .story-paragraph.dialogue-line { font-weight: 400; }
+
+        .story-paragraph.speaking-now,
+        .story-chapter-heading.speaking-now,
+        .story-sub-heading.speaking-now {
+            background-color: rgba(241, 115, 41, 0.16);
+            box-shadow: -3px 0 0 #f17329;
+        }
+
+        .reader-border-box.theme-dark .story-paragraph.speaking-now,
+        .reader-border-box.theme-dark .story-chapter-heading.speaking-now,
+        .reader-border-box.theme-dark .story-sub-heading.speaking-now {
+            background-color: rgba(251, 191, 36, 0.18);
+            box-shadow: -3px 0 0 #fbbf24;
+        }
+
+        .story-end-bar {
+            margin-top: 32px;
+            padding-top: 20px;
+            border-top: 2px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            text-align: left;
+        }
+
+        .story-share-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 11px 22px;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(22, 163, 74, 0.28);
+        }
+
+        .story-share-btn:hover { opacity: 0.94; }
+
+        /* ================= SAVED SHELF MODAL ================= */
+        .lib-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.82);
+            backdrop-filter: blur(6px);
+            z-index: 99995;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+        }
+
+        .lib-popup {
+            background: #ffffff;
+            width: 95%;
+            max-width: 520px;
+            padding: 24px;
+            border-radius: 16px;
+            position: relative;
+            text-align: center;
+            max-height: 82vh;
+            overflow-y: auto;
+        }
+
+        .lib-close {
+            position: absolute;
+            top: 10px;
+            right: 16px;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* ================= FOOTER ================= */
+        .site-footer {
+            width: 100%;
+            background-color: var(--footer-red);
+            color: #ffffff;
+            text-align: center;
+            padding: 26px 16px;
+            margin-top: 20px;
+            font-size: 14.5px;
+            font-weight: 600;
+        }
+
+        .site-footer p {
+            margin: 4px 0;
+            color: #ffffff;
+        }
+
+        .mani-toast {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%) translateY(90px);
+            background: #0f172a;
+            color: #ffffff;
+            padding: 11px 20px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 700;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+            z-index: 999999;
+            opacity: 0;
+            transition: transform 0.35s ease, opacity 0.35s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .mani-toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+
+        @media (max-width: 768px) {
+            .utility-left { display: none; }
+            .top-utility-bar { justify-content: center; padding: 7px 12px; }
+            .header-inner { padding: 7px 12px; min-height: 56px; }
+            .site-logo img { height: 38px; }
+            .mobile-menu-toggle { display: inline-flex; position: relative; z-index: 10051; }
+
+            .navbar-links {
+                display: none;
+                position: fixed !important;
+                inset: 0 !important;
+                width: 100vw !important;
+                height: 100dvh !important;
+                background: rgba(5, 8, 15, 0.96) !important;
+                backdrop-filter: blur(14px);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 22px;
+                z-index: 10050 !important;
+            }
+            .navbar-links.open { display: flex !important; }
+            .navbar-links li a { color: #ffffff !important; font-size: 22px !important; font-weight: 800; }
+            .mobile-nav-close-row {
+                display: block !important;
+                position: absolute;
+                top: 16px;
+                right: 20px;
+            }
+            .mobile-nav-close {
+                background: none;
+                border: none;
+                color: #ffffff;
+                font-size: 34px;
+                cursor: pointer;
+            }
+
+            .reader-main-wrapper { padding: 10px 10px 20px 10px; }
+            .reader-border-box { border-radius: 10px; }
+            .reader-controls-bar { padding: 10px 12px; gap: 8px; }
+            .desktop-theme-boxes { display: none !important; }
+            .mobile-theme-dropdown { display: inline-block !important; }
+            .ai-voice-btn { padding: 8px 12px; font-size: 12.5px; }
+            .ai-speed-select { padding: 7px 8px; font-size: 12px; }
+            .story-content-area { padding: 18px 16px 26px 16px; font-size: 16.5px; line-height: 1.78; }
+        }
+    </style>
+</head>
+<body>
+
+    <script type="text/plain" id="rawBookStoryText">
+
+
+
+
+
+
+
+परिचय 
+हर इंसान के जीवन में कुछ पल ऐसे आते हैं, जब वह खुद से सामना करता है।
+
+कुछ लोग उन पलों से डर कर पीछे हट जाते हैं,
+
+तो कुछ लोग उन्हें अपनी ताक़त और बदलाव का अवसर बनाते हैं।
+
+
+
+“खुद से जीत” इसी भावना पर आधारित है—
+
+एक ऐसी यात्रा की कहानी, जहाँ एक आम इंसान अपने डर, आलस्य और शंकाओं से लड़ता है,
+
+और अंततः अपने हौसले और आत्मविश्वास से अपने जीवन को बदल देता है।
+
+
+
+यह किताब केवल एक कहानी नहीं है।
+
+यह उन सभी के लिए प्रेरणा है जो अपनी ज़िंदगी में बदलाव चाहते हैं,
+
+पर डर या संकोच के कारण कदम बढ़ा नहीं पा रहे हैं।
+
+
+
+यह कहानी आपको यह सिखाएगी कि असली जीत दूसरों को प्रभावित करने में नहीं,
+
+बल्कि खुद से जीतने में होती है।
+
+
+
+हर अध्याय में आपको मिलेगा संघर्ष, टूटन, हौसला, और अंततः खुद पर विश्वास की ताक़त।
+
+यह किताब आपको यह याद दिलाएगी कि कोई भी मंज़िल असंभव नहीं है,
+
+जब तक आप अपने भीतर की आवाज़ को सुनते हैं और खुद पर भरोसा करते हैं।
+
+
+
+यह शुरुआत है आपके सपनों को हकीकत में बदलने की।
+
+
+
+_________________________________________
+
+
+
+लेखक
+
+विवेक अवस्थी एक संवेदनशील लेखक और विचारशील कथाकार हैं, जिनकी लेखनी मानवीय भावनाओं, आत्मसंघर्ष और आत्मविकास की गहराइयों को छूती है। वे मानते हैं कि हर इंसान के भीतर बदलाव की शक्ति छिपी होती है, बस ज़रूरत होती है उसे पहचानने और उस पर विश्वास करने की।
+
+
+
+
+उनकी रचनाएँ सादगी के साथ गहरी सच्चाइयों को उजागर करती हैं, जहाँ पाठक अपने ही जीवन की झलक महसूस करता है। “खुद से जीत” उनकी वही सोच है, जो पाठकों को डर, आलस्य और असमंजस से बाहर निकलकर आत्मविश्वास और साहस के रास्ते पर आगे बढ़ने के लिए प्रेरित करती है।
+
+
+
+_______________________________________
+
+Chapter 1: खामोश सपने
+
+
+विवेक की ज़िंदगी बाहर से बिल्कुल साधारण लगती थी, लेकिन उसके भीतर एक अजीब सी हलचल हमेशा चलती रहती थी। वह हर सुबह उसी अलार्म की आवाज़ से उठता, जिसे वह रोज़ कोसता था। बिस्तर पर पड़े-पड़े उसकी आँखें छत को घूरती रहतीं और दिमाग़ में एक ही सवाल घूमता— “आज क्या बदलेगा?”
+
+
+लेकिन हर दिन की तरह जवाब वही रहता— कुछ नहीं।
+
+
+
+वह जानता था कि उसके भीतर कुछ है। कोई सपना, कोई आग, कोई चाहत—जो उसे दूसरों से अलग बनाती थी। पर वह आग धीरे-धीरे धुएँ में बदल रही थी। सपने थे, लेकिन खामोश। चाहत थी, लेकिन डर के नीचे दबी हुई।
+
+
+
+विवेक को सबसे ज़्यादा डर अपने ही ख़यालों से लगता था। जब रात को सब सो जाते, तब उसके भीतर की आवाज़ जाग जाती। वही आवाज़ जो कहती— “तू इससे बेहतर कर सकता है।”
+
+लेकिन तुरंत दूसरी आवाज़ उसे दबा देती— “कल से करेंगे… अभी नहीं।”
+
+
+
+उसकी उम्र बढ़ रही थी, लेकिन ज़िंदगी वहीँ ठहरी हुई थी। दोस्त आगे निकल चुके थे—कोई नौकरी में, कोई बिज़नेस में, कोई विदेश में। और वह? वह अब भी वहीं खड़ा था, जहाँ सालों पहले था। फर्क बस इतना था कि अब उम्मीदें कम और पछतावे ज़्यादा थे।
+
+
+
+विवेक को आलसी कहा जाता था। शायद वह था भी। लेकिन कोई यह नहीं जानता था कि उस आलस्य के पीछे डर छिपा था—असफल होने का डर, मज़ाक बनने का डर, उम्मीदें तोड़ देने का डर। वह कोशिश ही नहीं करता था, ताकि हारने का दर्द न सहना पड़े।
+
+
+
+घर में माँ की आँखें हर दिन उससे कुछ कहती थीं, बिना बोले। पिता की चुप्पी उससे ज़्यादा भारी थी। वे कुछ कहते नहीं थे, लेकिन उनकी खामोशी सवाल बनकर विवेक के दिल में उतर जाती थी।
+
+“तू क्या करना चाहता है?”
+
+वह खुद भी नहीं जानता था कि इसका सही जवाब क्या है।
+
+
+
+हर इंसान की ज़िंदगी में एक ऐसा दौर आता है, जब वह सबसे ज़्यादा अकेला होता है—भीड़ में होते हुए भी। विवेक उसी दौर से गुजर रहा था। उसके पास समय था, लेकिन दिशा नहीं। सपने थे, लेकिन हिम्मत नहीं।
+
+
+
+कभी-कभी वह खिड़की से बाहर देखता, जहाँ बच्चे खेलते थे। उनकी हँसी में उसे अपना बचपन याद आता—जब वह भी बेखौफ था, जब हार का डर नहीं था, जब सपने बोझ नहीं लगते थे।
+
+वह सोचता— “कब हम बड़े होते-होते अपने ही सपनों से डरने लगते हैं?”
+
+
+
+रातें उसकी सबसे बड़ी दुश्मन थीं। दिन की थकान उसे सुला नहीं पाती थी, और रात के सन्नाटे में उसकी असफलताएँ ज़ोर से बोलने लगती थीं।
+
+“अगर तूने तब कोशिश की होती…”
+
+“अगर तूने खुद पर भरोसा किया होता…”
+
+
+
+वह बार-बार खुद से वादा करता— “कल से बदलूँगा।”
+
+लेकिन सुबह वही पुरानी आदतें, वही सुस्ती, वही टालना।
+
+
+
+विवेक को लगता था कि शायद उसके पास कोई खास टैलेंट नहीं है। लेकिन सच यह था कि उसने कभी खुद को मौका ही नहीं दिया। उसने खुद को पहले ही हार मान ली थी।
+
+
+
+ज़िंदगी उसके सामने दरवाज़े खोल रही थी, और वह डर के मारे अंदर ही नहीं जा रहा था।
+
+
+
+एक दिन, आईने के सामने खड़े होकर उसने खुद को देखा। आँखों में थकान थी, चेहरे पर सवाल थे, और दिल में एक अजीब सा खालीपन।
+
+वह पहली बार खुद से बोला—
+
+“क्या यही ज़िंदगी है? यही मैं हूँ?”
+
+
+
+उस पल उसे एहसास हुआ कि सबसे बड़ी लड़ाई बाहर की दुनिया से नहीं, खुद से है।
+
+वह समझ गया कि उसके सपने खामोश इसलिए नहीं थे क्योंकि वे मर चुके थे, बल्कि इसलिए क्योंकि उसने उन्हें बोलने नहीं दिया था।
+
+
+
+विवेक के भीतर कुछ टूट रहा था—लेकिन उसी टूटन के बीच कहीं एक नई शुरुआत छुपी थी।
+
+उसे अभी यह नहीं पता था कि आगे रास्ता कितना मुश्किल होगा।
+
+उसे यह भी नहीं पता था कि वह कहाँ पहुँचेगा।
+
+
+
+लेकिन पहली बार उसने यह मान लिया था कि यूँ ही ज़िंदगी गुज़ार देना, सबसे बड़ी हार है।
+
+
+
+और यहीं से, बिना शोर के, बिना किसी तालियों के—
+
+
+एक खामोश सपना जागने लगा था।
+
+_________________________________________________
+
+Chapter 2: आलस्य के पीछे छुपा डर
+
+विवेक अब समझने लगा था कि उसकी समस्या सिर्फ़ आलस्य नहीं थी। आलस्य तो बस एक मुखौटा था, जिसके पीछे कई सालों से डर छिपा बैठा था। वह डर, जिसे उसने कभी नाम नहीं दिया, कभी पहचाना नहीं—बस हर बार टाल दिया।
+
+
+
+
+सुबह जब वह देर तक बिस्तर में पड़ा रहता, लोग कहते, “कितना आलसी है।”
+
+लेकिन कोई यह नहीं जानता था कि उस बिस्तर से उठने का मतलब था—फिर एक और दिन खुद से हार मान लेना। उठना उसे आसान नहीं लगता था, क्योंकि उठते ही ज़िंदगी सवाल पूछने लगती थी।
+
+
+
+“आज क्या करोगे?”
+
+“भविष्य का क्या?”
+
+“कब तक ऐसे ही?”
+
+
+
+इन सवालों से बचने का सबसे आसान तरीका था—सोते रहना, समय को टालते रहना।
+
+
+
+विवेक को याद था, बचपन में वह कितना बेखौफ था। तब वह गिरता था, चोट लगती थी, फिर भी उठकर दौड़ पड़ता था। तब हार सिर्फ़ एक पल होती थी। लेकिन बड़े होते-होते हार एक डर बन गई थी।
+
+अब वह कोशिश से डरता था, क्योंकि कोशिश के साथ असफल होने की संभावना जुड़ी होती है।
+
+
+
+असल में, विवेक को हार से नहीं—अपनी उम्मीदों के टूटने से डर लगता था।
+
+उसे डर लगता था कि अगर उसने पूरी ताक़त लगा दी और फिर भी सफल नहीं हुआ, तो उसके पास बहाने भी नहीं बचेंगे।
+
+
+
+आलस्य उसे एक सुरक्षा कवच देता था।
+
+वह खुद से कह सकता था—
+
+“मैंने पूरी कोशिश ही कहाँ की थी।”
+
+
+
+यह सोच उसे अस्थायी राहत देती थी, लेकिन अंदर ही अंदर वह खुद को खोखला करता जा रहा था।
+
+
+
+उसके भीतर एक अजीब सी लड़ाई चलती रहती थी। एक हिस्सा उसे आगे बढ़ने के लिए धक्का देता था, और दूसरा हिस्सा उसे रोक लेता था।
+
+यह दूसरा हिस्सा डर से बना था—लोगों की बातों का डर, असफल होने का डर, खुद को साबित न कर पाने का डर।
+
+
+
+विवेक ने कई बार शुरुआत करने की कोशिश की थी।
+
+कभी किताब उठाई, कुछ पन्ने पढ़े और फिर रख दी।
+
+कभी कुछ नया सीखने का सोचा, फिर खुद से कहा— “अभी सही समय नहीं है।”
+
+
+
+समय…
+
+वह हमेशा किसी और दिन के लिए बचा कर रखा जाता था।
+
+
+
+धीरे-धीरे उसे एहसास हुआ कि उसका आलस्य उसकी पहचान बन चुका है। लोग उससे उम्मीद ही नहीं करते थे। और यह सबसे खतरनाक बात थी।
+
+जब दुनिया आपसे कुछ उम्मीद नहीं करती, तब आप भी खुद से उम्मीद करना छोड़ देते हैं।
+
+
+
+एक शाम वह छत पर बैठा था। सूरज डूब रहा था, और आसमान लाल हो गया था। वह उस डूबते सूरज को देखता रहा।
+
+उसे लगा जैसे वह भी रोज़ ऐसे ही डूब रहा है—बिना शोर किए, बिना किसी को बताए।
+
+
+
+उस पल उसने खुद से एक सवाल पूछा—
+
+“अगर मैं इसी तरह चलता रहा, तो पाँच साल बाद मैं कहाँ होऊँगा?”
+
+
+
+उस सवाल का जवाब डरावना था।
+
+वही कमरा, वही पछतावा, वही अधूरे सपने।
+
+
+
+विवेक की आँखें नम हो गईं। यह आँसू कमजोरी के नहीं थे, बल्कि उस सच्चाई के थे जिसे वह सालों से नज़रअंदाज़ करता आ रहा था।
+
+उसे समझ में आया कि उसका आलस्य उसकी सबसे बड़ी ढाल था—जो उसे सच्चाई से बचा रहा था।
+
+
+
+लेकिन हर ढाल एक दिन भारी लगने लगती है।
+
+अब वह बोझ बन चुकी थी।
+
+
+
+उसी रात उसने एक और बात महसूस की—डर कभी खुद नहीं जाता।
+
+डर तब तक रहता है, जब तक हम उससे भागते रहते हैं।
+
+
+
+विवेक को यह नहीं पता था कि डर से कैसे जीतना है।
+
+लेकिन अब उसे यह ज़रूर पता चल चुका था कि डर से भागते रहना, ज़िंदगी नहीं है।
+
+
+
+उसने पहली बार अपने आलस्य को ग़ुस्से से नहीं, समझ से देखा।
+
+और तभी उसे एहसास हुआ—
+
+आलस्य उसकी कमजोरी नहीं था,
+
+बल्कि डर की एक चुप्पी भरी कहानी थी।
+
+
+
+और जब कहानी समझ में आने लगती है,
+
+तब उसे बदलने की शुरुआत भी वहीं से होती है।
+
+_________________________________________________
+Chapter 3: खुद से पहली मुलाक़ात
+
+कुछ मुलाक़ातें अचानक नहीं होतीं, वे धीरे-धीरे भीतर आकार लेती हैं। विवेक की खुद से पहली मुलाक़ात भी ऐसी ही थी—न कोई तय समय, न कोई तय जगह। बस एक थका हुआ मन, एक भारी दिल और बहुत सारे अनकहे सवाल।
+
+
+
+
+उस रात वह देर तक जागता रहा। कमरे की लाइट बंद थी, लेकिन उसके भीतर की बेचैनी पूरी तरह जागी हुई थी। मोबाइल स्क्रीन पर उंगलियाँ यूँ ही घूम रही थीं, बिना किसी मक़सद के। अचानक उसे महसूस हुआ कि वह कितनी देर से खुद से भागता आ रहा है।
+
+दुनिया से नहीं—खुद से।
+
+
+
+वह आईने के सामने खड़ा हुआ।
+
+आईना हमेशा सच दिखाता है, लेकिन हम अक्सर उसे देखने से बचते हैं।
+
+आज वह भागा नहीं।
+
+
+
+आईने में जो चेहरा दिख रहा था, वह वही था जिसे वह रोज़ देखता था—लेकिन आज कुछ अलग था। आँखों में सवाल थे, थकान थी, और कहीं गहरे में एक दबा हुआ दर्द था।
+
+वह पहली बार खुद से बोला—
+
+“तू आखिर चाहता क्या है?”
+
+
+
+कमरे में सन्नाटा था।
+
+कोई जवाब नहीं आया।
+
+पर इस बार उसे अजीब नहीं लगा।
+
+
+
+उसने फिर पूछा—
+
+“तू किससे डरता है?”
+
+
+
+इस सवाल पर उसका गला भर आया।
+
+क्योंकि इसका जवाब वह जानता था, बस कभी स्वीकार नहीं किया था।
+
+
+
+उसे एहसास हुआ कि वह दूसरों की उम्मीदों के बोझ तले जी रहा है। हर फैसले में किसी न किसी की राय शामिल थी—लेकिन अपनी नहीं।
+
+वह ज़िंदगी जी रहा था, पर अपनी नहीं।
+
+
+
+खुद से बात करना आसान नहीं होता।
+
+खुद से सवाल पूछना और भी मुश्किल।
+
+क्योंकि जवाब बहाने नहीं होते, सच्चाई होते हैं।
+
+
+
+विवेक को याद आया कि कब उसने आख़िरी बार कुछ सिर्फ़ अपने लिए किया था।
+
+याद करने पर भी कुछ नहीं मिला।
+
+यह खालीपन उसे अंदर तक हिला गया।
+
+
+
+वह बिस्तर पर बैठ गया और आँखें बंद कर लीं।
+
+उसे अपने भीतर एक आवाज़ सुनाई दी—धीमी, लेकिन साफ़।
+
+“तू थका नहीं है, तू खुद से नाराज़ है।”
+
+
+
+यह वाक्य उसके दिल में उतर गया।
+
+वह खुद से नाराज़ था—क्योंकि उसने खुद को मौका नहीं दिया, खुद को समय नहीं दिया, खुद पर भरोसा नहीं किया।
+
+
+
+पहली बार उसने खुद को दोष नहीं दिया।
+
+न आलसी कहा, न नाकाम।
+
+बस इतना माना—कि वह डर गया था।
+
+
+
+और यह मान लेना ही एक बड़ी शुरुआत थी।
+
+
+
+उसने अपने बीते हुए सालों को याद किया—कितनी बार उसने शुरुआत की और बीच में छोड़ दिया।
+
+कितनी बार उसने खुद को समझाया कि “मैं ऐसा ही हूँ।”
+
+आज उसे लगा—
+
+नहीं, वह ऐसा नहीं है।
+
+वह बस खुद को पहचान नहीं पाया था।
+
+
+
+खुद से पहली मुलाक़ात में कोई तालियाँ नहीं बजतीं।
+
+कोई शाबाशी नहीं मिलती।
+
+बस एक सच्चाई सामने खड़ी होती है—नंगी, साफ़, बिना सजावट के।
+
+
+
+और उस सच्चाई से आँख मिलाना सबसे बड़ी हिम्मत होती है।
+
+
+
+विवेक ने तय किया कि वह अब खुद से झूठ नहीं बोलेगा।
+
+भले ही सच कड़वा हो, लेकिन वही रास्ता दिखाएगा।
+
+
+
+उस रात उसने कोई बड़ा वादा नहीं किया।
+
+कोई लंबी योजना नहीं बनाई।
+
+बस इतना कहा—
+
+“मैं अब खुद से भागूँगा नहीं।”
+
+
+
+यह छोटी-सी बात थी,
+
+लेकिन इसके भीतर एक पूरी ज़िंदगी बदलने की ताक़त छुपी थी।
+
+
+
+क्योंकि जब इंसान खुद से मिल लेता है,
+
+तब दुनिया से लड़ने की ज़रूरत नहीं पड़ती।
+
+_________________________________________________
+Chapter 4: टूटने की आवाज़
+
+
+कुछ टूटता है तो आवाज़ आती है—
+
+लेकिन कुछ टूटता है तो सन्नाटा छा जाता है।
+
+विवेक उसी सन्नाटे से गुजर रहा था।
+
+
+
+खुद से पहली मुलाक़ात के बाद वह बदला हुआ नहीं था, लेकिन हिला हुआ ज़रूर था। जैसे किसी ने उसके भीतर जमा बरसों की धूल को अचानक हिला दिया हो। सब कुछ वैसा ही था—कमरा, दिनचर्या, लोग—लेकिन भीतर कुछ स्थिर नहीं रहा।
+
+
+
+अब वह पहले की तरह बेफिक्र होकर समय नहीं टाल पाता था।
+
+हर टालना उसे चुभने लगा था।
+
+हर बहाना उसे आईना दिखाने लगा था।
+
+
+
+और यही सबसे दर्दनाक होता है—
+
+जब इंसान वही गलती दोहराता है, लेकिन अब अनजान नहीं रहता।
+
+
+
+एक दिन वह किसी काम के लिए बाहर गया।
+
+रास्ते में एक पुराना दोस्त मिल गया।
+
+बातें शुरू हुईं—काम, ज़िंदगी, आगे की योजनाएँ।
+
+दोस्त आत्मविश्वास से बोल रहा था, और विवेक बस सुन रहा था।
+
+
+
+“तू क्या कर रहा है आजकल?”
+
+यह सवाल सीधा था, लेकिन विवेक के लिए भारी।
+
+
+
+उसने मुस्कुराकर कोई अधूरा-सा जवाब दिया।
+
+दोस्त ने कुछ नहीं कहा, लेकिन उसकी आँखों में जो हल्की-सी हैरानी थी—वही विवेक को तोड़ गई।
+
+
+
+वह घर लौटा, दरवाज़ा बंद किया और ज़मीन पर बैठ गया।
+
+न रोना आया, न गुस्सा।
+
+बस एक खालीपन।
+
+
+
+उस पल उसे महसूस हुआ—
+
+यह सिर्फ़ तुलना का दर्द नहीं है,
+
+यह खुद से पिछड़ जाने का दर्द है।
+
+
+
+टूटना हमेशा आँसुओं के साथ नहीं आता।
+
+कभी-कभी टूटना चुपचाप होता है—
+
+जब इंसान खुद को पहचानना बंद कर देता है।
+
+
+
+विवेक को लगा जैसे उसके भीतर कोई चीज़ दरक रही है।
+
+वह भरोसा, जो उसने कभी खुद पर किया ही नहीं था—
+
+अब उसके न होने का बोझ उसे कुचल रहा था।
+
+
+
+रात गहरी होती गई।
+
+कमरे में अंधेरा था, लेकिन उसके मन में यादें जल रही थीं।
+
+वह सोचता रहा—
+
+अगर मैंने तब कोशिश की होती…
+
+अगर मैंने डर को एक बार चुनौती दी होती…
+
+
+
+हर “अगर” एक हथौड़े की तरह उसके दिल पर पड़ रहा था।
+
+
+
+उसे एहसास हुआ कि सबसे ज़्यादा दर्द असफलता का नहीं होता।
+
+सबसे ज़्यादा दर्द उस संभावना का होता है—
+
+जो कभी जी ही नहीं गई।
+
+
+
+वह उठकर खिड़की के पास गया।
+
+बाहर शहर सो रहा था।
+
+लाखों लोग, लाखों ज़िंदगियाँ—
+
+और हर किसी की अपनी लड़ाई।
+
+
+
+उसने खुद से कहा—
+
+“शायद मैं ही कमज़ोर हूँ।”
+
+
+
+लेकिन उसी पल भीतर से एक दूसरी आवाज़ आई—
+
+“कमज़ोर नहीं, थका हुआ है।”
+
+
+
+यह आवाज़ नई थी।
+
+नरम थी।
+
+दोष नहीं दे रही थी।
+
+
+
+विवेक पहली बार खुद पर दया कर पाया।
+
+और यह दया उसे तोड़ नहीं रही थी—
+
+यह उसे सच दिखा रही थी।
+
+
+
+टूटना हमेशा अंत नहीं होता।
+
+कभी-कभी टूटना वह पल होता है,
+
+जहाँ झूठी मज़बूती खत्म होती है।
+
+
+
+उस रात वह देर तक बैठा रहा।
+
+कोई फैसला नहीं लिया।
+
+कोई वादा नहीं किया।
+
+
+
+बस यह स्वीकार किया—
+
+कि वह अंदर से टूट चुका है।
+
+
+
+और जब इंसान यह स्वीकार कर ले,
+
+तभी असली मरम्मत शुरू होती है।
+
+
+
+उस टूटन की कोई आवाज़ नहीं थी,
+
+लेकिन उसी खामोशी में
+
+एक नई मज़बूती जन्म ले रही थी।
+
+_________________________________________________
+
+Chapter 5: एक सवाल जिसने सब बदल दिया
+
+
+
+कभी-कभी ज़िंदगी किसी बड़े हादसे से नहीं बदलती,
+
+बल्कि एक छोटे-से सवाल से हिल जाती है।
+
+
+
+विवेक के साथ भी यही हुआ।
+
+
+
+टूटने की उस खामोश रात के बाद वह कुछ दिनों तक बिल्कुल शांत रहा।
+
+न ज़्यादा बोलना, न ज़्यादा सोचना।
+
+बस रोज़मर्रा की ज़िंदगी निभाना—बिना किसी भावना के।
+
+
+
+लेकिन भीतर कुछ लगातार खटक रहा था।
+
+एक बेचैनी, जो किसी नाम के बिना थी।
+
+
+
+एक दोपहर वह अकेला बैठा था।
+
+मोबाइल हाथ में था, लेकिन स्क्रीन देख नहीं रहा था।
+
+अचानक उसके मन में एक सवाल उठा—
+
+बिल्कुल साधारण, लेकिन बेहद भारी।
+
+
+
+“अगर सब कुछ वैसा ही रहा, तो क्या मैं इस ज़िंदगी से खुश मर पाऊँगा?”
+
+
+
+यह सवाल बिजली की तरह उसके भीतर गिरा।
+
+
+
+उसने खुद को जवाब देने की कोशिश की,
+
+लेकिन जवाब से पहले ही सीने में एक अजीब-सी जकड़न हो गई।
+
+
+
+खुश मर पाना…
+
+उसने कभी इस बारे में सोचा ही नहीं था।
+
+वह बस जी रहा था—दिन काट रहा था,
+
+ज़िंदगी नहीं।
+
+
+
+उसने अपनी आने वाली उम्र की कल्पना की।
+
+सफेद बाल, थका हुआ शरीर,
+
+और ढेर सारे अधूरे ख्वाब।
+
+
+
+उस कल्पना ने उसे डरा दिया।
+
+
+
+विवेक को पहली बार महसूस हुआ कि समय उसका इंतज़ार नहीं कर रहा।
+
+हर बीतता दिन कोई दुश्मन नहीं था,
+
+लेकिन हर बीतता दिन एक मौका ज़रूर छीन रहा था।
+
+
+
+वह खुद से बहस करने लगा—
+
+“अभी देर नहीं हुई है।”
+
+“लेकिन अगर फिर असफल हुआ तो?”
+
+“तो क्या? वैसे भी अभी कौन-सी जीत रहा है?”
+
+
+
+यह सवाल-जवाब उसके भीतर एक नई ईमानदारी ले आए।
+
+पहली बार वह खुद से बहस जीत नहीं रहा था,
+
+बल्कि सच स्वीकार कर रहा था।
+
+
+
+उसे एहसास हुआ कि वह बदलाव से नहीं,
+
+बदलाव की जिम्मेदारी से डरता था।
+
+
+
+बदल जाना आसान लगता है कहने में,
+
+लेकिन बदलने का मतलब है—
+
+खुद के पुराने बहानों को छोड़ देना।
+
+
+
+और यह सबसे मुश्किल काम होता है।
+
+
+
+उसने अपने जीवन की सबसे बड़ी गलती समझी—
+
+वह हमेशा सही समय का इंतज़ार करता रहा,
+
+जबकि सही समय कभी आता ही नहीं।
+
+
+
+सही समय बनाया जाता है।
+
+
+
+उस दिन विवेक ने कोई बड़ा लक्ष्य तय नहीं किया।
+
+न ही उसने दुनिया जीतने की ठानी।
+
+
+
+उसने बस खुद से एक छोटा-सा सवाल और पूछा—
+
+“आज मैं क्या कर सकता हूँ, जो मैंने कल नहीं किया?”
+
+
+
+यह सवाल भारी नहीं था।
+
+यह डराने वाला नहीं था।
+
+लेकिन यह ईमानदार था।
+
+
+
+और ईमानदारी में ताक़त होती है।
+
+
+
+उसने महसूस किया कि बदलाव एक दिन में नहीं होगा।
+
+लेकिन न बदलने का दर्द अब
+
+बदलने की मेहनत से ज़्यादा भारी लगने लगा था।
+
+
+
+विवेक समझ गया—
+
+ज़िंदगी का सबसे बड़ा मोड़
+
+कभी-कभी किसी चौराहे पर नहीं,
+
+बल्कि अपने ही मन के भीतर आता है।
+
+
+
+और वह सवाल—
+
+“क्या मैं इस ज़िंदगी से खुश मर पाऊँगा?”
+
+
+
+अब उसे सोने नहीं दे रहा था।
+
+
+
+लेकिन पहली बार,
+
+नींद न आना कमजोरी नहीं लग रहा था—
+
+यह जागने की शुरुआत थी।
+
+
+
+उसी सवाल ने,
+
+जो सिर्फ़ एक पंक्ति का था,
+
+विवेक की पूरी ज़िंदगी को
+
+धीरे-धीरे मोड़ना शुरू कर दिया।
+
+_________________________________________________
+
+Chapter 6: संघर्ष की असली शुरुआत
+
+
+
+बदलाव हमेशा शोर के साथ नहीं आता।
+
+अक्सर वह चुपचाप, भीतर से शुरू होता है—
+
+और बाहर की दुनिया को पता ही नहीं चलता।
+
+
+
+विवेक के साथ भी यही हो रहा था।
+
+
+
+उस सवाल के बाद उसकी ज़िंदगी अचानक आसान नहीं हो गई थी।
+
+न हालात बदले थे, न लोग।
+
+बदला था तो बस उसका नज़रिया।
+
+
+
+अब वह सुबह उठता तो पहला ख्याल यह नहीं होता कि
+
+“आज कैसे टालूँ?”
+
+बल्कि यह होता—
+
+“आज क्या छोटा कदम उठा सकता हूँ?”
+
+
+
+संघर्ष की असली शुरुआत यहीं से हुई।
+
+
+
+उसने कोई बड़ा फैसला नहीं लिया।
+
+न नौकरी छोड़ी, न घर छोड़ा।
+
+बस अपने दिन की शुरुआत बदल दी।
+
+
+
+पहले जहाँ वह जागने के बाद मोबाइल में खो जाता था,
+
+अब वह पाँच मिनट चुपचाप बैठने लगा।
+
+न ध्यान, न प्रार्थना—
+
+बस खुद के साथ ईमानदार रहना।
+
+
+
+इन पाँच मिनटों में वह खुद से पूछता—
+
+“आज मैं किस डर से भाग रहा हूँ?”
+
+
+
+जवाब कभी आसान नहीं होते थे।
+
+
+
+कभी आलस्य सामने आता,
+
+कभी आत्मविश्वास की कमी,
+
+कभी यह डर कि लोग क्या कहेंगे।
+
+
+
+लेकिन अब वह इन जवाबों से भागता नहीं था।
+
+
+
+संघर्ष बाहर नहीं था,
+
+संघर्ष उसके भीतर था।
+
+
+
+पहली बार उसने किसी काम को शुरू किया और
+
+उसे अधूरा नहीं छोड़ा।
+
+काम छोटा था, लेकिन उसके लिए बहुत बड़ा।
+
+
+
+वह बार-बार असफल हुआ।
+
+कभी मन नहीं लगा,
+
+कभी खुद पर गुस्सा आया।
+
+
+
+लेकिन इस बार उसने एक काम नहीं किया—
+
+खुद को छोड़ा नहीं।
+
+
+
+हर बार जब वह गिरता,
+
+वह खुद से कहता—
+
+“कम से कम तू कोशिश तो कर रहा है।”
+
+
+
+यह वाक्य उसके लिए मरहम बन गया।
+
+
+
+संघर्ष का सबसे कठिन हिस्सा
+
+मेहनत नहीं होती—
+
+धैर्य होता है।
+
+
+
+जब परिणाम नहीं दिखते,
+
+तब मन सबसे पहले हार मानता है।
+
+
+
+विवेक को कई बार लगा कि वह समय बर्बाद कर रहा है।
+
+कि शायद यह सब बेकार है।
+
+कि शायद वह खुद को झूठी तसल्ली दे रहा है।
+
+
+
+लेकिन फिर उसे वह सवाल याद आता—
+
+“क्या मैं खुश मर पाऊँगा?”
+
+
+
+और वह फिर से उठ खड़ा होता।
+
+
+
+कुछ दिन ऐसे भी आए
+
+जब उसने सब छोड़ देने का मन बनाया।
+
+वही पुरानी ज़िंदगी आसान लगने लगी—
+
+बिना उम्मीद, बिना कोशिश।
+
+
+
+लेकिन अब वह जानता था—
+
+वह ज़िंदगी आसान ज़रूर थी,
+
+पर भारी थी।
+
+
+
+संघर्ष हल्का था,
+
+लेकिन सच्चा था।
+
+
+
+धीरे-धीरे उसे समझ आने लगा
+
+कि संघर्ष कोई दुश्मन नहीं है।
+
+वह तो एक शिक्षक है—
+
+जो हर दिन कुछ न कुछ सिखाता है।
+
+
+
+वह उसे अनुशासन सिखा रहा था,
+
+ईमानदारी सिखा रहा था,
+
+और सबसे ज़रूरी—
+
+खुद पर भरोसा करना सिखा रहा था।
+
+
+
+हर छोटा कदम
+
+उसके भीतर कुछ जोड़ रहा था।
+
+
+
+वह अभी मंज़िल से बहुत दूर था।
+
+लेकिन अब वह रुका हुआ नहीं था।
+
+
+
+और ज़िंदगी में
+
+रुक जाना सबसे खतरनाक होता है।
+
+
+
+संघर्ष की यह शुरुआत
+
+दिखाई नहीं देती थी किसी को,
+
+लेकिन विवेक जानता था—
+
+
+
+यह उसकी ज़िंदगी की
+
+सबसे सच्ची शुरुआत थी।
+
+_________________________________________________
+
+Chapter 7: जब हौसले ने हार मानने से इनकार किया
+
+
+
+विवेक का जीवन अब धीरे-धीरे बदलने लगा था।
+
+हर सुबह उठने की वजह सिर्फ़ ज़रूरी काम नहीं रही, बल्कि एक नई चुनौती को गले लगाने की थी।
+
+वह जान चुका था कि असली लड़ाई कभी बाहर नहीं होती—
+
+यह हमेशा भीतर की होती है, और जीत वही पाता है जो हार मानने से इनकार कर देता है।
+
+
+
+कुछ महीने पहले तक, वही आलसी, डरपोक विवेक,
+
+जो दिन भर सोचता रहता था और कभी हाथ नहीं उठाता था,
+
+आज अपने छोटे-छोटे कदमों को भी सराह रहा था।
+
+हर कोशिश, चाहे सफल हो या असफल,
+
+उसके लिए अब एक जीत थी—क्योंकि उसने कम से कम कोशिश की थी।
+
+
+
+एक दिन उसे अपने पुराने प्रोजेक्ट पर काम करने का मौका मिला।
+
+यह प्रोजेक्ट उसके लिए बड़ा और चुनौतीपूर्ण था।
+
+पहले तो डर ने उसके मन पर कब्ज़ा कर लिया।
+
+“अगर मैं इसे ठीक से नहीं कर पाया, तो लोग क्या कहेंगे?”
+
+“क्या मैं इस काम के लिए सक्षम हूँ?”
+
+
+
+पर इस बार, डर ने उसे रोक नहीं पाया।
+
+वह जानता था कि डर हमेशा रहेगा,
+
+लेकिन अब उसने तय कर लिया था—हौसला हार नहीं सकता।
+
+
+
+विवेक ने प्रोजेक्ट शुरू किया।
+
+पहली कोशिश में बहुत सारी गलतियाँ हुईं।
+
+कोड काम नहीं कर रहा था,
+
+आइडिया सही नहीं लग रहे थे,
+
+और लोग उसे सवालों की नज़र से देख रहे थे।
+
+
+
+पहले तो वही पुरानी आदत काम करने लगी—
+
+मन मसोसने लगा,
+
+सिर झुकने लगा,
+
+हार मानने का लालच बढ़ने लगा।
+
+
+
+लेकिन तभी उसके भीतर वह आवाज़ गूंज उठी—
+
+“अगर आज हार मान गए, तो कल के लिए क्या बचेगा?”
+
+
+
+वह समझ गया—हार मानना आसान है, लेकिन हौसले की कीमत चुकाना है।
+
+उसने अपनी सारी ऊर्जा इकट्ठा की और फिर से काम शुरू किया।
+
+हर गलती को वह सीख मानकर स्वीकार करता रहा,
+
+हर चुनौती को अपनी ताक़त बढ़ाने का तरीका समझता रहा।
+
+
+
+दिन-रात मेहनत हुई।
+
+कुछ बार उसे लगा कि अब और नहीं हो सकता।
+
+लेकिन तब भी उसने हार नहीं मानी।
+
+उसने खुद को याद दिलाया—
+
+“तू उस इंसान से बड़ा है जो डर से भाग जाता है। तू वह है जो हौसले से आगे बढ़ता है।”
+
+
+
+धीरे-धीरे उसका काम बनना शुरू हुआ।
+
+हर सफल प्रयास ने उसके भीतर विश्वास भर दिया।
+
+और जब प्रोजेक्ट पूरी तरह तैयार हुआ,
+
+तब सिर्फ़ काम पूरा नहीं हुआ था—
+
+विवेक खुद पर गर्व महसूस कर रहा था।
+
+
+
+उसने जाना कि असली जीत कभी परिणाम में नहीं होती।
+
+असली जीत होती है—जब हौसला हार मानने से इनकार करता है।
+
+
+
+उस दिन उसने सीखा—
+
+डर हमेशा रहेगा,
+
+गलतियाँ हमेशा होंगी,
+
+पर हौसला, अगर मजबूत हो, तो हर असफलता को अवसर में बदल देता है।
+
+
+
+अब विवेक जानता था—
+
+हर मुश्किल में हौसले का साथ होना
+
+किसी भी लक्ष्य की पहली और सबसे बड़ी कुंजी है।
+
+
+
+और यही हौसला
+
+उसके जीवन की नई पहचान बनने वाला था।
+
+_________________________________________________
+
+Chapter 8: अकेले चलने का साहस
+
+जिंदगी में अक्सर सबसे कठिन कदम वही होता है,
+
+जब इंसान खुद को अकेले पाता है।
+
+विवेक के लिए भी यही पल आने वाला था।
+
+
+
+पहले महीनों में उसने बदलाव की शुरुआत अपने भीतर की लड़ाई से की थी।
+
+अब बाहर की दुनिया उसे चुनौती दे रही थी।
+
+लोग, परिस्थितियाँ, आलोचना—सब कुछ उसे रोकने की कोशिश कर रहे थे।
+
+
+
+कई बार उसे लगे कि यह बहुत मुश्किल है।
+
+साथ नहीं था कोई जो समझे, कोई जो मार्गदर्शन दे।
+
+दोस्तों ने कहा,
+
+“इतना मेहनत क्यों कर रहा है? आराम कर, मज़ा ले।”
+
+घर में भी किसी ने उसकी मेहनत की पूरी सराहना नहीं की।
+
+सबके लिए वह वही पुराना विवेक ही था।
+
+
+
+लेकिन इस बार, उसने किसी की परवाह नहीं की।
+
+वह जानता था—अगर मंज़िल पाना है,
+
+तो अकेले चलने का साहस चाहिए।
+
+
+
+पहली बार उसने खुद से कहा—
+
+“अब मैं केवल अपने विश्वास पर चलूँगा।”
+
+
+
+अकेले चलना आसान नहीं होता।
+
+हर कदम पर सवाल खड़े होते हैं—
+
+“क्या मैं सही दिशा में जा रहा हूँ?”
+
+“क्या यह प्रयास बेकार तो नहीं जाएगा?”
+
+
+
+विवेक को भी यही सवाल परेशान कर रहे थे।
+
+लेकिन उसने महसूस किया कि अकेले चलना डर से नहीं,
+
+बल्कि आत्म-विश्वास और समझदारी से होता है।
+
+
+
+वह दिन-रात काम करता रहा।
+
+कभी थकान से गिरता,
+
+कभी असफलताओं से परेशान होता।
+
+
+
+लेकिन हर बार वह खुद को उठाता—
+
+और खुद से कहता—
+
+“तू अकेला सही दिशा में चल रहा है। बाकी लोग बस अपने रास्ते में हैं।”
+
+
+
+अकेले चलने का साहस केवल कार्य करने में नहीं होता।
+
+यह अपने डर, अपनी कमजोरियों, और अपनी आलोचना का सामना करने में होता है।
+
+
+
+विवेक ने पहली बार सीखा कि केवल दूसरों के साथ नहीं,
+
+अपने साथ भी सच्चा होना ज़रूरी है।
+
+
+
+और यही समझ उसे लगातार आगे बढ़ने की ताक़त देती रही।
+
+एकाकी यात्रा में उसे अपने भीतर की शक्ति का एहसास हुआ—
+
+एक शक्ति जो दूसरों से नहीं, केवल खुद से जुड़ने से मिलती है।
+
+
+
+अकेले चलने का साहस उसे दिखा रहा था कि असली ताक़त
+
+भीड़ में नहीं,
+
+अपने आप में है।
+
+
+
+विवेक अब जान चुका था—
+
+अकेले चलना डरावना नहीं है।
+
+यह बस सबसे बड़ा सबक है जो ज़िंदगी सिखाती है।
+
+और यही सबक उसे उसकी असली मंज़िल तक ले जाने वाला था।
+
+_________________________________________________
+
+Chapter 9: खुद पर विश्वास की जीत
+
+
+
+अकेले चलने का साहस जब विवेक ने अपने भीतर पाया,
+
+तो अगला बड़ा मोड़ आया—खुद पर विश्वास।
+
+
+
+पहले के महीनों में उसने महसूस किया था कि डर और आलस्य उसकी सबसे बड़ी दीवार हैं।
+
+अकेले चलना उसे सिखा चुका था कि दुनिया में किसी का इंतज़ार नहीं है।
+
+लेकिन अब, उसके सामने सबसे बड़ी चुनौती थी—खुद की शक की दीवार तोड़ना।
+
+
+
+विवेक ने देखा कि उसके भीतर बार-बार आवाज़ आती थी—
+
+“क्या तुम सक्षम हो?”
+
+“क्या तुम इसे कर पाओगे?”
+
+
+
+पहले वह इन सवालों से डर जाता था।
+
+अब वह जान गया कि यह सवाल सिर्फ़ उसके भीतर के डर हैं।
+
+और डर केवल तभी शक्तिशाली होता है जब हम उसे सच मान लें।
+
+
+
+उसने हर दिन छोटे-छोटे कदम उठाए।
+
+हर काम में पूरी मेहनत की,
+
+हर गलती से सीखा,
+
+और हर सफलता को छोटा जश्न माना।
+
+
+
+धीरे-धीरे उसे एहसास हुआ—
+
+जब इंसान खुद पर भरोसा करना सीखता है,
+
+तो डर और असफलताएँ भी पीछे हटने लगती हैं।
+
+
+
+एक दिन उसने अपने पुराने प्रोजेक्ट को देखा—
+
+वह जो कभी असंभव लगता था,
+
+अब पूरी तरह तैयार था।
+
+
+
+उसने महसूस किया कि वह वही इंसान है,
+
+जो कभी सोचते-सोचते रह जाता था।
+
+जो कभी कदम नहीं बढ़ाता था।
+
+अब वही इंसान अपनी मेहनत और विश्वास के दम पर सब कुछ बदल सकता है।
+
+
+
+खुद पर विश्वास केवल मन की शक्ति नहीं है,
+
+यह कार्य करने की ताक़त है।
+
+यह सीख है कि हर कोशिश, हर असफलता और हर प्रयास
+
+इंसान को मजबूत बनाती है।
+
+
+
+विवेक ने यह भी जाना कि खुद पर विश्वास सिर्फ़ सफलता पाने के लिए नहीं,
+
+बल्कि असफलताओं में भी अपने आप को संभालने के लिए ज़रूरी है।
+
+
+
+अब वह अपने भीतर की हर आवाज़ को पहचान सकता था—
+
+डर, आलस्य, हार—सबको।
+
+और अब वह जानता था कि हौसला और विश्वास ही उसे आगे बढ़ाएंगे।
+
+
+
+पहली बार, उसने अपने आप को सच में सम्मान दिया।
+
+और यही सम्मान उसे दुनिया में पहचान दिलाने वाला था।
+
+
+
+विवेक अब केवल सपने देखने वाला नहीं था।
+
+वह वही इंसान बन चुका था जो अपने सपनों को हकीकत में बदल सकता है।
+
+
+
+और यही थी खुद पर विश्वास की असली जीत।
+
+________________________________________________
+
+
+Chapter 10: खुद से जीत — एक नई शुरुआत
+
+
+
+हर कहानी का अंत हमेशा एक नए आरंभ की शुरुआत होता है।
+
+विवेक की कहानी भी अब उसी मोड़ पर थी।
+
+
+
+सालों तक वह केवल सोचता रहा, डरता रहा, और खुद से हारता रहा।
+
+लेकिन अब वह बदल चुका था।
+
+वह इंसान, जो कभी आलसी और अनिर्णायक था, अब अपने हौसले और विश्वास के साथ खड़ा था।
+
+
+
+उसने जाना कि ज़िंदगी में सबसे बड़ी जीत कोई बाहरी पुरस्कार नहीं,
+
+ना ही कोई तारीफ,
+
+बल्कि खुद से जीतना है।
+
+
+
+जब इंसान अपने डर, अपनी आलस्य की आदत और अपनी शंकाओं को मात दे देता है,
+
+तब वही असली सफलता है।
+
+
+
+विवेक ने महसूस किया कि अब कोई भी चुनौती इतनी बड़ी नहीं थी,
+
+जो उसके हौसले और आत्म-विश्वास को रोक सके।
+
+हर असफलता उसे कमजोर नहीं कर रही थी,
+
+बल्कि मजबूत कर रही थी।
+
+
+
+एक दिन सरकारी प्रतिष्ठान ने उसके काम को सराहा।
+
+उसके आविष्कार और योगदान को देखकर सरकार ने उसे गोल्डन मेडल से सम्मानित किया।
+
+यह पुरस्कार केवल उसके ज्ञान और मेहनत का प्रमाण नहीं था,
+
+बल्कि उसके विश्वास और धैर्य की जीत का प्रतीक था।
+
+
+
+लेकिन सबसे महत्वपूर्ण पुरस्कार वह था,
+
+जो उसने खुद को दिया—
+
+खुद पर भरोसा करना, खुद से प्यार करना,
+
+और खुद के सपनों को सच करना।
+
+
+
+विवेक अब जान चुका था कि ज़िंदगी में सबसे कठिन मोड़ वही होता है,
+
+जब इंसान खुद से सामना करता है।
+
+और जो उस मोड़ को पार कर जाता है,
+
+वह न केवल अपनी ज़िंदगी बदलता है,
+
+बल्कि दूसरों के लिए प्रेरणा बन जाता है।
+
+
+
+यह किताब, यह कहानी, यही संदेश देती है—
+
+
+
+“अगर तुम अपने भीतर की आवाज़ को सुनो, अपने डर का सामना करो, और अपने हौसले को कभी हार न मानने दो,
+
+तो कोई भी मंज़िल तुम्हारे लिए असंभव नहीं है।”
+
+
+
+विवेक की कहानी यही साबित करती है—
+
+कि सबसे बड़ी जीत बाहर की दुनिया में नहीं,
+
+खुद के भीतर होती है।
+
+
+
+और यही है खुद से जीत — एक नई शुरुआत।
+
+_________________________________________
+
+विवेक अवस्थी, मुंबई महाराष्ट्र
+
+
+
+
+
+    </script>
+
+    <!-- 1. TOP UTILITY BAR (DATE & TIME) -->
+    <div class="top-utility-bar">
+        <div class="utility-left">
+            <span class="utility-badge">100% FREE DIGITAL LIBRARY</span>
+            <span>Read & Listen Hindi & English E-Books Online Anytime</span>
+        </div>
+        <div class="top-utility-item">
+            <i class="fa-regular fa-clock"></i>
+            <span id="liveDateTime">Loading Date & Time...</span>
+        </div>
+    </div>
+
+    <!-- 2. MAIN STICKY HEADER -->
+    <header class="main-header">
+        <div class="header-inner">
+            <a href="https://www.manie-book.online/" id="headerLogoLink" class="site-logo">
+                <img id="siteLogoImg" src="" alt="Mani E-Book Logo">
+            </a>
+
+            <div class="nav-right-group">
+                <nav>
+                    <ul class="navbar-links" id="navbarLinks" aria-label="Main navigation">
+                        <li class="mobile-nav-close-row">
+                            <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close navigation">
+                                <i class="fa-solid fa-xmark"></i>
+                            </button>
+                        </li>
+                        <li><a href="https://www.manie-book.online/">Home</a></li>
+                        <li><a href="https://www.manie-book.online/about.html">About Us</a></li>
+                        <li><a href="https://www.manie-book.online/authors.html">Authors</a></li>
+                        <li><a href="https://www.manie-book.online/team.html">Our Team</a></li>
+                        <li><a href="https://www.manie-book.online/upload.html">Become A Author</a></li>
+                        <li><a href="https://www.manie-book.online/disclaimer.html">Disclaimer</a></li>
+                    </ul>
+                </nav>
+
+                <button class="saved-shelf-btn" onclick="openSavedShelf()" title="Your Saved Books">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span>My Shelf</span>
+                    <span class="saved-count-pill" id="savedCountBadge">0</span>
+                </button>
+
+                <button class="mobile-menu-toggle" onclick="toggleMobileNav()" aria-label="Toggle Menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE -->
+    <section class="full-bleed-header-banner" aria-label="Book Header Banner">
+        <img id="topHeaderBannerImg" src="" alt="Mani E-Book Header Banner">
+    </section>
+
+    <!-- 4. FULL-SCREEN BORDERED CONTENT SECTION -->
+    <main class="reader-main-wrapper">
+        <div class="reader-border-box theme-white" id="readerBorderBox">
+            <div class="reader-controls-bar">
+                <div class="ai-voice-toolbar" title="Listen Full Content in Clear AI Voice (Hindi & English)">
+                    <button type="button" class="ai-voice-btn" id="aiVoiceToggleBtn" onclick="toggleAIVoice()">
+                        <i class="fa-solid fa-volume-high" id="aiVoiceIcon"></i>
+                        <span id="aiVoiceLabel">Listen E-Book</span>
+                    </button>
+
+                    <div class="ai-audio-wave" id="aiAudioWave" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                    </div>
+
+                    <select id="aiVoiceRateSelect" class="ai-speed-select" onchange="changeAIVoiceSpeed()" title="Voice Speed">
+                        <option value="0.85">0.85x</option>
+                        <option value="1" selected>1.0x</option>
+                        <option value="1.15">1.15x</option>
+                        <option value="1.3">1.3x</option>
+                    </select>
+
+                    <button type="button" class="ai-voice-stop-btn" id="aiVoiceStopBtn" onclick="stopAIVoice(true)" title="Stop Voice">
+                        <i class="fa-solid fa-stop"></i> Stop
+                    </button>
+
+                    <span class="ai-voice-status-text" id="aiVoiceStatus">Listen Hindi &amp; English Voice</span>
+                </div>
+
+                <div class="theme-switcher-wrapper">
+                    <div class="desktop-theme-boxes" role="group" aria-label="Reading Theme">
+                        <button type="button" class="theme-box-btn box-white active-theme" id="themeBtnWhite" onclick="setReaderTheme('white')">
+                            <i class="fa-regular fa-sun"></i> White
+                        </button>
+                        <button type="button" class="theme-box-btn box-cream" id="themeBtnCream" onclick="setReaderTheme('cream')">
+                            <i class="fa-solid fa-book-open"></i> Cream
+                        </button>
+                        <button type="button" class="theme-box-btn box-dark" id="themeBtnDark" onclick="setReaderTheme('dark')">
+                            <i class="fa-solid fa-moon"></i> Dark
+                        </button>
+                    </div>
+
+                    <select id="mobileThemeDropdown" class="mobile-theme-dropdown" onchange="setReaderTheme(this.value)" aria-label="Select Reading Theme">
+                        <option value="white" selected>Theme: White</option>
+                        <option value="cream">Theme: Cream</option>
+                        <option value="dark">Theme: Dark</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- AUTO-FORMATTED LEFT-ALIGNED CONTENT AREA -->
+            <article class="story-content-area" id="storyContentArea">
+                <div class="story-book-header">
+                    <!-- Title & Views automatic BOOK_SETTINGS se load honge -->
+                    <h1 class="story-book-title" data-book-title></h1>
+                    <div class="story-book-meta">
+                        <span><i class="fa-solid fa-eye" style="color:#f17329;"></i> <span data-book-views></span> Views</span>
+                        <span><i class="fa-solid fa-language" style="color:#2563eb;"></i> Listen Hindi &amp; English Voice</span>
+                    </div>
+                </div>
+
+                <div id="formattedStoryBody"></div>
+
+                <div class="story-end-bar">
+                    <div style="font-weight:700; font-size:14px;">&copy; Mani E-Book Digital Edition</div>
+                    <button type="button" class="story-share-btn" onclick="shareThisBook()">
+                        <i class="fa-solid fa-share-nodes"></i> Share This Book
+                    </button>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- SAVED SHELF MODAL -->
+    <div class="lib-overlay" id="savedShelfOverlay" onclick="closeSavedShelf()">
+        <div class="lib-popup" onclick="event.stopPropagation()">
+            <span class="lib-close" onclick="closeSavedShelf()">&times;</span>
+            <h3 style="margin-bottom: 8px; color: #1e3a8a;"><i class="fa-solid fa-bookmark" style="color:#f17329;"></i> My Saved Reading Shelf</h3>
+            <p style="font-size:13px; color:#64748b; margin-bottom:14px;">Click below to bookmark this book anytime.</p>
+            <div id="savedShelfBody" style="padding:14px; border:1px solid #e2e8f0; border-radius:12px;"></div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Mani E-Book. All Rights Reserved.</p>
+        <p>Read Free Books Anytime, Anywhere</p>
+    </footer>
+
+    <div id="maniToast" class="mani-toast" role="status" aria-live="polite"></div>
+
+    <script>
+        /* ================= SINGLE-SOURCE SYNC FOR BOOK TITLE & VIEWS ================= */
+        function syncBookSettings() {
+            const title = (BOOK_SETTINGS.bookTitle || "").trim();
+            const views = (BOOK_SETTINGS.bookViews || "").trim();
+
+            document.querySelectorAll('[data-book-title]').forEach(el => {
+                el.textContent = title;
+            });
+
+            document.querySelectorAll('[data-book-views]').forEach(el => {
+                el.textContent = views;
+            });
+
+            const bannerEl = document.getElementById('topHeaderBannerImg');
+            if (bannerEl && BOOK_SETTINGS.headerBannerUrl) bannerEl.src = BOOK_SETTINGS.headerBannerUrl;
+
+            const logoEl = document.getElementById('siteLogoImg');
+            if (logoEl && BOOK_SETTINGS.siteLogoUrl) logoEl.src = BOOK_SETTINGS.siteLogoUrl;
+
+            document.title = title ? `${title} | Mani E-Book` : "Mani E-Book | Digital Reader";
+        }
+        syncBookSettings();
+
+        /* ================= LIVE DATE & TIME ================= */
+        function updateLiveClock() {
+            const now = new Date();
+            const clockEl = document.getElementById('liveDateTime');
+            if (clockEl) {
+                clockEl.textContent = now.toLocaleString('en-IN', {
+                    weekday: 'short',
+                    day: '2-digit',
+                    month: 'short',
+                    year: 'numeric',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                    second: '2-digit',
+                    hour12: true
+                });
+            }
+        }
+        setInterval(updateLiveClock, 1000);
+        updateLiveClock();
+
+        /* ================= MOBILE NAVIGATION ================= */
+        function toggleMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            const isOpen = nav.classList.toggle('open');
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', String(isOpen));
+        }
+
+        function closeMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            if (nav) nav.classList.remove('open');
+            document.body.style.overflow = '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', 'false');
+        }
+
+        /* ================= TOAST NOTIFICATION ================= */
+        let toastTimer = null;
+        function showManiToast(message) {
+            const toast = document.getElementById('maniToast');
+            if (!toast) return;
+            toast.innerHTML = `<i class="fa-solid fa-circle-check" style="color:#4ade80;"></i> <span>${message}</span>`;
+            toast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove('show'), 2800);
+        }
+
+        /* ================= THEME SWITCHER ================= */
+        function setReaderTheme(themeName) {
+            const box = document.getElementById('readerBorderBox');
+            if (!box) return;
+
+            box.classList.remove('theme-white', 'theme-cream', 'theme-dark');
+            if (themeName === 'cream') box.classList.add('theme-cream');
+            else if (themeName === 'dark') box.classList.add('theme-dark');
+            else {
+                themeName = 'white';
+                box.classList.add('theme-white');
+            }
+
+            const btnWhite = document.getElementById('themeBtnWhite');
+            const btnCream = document.getElementById('themeBtnCream');
+            const btnDark = document.getElementById('themeBtnDark');
+            if (btnWhite) btnWhite.classList.toggle('active-theme', themeName === 'white');
+            if (btnCream) btnCream.classList.toggle('active-theme', themeName === 'cream');
+            if (btnDark) btnDark.classList.toggle('active-theme', themeName === 'dark');
+
+            const mobileSelect = document.getElementById('mobileThemeDropdown');
+            if (mobileSelect && mobileSelect.value !== themeName) {
+                mobileSelect.value = themeName;
+            }
+        }
+
+        /* ================= MY SHELF BOOKMARK SYSTEM ================= */
+        function isCurrentBookSaved() {
+            try {
+                const list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                return list.includes(BOOK_SETTINGS.bookTitle);
+            } catch (e) {
+                return false;
+            }
+        }
+
+        function updateSavedBadge() {
+            const badge = document.getElementById('savedCountBadge');
+            if (badge) badge.textContent = isCurrentBookSaved() ? '1' : '0';
+        }
+
+        function toggleCurrentBookSave() {
+            try {
+                let list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                if (list.includes(BOOK_SETTINGS.bookTitle)) {
+                    list = list.filter(t => t !== BOOK_SETTINGS.bookTitle);
+                    showManiToast('Removed from My Shelf');
+                } else {
+                    list.push(BOOK_SETTINGS.bookTitle);
+                    showManiToast('Saved to My Shelf!');
+                }
+                localStorage.setItem('maniEbookSingleSaved', JSON.stringify(list));
+            } catch (e) {}
+            updateSavedBadge();
+            openSavedShelf();
+        }
+
+        function openSavedShelf() {
+            const body = document.getElementById('savedShelfBody');
+            const saved = isCurrentBookSaved();
+            body.innerHTML = `
+                <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; text-align:left;">
+                    <img src="${BOOK_SETTINGS.coverImageUrl}" alt="${BOOK_SETTINGS.bookTitle}" style="width:52px; height:76px; object-fit:cover; border-radius:6px;">
+                    <div style="flex:1;">
+                        <div style="font-weight:800; color:#0f172a; font-size:14px;">${BOOK_SETTINGS.bookTitle}</div>
+                        <div style="font-size:12px; color:#64748b; margin-top:2px;"><i class="fa-solid fa-eye" style="color:#f17329;"></i> ${BOOK_SETTINGS.bookViews} Views</div>
+                    </div>
+                    <button type="button" onclick="toggleCurrentBookSave()" style="padding:8px 14px; border-radius:8px; border:none; background:${saved ? '#dc2626' : '#1e3a8a'}; color:#fff; font-weight:700; font-size:12px; cursor:pointer;">
+                        ${saved ? 'Remove' : 'Save Book'}
+                    </button>
+                </div>
+            `;
+            document.getElementById('savedShelfOverlay').style.display = 'flex';
+        }
+
+        function closeSavedShelf() {
+            document.getElementById('savedShelfOverlay').style.display = 'none';
+        }
+        updateSavedBadge();
+
+        /* ================= AUTO-FORMATTER FOR RAW SIMPLE CONTENT ================= */
+        let formattedBlocks = [];
+
+        function escapeHTML(str) {
+            return str
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function buildFormattedStoryContent() {
+            const rawScript = document.getElementById('rawBookStoryText');
+            const container = document.getElementById('formattedStoryBody');
+            if (!rawScript || !container) return;
+
+            const rawText = rawScript.textContent || '';
+            const lines = rawText
+                .split(/\r?\n/)
+                .map(line => line.trim())
+                .filter(line => line.length > 0);
+
+            container.innerHTML = '';
+            formattedBlocks = [];
+
+            lines.forEach((line, index) => {
+                if (index === 0 && /^\d+[kKmM]?\s*Views$/i.test(line)) {
+                    return;
+                }
+
+                if (/^[_\-*=]{5,}$/.test(line)) {
+                    const hr = document.createElement('hr');
+                    hr.className = 'story-divider';
+                    container.appendChild(hr);
+                    return;
+                }
+
+                const isChapterHeading = /^(अध्याय\s*[-–—:.\d]*|chapter\s*[-–—:.\d]*)/i.test(line);
+
+                let el;
+                if (isChapterHeading) {
+                    el = document.createElement('h2');
+                    el.className = 'story-chapter-heading';
+                    el.innerHTML = escapeHTML(line);
+                } else {
+                    el = document.createElement('p');
+                    el.className = 'story-paragraph';
+                    el.innerHTML = escapeHTML(line);
+                }
+
+                const blockIndex = formattedBlocks.length;
+                el.setAttribute('data-block-index', String(blockIndex));
+                container.appendChild(el);
+
+                formattedBlocks.push({
+                    index: blockIndex,
+                    text: line,
+                    element: el
+                });
+            });
+        }
+
+        buildFormattedStoryContent();
+
+        function shareThisBook() {
+            const pageUrl = window.location.href;
+            const shareText = `पढ़ें "${BOOK_SETTINGS.bookTitle}" पूरी किताब मुफ्त में Mani E-Book पर: ${pageUrl}`;
+            if (navigator.share) {
+                navigator.share({
+                    title: BOOK_SETTINGS.bookTitle,
+                    text: shareText,
+                    url: pageUrl
+                }).catch(() => {});
+            } else if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(shareText).then(() => {
+                    showManiToast('Book link copied! Share with your friends.');
+                });
+            } else {
+                showManiToast('Share link ready: ' + pageUrl);
+            }
+        }
+
+        /* ================= ZERO-ERROR AI VOICE ENGINE ================= */
+        const voiceEngine = {
+            isPlaying: false,
+            isPaused: false,
+            sentenceQueue: [],
+            currentIndex: 0,
+            sessionToken: 0,
+            keepAliveTimer: null,
+            voices: []
+        };
+
+        function loadSystemVoices() {
+            if (!('speechSynthesis' in window)) return;
+            const list = window.speechSynthesis.getVoices();
+            if (list && list.length > 0) {
+                voiceEngine.voices = list;
+            }
+        }
+
+        if ('speechSynthesis' in window) {
+            loadSystemVoices();
+            window.speechSynthesis.onvoiceschanged = loadSystemVoices;
+        }
+
+        function detectTextLanguage(text) {
+            const hindiChars = text.match(/[\u0900-\u097F]/g) || [];
+            const englishChars = text.match(/[A-Za-z]/g) || [];
+            return hindiChars.length >= englishChars.length ? 'hi-IN' : 'en-IN';
+        }
+
+        function getBestVoiceForLang(langCode) {
+            if (!voiceEngine.voices || voiceEngine.voices.length === 0) {
+                loadSystemVoices();
+            }
+            const voices = voiceEngine.voices || [];
+            if (voices.length === 0) return null;
+
+            const isHindi = langCode.startsWith('hi');
+            const preferredNames = isHindi
+                ? ['natural', 'neural', 'swara', 'madhur', 'google हिन्दी', 'google hindi', 'hindi', 'hi-in', 'lekha', 'hemant', 'kalpana']
+                : ['natural', 'neural', 'aria', 'jenny', 'guy', 'neerja', 'prabhat', 'google uk english', 'google us english', 'samantha', 'daniel', 'en-in', 'en-us', 'en-gb'];
+
+            for (const kw of preferredNames) {
+                const match = voices.find(v => {
+                    const nameLow = (v.name || '').toLowerCase();
+                    const langLow = (v.lang || '').toLowerCase();
+                    const langOk = isHindi ? langLow.startsWith('hi') : langLow.startsWith('en');
+                    return langOk && nameLow.includes(kw);
+                });
+                if (match) return match;
+            }
+
+            const fallback = voices.find(v => (v.lang || '').toLowerCase().startsWith(isHindi ? 'hi' : 'en'));
+            return fallback || voices[0];
+        }
+
+        function buildSentenceQueue() {
+            const queue = [];
+            for (const block of formattedBlocks) {
+                const cleaned = block.text
+                    .replace(/[—–]+/g, ', ')
+                    .replace(/\s+/g, ' ')
+                    .trim();
+                if (!cleaned) continue;
+
+                const sentences = cleaned.match(/[^।.!?]+[।.!?]*|[^।.!?]+$/g) || [cleaned];
+                for (let s of sentences) {
+                    s = s.trim();
+                    if (!s) continue;
+                    if (s.length <= 155) {
+                        queue.push({ text: s, blockIndex: block.index });
+                    } else {
+                        const parts = s.split(/([,;:])/);
+                        let buf = '';
+                        for (const p of parts) {
+                            if ((buf + p).length > 155 && buf.trim().length > 0) {
+                                queue.push({ text: buf.trim(), blockIndex: block.index });
+                                buf = p;
+                            } else {
+                                buf += p;
+                            }
+                        }
+                        if (buf.trim()) {
+                            queue.push({ text: buf.trim(), blockIndex: block.index });
+                        }
+                    }
+                }
+            }
+            return queue;
+        }
+
+        function highlightCurrentBlock(blockIndex) {
+            document.querySelectorAll('.speaking-now').forEach(el => el.classList.remove('speaking-now'));
+            if (blockIndex === null || blockIndex === undefined) return;
+            const block = formattedBlocks[blockIndex];
+            if (block && block.element) {
+                block.element.classList.add('speaking-now');
+                const rect = block.element.getBoundingClientRect();
+                const inView = rect.top >= 90 && rect.bottom <= (window.innerHeight - 60);
+                if (!inView) {
+                    block.element.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+            }
+        }
+
+        function updateAIVoiceUI() {
+            const btn = document.getElementById('aiVoiceToggleBtn');
+            const icon = document.getElementById('aiVoiceIcon');
+            const label = document.getElementById('aiVoiceLabel');
+            const wave = document.getElementById('aiAudioWave');
+            const stopBtn = document.getElementById('aiVoiceStopBtn');
+            const statusText = document.getElementById('aiVoiceStatus');
+
+            if (!btn) return;
+
+            btn.classList.remove('playing', 'paused');
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                btn.classList.add('playing');
+                icon.className = 'fa-solid fa-pause';
+                label.textContent = 'Pause Voice';
+                wave.classList.add('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Reading aloud...';
+            } else if (voiceEngine.isPlaying && voiceEngine.isPaused) {
+                btn.classList.add('paused');
+                icon.className = 'fa-solid fa-play';
+                label.textContent = 'Resume Voice';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Paused (Click Resume to continue)';
+            } else {
+                icon.className = 'fa-solid fa-volume-high';
+                label.textContent = 'Listen E-Book';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'none';
+                if (statusText) statusText.textContent = 'Listen Hindi & English Voice';
+            }
+        }
+
+        function startKeepAlive() {
+            stopKeepAlive();
+            voiceEngine.keepAliveTimer = setInterval(() => {
+                if (voiceEngine.isPlaying && !voiceEngine.isPaused && 'speechSynthesis' in window) {
+                    if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+                        window.speechSynthesis.pause();
+                        window.speechSynthesis.resume();
+                    }
+                }
+            }, 8500);
+        }
+
+        function stopKeepAlive() {
+            if (voiceEngine.keepAliveTimer) {
+                clearInterval(voiceEngine.keepAliveTimer);
+                voiceEngine.keepAliveTimer = null;
+            }
+        }
+
+        function cancelSpeechSynthesis() {
+            voiceEngine.sessionToken++;
+            stopKeepAlive();
+            if ('speechSynthesis' in window) {
+                try {
+                    window.speechSynthesis.cancel();
+                } catch (e) {}
+            }
+        }
+
+        function speakFromCurrentIndex(token) {
+            if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+
+            if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                stopAIVoice(false);
+                showManiToast('Complete E-Book Audio Finished');
+                return;
+            }
+
+            const item = voiceEngine.sentenceQueue[voiceEngine.currentIndex];
+            highlightCurrentBlock(item.blockIndex);
+
+            const langCode = detectTextLanguage(item.text);
+            const utterance = new SpeechSynthesisUtterance(item.text);
+            const selectedVoice = getBestVoiceForLang(langCode);
+
+            if (selectedVoice) {
+                utterance.voice = selectedVoice;
+                utterance.lang = selectedVoice.lang || langCode;
+            } else {
+                utterance.lang = langCode;
+            }
+
+            const rateSelect = document.getElementById('aiVoiceRateSelect');
+            utterance.rate = rateSelect ? parseFloat(rateSelect.value) || 1.0 : 1.0;
+            utterance.pitch = 1.0;
+            utterance.volume = 1.0;
+
+            utterance.onend = function () {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                voiceEngine.currentIndex++;
+                speakFromCurrentIndex(token);
+            };
+
+            utterance.onerror = function (event) {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                if (event && (event.error === 'interrupted' || event.error === 'canceled')) return;
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 120);
+            };
+
+            try {
+                window.speechSynthesis.speak(utterance);
+            } catch (e) {
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 150);
+            }
+        }
+
+        function toggleAIVoice() {
+            if (!('speechSynthesis' in window)) {
+                showManiToast('आपके ब्राउज़र में AI Voice उपलब्ध नहीं है।');
+                return;
+            }
+
+            if (!voiceEngine.isPlaying) {
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    voiceEngine.sentenceQueue = buildSentenceQueue();
+                }
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    showManiToast('पढ़ने के लिए कोई कंटेंट नहीं मिला।');
+                    return;
+                }
+                if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                    voiceEngine.currentIndex = 0;
+                }
+
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                voiceEngine.isPlaying = true;
+                voiceEngine.isPaused = false;
+                updateAIVoiceUI();
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+                showManiToast('Start Reading');
+                return;
+            }
+
+            if (!voiceEngine.isPaused) {
+                voiceEngine.isPaused = true;
+                cancelSpeechSynthesis();
+                updateAIVoiceUI();
+                showManiToast('Pause Reading');
+                return;
+            }
+
+            voiceEngine.isPaused = false;
+            const token = ++voiceEngine.sessionToken;
+            updateAIVoiceUI();
+            startKeepAlive();
+            speakFromCurrentIndex(token);
+            showManiToast('Start Again Reading');
+        }
+
+        function changeAIVoiceSpeed() {
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+            }
+        }
+
+        function stopAIVoice(showMsg) {
+            cancelSpeechSynthesis();
+            voiceEngine.isPlaying = false;
+            voiceEngine.isPaused = false;
+            voiceEngine.currentIndex = 0;
+            highlightCurrentBlock(null);
+            updateAIVoiceUI();
+            if (showMsg) {
+                showManiToast('Stop Reading');
+            }
+        }
+
+        window.addEventListener('beforeunload', () => {
+            cancelSpeechSynthesis();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeMobileNav();
+                closeSavedShelf();
+            }
+        });
+
+        /* ================= STRICT SECURITY ================= */
+        (function enforceStrictSecurity() {
+            document.addEventListener('contextmenu', function (e) {
+                e.preventDefault();
+                return false;
+            }, { capture: true });
+
+            ['copy', 'cut', 'dragstart', 'drop', 'dragover', 'selectstart'].forEach(function (evt) {
+                document.addEventListener(evt, function (e) {
+                    e.preventDefault();
+                    return false;
+                }, { capture: true });
+            });
+
+            document.addEventListener('keydown', function (e) {
+                const key = (e.key || '').toLowerCase();
+                const ctrlOrMeta = e.ctrlKey || e.metaKey;
+
+                if (e.key === 'F12' || e.keyCode === 123) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && e.shiftKey && ['i', 'j', 'c', 'k', 'm'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && ['u', 's', 'p', 'c', 'x', 'a', '+', '-', '=', '_', '0'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+            }, { capture: true });
+
+            window.addEventListener('wheel', function (e) {
+                if (e.ctrlKey || e.metaKey) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+
+            ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (gEvt) {
+                document.addEventListener(gEvt, function (e) {
+                    e.preventDefault();
+                }, { passive: false, capture: true });
+            });
+
+            document.addEventListener('touchmove', function (e) {
+                if (e.touches && e.touches.length > 1) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+        })();
+    </script>
+</body>
+</html>
