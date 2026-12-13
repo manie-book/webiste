@@ -1,0 +1,2605 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Mani E-Book — Read Full Digital Book Online">
+    <meta name="author" content="Mani E-Book">
+    <title>Mani E-Book</title>
+
+    <!-- Website Favicon Icon -->
+    <link rel="icon" type="image/jpeg" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+    <link rel="apple-touch-icon" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- =========================================================================
+         YAHAN SE EK HI JAGAH PAR BOOK TITLE AUR VIEWS BADLEIN (SIRF YAHI EDIT KAREIN)
+         ========================================================================= -->
+    <script>
+        const BOOK_SETTINGS = {
+            bookTitle: "When Love Stayed Till the End",   // <-- Book Title yahan badlein
+            bookViews: "32K",                        // <-- Views yahan badlein (jaise "250K" ya "1.2M")
+            coverImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNr5383ulUBhDpqRe_LAgxXpgpsrvOD2XsC2kS3RwwnTREI0f_fuKrWhyeuuUpcs1DSUCY5M011NMAd_NojYjN0DzSJq7OoXJ86FncYv_Y197UlPd-sku6ltVrQEbZh49DVr6gD4WkkdXnFaEcnF1muxKbi66akjcVwnh1arjkX-jJBGPs8XECLkAkkpH5/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg",
+            headerBannerUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0abkHZK3GUaez6mw3pOI7LBx62_3ygUasiWWg0lxcjqzSXCwqlXwflBcPvo30bzIJTX5slboY2LFtcqW-0b6vrvIDlBSsFSlT8nuTpf11u7GK_uFqx1KYzcAEK0aFC9FxOb95j6EwrfuAvOkFyep_OWRGWJLyCjosEfK89LzK9_wuZvbx1t00-aeXtiRm/s1600/start.jpg",
+            siteLogoUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipa2JUqgSdfGTpJvsbhv3CLA1a_r4ReqpLK3Np6aKsQIePitUtvcLnunyfpVeOg5Enuu9LiVwHsuX4hWeq_bokbSE3aB5SHxcWEId95mIul4-Rn_daTv7aInRcR-PP3eKcbnjeDM3qR5OOVAnHp2hX47ZmYfr3kgPd7CEjSyf6DGUb17pVWpPy7i7JLxQ3/s1600/Add%20a%20heading.png"
+        };
+    </script>
+
+    <style>
+        /* ================= GLOBAL RESET & STRICT SECURITY LOCK ================= */
+        :root {
+            --primary-navy: #1e3a8a;
+            --primary-blue: #2563eb;
+            --accent-orange: #f17329;
+            --accent-gold: #d97706;
+            --surface-bg: #f1f5f9;
+            --text-dark: #0f172a;
+            --text-muted: #475569;
+            --footer-red: #d32f2f;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Segoe UI', sans-serif;
+            background-color: var(--surface-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+            touch-action: pan-x pan-y !important;
+            -ms-touch-action: pan-x pan-y !important;
+            -webkit-text-size-adjust: 100% !important;
+            -webkit-user-select: none !important;
+            -moz-user-select: none !important;
+            -ms-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+        }
+
+        img, svg {
+            max-width: 100%;
+            display: block;
+            -webkit-user-drag: none !important;
+            user-drag: none !important;
+            -webkit-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+            pointer-events: none !important;
+        }
+
+        /* ================= 1. TOP UTILITY BAR (DATE & TIME) ================= */
+        .top-utility-bar {
+            width: 100%;
+            background: linear-gradient(90deg, #0f172a 0%, #1e3a8a 100%);
+            color: #ffffff;
+            padding: 8px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12.5px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .utility-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #e2e8f0;
+        }
+
+        .utility-badge {
+            background: rgba(241, 115, 41, 0.22);
+            border: 1px solid rgba(241, 115, 41, 0.55);
+            color: #fdba74;
+            padding: 2px 10px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 11px;
+        }
+
+        .top-utility-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 600;
+        }
+
+        /* ================= 2. MAIN STICKY HEADER ================= */
+        .main-header {
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+            position: sticky;
+            top: 0;
+            z-index: 9990;
+        }
+
+        .header-inner {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 8px 22px;
+            min-height: 64px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .site-logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .site-logo img {
+            height: 46px;
+            width: auto;
+            border-radius: 6px;
+            object-fit: contain;
+        }
+
+        .nav-right-group {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-left: auto;
+        }
+
+        .navbar-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            list-style: none;
+        }
+
+        .navbar-links a {
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 600;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+
+        .navbar-links a:hover {
+            color: var(--accent-orange);
+        }
+
+        .saved-shelf-btn {
+            background: #eff6ff;
+            color: var(--primary-navy);
+            border: 1px solid #bfdbfe;
+            padding: 8px 13px;
+            border-radius: 999px;
+            font-size: 12.5px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            white-space: nowrap;
+            transition: all 0.2s;
+        }
+
+        .saved-shelf-btn:hover {
+            background: var(--primary-navy);
+            color: #ffffff;
+        }
+
+        .saved-count-pill {
+            background: var(--accent-orange);
+            color: #fff;
+            font-size: 11px;
+            padding: 1px 7px;
+            border-radius: 999px;
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 23px;
+            color: #1e293b;
+            cursor: pointer;
+        }
+
+        .mobile-nav-close-row { display: none; }
+
+        /* ================= 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE ================= */
+        .full-bleed-header-banner {
+            width: 100vw;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: linear-gradient(90deg, #1b100a 0%, #2d1a10 50%, #1b100a 100%);
+            line-height: 0;
+            position: relative;
+        }
+
+        .full-bleed-header-banner img {
+            width: 100%;
+            height: clamp(82px, 21vw, 300px);
+            max-height: 300px;
+            object-fit: fill;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .full-bleed-header-banner img {
+                width: 100%;
+                height: clamp(78px, 21vw, 155px);
+                max-height: 155px;
+                object-fit: fill;
+                display: block;
+            }
+        }
+
+        /* ================= 4. FULL-SCREEN BORDERED CONTENT READER CONTAINER ================= */
+        .reader-main-wrapper {
+            width: 100%;
+            padding: 18px 18px 28px 18px;
+        }
+
+        .reader-border-box {
+            width: 100%;
+            background: #ffffff;
+            color: #0f172a;
+            border: 2px solid #cbd5e1;
+            border-radius: 14px;
+            box-shadow: 0 10px 32px rgba(15, 23, 42, 0.08);
+            overflow: hidden;
+            transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+        }
+
+        .reader-border-box.theme-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .reader-border-box.theme-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .reader-border-box.theme-dark {
+            background-color: #0f172a;
+            color: #f1f5f9;
+            border-color: #334155;
+        }
+
+        /* ================= TOP BAR ABOVE TEXT: AI VOICE + THEME BOXES ================= */
+        .reader-controls-bar {
+            width: 100%;
+            padding: 14px 24px;
+            background: rgba(15, 23, 42, 0.04);
+            border-bottom: 1.5px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .reader-border-box.theme-cream .reader-controls-bar {
+            background: rgba(180, 145, 85, 0.12);
+            border-bottom-color: rgba(180, 145, 85, 0.35);
+        }
+
+        .reader-border-box.theme-dark .reader-controls-bar {
+            background: #1e293b;
+            border-bottom-color: #334155;
+        }
+
+        .ai-voice-toolbar {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .ai-voice-btn {
+            background: linear-gradient(135deg, #f17329 0%, #ea580c 100%);
+            color: #ffffff;
+            border: none;
+            padding: 9px 18px;
+            border-radius: 8px;
+            font-size: 13.5px;
+            font-weight: 800;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(234, 88, 12, 0.28);
+            transition: transform 0.15s ease, background 0.2s ease;
+        }
+
+        .ai-voice-btn:hover { transform: translateY(-1px); }
+
+        .ai-voice-btn.playing {
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            box-shadow: 0 4px 12px rgba(22, 163, 74, 0.32);
+        }
+
+        .ai-voice-btn.paused {
+            background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.32);
+        }
+
+        .ai-voice-stop-btn {
+            background: #dc2626;
+            color: #ffffff;
+            border: none;
+            padding: 9px 13px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .ai-voice-stop-btn:hover { background: #b91c1c; }
+
+        .ai-speed-select {
+            background: #ffffff;
+            color: #0f172a;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .ai-speed-select {
+            background: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        .ai-audio-wave {
+            display: none;
+            align-items: flex-end;
+            gap: 3px;
+            height: 16px;
+            padding: 0 4px;
+        }
+
+        .ai-audio-wave.active { display: inline-flex; }
+
+        .ai-audio-wave span {
+            width: 3px;
+            height: 100%;
+            background: #16a34a;
+            border-radius: 2px;
+            animation: audioWaveBounce 0.7s ease-in-out infinite;
+        }
+
+        .ai-audio-wave span:nth-child(2) { animation-delay: 0.15s; }
+        .ai-audio-wave span:nth-child(3) { animation-delay: 0.3s; }
+
+        @keyframes audioWaveBounce {
+            0%, 100% { height: 4px; }
+            50% { height: 16px; }
+        }
+
+        .ai-voice-status-text {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #475569;
+        }
+
+        .reader-border-box.theme-dark .ai-voice-status-text { color: #cbd5e1; }
+
+        .theme-switcher-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .desktop-theme-boxes {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .theme-box-btn {
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+            border: 2px solid transparent;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+        }
+
+        .theme-box-btn:hover { transform: translateY(-1px); }
+
+        .theme-box-btn.box-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .theme-box-btn.box-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .theme-box-btn.box-dark {
+            background-color: #0f172a;
+            color: #ffffff;
+            border-color: #475569;
+        }
+
+        .theme-box-btn.active-theme {
+            border-color: var(--accent-orange) !important;
+            box-shadow: 0 0 0 2px rgba(241, 115, 41, 0.28);
+        }
+
+        .mobile-theme-dropdown {
+            display: none;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            border: 1.5px solid #cbd5e1;
+            background-color: #ffffff;
+            color: #0f172a;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .mobile-theme-dropdown {
+            background-color: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        /* ================= FORMATTED STORY CONTENT AREA ================= */
+        .story-content-area {
+            width: 100%;
+            padding: 28px 34px 36px 34px;
+            text-align: left !important;
+            font-size: 18.5px;
+            line-height: 1.85;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        .story-book-header {
+            text-align: left;
+            padding-bottom: 18px;
+            margin-bottom: 24px;
+            border-bottom: 2px solid rgba(148, 163, 184, 0.35);
+        }
+
+        .story-book-title {
+            font-size: clamp(24px, 3vw, 34px);
+            font-weight: 800;
+            color: var(--primary-navy);
+            line-height: 1.3;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-book-title { color: #fde68a; }
+
+        .story-book-meta {
+            margin-top: 6px;
+            font-size: 13.5px;
+            font-weight: 700;
+            opacity: 0.78;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .story-chapter-heading {
+            font-size: clamp(20px, 2.4vw, 25px);
+            font-weight: 800;
+            color: #b45309;
+            margin-top: 34px;
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 1.5px solid rgba(217, 119, 6, 0.35);
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-chapter-heading {
+            color: #fbbf24;
+            border-bottom-color: rgba(251, 191, 36, 0.35);
+        }
+
+        .story-sub-heading {
+            font-size: clamp(17.5px, 2vw, 20.5px);
+            font-weight: 800;
+            color: #1e3a8a;
+            margin-top: 24px;
+            margin-bottom: 10px;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-sub-heading { color: #93c5fd; }
+
+        .story-divider {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(148, 163, 184, 0.6), rgba(148, 163, 184, 0.1));
+            margin: 26px 0;
+        }
+
+        .story-paragraph {
+            margin-bottom: 14px;
+            text-align: left !important;
+            font-weight: 400;
+            padding: 3px 6px;
+            border-radius: 6px;
+            transition: background-color 0.2s ease;
+        }
+
+        .story-paragraph.dialogue-line { font-weight: 400; }
+
+        .story-paragraph.speaking-now,
+        .story-chapter-heading.speaking-now,
+        .story-sub-heading.speaking-now {
+            background-color: rgba(241, 115, 41, 0.16);
+            box-shadow: -3px 0 0 #f17329;
+        }
+
+        .reader-border-box.theme-dark .story-paragraph.speaking-now,
+        .reader-border-box.theme-dark .story-chapter-heading.speaking-now,
+        .reader-border-box.theme-dark .story-sub-heading.speaking-now {
+            background-color: rgba(251, 191, 36, 0.18);
+            box-shadow: -3px 0 0 #fbbf24;
+        }
+
+        .story-end-bar {
+            margin-top: 32px;
+            padding-top: 20px;
+            border-top: 2px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            text-align: left;
+        }
+
+        .story-share-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 11px 22px;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(22, 163, 74, 0.28);
+        }
+
+        .story-share-btn:hover { opacity: 0.94; }
+
+        /* ================= SAVED SHELF MODAL ================= */
+        .lib-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.82);
+            backdrop-filter: blur(6px);
+            z-index: 99995;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+        }
+
+        .lib-popup {
+            background: #ffffff;
+            width: 95%;
+            max-width: 520px;
+            padding: 24px;
+            border-radius: 16px;
+            position: relative;
+            text-align: center;
+            max-height: 82vh;
+            overflow-y: auto;
+        }
+
+        .lib-close {
+            position: absolute;
+            top: 10px;
+            right: 16px;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* ================= FOOTER ================= */
+        .site-footer {
+            width: 100%;
+            background-color: var(--footer-red);
+            color: #ffffff;
+            text-align: center;
+            padding: 26px 16px;
+            margin-top: 20px;
+            font-size: 14.5px;
+            font-weight: 600;
+        }
+
+        .site-footer p {
+            margin: 4px 0;
+            color: #ffffff;
+        }
+
+        .mani-toast {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%) translateY(90px);
+            background: #0f172a;
+            color: #ffffff;
+            padding: 11px 20px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 700;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+            z-index: 999999;
+            opacity: 0;
+            transition: transform 0.35s ease, opacity 0.35s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .mani-toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+
+        @media (max-width: 768px) {
+            .utility-left { display: none; }
+            .top-utility-bar { justify-content: center; padding: 7px 12px; }
+            .header-inner { padding: 7px 12px; min-height: 56px; }
+            .site-logo img { height: 38px; }
+            .mobile-menu-toggle { display: inline-flex; position: relative; z-index: 10051; }
+
+            .navbar-links {
+                display: none;
+                position: fixed !important;
+                inset: 0 !important;
+                width: 100vw !important;
+                height: 100dvh !important;
+                background: rgba(5, 8, 15, 0.96) !important;
+                backdrop-filter: blur(14px);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 22px;
+                z-index: 10050 !important;
+            }
+            .navbar-links.open { display: flex !important; }
+            .navbar-links li a { color: #ffffff !important; font-size: 22px !important; font-weight: 800; }
+            .mobile-nav-close-row {
+                display: block !important;
+                position: absolute;
+                top: 16px;
+                right: 20px;
+            }
+            .mobile-nav-close {
+                background: none;
+                border: none;
+                color: #ffffff;
+                font-size: 34px;
+                cursor: pointer;
+            }
+
+            .reader-main-wrapper { padding: 10px 10px 20px 10px; }
+            .reader-border-box { border-radius: 10px; }
+            .reader-controls-bar { padding: 10px 12px; gap: 8px; }
+            .desktop-theme-boxes { display: none !important; }
+            .mobile-theme-dropdown { display: inline-block !important; }
+            .ai-voice-btn { padding: 8px 12px; font-size: 12.5px; }
+            .ai-speed-select { padding: 7px 8px; font-size: 12px; }
+            .story-content-area { padding: 18px 16px 26px 16px; font-size: 16.5px; line-height: 1.78; }
+        }
+    </style>
+</head>
+<body>
+
+    <script type="text/plain" id="rawBookStoryText">
+
+
+
+
+
+
+
+
+Introduction
+
+
+
+This is not a story about perfect love.
+
+It is a story about honest love.
+
+
+
+It begins without promises and ends without hatred. Between those two points live moments of silence, closeness, fear, hope, and loss. This book is for those who have loved deeply but quietly, who stayed longer than they should have, and who learned that sometimes love is real—even when it does not last.
+
+
+
+Aarav and Anaya are not extraordinary people. They do not fight loudly or love dramatically. They choose understanding over chaos, patience over possession, and dignity over desperation. Their story reflects the kind of love many feel but rarely speak about—the love that grows slowly, fades painfully, and remains gently in memory.
+
+
+
+This book does not ask you to believe in forever.
+
+It asks you to believe in truth.
+
+
+
+Because sometimes, two people do everything right, yet still end up apart. And sometimes, love’s greatest achievement is not staying together—but changing us forever.
+
+
+
+This is a story of love that stayed, even when the people could not.
+
+
+
+Welcome to When Love Stayed Till the End.
+
+
+_________________________________________________
+
+About the Author
+
+
+
+Neelam Singh is not just the author of this book—she is its quiet soul.
+
+
+
+She writes from a place where emotions are felt deeply and expressed honestly. Her words are shaped by observation, silence, and the unspoken truths of human relationships. Neelam believes that love does not always need grand endings or perfect outcomes to be real; sometimes, its deepest impact lies in what it leaves behind.
+
+
+
+When Love Stayed Till the End is a reflection of her understanding of emotional connections—how they begin softly, grow sincerely, and sometimes end without bitterness, yet with lasting meaning. Through simple language and profound emotion, she captures the kind of love many live but few dare to put into words.
+
+
+
+For Neelam Singh, writing is not about telling stories—it is about sharing feelings that readers may recognize as their own.
+
+
+
+This book is her voice, written gently, honestly, and from the heart.
+
+_________________________________________________
+
+Chapter 1 – The First Meeting
+
+
+
+It was not a day marked by destiny, nor was it announced by signs or sudden miracles. It was an ordinary day—quiet, careless, almost invisible in the calendar of life. Yet, sometimes, the most ordinary days carry the weight of an entire lifetime.
+
+
+
+The sky that morning was pale, undecided between sunshine and clouds. The air held a softness, as if it too was waiting for something it could not name. People moved around with their usual rush—faces buried in phones, minds occupied with responsibilities, hearts closed to anything unexpected. Among them was Aarav, walking without urgency, carrying more thoughts than purpose.
+
+
+
+Aarav had always believed that life was something to be endured rather than celebrated. He was not unhappy, but he wasn’t happy either. Somewhere between ambition and exhaustion, he had learned how to exist without asking for more. Love, to him, was a word often misused—spoken too easily, promised too quickly, broken too casually. He had seen enough endings to stop believing in beginnings.
+
+
+
+He stopped at a small café near the corner of the street, not because he wanted coffee, but because he wanted stillness. The café was modest—wooden chairs, slightly chipped tables, soft music humming in the background. It was the kind of place where people came to be alone without feeling lonely.
+
+
+
+He chose a table near the window. Outside, life passed by in fragments—laughter, arguments, hurried footsteps, unfinished conversations. Inside, time slowed down.
+
+
+
+That was when she walked in.
+
+
+
+There was nothing dramatic about her entrance. No sudden silence, no turning heads, no cinematic pause. And yet, something shifted. Not in the room—but in him.
+
+
+
+Her name was Anaya, though he did not know that yet. She walked with quiet confidence, the kind that comes from self-awareness rather than attention. Her eyes carried a softness, as if she observed the world gently, without judgment. She wasn’t trying to impress anyone. She wasn’t trying to be noticed. She simply existed—and somehow, that was enough.
+
+
+
+She ordered coffee and looked around for a place to sit. The café was nearly full. Her eyes briefly met Aarav’s, and for a second—a brief, fragile second—time hesitated.
+
+
+
+He looked away first.
+
+
+
+Not because he was uninterested, but because something about that glance unsettled him. It felt intrusive, like someone had read a chapter of his life he had never shared. He stared at the cup in front of him, pretending to be occupied, pretending to be unaffected.
+
+
+
+Anaya took the seat at the table beside his.
+
+
+
+Silence returned, but it was no longer empty. It carried presence.
+
+
+
+A few minutes passed. Neither spoke. The music continued. Cups clinked. Pages turned. Life went on. And yet, there was a strange awareness between them—an unspoken acknowledgment that two strangers were sharing the same moment without knowing why it felt important.
+
+
+
+Aarav noticed small things. The way she stirred her coffee absentmindedly. The way her brows furrowed slightly as she read something on her phone. The way she smiled—not wide, not loud—but as if the smile belonged only to her.
+
+
+
+He told himself it meant nothing.
+
+
+
+Anaya noticed things too. The tired calm in his eyes. The way he sat as if he carried invisible weight. The way his fingers traced the rim of the cup, lost in thought. She sensed a quiet sadness in him—not loud enough to demand attention, but deep enough to be real.
+
+
+
+She told herself it was none of her concern.
+
+
+
+The waiter accidentally spilled a little coffee near Aarav’s table, breaking the fragile bubble of silence.
+
+
+
+“I’m so sorry, sir,” the waiter said hurriedly.
+
+
+
+“It’s okay,” Aarav replied softly.
+
+
+
+Anaya looked up. “Are you sure it didn’t burn you?” she asked, her voice gentle.
+
+
+
+He looked at her then. Really looked at her.
+
+
+
+“No,” he said, after a pause. “I’m fine.”
+
+
+
+She smiled politely. “That’s good.”
+
+
+
+That was it. Just three words.
+
+
+
+And yet, something about that exchange lingered.
+
+
+
+They returned to their separate silences, but now it felt different. Less distant. Less guarded. As if a door had been left slightly open.
+
+
+
+Minutes later, Anaya stood up to leave. She hesitated for a moment, then turned toward him.
+
+
+
+“Excuse me,” she said. “Do you know if there’s a bookstore nearby?”
+
+
+
+Aarav blinked, surprised—not by the question, but by the sudden inclusion.
+
+
+
+“Yes,” he said. “There’s one two streets down.”
+
+
+
+“Thank you,” she replied. “I’ve been looking for it.”
+
+
+
+He nodded. She turned to leave.
+
+
+
+And then, without thinking, he added, “It’s a good one. Quiet. You’ll like it.”
+
+
+
+She paused, glanced back, and smiled again. This time, the smile stayed a second longer.
+
+
+
+“Then I’m glad I asked,” she said.
+
+
+
+And she walked out.
+
+
+
+The door closed softly behind her.
+
+
+
+Aarav sat still, staring at nothing. The café returned to normal, but something inside him had shifted—subtly, quietly, undeniably.
+
+
+
+He finished his coffee and left soon after, unaware that the simplicity of that moment would echo in his life far longer than he could imagine.
+
+
+
+Across the street, Anaya walked slowly, her thoughts strangely unsettled. She didn’t know why she felt lighter, or why a simple conversation had stayed with her. She dismissed it as coincidence, as curiosity, as nothing worth naming.
+
+
+
+Neither of them knew that this was not just a meeting.
+
+
+
+It was the beginning of a story neither of them was prepared for.
+
+
+
+A story where love would grow silently, endure deeply, and end painfully.
+
+
+
+But for now, it was just a moment.
+
+
+
+Two strangers.
+
+One shared silence.
+
+And a feeling neither dared to understand yet.
+
+_________________________________________________
+
+Chapter 2 – Growing Closer
+
+
+
+Days passed, quietly and without announcement, yet something from that morning refused to fade. Aarav returned to his routines—work, evenings, silence—but the stillness no longer felt complete. Somewhere between thoughts and pauses, a presence lingered. He did not attach a name to it. He simply noticed that his mind often returned to a small café, a gentle voice, and a smile that had stayed a second longer than necessary.
+
+
+
+He told himself it was nothing.
+
+
+
+Anaya, too, returned to her days. She immersed herself in her responsibilities, her books, her careful independence. Still, she found herself walking slower near cafés, glancing into bookstores, half-expecting familiarity where none was promised. She told herself she was imagining things. Life was full of passing moments. Not all of them needed meaning.
+
+
+
+A week later, the city repeated itself.
+
+
+
+The same café. The same soft music. The same window seat.
+
+
+
+Aarav noticed her the moment she walked in. This time, he did not look away.
+
+
+
+Anaya saw him too. There was a flicker of recognition, brief but undeniable. Her steps slowed—not intentionally, not consciously—but enough to betray something unplanned.
+
+
+
+She ordered coffee again. When she turned, there were empty tables. Still, she walked toward his.
+
+
+
+“Do you mind if I sit here?” she asked.
+
+
+
+He shook his head. “Not at all.”
+
+
+
+The chair scraped softly as she sat. Silence followed—but it was no longer unfamiliar. It felt like a continuation, not a beginning.
+
+
+
+“I found the bookstore,” she said after a moment.
+
+
+
+He smiled slightly. “Did you like it?”
+
+
+
+“Yes,” she replied. “It felt… peaceful.”
+
+
+
+“I thought you might.”
+
+
+
+They exchanged a quiet smile. No rush. No pressure.
+
+
+
+“I’m Aarav,” he said, as if the name had been waiting for the right moment.
+
+
+
+“Anaya,” she replied.
+
+
+
+Names changed things. They always did.
+
+
+
+Conversation followed, gently at first. Safe topics. Books. The city. Small observations about life. Nothing too personal. Nothing too revealing. Yet, even in restraint, something connected. They listened—not to respond, but to understand.
+
+
+
+Aarav discovered that Anaya loved words—not just reading them, but feeling them. She believed stories were mirrors, showing us parts of ourselves we often avoided. Anaya learned that Aarav preferred silence to noise, depth to display. He spoke carefully, as if words were promises he did not give lightly.
+
+
+
+Time moved unnoticed.
+
+
+
+Coffee turned cold. Afternoon slipped into evening. The café lights softened. Still, neither seemed eager to leave.
+
+
+
+“Do you ever feel,” Anaya said slowly, “that some people enter your life quietly, but leave a loud impact?”
+
+
+
+Aarav looked at her, thoughtful. “Yes,” he said. “And I think that’s why we remember them.”
+
+
+
+She nodded. “Even if they don’t stay.”
+
+
+
+The words hung between them—not heavy, but honest.
+
+
+
+They stood to leave together. Outside, the city glowed in the orange hush of dusk.
+
+
+
+“This was… nice,” Anaya said.
+
+
+
+“Yes,” Aarav replied. “It was.”
+
+
+
+They exchanged numbers—not with excitement, not with expectation—but with a quiet understanding that this was something worth continuing.
+
+
+
+Messages followed. Not constant. Not rushed. Thoughtful. Intentional.
+
+
+
+They spoke of ordinary things and found them meaningful. Shared songs. Exchanged lines from books. Sometimes, they spoke of nothing at all—and it still felt like something.
+
+
+
+Weeks passed.
+
+
+
+They met often—walks without destination, conversations without agenda. With each meeting, walls lowered, slowly and carefully. They began to notice each other’s absences, to anticipate each other’s presence.
+
+
+
+Aarav laughed more. Anaya listened deeper.
+
+
+
+And somewhere between shared silences and unfinished sentences, closeness grew—not loudly, not suddenly—but steadily.
+
+
+
+Neither called it love.
+
+
+
+Not yet.
+
+
+
+But both felt it.
+
+
+
+And both were quietly afraid of it.
+
+_________________________________________________
+
+Chapter 3 – Promises and Dreams
+
+
+
+There is a moment in every growing connection when comfort turns into certainty—when two people stop wondering if the other will stay and begin imagining how they will. Aarav and Anaya did not notice when they crossed that line. It happened the way sunrise does—slowly, almost invisibly, until the light was everywhere.
+
+
+
+Their conversations deepened, not by force, but by trust.
+
+
+
+Late evenings turned into long phone calls. Short messages grew into paragraphs. Silence, when it came, no longer felt like distance; it felt like rest. They learned each other’s rhythms—the hours when Aarav became quiet, the moments when Anaya needed reassurance without asking for it.
+
+
+
+One evening, they sat on a park bench, watching the sky darken.
+
+
+
+“Do you ever think about the future?” Anaya asked.
+
+
+
+Aarav hesitated. “I used to avoid it,” he said honestly. “It felt uncertain. Fragile.”
+
+
+
+“And now?”
+
+
+
+“And now,” he replied, looking ahead, “I think about it more than I admit.”
+
+
+
+She smiled softly. “That’s strange,” she said. “I used to plan everything. Now I just… feel.”
+
+
+
+They shared a quiet laugh, the kind born from recognition.
+
+
+
+Dreams began to surface—not as promises yet, but as possibilities. Anaya spoke of a life surrounded by books, of writing without fear, of building something meaningful even if it was small. Aarav spoke of stability, of peace, of wanting a life where mornings didn’t feel heavy and nights didn’t feel empty.
+
+
+
+“I don’t want a perfect life,” he said. “Just a true one.”
+
+
+
+Anaya looked at him then, really looked at him. “Truth is rare,” she said. “But when it’s there, you feel it.”
+
+
+
+They started making plans—not dates, but ideas. Cities they wanted to see. Cafés they imagined sitting in years from now. Ordinary futures made extraordinary by the thought of togetherness.
+
+
+
+One night, as rain tapped against the window, Anaya said softly, “Do you believe love needs promises?”
+
+
+
+Aarav thought for a long moment. “I believe love is a promise,” he said. “Even when it’s not spoken.”
+
+
+
+She reached for his hand. It felt natural. Necessary.
+
+
+
+“I don’t want grand words,” she said. “I just want honesty.”
+
+
+
+“You’ll always have that,” he replied. And he meant it.
+
+
+
+From that day, their bond felt named, even without a label. They didn’t announce it to the world. They didn’t define it loudly. But in quiet moments, in shared glances, in unspoken understanding, they belonged to each other.
+
+
+
+They made promises without realizing it.
+
+
+
+Promises to listen.
+
+Promises to wait.
+
+Promises to choose each other, even on difficult days.
+
+
+
+And like all promises born of hope, they believed they would last forever.
+
+
+
+Neither of them knew that dreams, no matter how sincere, are sometimes written to test the heart—not to protect it.
+
+
+
+For now, though, the future felt close. Gentle. Possible.
+
+
+
+And love, still new, felt unbreakable.
+
+_________________________________________________
+
+Chapter 4 – Love in Silence
+
+
+
+Love did not arrive in their lives like a declaration. It did not ask to be announced or celebrated. It settled quietly, in pauses between words, in glances held a little longer, in comfort found without explanation. Aarav and Anaya never said I love you—not because they didn’t feel it, but because the feeling spoke more clearly than the words ever could.
+
+
+
+Their days became intertwined in subtle ways.
+
+
+
+Aarav would save lines from books, knowing Anaya would understand them better than anyone else. Anaya would send him songs without context, trusting that he would feel what she could not explain. They learned each other’s moods without asking questions, offered presence without demands.
+
+
+
+Silence became their language.
+
+
+
+They could sit together without speaking, watching the world move around them, and feel complete. There was no pressure to perform, no need to impress. Love, in its purest form, rested between them like something sacred.
+
+
+
+One afternoon, they sat in the same café where they had first met. Nothing had changed—and yet, everything had.
+
+
+
+“You know,” Anaya said quietly, “I’ve never felt so understood without having to explain myself.”
+
+
+
+Aarav nodded. “That’s because some feelings don’t need explanations. They just need acceptance.”
+
+
+
+She smiled. “With you, I don’t feel the need to be louder.”
+
+
+
+“And with you,” he replied, “I don’t feel the need to hide.”
+
+
+
+Moments like these stayed unrecorded, unnoticed by the world, yet they shaped everything. Love grew not through grand gestures, but through consistency—through showing up, through staying, through choosing each other in ordinary moments.
+
+
+
+Sometimes, fear visited quietly.
+
+
+
+Anaya would wonder if silence could last forever, if unspoken words might one day demand to be heard. Aarav would question whether peace could survive reality, whether love so gentle could withstand the weight of life.
+
+
+
+But they never voiced these doubts.
+
+
+
+They held onto the present, believing it was enough.
+
+
+
+One evening, as they walked under streetlights, Anaya slipped her hand into Aarav’s. He didn’t speak. He just tightened his grip slightly, as if to say I’m here.
+
+
+
+That was their promise.
+
+
+
+Not written.
+
+Not spoken.
+
+But deeply felt.
+
+
+
+They did not realize that silence, while beautiful, can also hide things that need to be said.
+
+
+
+And one day, those hidden words would ask for their place.
+
+
+
+But for now, love rested quietly between them—whole, gentle, and dangerously unguarded.
+
+_________________________________________________
+
+Chapter 5 – The First Distance
+
+
+
+Distance never arrives all at once. It enters slowly, disguised as tired days, missed calls, postponed meetings. It does not announce itself. It simply grows—quietly, patiently—until its presence can no longer be ignored.
+
+
+
+For Aarav and Anaya, it began without conflict.
+
+
+
+Aarav’s days grew heavier. Responsibilities tightened around him, demanding more time, more energy, more silence. He returned home exhausted, his mind crowded with thoughts he didn’t know how to share. He told himself he would talk to Anaya when things settled. He believed love would understand waiting.
+
+
+
+Anaya noticed the change before he did.
+
+
+
+Replies came later. Conversations ended sooner. Laughter felt forced, not absent, but strained. She told herself it was temporary. People get busy. Life demands attention. Love, she believed, was patient.
+
+
+
+Still, a quiet ache settled in her chest.
+
+
+
+One evening, she messaged him:
+
+Are you okay?
+
+
+
+The reply came much later:
+
+Just tired. Everything’s fine.
+
+
+
+It wasn’t the words that hurt—it was their emptiness.
+
+
+
+They met less often. When they did, something felt different. Not broken. Just… thinner. Silence, once comforting, now felt uncertain. It no longer held warmth; it held questions.
+
+
+
+“You’ve been quiet,” Anaya said gently one day.
+
+
+
+“I’m just dealing with things,” Aarav replied. “It doesn’t mean anything has changed.”
+
+
+
+She nodded, though her heart disagreed.
+
+
+
+Distance has a way of making people doubt their own feelings. Anaya began to wonder if she was asking for too much, if her need for connection was becoming a burden. Aarav, on the other hand, believed he was protecting her by not sharing his chaos.
+
+
+
+Both were wrong.
+
+
+
+Unspoken thoughts started to gather weight. Small misunderstandings remained unresolved. Not because they didn’t care—but because neither wanted to be the one to disturb what still existed.
+
+
+
+One night, after a brief call filled with pauses, Anaya sat alone, staring at her phone. For the first time, she felt lonely with him.
+
+
+
+Across the city, Aarav stared at the ceiling, realizing he missed her even when she was still there.
+
+
+
+Distance had found them.
+
+
+
+Not in miles.
+
+Not in time.
+
+But in unsaid words and delayed truths.
+
+
+
+And once distance begins, love is no longer enough on its own.
+
+
+
+It needs courage.
+
+_________________________________________________
+
+Chapter 6 – Pain Behind Smiles
+
+
+
+Pain does not always arrive as tears. Sometimes, it learns to smile.
+
+
+
+Aarav and Anaya still talked. They still met. To anyone watching, nothing seemed wrong. They laughed at familiar jokes, shared memories, sat side by side like before. But something invisible stood between them now—something fragile, something unresolved.
+
+
+
+Anaya had mastered the art of hiding.
+
+
+
+She smiled when Aarav spoke, nodded when he said everything was fine, laughed even when her heart felt heavy. She did not want to pressure him. She did not want to become a complaint in his already crowded life. So she learned to swallow her questions and call it understanding.
+
+
+
+Aarav noticed the change, but misread it.
+
+
+
+He saw her silence and assumed she was strong. He saw her patience and believed she was unaffected. He did not realize that her calm was built on restraint, not comfort.
+
+
+
+One afternoon, sitting across from him, Anaya asked, “Do you ever feel like you’re losing yourself while trying to be patient?”
+
+
+
+Aarav smiled softly. “Sometimes. But patience is part of love, isn’t it?”
+
+
+
+She smiled back.
+
+
+
+And said nothing more.
+
+
+
+That was how pain survived between them—through half-truths and gentle avoidance.
+
+
+
+At night, Anaya would replay conversations, wondering which version of herself she should be: the one who waited quietly, or the one who spoke and risked losing him. Fear kept her still.
+
+
+
+Aarav, meanwhile, carried his own weight. He wanted to protect her from his struggles, from uncertainty, from instability. He believed silence was kindness. He believed love meant shielding.
+
+
+
+Neither understood that love also means sharing the burden.
+
+
+
+They began to miss each other even while together. Moments ended sooner. Touch felt careful, as if both were afraid of asking for more than the other could give.
+
+
+
+One evening, Anaya said softly, “You don’t look at me the same way anymore.”
+
+
+
+Aarav frowned. “That’s not true.”
+
+
+
+“But it feels different,” she replied.
+
+
+
+He didn’t argue. He didn’t explain.
+
+
+
+And that hurt more than disagreement ever could.
+
+
+
+Smiles remained. Love remained. But pain learned how to live inside them—quiet, unnoticed, slowly growing.
+
+
+
+They were still together.
+
+
+
+But for the first time, both felt alone.
+
+_________________________________________________
+
+Chapter 7 – Love Tested by Time
+
+
+
+Time does not test love with sudden storms. It tests it with waiting.
+
+
+
+Days stretched longer between conversations. Weeks passed with unfinished sentences and postponed plans. Aarav and Anaya still held on to each other, but now it felt like holding something fragile—afraid that one wrong movement might cause it to shatter.
+
+
+
+Anaya began counting moments. Not dates, not anniversaries—but pauses. How long it took for him to reply. How often she was the one to reach out. She hated herself for noticing, yet she couldn’t stop. Love had turned into vigilance.
+
+
+
+Aarav felt the pressure even without words. He sensed her expectations, her quiet disappointment, her patience wearing thin. And yet, instead of stepping closer, he stepped inward. He told himself he needed time—to fix things, to become better, to return when he had more to offer.
+
+
+
+Time, however, is rarely kind to uncertainty.
+
+
+
+They met after weeks apart. The familiarity was there, but it felt cautious. Conversations stumbled. Smiles appeared late.
+
+
+
+“I miss how things were,” Anaya said finally.
+
+
+
+“So do I,” Aarav replied.
+
+
+
+“Then why are we letting this happen?”
+
+
+
+He looked away. “I don’t know how to give you what you deserve right now.”
+
+
+
+The words settled heavily between them.
+
+
+
+Time exposed what silence had hidden. Love was still present—but effort was uneven. Hope still existed—but fear was louder.
+
+
+
+Anaya realized she had been waiting for a version of him that might never return. Aarav realized that love alone could not erase his uncertainties.
+
+
+
+They walked together that evening, neither reaching for the other’s hand.
+
+
+
+Time had asked its question.
+
+
+
+And love was struggling to answer.
+
+_________________________________________________
+
+Chapter 8 – Words That Changed Everything
+
+
+
+Some words wait a long time to be spoken. When they finally are, they do not arrive gently. They arrive carrying the weight of every silence that came before them.
+
+
+
+It happened on an evening that felt no different from the others. The sky was dull, the air heavy, as if the world itself sensed what was coming. Aarav and Anaya sat across from each other, a familiar distance separating them—small in measure, vast in meaning.
+
+
+
+Anaya was tired of waiting.
+
+
+
+“Tell me the truth,” she said quietly. “Are you still here with me… or just beside me?”
+
+
+
+Aarav felt the question settle deep in his chest. He had rehearsed many answers in his mind over the past weeks, but none of them felt right enough to speak.
+
+
+
+“I care about you,” he said slowly.
+
+
+
+“That’s not what I asked,” she replied.
+
+
+
+Silence followed—thick, uncomfortable, unavoidable.
+
+
+
+“I’m trying,” he said at last. “But I don’t know if I can be what you need right now.”
+
+
+
+The words were honest. And honesty, sometimes, hurts more than lies.
+
+
+
+Anaya’s eyes filled, but her voice stayed steady. “Then why did you let me believe you would be?”
+
+
+
+“I never meant to hurt you.”
+
+
+
+“But you did,” she said. Not accusing. Just stating a fact.
+
+
+
+Every unspoken fear surfaced at once. She spoke of feeling invisible, of waiting without reassurance, of loving someone who kept stepping back. He spoke of pressure, of fear, of not feeling ready for a future he once imagined with her.
+
+
+
+Words collided. Not loudly. Not angrily. But decisively.
+
+
+
+“I think,” Aarav said, his voice breaking, “we’re holding on to something that’s hurting us both.”
+
+
+
+Anaya nodded slowly. “Love shouldn’t feel like this.”
+
+
+
+They both knew then—something irreversible had been said.
+
+
+
+Words had finally been spoken.
+
+
+
+And nothing would ever return to the way it was.
+
+_________________________________________________
+
+
+Chapter 9 – Letting Go with Love
+
+
+
+Letting go is not the opposite of love. Sometimes, it is the last form of it.
+
+
+
+After that evening, nothing ended immediately. Endings rarely do. Aarav and Anaya still spoke, still checked on each other, still pretended that space was temporary. But both knew—the truth had already separated them.
+
+
+
+Meetings became rare. Conversations grew careful, filtered through awareness. Every word was measured now, afraid of reopening wounds that hadn’t healed yet.
+
+
+
+One afternoon, Anaya asked, “If things were different… would you choose me again?”
+
+
+
+Aarav didn’t answer right away. When he did, his voice was soft. “I never stopped choosing you. I just didn’t know how to stay.”
+
+
+
+She smiled sadly. “Sometimes, that’s the same thing.”
+
+
+
+They reached the understanding without a fight. No dramatic goodbye. No broken voices. Just acceptance—the quiet kind that comes after pain has been fully felt.
+
+
+
+“I think we should stop trying to hold each other in ways that hurt,” Anaya said.
+
+
+
+Aarav nodded. “I don’t want to be the reason you feel alone.”
+
+
+
+They sat together one last time, not as lovers, not as strangers—but as two people who had shared something real. They spoke of memories, of laughter, of the version of themselves they had been together.
+
+
+
+There were tears. But there was also gratitude.
+
+
+
+When they stood to leave, Anaya reached out and hugged him—not tightly, not desperately—but with finality.
+
+
+
+“Take care of yourself,” she said.
+
+
+
+“You too,” he replied.
+
+
+
+They walked away in opposite directions.
+
+
+
+Love remained—but it no longer asked to stay.
+
+
+
+And sometimes, that is the most painful kind of goodbye.
+
+_________________________________________________
+
+Chapter 10 – Love That Stayed, People Who Left
+
+
+
+Endings rarely arrive with certainty. They come quietly, like a door closing without a sound, leaving behind a space where something once lived. Aarav and Anaya did not mark their ending with dates or words. It simply became a truth they carried separately.
+
+
+
+Days turned into weeks.
+
+
+
+Aarav returned to his life, but it felt altered—muted. He no longer looked for her messages, yet sometimes his hand moved toward his phone without thinking. Certain songs felt heavier. Certain cafés felt unfamiliar. Love had not left him; it had just learned how to be still.
+
+
+
+He understood now that love does not disappear when people do. It settles into memory, into lessons, into the parts of us that were changed by it. Anaya had taught him how to feel without fear, how to sit with silence, how to care deeply—even when it meant losing.
+
+
+
+Anaya, too, moved forward.
+
+
+
+She filled her days with purpose, surrounded herself with words, work, and moments that demanded her presence. Yet, in quiet hours, she missed the version of herself that had existed with him—the softness, the trust, the belief. She did not regret loving him. She only wished love had been enough.
+
+
+
+They never spoke again.
+
+
+
+But sometimes, they crossed each other’s thoughts at the same time. In moments of reflection. In sudden pauses. In the gentle ache that followed certain memories.
+
+
+
+Love stayed.
+
+
+
+Not as hope.
+
+Not as regret.
+
+But as truth.
+
+
+
+Two people had loved sincerely, deeply, and completely—in the only way they knew how. And when love could no longer protect them, they chose to walk away with dignity.
+
+
+
+Maturity did not save the relationship.
+
+
+
+But it saved them.
+
+
+
+Some stories are not meant to end with togetherness. Some are meant to teach us what love feels like—and what it costs.
+
+
+
+And so their story ended, not in bitterness, but in understanding.
+
+
+
+Two hearts loved till the end.
+
+
+
+And in the end,
+
+love stayed—
+
+while the lovers left.
+
+
+
+
+
+- Neelam Singh, New Delhi 
+
+
+
+
+
+
+    </script>
+
+    <!-- 1. TOP UTILITY BAR (DATE & TIME) -->
+    <div class="top-utility-bar">
+        <div class="utility-left">
+            <span class="utility-badge">100% FREE DIGITAL LIBRARY</span>
+            <span>Read & Listen Hindi & English E-Books Online Anytime</span>
+        </div>
+        <div class="top-utility-item">
+            <i class="fa-regular fa-clock"></i>
+            <span id="liveDateTime">Loading Date & Time...</span>
+        </div>
+    </div>
+
+    <!-- 2. MAIN STICKY HEADER -->
+    <header class="main-header">
+        <div class="header-inner">
+            <a href="https://www.manie-book.online/" id="headerLogoLink" class="site-logo">
+                <img id="siteLogoImg" src="" alt="Mani E-Book Logo">
+            </a>
+
+            <div class="nav-right-group">
+                <nav>
+                    <ul class="navbar-links" id="navbarLinks" aria-label="Main navigation">
+                        <li class="mobile-nav-close-row">
+                            <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close navigation">
+                                <i class="fa-solid fa-xmark"></i>
+                            </button>
+                        </li>
+                        <li><a href="https://www.manie-book.online/">Home</a></li>
+                        <li><a href="https://www.manie-book.online/about.html">About Us</a></li>
+                        <li><a href="https://www.manie-book.online/authors.html">Authors</a></li>
+                        <li><a href="https://www.manie-book.online/team.html">Our Team</a></li>
+                        <li><a href="https://www.manie-book.online/upload.html">Become A Author</a></li>
+                        <li><a href="https://www.manie-book.online/disclaimer.html">Disclaimer</a></li>
+                    </ul>
+                </nav>
+
+                <button class="saved-shelf-btn" onclick="openSavedShelf()" title="Your Saved Books">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span>My Shelf</span>
+                    <span class="saved-count-pill" id="savedCountBadge">0</span>
+                </button>
+
+                <button class="mobile-menu-toggle" onclick="toggleMobileNav()" aria-label="Toggle Menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE -->
+    <section class="full-bleed-header-banner" aria-label="Book Header Banner">
+        <img id="topHeaderBannerImg" src="" alt="Mani E-Book Header Banner">
+    </section>
+
+    <!-- 4. FULL-SCREEN BORDERED CONTENT SECTION -->
+    <main class="reader-main-wrapper">
+        <div class="reader-border-box theme-white" id="readerBorderBox">
+            <div class="reader-controls-bar">
+                <div class="ai-voice-toolbar" title="Listen Full Content in Clear AI Voice (Hindi & English)">
+                    <button type="button" class="ai-voice-btn" id="aiVoiceToggleBtn" onclick="toggleAIVoice()">
+                        <i class="fa-solid fa-volume-high" id="aiVoiceIcon"></i>
+                        <span id="aiVoiceLabel">Listen E-Book</span>
+                    </button>
+
+                    <div class="ai-audio-wave" id="aiAudioWave" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                    </div>
+
+                    <select id="aiVoiceRateSelect" class="ai-speed-select" onchange="changeAIVoiceSpeed()" title="Voice Speed">
+                        <option value="0.85">0.85x</option>
+                        <option value="1" selected>1.0x</option>
+                        <option value="1.15">1.15x</option>
+                        <option value="1.3">1.3x</option>
+                    </select>
+
+                    <button type="button" class="ai-voice-stop-btn" id="aiVoiceStopBtn" onclick="stopAIVoice(true)" title="Stop Voice">
+                        <i class="fa-solid fa-stop"></i> Stop
+                    </button>
+
+                    <span class="ai-voice-status-text" id="aiVoiceStatus">Listen Hindi &amp; English Voice</span>
+                </div>
+
+                <div class="theme-switcher-wrapper">
+                    <div class="desktop-theme-boxes" role="group" aria-label="Reading Theme">
+                        <button type="button" class="theme-box-btn box-white active-theme" id="themeBtnWhite" onclick="setReaderTheme('white')">
+                            <i class="fa-regular fa-sun"></i> White
+                        </button>
+                        <button type="button" class="theme-box-btn box-cream" id="themeBtnCream" onclick="setReaderTheme('cream')">
+                            <i class="fa-solid fa-book-open"></i> Cream
+                        </button>
+                        <button type="button" class="theme-box-btn box-dark" id="themeBtnDark" onclick="setReaderTheme('dark')">
+                            <i class="fa-solid fa-moon"></i> Dark
+                        </button>
+                    </div>
+
+                    <select id="mobileThemeDropdown" class="mobile-theme-dropdown" onchange="setReaderTheme(this.value)" aria-label="Select Reading Theme">
+                        <option value="white" selected>Theme: White</option>
+                        <option value="cream">Theme: Cream</option>
+                        <option value="dark">Theme: Dark</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- AUTO-FORMATTED LEFT-ALIGNED CONTENT AREA -->
+            <article class="story-content-area" id="storyContentArea">
+                <div class="story-book-header">
+                    <!-- Title & Views automatic BOOK_SETTINGS se load honge -->
+                    <h1 class="story-book-title" data-book-title></h1>
+                    <div class="story-book-meta">
+                        <span><i class="fa-solid fa-eye" style="color:#f17329;"></i> <span data-book-views></span> Views</span>
+                        <span><i class="fa-solid fa-language" style="color:#2563eb;"></i> Listen Hindi &amp; English Voice</span>
+                    </div>
+                </div>
+
+                <div id="formattedStoryBody"></div>
+
+                <div class="story-end-bar">
+                    <div style="font-weight:700; font-size:14px;">&copy; Mani E-Book Digital Edition</div>
+                    <button type="button" class="story-share-btn" onclick="shareThisBook()">
+                        <i class="fa-solid fa-share-nodes"></i> Share This Book
+                    </button>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- SAVED SHELF MODAL -->
+    <div class="lib-overlay" id="savedShelfOverlay" onclick="closeSavedShelf()">
+        <div class="lib-popup" onclick="event.stopPropagation()">
+            <span class="lib-close" onclick="closeSavedShelf()">&times;</span>
+            <h3 style="margin-bottom: 8px; color: #1e3a8a;"><i class="fa-solid fa-bookmark" style="color:#f17329;"></i> My Saved Reading Shelf</h3>
+            <p style="font-size:13px; color:#64748b; margin-bottom:14px;">Click below to bookmark this book anytime.</p>
+            <div id="savedShelfBody" style="padding:14px; border:1px solid #e2e8f0; border-radius:12px;"></div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Mani E-Book. All Rights Reserved.</p>
+        <p>Read Free Books Anytime, Anywhere</p>
+    </footer>
+
+    <div id="maniToast" class="mani-toast" role="status" aria-live="polite"></div>
+
+    <script>
+        /* ================= SINGLE-SOURCE SYNC FOR BOOK TITLE & VIEWS ================= */
+        function syncBookSettings() {
+            const title = (BOOK_SETTINGS.bookTitle || "").trim();
+            const views = (BOOK_SETTINGS.bookViews || "").trim();
+
+            document.querySelectorAll('[data-book-title]').forEach(el => {
+                el.textContent = title;
+            });
+
+            document.querySelectorAll('[data-book-views]').forEach(el => {
+                el.textContent = views;
+            });
+
+            const bannerEl = document.getElementById('topHeaderBannerImg');
+            if (bannerEl && BOOK_SETTINGS.headerBannerUrl) bannerEl.src = BOOK_SETTINGS.headerBannerUrl;
+
+            const logoEl = document.getElementById('siteLogoImg');
+            if (logoEl && BOOK_SETTINGS.siteLogoUrl) logoEl.src = BOOK_SETTINGS.siteLogoUrl;
+
+            document.title = title ? `${title} | Mani E-Book` : "Mani E-Book | Digital Reader";
+        }
+        syncBookSettings();
+
+        /* ================= LIVE DATE & TIME ================= */
+        function updateLiveClock() {
+            const now = new Date();
+            const clockEl = document.getElementById('liveDateTime');
+            if (clockEl) {
+                clockEl.textContent = now.toLocaleString('en-IN', {
+                    weekday: 'short',
+                    day: '2-digit',
+                    month: 'short',
+                    year: 'numeric',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                    second: '2-digit',
+                    hour12: true
+                });
+            }
+        }
+        setInterval(updateLiveClock, 1000);
+        updateLiveClock();
+
+        /* ================= MOBILE NAVIGATION ================= */
+        function toggleMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            const isOpen = nav.classList.toggle('open');
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', String(isOpen));
+        }
+
+        function closeMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            if (nav) nav.classList.remove('open');
+            document.body.style.overflow = '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', 'false');
+        }
+
+        /* ================= TOAST NOTIFICATION ================= */
+        let toastTimer = null;
+        function showManiToast(message) {
+            const toast = document.getElementById('maniToast');
+            if (!toast) return;
+            toast.innerHTML = `<i class="fa-solid fa-circle-check" style="color:#4ade80;"></i> <span>${message}</span>`;
+            toast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove('show'), 2800);
+        }
+
+        /* ================= THEME SWITCHER ================= */
+        function setReaderTheme(themeName) {
+            const box = document.getElementById('readerBorderBox');
+            if (!box) return;
+
+            box.classList.remove('theme-white', 'theme-cream', 'theme-dark');
+            if (themeName === 'cream') box.classList.add('theme-cream');
+            else if (themeName === 'dark') box.classList.add('theme-dark');
+            else {
+                themeName = 'white';
+                box.classList.add('theme-white');
+            }
+
+            const btnWhite = document.getElementById('themeBtnWhite');
+            const btnCream = document.getElementById('themeBtnCream');
+            const btnDark = document.getElementById('themeBtnDark');
+            if (btnWhite) btnWhite.classList.toggle('active-theme', themeName === 'white');
+            if (btnCream) btnCream.classList.toggle('active-theme', themeName === 'cream');
+            if (btnDark) btnDark.classList.toggle('active-theme', themeName === 'dark');
+
+            const mobileSelect = document.getElementById('mobileThemeDropdown');
+            if (mobileSelect && mobileSelect.value !== themeName) {
+                mobileSelect.value = themeName;
+            }
+        }
+
+        /* ================= MY SHELF BOOKMARK SYSTEM ================= */
+        function isCurrentBookSaved() {
+            try {
+                const list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                return list.includes(BOOK_SETTINGS.bookTitle);
+            } catch (e) {
+                return false;
+            }
+        }
+
+        function updateSavedBadge() {
+            const badge = document.getElementById('savedCountBadge');
+            if (badge) badge.textContent = isCurrentBookSaved() ? '1' : '0';
+        }
+
+        function toggleCurrentBookSave() {
+            try {
+                let list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                if (list.includes(BOOK_SETTINGS.bookTitle)) {
+                    list = list.filter(t => t !== BOOK_SETTINGS.bookTitle);
+                    showManiToast('Removed from My Shelf');
+                } else {
+                    list.push(BOOK_SETTINGS.bookTitle);
+                    showManiToast('Saved to My Shelf!');
+                }
+                localStorage.setItem('maniEbookSingleSaved', JSON.stringify(list));
+            } catch (e) {}
+            updateSavedBadge();
+            openSavedShelf();
+        }
+
+        function openSavedShelf() {
+            const body = document.getElementById('savedShelfBody');
+            const saved = isCurrentBookSaved();
+            body.innerHTML = `
+                <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; text-align:left;">
+                    <img src="${BOOK_SETTINGS.coverImageUrl}" alt="${BOOK_SETTINGS.bookTitle}" style="width:52px; height:76px; object-fit:cover; border-radius:6px;">
+                    <div style="flex:1;">
+                        <div style="font-weight:800; color:#0f172a; font-size:14px;">${BOOK_SETTINGS.bookTitle}</div>
+                        <div style="font-size:12px; color:#64748b; margin-top:2px;"><i class="fa-solid fa-eye" style="color:#f17329;"></i> ${BOOK_SETTINGS.bookViews} Views</div>
+                    </div>
+                    <button type="button" onclick="toggleCurrentBookSave()" style="padding:8px 14px; border-radius:8px; border:none; background:${saved ? '#dc2626' : '#1e3a8a'}; color:#fff; font-weight:700; font-size:12px; cursor:pointer;">
+                        ${saved ? 'Remove' : 'Save Book'}
+                    </button>
+                </div>
+            `;
+            document.getElementById('savedShelfOverlay').style.display = 'flex';
+        }
+
+        function closeSavedShelf() {
+            document.getElementById('savedShelfOverlay').style.display = 'none';
+        }
+        updateSavedBadge();
+
+        /* ================= AUTO-FORMATTER FOR RAW SIMPLE CONTENT ================= */
+        let formattedBlocks = [];
+
+        function escapeHTML(str) {
+            return str
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function buildFormattedStoryContent() {
+            const rawScript = document.getElementById('rawBookStoryText');
+            const container = document.getElementById('formattedStoryBody');
+            if (!rawScript || !container) return;
+
+            const rawText = rawScript.textContent || '';
+            const lines = rawText
+                .split(/\r?\n/)
+                .map(line => line.trim())
+                .filter(line => line.length > 0);
+
+            container.innerHTML = '';
+            formattedBlocks = [];
+
+            lines.forEach((line, index) => {
+                if (index === 0 && /^\d+[kKmM]?\s*Views$/i.test(line)) {
+                    return;
+                }
+
+                if (/^[_\-*=]{5,}$/.test(line)) {
+                    const hr = document.createElement('hr');
+                    hr.className = 'story-divider';
+                    container.appendChild(hr);
+                    return;
+                }
+
+                const isChapterHeading = /^(अध्याय\s*[-–—:.\d]*|chapter\s*[-–—:.\d]*)/i.test(line);
+
+                let el;
+                if (isChapterHeading) {
+                    el = document.createElement('h2');
+                    el.className = 'story-chapter-heading';
+                    el.innerHTML = escapeHTML(line);
+                } else {
+                    el = document.createElement('p');
+                    el.className = 'story-paragraph';
+                    el.innerHTML = escapeHTML(line);
+                }
+
+                const blockIndex = formattedBlocks.length;
+                el.setAttribute('data-block-index', String(blockIndex));
+                container.appendChild(el);
+
+                formattedBlocks.push({
+                    index: blockIndex,
+                    text: line,
+                    element: el
+                });
+            });
+        }
+
+        buildFormattedStoryContent();
+
+        function shareThisBook() {
+            const pageUrl = window.location.href;
+            const shareText = `पढ़ें "${BOOK_SETTINGS.bookTitle}" पूरी किताब मुफ्त में Mani E-Book पर: ${pageUrl}`;
+            if (navigator.share) {
+                navigator.share({
+                    title: BOOK_SETTINGS.bookTitle,
+                    text: shareText,
+                    url: pageUrl
+                }).catch(() => {});
+            } else if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(shareText).then(() => {
+                    showManiToast('Book link copied! Share with your friends.');
+                });
+            } else {
+                showManiToast('Share link ready: ' + pageUrl);
+            }
+        }
+
+        /* ================= ZERO-ERROR AI VOICE ENGINE ================= */
+        const voiceEngine = {
+            isPlaying: false,
+            isPaused: false,
+            sentenceQueue: [],
+            currentIndex: 0,
+            sessionToken: 0,
+            keepAliveTimer: null,
+            voices: []
+        };
+
+        function loadSystemVoices() {
+            if (!('speechSynthesis' in window)) return;
+            const list = window.speechSynthesis.getVoices();
+            if (list && list.length > 0) {
+                voiceEngine.voices = list;
+            }
+        }
+
+        if ('speechSynthesis' in window) {
+            loadSystemVoices();
+            window.speechSynthesis.onvoiceschanged = loadSystemVoices;
+        }
+
+        function detectTextLanguage(text) {
+            const hindiChars = text.match(/[\u0900-\u097F]/g) || [];
+            const englishChars = text.match(/[A-Za-z]/g) || [];
+            return hindiChars.length >= englishChars.length ? 'hi-IN' : 'en-IN';
+        }
+
+        function getBestVoiceForLang(langCode) {
+            if (!voiceEngine.voices || voiceEngine.voices.length === 0) {
+                loadSystemVoices();
+            }
+            const voices = voiceEngine.voices || [];
+            if (voices.length === 0) return null;
+
+            const isHindi = langCode.startsWith('hi');
+            const preferredNames = isHindi
+                ? ['natural', 'neural', 'swara', 'madhur', 'google हिन्दी', 'google hindi', 'hindi', 'hi-in', 'lekha', 'hemant', 'kalpana']
+                : ['natural', 'neural', 'aria', 'jenny', 'guy', 'neerja', 'prabhat', 'google uk english', 'google us english', 'samantha', 'daniel', 'en-in', 'en-us', 'en-gb'];
+
+            for (const kw of preferredNames) {
+                const match = voices.find(v => {
+                    const nameLow = (v.name || '').toLowerCase();
+                    const langLow = (v.lang || '').toLowerCase();
+                    const langOk = isHindi ? langLow.startsWith('hi') : langLow.startsWith('en');
+                    return langOk && nameLow.includes(kw);
+                });
+                if (match) return match;
+            }
+
+            const fallback = voices.find(v => (v.lang || '').toLowerCase().startsWith(isHindi ? 'hi' : 'en'));
+            return fallback || voices[0];
+        }
+
+        function buildSentenceQueue() {
+            const queue = [];
+            for (const block of formattedBlocks) {
+                const cleaned = block.text
+                    .replace(/[—–]+/g, ', ')
+                    .replace(/\s+/g, ' ')
+                    .trim();
+                if (!cleaned) continue;
+
+                const sentences = cleaned.match(/[^।.!?]+[।.!?]*|[^।.!?]+$/g) || [cleaned];
+                for (let s of sentences) {
+                    s = s.trim();
+                    if (!s) continue;
+                    if (s.length <= 155) {
+                        queue.push({ text: s, blockIndex: block.index });
+                    } else {
+                        const parts = s.split(/([,;:])/);
+                        let buf = '';
+                        for (const p of parts) {
+                            if ((buf + p).length > 155 && buf.trim().length > 0) {
+                                queue.push({ text: buf.trim(), blockIndex: block.index });
+                                buf = p;
+                            } else {
+                                buf += p;
+                            }
+                        }
+                        if (buf.trim()) {
+                            queue.push({ text: buf.trim(), blockIndex: block.index });
+                        }
+                    }
+                }
+            }
+            return queue;
+        }
+
+        function highlightCurrentBlock(blockIndex) {
+            document.querySelectorAll('.speaking-now').forEach(el => el.classList.remove('speaking-now'));
+            if (blockIndex === null || blockIndex === undefined) return;
+            const block = formattedBlocks[blockIndex];
+            if (block && block.element) {
+                block.element.classList.add('speaking-now');
+                const rect = block.element.getBoundingClientRect();
+                const inView = rect.top >= 90 && rect.bottom <= (window.innerHeight - 60);
+                if (!inView) {
+                    block.element.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+            }
+        }
+
+        function updateAIVoiceUI() {
+            const btn = document.getElementById('aiVoiceToggleBtn');
+            const icon = document.getElementById('aiVoiceIcon');
+            const label = document.getElementById('aiVoiceLabel');
+            const wave = document.getElementById('aiAudioWave');
+            const stopBtn = document.getElementById('aiVoiceStopBtn');
+            const statusText = document.getElementById('aiVoiceStatus');
+
+            if (!btn) return;
+
+            btn.classList.remove('playing', 'paused');
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                btn.classList.add('playing');
+                icon.className = 'fa-solid fa-pause';
+                label.textContent = 'Pause Voice';
+                wave.classList.add('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Reading aloud...';
+            } else if (voiceEngine.isPlaying && voiceEngine.isPaused) {
+                btn.classList.add('paused');
+                icon.className = 'fa-solid fa-play';
+                label.textContent = 'Resume Voice';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Paused (Click Resume to continue)';
+            } else {
+                icon.className = 'fa-solid fa-volume-high';
+                label.textContent = 'Listen E-Book';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'none';
+                if (statusText) statusText.textContent = 'Listen Hindi & English Voice';
+            }
+        }
+
+        function startKeepAlive() {
+            stopKeepAlive();
+            voiceEngine.keepAliveTimer = setInterval(() => {
+                if (voiceEngine.isPlaying && !voiceEngine.isPaused && 'speechSynthesis' in window) {
+                    if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+                        window.speechSynthesis.pause();
+                        window.speechSynthesis.resume();
+                    }
+                }
+            }, 8500);
+        }
+
+        function stopKeepAlive() {
+            if (voiceEngine.keepAliveTimer) {
+                clearInterval(voiceEngine.keepAliveTimer);
+                voiceEngine.keepAliveTimer = null;
+            }
+        }
+
+        function cancelSpeechSynthesis() {
+            voiceEngine.sessionToken++;
+            stopKeepAlive();
+            if ('speechSynthesis' in window) {
+                try {
+                    window.speechSynthesis.cancel();
+                } catch (e) {}
+            }
+        }
+
+        function speakFromCurrentIndex(token) {
+            if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+
+            if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                stopAIVoice(false);
+                showManiToast('Complete E-Book Audio Finished');
+                return;
+            }
+
+            const item = voiceEngine.sentenceQueue[voiceEngine.currentIndex];
+            highlightCurrentBlock(item.blockIndex);
+
+            const langCode = detectTextLanguage(item.text);
+            const utterance = new SpeechSynthesisUtterance(item.text);
+            const selectedVoice = getBestVoiceForLang(langCode);
+
+            if (selectedVoice) {
+                utterance.voice = selectedVoice;
+                utterance.lang = selectedVoice.lang || langCode;
+            } else {
+                utterance.lang = langCode;
+            }
+
+            const rateSelect = document.getElementById('aiVoiceRateSelect');
+            utterance.rate = rateSelect ? parseFloat(rateSelect.value) || 1.0 : 1.0;
+            utterance.pitch = 1.0;
+            utterance.volume = 1.0;
+
+            utterance.onend = function () {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                voiceEngine.currentIndex++;
+                speakFromCurrentIndex(token);
+            };
+
+            utterance.onerror = function (event) {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                if (event && (event.error === 'interrupted' || event.error === 'canceled')) return;
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 120);
+            };
+
+            try {
+                window.speechSynthesis.speak(utterance);
+            } catch (e) {
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 150);
+            }
+        }
+
+        function toggleAIVoice() {
+            if (!('speechSynthesis' in window)) {
+                showManiToast('आपके ब्राउज़र में AI Voice उपलब्ध नहीं है।');
+                return;
+            }
+
+            if (!voiceEngine.isPlaying) {
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    voiceEngine.sentenceQueue = buildSentenceQueue();
+                }
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    showManiToast('पढ़ने के लिए कोई कंटेंट नहीं मिला।');
+                    return;
+                }
+                if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                    voiceEngine.currentIndex = 0;
+                }
+
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                voiceEngine.isPlaying = true;
+                voiceEngine.isPaused = false;
+                updateAIVoiceUI();
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+                showManiToast('Start Reading');
+                return;
+            }
+
+            if (!voiceEngine.isPaused) {
+                voiceEngine.isPaused = true;
+                cancelSpeechSynthesis();
+                updateAIVoiceUI();
+                showManiToast('Pause Reading');
+                return;
+            }
+
+            voiceEngine.isPaused = false;
+            const token = ++voiceEngine.sessionToken;
+            updateAIVoiceUI();
+            startKeepAlive();
+            speakFromCurrentIndex(token);
+            showManiToast('Start Again Reading');
+        }
+
+        function changeAIVoiceSpeed() {
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+            }
+        }
+
+        function stopAIVoice(showMsg) {
+            cancelSpeechSynthesis();
+            voiceEngine.isPlaying = false;
+            voiceEngine.isPaused = false;
+            voiceEngine.currentIndex = 0;
+            highlightCurrentBlock(null);
+            updateAIVoiceUI();
+            if (showMsg) {
+                showManiToast('Stop Reading');
+            }
+        }
+
+        window.addEventListener('beforeunload', () => {
+            cancelSpeechSynthesis();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeMobileNav();
+                closeSavedShelf();
+            }
+        });
+
+        /* ================= STRICT SECURITY ================= */
+        (function enforceStrictSecurity() {
+            document.addEventListener('contextmenu', function (e) {
+                e.preventDefault();
+                return false;
+            }, { capture: true });
+
+            ['copy', 'cut', 'dragstart', 'drop', 'dragover', 'selectstart'].forEach(function (evt) {
+                document.addEventListener(evt, function (e) {
+                    e.preventDefault();
+                    return false;
+                }, { capture: true });
+            });
+
+            document.addEventListener('keydown', function (e) {
+                const key = (e.key || '').toLowerCase();
+                const ctrlOrMeta = e.ctrlKey || e.metaKey;
+
+                if (e.key === 'F12' || e.keyCode === 123) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && e.shiftKey && ['i', 'j', 'c', 'k', 'm'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && ['u', 's', 'p', 'c', 'x', 'a', '+', '-', '=', '_', '0'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+            }, { capture: true });
+
+            window.addEventListener('wheel', function (e) {
+                if (e.ctrlKey || e.metaKey) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+
+            ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (gEvt) {
+                document.addEventListener(gEvt, function (e) {
+                    e.preventDefault();
+                }, { passive: false, capture: true });
+            });
+
+            document.addEventListener('touchmove', function (e) {
+                if (e.touches && e.touches.length > 1) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+        })();
+    </script>
+</body>
+</html>
