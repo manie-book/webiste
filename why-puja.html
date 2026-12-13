@@ -1,0 +1,6798 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Mani E-Book — Read Full Digital Book Online">
+    <meta name="author" content="Mani E-Book">
+    <title>Mani E-Book</title>
+
+    <!-- Website Favicon Icon -->
+    <link rel="icon" type="image/jpeg" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+    <link rel="apple-touch-icon" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- =========================================================================
+         YAHAN SE EK HI JAGAH PAR BOOK TITLE AUR VIEWS BADLEIN (SIRF YAHI EDIT KAREIN)
+         ========================================================================= -->
+    <script>
+        const BOOK_SETTINGS = {
+            bookTitle: "क्यों करते हैं हम पूजा?",   // <-- Book Title yahan badlein
+            bookViews: "76K",                        // <-- Views yahan badlein (jaise "250K" ya "1.2M")
+            coverImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNr5383ulUBhDpqRe_LAgxXpgpsrvOD2XsC2kS3RwwnTREI0f_fuKrWhyeuuUpcs1DSUCY5M011NMAd_NojYjN0DzSJq7OoXJ86FncYv_Y197UlPd-sku6ltVrQEbZh49DVr6gD4WkkdXnFaEcnF1muxKbi66akjcVwnh1arjkX-jJBGPs8XECLkAkkpH5/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg",
+            headerBannerUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0abkHZK3GUaez6mw3pOI7LBx62_3ygUasiWWg0lxcjqzSXCwqlXwflBcPvo30bzIJTX5slboY2LFtcqW-0b6vrvIDlBSsFSlT8nuTpf11u7GK_uFqx1KYzcAEK0aFC9FxOb95j6EwrfuAvOkFyep_OWRGWJLyCjosEfK89LzK9_wuZvbx1t00-aeXtiRm/s1600/start.jpg",
+            siteLogoUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipa2JUqgSdfGTpJvsbhv3CLA1a_r4ReqpLK3Np6aKsQIePitUtvcLnunyfpVeOg5Enuu9LiVwHsuX4hWeq_bokbSE3aB5SHxcWEId95mIul4-Rn_daTv7aInRcR-PP3eKcbnjeDM3qR5OOVAnHp2hX47ZmYfr3kgPd7CEjSyf6DGUb17pVWpPy7i7JLxQ3/s1600/Add%20a%20heading.png"
+        };
+    </script>
+
+    <style>
+        /* ================= GLOBAL RESET & STRICT SECURITY LOCK ================= */
+        :root {
+            --primary-navy: #1e3a8a;
+            --primary-blue: #2563eb;
+            --accent-orange: #f17329;
+            --accent-gold: #d97706;
+            --surface-bg: #f1f5f9;
+            --text-dark: #0f172a;
+            --text-muted: #475569;
+            --footer-red: #d32f2f;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Segoe UI', sans-serif;
+            background-color: var(--surface-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+            touch-action: pan-x pan-y !important;
+            -ms-touch-action: pan-x pan-y !important;
+            -webkit-text-size-adjust: 100% !important;
+            -webkit-user-select: none !important;
+            -moz-user-select: none !important;
+            -ms-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+        }
+
+        img, svg {
+            max-width: 100%;
+            display: block;
+            -webkit-user-drag: none !important;
+            user-drag: none !important;
+            -webkit-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+            pointer-events: none !important;
+        }
+
+        /* ================= 1. TOP UTILITY BAR (DATE & TIME) ================= */
+        .top-utility-bar {
+            width: 100%;
+            background: linear-gradient(90deg, #0f172a 0%, #1e3a8a 100%);
+            color: #ffffff;
+            padding: 8px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12.5px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .utility-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #e2e8f0;
+        }
+
+        .utility-badge {
+            background: rgba(241, 115, 41, 0.22);
+            border: 1px solid rgba(241, 115, 41, 0.55);
+            color: #fdba74;
+            padding: 2px 10px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 11px;
+        }
+
+        .top-utility-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 600;
+        }
+
+        /* ================= 2. MAIN STICKY HEADER ================= */
+        .main-header {
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+            position: sticky;
+            top: 0;
+            z-index: 9990;
+        }
+
+        .header-inner {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 8px 22px;
+            min-height: 64px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .site-logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .site-logo img {
+            height: 46px;
+            width: auto;
+            border-radius: 6px;
+            object-fit: contain;
+        }
+
+        .nav-right-group {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-left: auto;
+        }
+
+        .navbar-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            list-style: none;
+        }
+
+        .navbar-links a {
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 600;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+
+        .navbar-links a:hover {
+            color: var(--accent-orange);
+        }
+
+        .saved-shelf-btn {
+            background: #eff6ff;
+            color: var(--primary-navy);
+            border: 1px solid #bfdbfe;
+            padding: 8px 13px;
+            border-radius: 999px;
+            font-size: 12.5px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            white-space: nowrap;
+            transition: all 0.2s;
+        }
+
+        .saved-shelf-btn:hover {
+            background: var(--primary-navy);
+            color: #ffffff;
+        }
+
+        .saved-count-pill {
+            background: var(--accent-orange);
+            color: #fff;
+            font-size: 11px;
+            padding: 1px 7px;
+            border-radius: 999px;
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 23px;
+            color: #1e293b;
+            cursor: pointer;
+        }
+
+        .mobile-nav-close-row { display: none; }
+
+        /* ================= 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE ================= */
+        .full-bleed-header-banner {
+            width: 100vw;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: linear-gradient(90deg, #1b100a 0%, #2d1a10 50%, #1b100a 100%);
+            line-height: 0;
+            position: relative;
+        }
+
+        .full-bleed-header-banner img {
+            width: 100%;
+            height: clamp(82px, 21vw, 300px);
+            max-height: 300px;
+            object-fit: fill;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .full-bleed-header-banner img {
+                width: 100%;
+                height: clamp(78px, 21vw, 155px);
+                max-height: 155px;
+                object-fit: fill;
+                display: block;
+            }
+        }
+
+        /* ================= 4. FULL-SCREEN BORDERED CONTENT READER CONTAINER ================= */
+        .reader-main-wrapper {
+            width: 100%;
+            padding: 18px 18px 28px 18px;
+        }
+
+        .reader-border-box {
+            width: 100%;
+            background: #ffffff;
+            color: #0f172a;
+            border: 2px solid #cbd5e1;
+            border-radius: 14px;
+            box-shadow: 0 10px 32px rgba(15, 23, 42, 0.08);
+            overflow: hidden;
+            transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+        }
+
+        .reader-border-box.theme-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .reader-border-box.theme-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .reader-border-box.theme-dark {
+            background-color: #0f172a;
+            color: #f1f5f9;
+            border-color: #334155;
+        }
+
+        /* ================= TOP BAR ABOVE TEXT: AI VOICE + THEME BOXES ================= */
+        .reader-controls-bar {
+            width: 100%;
+            padding: 14px 24px;
+            background: rgba(15, 23, 42, 0.04);
+            border-bottom: 1.5px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .reader-border-box.theme-cream .reader-controls-bar {
+            background: rgba(180, 145, 85, 0.12);
+            border-bottom-color: rgba(180, 145, 85, 0.35);
+        }
+
+        .reader-border-box.theme-dark .reader-controls-bar {
+            background: #1e293b;
+            border-bottom-color: #334155;
+        }
+
+        .ai-voice-toolbar {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .ai-voice-btn {
+            background: linear-gradient(135deg, #f17329 0%, #ea580c 100%);
+            color: #ffffff;
+            border: none;
+            padding: 9px 18px;
+            border-radius: 8px;
+            font-size: 13.5px;
+            font-weight: 800;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(234, 88, 12, 0.28);
+            transition: transform 0.15s ease, background 0.2s ease;
+        }
+
+        .ai-voice-btn:hover { transform: translateY(-1px); }
+
+        .ai-voice-btn.playing {
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            box-shadow: 0 4px 12px rgba(22, 163, 74, 0.32);
+        }
+
+        .ai-voice-btn.paused {
+            background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.32);
+        }
+
+        .ai-voice-stop-btn {
+            background: #dc2626;
+            color: #ffffff;
+            border: none;
+            padding: 9px 13px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .ai-voice-stop-btn:hover { background: #b91c1c; }
+
+        .ai-speed-select {
+            background: #ffffff;
+            color: #0f172a;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .ai-speed-select {
+            background: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        .ai-audio-wave {
+            display: none;
+            align-items: flex-end;
+            gap: 3px;
+            height: 16px;
+            padding: 0 4px;
+        }
+
+        .ai-audio-wave.active { display: inline-flex; }
+
+        .ai-audio-wave span {
+            width: 3px;
+            height: 100%;
+            background: #16a34a;
+            border-radius: 2px;
+            animation: audioWaveBounce 0.7s ease-in-out infinite;
+        }
+
+        .ai-audio-wave span:nth-child(2) { animation-delay: 0.15s; }
+        .ai-audio-wave span:nth-child(3) { animation-delay: 0.3s; }
+
+        @keyframes audioWaveBounce {
+            0%, 100% { height: 4px; }
+            50% { height: 16px; }
+        }
+
+        .ai-voice-status-text {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #475569;
+        }
+
+        .reader-border-box.theme-dark .ai-voice-status-text { color: #cbd5e1; }
+
+        .theme-switcher-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .desktop-theme-boxes {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .theme-box-btn {
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+            border: 2px solid transparent;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+        }
+
+        .theme-box-btn:hover { transform: translateY(-1px); }
+
+        .theme-box-btn.box-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .theme-box-btn.box-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .theme-box-btn.box-dark {
+            background-color: #0f172a;
+            color: #ffffff;
+            border-color: #475569;
+        }
+
+        .theme-box-btn.active-theme {
+            border-color: var(--accent-orange) !important;
+            box-shadow: 0 0 0 2px rgba(241, 115, 41, 0.28);
+        }
+
+        .mobile-theme-dropdown {
+            display: none;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            border: 1.5px solid #cbd5e1;
+            background-color: #ffffff;
+            color: #0f172a;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .mobile-theme-dropdown {
+            background-color: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        /* ================= FORMATTED STORY CONTENT AREA ================= */
+        .story-content-area {
+            width: 100%;
+            padding: 28px 34px 36px 34px;
+            text-align: left !important;
+            font-size: 18.5px;
+            line-height: 1.85;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        .story-book-header {
+            text-align: left;
+            padding-bottom: 18px;
+            margin-bottom: 24px;
+            border-bottom: 2px solid rgba(148, 163, 184, 0.35);
+        }
+
+        .story-book-title {
+            font-size: clamp(24px, 3vw, 34px);
+            font-weight: 800;
+            color: var(--primary-navy);
+            line-height: 1.3;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-book-title { color: #fde68a; }
+
+        .story-book-meta {
+            margin-top: 6px;
+            font-size: 13.5px;
+            font-weight: 700;
+            opacity: 0.78;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .story-chapter-heading {
+            font-size: clamp(20px, 2.4vw, 25px);
+            font-weight: 800;
+            color: #b45309;
+            margin-top: 34px;
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 1.5px solid rgba(217, 119, 6, 0.35);
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-chapter-heading {
+            color: #fbbf24;
+            border-bottom-color: rgba(251, 191, 36, 0.35);
+        }
+
+        .story-sub-heading {
+            font-size: clamp(17.5px, 2vw, 20.5px);
+            font-weight: 800;
+            color: #1e3a8a;
+            margin-top: 24px;
+            margin-bottom: 10px;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-sub-heading { color: #93c5fd; }
+
+        .story-divider {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(148, 163, 184, 0.6), rgba(148, 163, 184, 0.1));
+            margin: 26px 0;
+        }
+
+        .story-paragraph {
+            margin-bottom: 14px;
+            text-align: left !important;
+            font-weight: 400;
+            padding: 3px 6px;
+            border-radius: 6px;
+            transition: background-color 0.2s ease;
+        }
+
+        .story-paragraph.dialogue-line { font-weight: 400; }
+
+        .story-paragraph.speaking-now,
+        .story-chapter-heading.speaking-now,
+        .story-sub-heading.speaking-now {
+            background-color: rgba(241, 115, 41, 0.16);
+            box-shadow: -3px 0 0 #f17329;
+        }
+
+        .reader-border-box.theme-dark .story-paragraph.speaking-now,
+        .reader-border-box.theme-dark .story-chapter-heading.speaking-now,
+        .reader-border-box.theme-dark .story-sub-heading.speaking-now {
+            background-color: rgba(251, 191, 36, 0.18);
+            box-shadow: -3px 0 0 #fbbf24;
+        }
+
+        .story-end-bar {
+            margin-top: 32px;
+            padding-top: 20px;
+            border-top: 2px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            text-align: left;
+        }
+
+        .story-share-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 11px 22px;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(22, 163, 74, 0.28);
+        }
+
+        .story-share-btn:hover { opacity: 0.94; }
+
+        /* ================= SAVED SHELF MODAL ================= */
+        .lib-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.82);
+            backdrop-filter: blur(6px);
+            z-index: 99995;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+        }
+
+        .lib-popup {
+            background: #ffffff;
+            width: 95%;
+            max-width: 520px;
+            padding: 24px;
+            border-radius: 16px;
+            position: relative;
+            text-align: center;
+            max-height: 82vh;
+            overflow-y: auto;
+        }
+
+        .lib-close {
+            position: absolute;
+            top: 10px;
+            right: 16px;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* ================= FOOTER ================= */
+        .site-footer {
+            width: 100%;
+            background-color: var(--footer-red);
+            color: #ffffff;
+            text-align: center;
+            padding: 26px 16px;
+            margin-top: 20px;
+            font-size: 14.5px;
+            font-weight: 600;
+        }
+
+        .site-footer p {
+            margin: 4px 0;
+            color: #ffffff;
+        }
+
+        .mani-toast {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%) translateY(90px);
+            background: #0f172a;
+            color: #ffffff;
+            padding: 11px 20px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 700;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+            z-index: 999999;
+            opacity: 0;
+            transition: transform 0.35s ease, opacity 0.35s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .mani-toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+
+        @media (max-width: 768px) {
+            .utility-left { display: none; }
+            .top-utility-bar { justify-content: center; padding: 7px 12px; }
+            .header-inner { padding: 7px 12px; min-height: 56px; }
+            .site-logo img { height: 38px; }
+            .mobile-menu-toggle { display: inline-flex; position: relative; z-index: 10051; }
+
+            .navbar-links {
+                display: none;
+                position: fixed !important;
+                inset: 0 !important;
+                width: 100vw !important;
+                height: 100dvh !important;
+                background: rgba(5, 8, 15, 0.96) !important;
+                backdrop-filter: blur(14px);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 22px;
+                z-index: 10050 !important;
+            }
+            .navbar-links.open { display: flex !important; }
+            .navbar-links li a { color: #ffffff !important; font-size: 22px !important; font-weight: 800; }
+            .mobile-nav-close-row {
+                display: block !important;
+                position: absolute;
+                top: 16px;
+                right: 20px;
+            }
+            .mobile-nav-close {
+                background: none;
+                border: none;
+                color: #ffffff;
+                font-size: 34px;
+                cursor: pointer;
+            }
+
+            .reader-main-wrapper { padding: 10px 10px 20px 10px; }
+            .reader-border-box { border-radius: 10px; }
+            .reader-controls-bar { padding: 10px 12px; gap: 8px; }
+            .desktop-theme-boxes { display: none !important; }
+            .mobile-theme-dropdown { display: inline-block !important; }
+            .ai-voice-btn { padding: 8px 12px; font-size: 12.5px; }
+            .ai-speed-select { padding: 7px 8px; font-size: 12px; }
+            .story-content-area { padding: 18px 16px 26px 16px; font-size: 16.5px; line-height: 1.78; }
+        }
+    </style>
+</head>
+<body>
+
+    <script type="text/plain" id="rawBookStoryText">
+
+
+
+
+
+
+
+लेखक की ओर से
+
+यह पुस्तक मेरे लिए सिर्फ़ शब्दों का संग्रह नहीं है, बल्कि एक ऐसी यात्रा है जिसे मैंने महसूस किया, जिया और समझने की कोशिश की। “क्यों करते हैं हम पूजा?”—यह सवाल जितना सरल लगता है, उतना ही गहरा है। हम में से हर कोई कभी न कभी इस सवाल से गुज़रता है, लेकिन बहुत कम लोग इसे सच में समझने की कोशिश करते हैं। इस कहानी के माध्यम से मैंने किसी धार्मिक विचारधारा को साबित करने की कोशिश नहीं की है, और न ही किसी आस्था को गलत ठहराने का प्रयास किया है। मेरा उद्देश्य सिर्फ़ इतना है कि हम अपने भीतर झाँकें और यह समझें कि हमारी पूजा, हमारा विश्वास और हमारा डर—इन तीनों के बीच का संबंध क्या है।
+
+
+
+अर्जुन की कहानी सिर्फ़ एक व्यक्ति की कहानी नहीं है। यह हर उस इंसान की कहानी है, जिसने कभी डर में भगवान को पुकारा है… जिसने कभी टूटकर प्रार्थना की है… और जिसने कभी अपने ही सवालों में खुद को खो दिया है। अर्जुन का डर, उसका संघर्ष, उसकी तलाश—ये सब हमारे ही अंदर के हिस्से हैं, जिन्हें हम अक्सर अनदेखा कर देते हैं।
+
+
+
+हम बचपन से सीखते हैं कि भगवान से डरना चाहिए, पूजा करनी चाहिए, प्रार्थना करनी चाहिए… लेकिन बहुत कम लोग हमें यह सिखाते हैं कि क्यों? क्या हमारी पूजा सिर्फ़ आदत है? क्या वह सिर्फ़ एक डर से जन्मी क्रिया है? या फिर उसमें सच में कोई गहराई है?
+
+
+
+इस कहानी में डर को एक दुश्मन नहीं, बल्कि एक दरवाज़ा दिखाया गया है। क्योंकि कई बार वही डर हमें उस सच के करीब ले जाता है, जिससे हम हमेशा भागते रहे हैं। और जब हम उस डर का सामना करते हैं, तब हमें समझ आता है कि सच्ची पूजा बाहर नहीं, भीतर होती है।
+
+
+
+मैं यह नहीं कहता कि मंदिर जाना गलत है, या पूजा करना बेकार है। बल्कि मैं यह कहना चाहता हूँ कि अगर इन सब के पीछे समझ और सच्चाई नहीं है, तो ये सिर्फ़ एक आदत बनकर रह जाती है। लेकिन जब हम अपने भीतर झाँकते हैं, अपने कर्मों को स्वीकार करते हैं, और खुद को बदलने की कोशिश करते हैं—तभी पूजा का असली अर्थ सामने आता है।
+
+
+
+इस पुस्तक को लिखते समय मेरा उद्देश्य सिर्फ़ एक था—आपको सोचने पर मजबूर करना। अगर इस कहानी का कोई एक भी हिस्सा आपको अपने जीवन से जुड़ा हुआ लगे, अगर कोई एक भी सवाल आपके भीतर गूंजे, तो समझ लीजिए कि इस पुस्तक का उद्देश्य पूरा हो गया।
+
+
+
+अंत में, मैं यही कहना चाहूँगा—
+
+
+
+यह पुस्तक मेरे लिए सिर्फ़ शब्दों का संग्रह नहीं है, बल्कि एक ऐसी यात्रा है जिसे मैंने महसूस किया, जिया और समझने की कोशिश की। “क्यों करते हैं हम पूजा?”—यह सवाल जितना सरल लगता है, उतना ही गहरा है। हम में से हर कोई कभी न कभी इस सवाल से गुज़रता है, लेकिन बहुत कम लोग इसे सच में समझने की कोशिश करते हैं।
+
+
+
+इस कहानी के माध्यम से मैंने किसी धार्मिक विचारधारा को साबित करने की कोशिश नहीं की है, और न ही किसी आस्था को गलत ठहराने का प्रयास किया है। मेरा उद्देश्य सिर्फ़ इतना है कि हम अपने भीतर झाँकें और यह समझें कि हमारी पूजा, हमारा विश्वास और हमारा डर—इन तीनों के बीच का संबंध क्या है।
+
+
+
+अर्जुन की कहानी सिर्फ़ एक व्यक्ति की कहानी नहीं है। यह हर उस इंसान की कहानी है, जिसने कभी डर में भगवान को पुकारा है… जिसने कभी टूटकर प्रार्थना की है… और जिसने कभी अपने ही सवालों में खुद को खो दिया है। अर्जुन का डर, उसका संघर्ष, उसकी तलाश—ये सब हमारे ही अंदर के हिस्से हैं, जिन्हें हम अक्सर अनदेखा कर देते हैं।
+
+
+
+हम बचपन से सीखते हैं कि भगवान से डरना चाहिए, पूजा करनी चाहिए, प्रार्थना करनी चाहिए… लेकिन बहुत कम लोग हमें यह सिखाते हैं कि क्यों? क्या हमारी पूजा सिर्फ़ आदत है? क्या वह सिर्फ़ एक डर से जन्मी क्रिया है? या फिर उसमें सच में कोई गहराई है?
+
+
+
+इस कहानी में डर को एक दुश्मन नहीं, बल्कि एक दरवाज़ा दिखाया गया है। क्योंकि कई बार वही डर हमें उस सच के करीब ले जाता है, जिससे हम हमेशा भागते रहे हैं। और जब हम उस डर का सामना करते हैं, तब हमें समझ आता है कि सच्ची पूजा बाहर नहीं, भीतर होती है।
+
+
+
+मैं यह नहीं कहता कि मंदिर जाना गलत है, या पूजा करना बेकार है। बल्कि मैं यह कहना चाहता हूँ कि अगर इन सब के पीछे समझ और सच्चाई नहीं है, तो ये सिर्फ़ एक आदत बनकर रह जाती है। लेकिन जब हम अपने भीतर झाँकते हैं, अपने कर्मों को स्वीकार करते हैं, और खुद को बदलने की कोशिश करते हैं—तभी पूजा का असली अर्थ सामने आता है।
+
+
+
+इस पुस्तक को लिखते समय मेरा उद्देश्य सिर्फ़ एक था—आपको सोचने पर मजबूर करना। अगर इस कहानी का कोई एक भी हिस्सा आपको अपने जीवन से जुड़ा हुआ लगे, अगर कोई एक भी सवाल आपके भीतर गूंजे, तो समझ लीजिए कि इस पुस्तक का उद्देश्य पूरा हो गया।
+
+
+
+अंत में, मैं यही कहना चाहूँगा—
+
+
+
+पूजा सिर्फ़ हाथ जोड़ने से नहीं होती…
+
+
+पूजा तब होती है जब इंसान अपने भीतर की सच्चाई के सामने झुकता है।
+
+
+_______________________________________
+
+
+
+
+
+अध्याय 1: अंधेरे का डर
+
+
+रात धीरे-धीरे गाँव पर उतर रही थी। आसमान में चाँद तो था, लेकिन बादलों की परतों के पीछे छिपा हुआ, जैसे किसी ने उसकी रोशनी को कैद कर लिया हो। हवा में एक अजीब सी ठंडक थी, जो सिर्फ़ मौसम की नहीं थी—वो कुछ और थी, कुछ ऐसा जिसे महसूस तो किया जा सकता था, पर समझा नहीं जा सकता था।
+
+
+
+गाँव का नाम शिवपुर था। छोटा सा, शांत और साधारण सा दिखने वाला यह गाँव दिन में जितना सादा लगता था, रात में उतना ही रहस्यमयी हो जाता था। दिन के समय यहाँ बच्चों की हँसी, खेतों में काम करते किसानों की आवाज़ें और मंदिर की घंटियों की गूंज सुनाई देती थी। लेकिन जैसे ही सूरज ढलता, सब कुछ बदल जाता। लोग अपने-अपने घरों में जल्दी सिमट जाते, दरवाज़े बंद हो जाते और गलियाँ वीरान हो जातीं।
+
+
+
+इस गाँव में एक पुराना मंदिर था—शिव मंदिर। मंदिर बहुत बड़ा नहीं था, लेकिन उसकी मौजूदगी पूरे गाँव पर जैसे छाई रहती थी। कहते थे कि यह मंदिर सैकड़ों साल पुराना है और यहाँ कई ऐसी घटनाएँ हो चुकी हैं, जिन्हें कोई समझ नहीं पाया। कुछ लोग इसे चमत्कार कहते थे, तो कुछ इसे श्राप।
+
+
+
+अर्जुन, जो इस कहानी का मुख्य पात्र था, इसी गाँव में रहता था। उम्र लगभग पच्चीस साल, चेहरे पर आत्मविश्वास और आँखों में सवालों का एक समंदर। अर्जुन बाकी लोगों की तरह नहीं था। जहाँ गाँव के लोग हर छोटी-बड़ी बात पर भगवान को याद करते थे, वहीं अर्जुन के मन में हमेशा एक सवाल रहता था—“क्या सच में भगवान होते हैं, या ये सब सिर्फ़ हमारे डर का परिणाम है?”
+
+
+
+उसकी माँ, सीता देवी, एक बहुत ही धार्मिक महिला थीं। उनके दिन की शुरुआत पूजा से होती और अंत भी भगवान के नाम के साथ होता। हर सुबह वो मंदिर जातीं, दिया जलातीं और पूरे मन से प्रार्थना करतीं।
+
+
+
+“अर्जुन, तू भी कभी मेरे साथ मंदिर चल जाया कर,” सीता देवी अक्सर कहतीं।
+
+
+
+लेकिन अर्जुन हर बार मुस्कुरा कर टाल देता। “माँ, अगर भगवान हैं, तो उन्हें मेरे मंदिर जाने से क्या फर्क पड़ेगा? और अगर नहीं हैं, तो ये सब करने का क्या मतलब?”
+
+
+
+सीता देवी उसकी बात सुनकर चुप हो जातीं, लेकिन उनकी आँखों में एक चिंता साफ़ दिखाई देती थी। उन्हें डर था—डर इस बात का कि कहीं उनका बेटा भगवान से दूर न हो जाए, कहीं वो किसी अनदेखी मुसीबत में न फँस जाए।
+
+
+
+उस रात भी कुछ ऐसा ही हुआ।
+
+
+
+अर्जुन अपने कमरे में बैठा था। बाहर हवा तेज़ हो चुकी थी। खिड़कियों के पल्ले बार-बार टकरा रहे थे, जैसे कोई ज़ोर से दरवाज़ा खटखटा रहा हो। बिजली भी कभी-कभी चमक रही थी, और हर चमक के साथ कमरे में कुछ पल के लिए उजाला फैल जाता, फिर सब कुछ फिर से अंधेरे में डूब जाता।
+
+
+
+अर्जुन ने किताब बंद की और खिड़की की ओर देखा। उसे ऐसा लगा जैसे बाहर कोई खड़ा हो। एक धुंधली सी परछाईं, जो हर बिजली की चमक के साथ थोड़ी-थोड़ी साफ़ हो रही थी।
+
+
+
+उसने आँखें मलीं। “शायद मेरा वहम है,” उसने खुद से कहा।
+
+
+
+लेकिन दिल मानने को तैयार नहीं था।
+
+
+
+अचानक एक तेज़ आवाज़ हुई—जैसे कुछ गिरा हो।
+
+
+
+अर्जुन तुरंत उठ खड़ा हुआ। उसका दिल तेज़ी से धड़कने लगा था। उसने धीरे-धीरे दरवाज़ा खोला और बाहर आ गया। पूरे घर में सन्नाटा था। माँ अपने कमरे में सो रही थीं।
+
+
+
+“कौन है?” उसने धीरे से आवाज़ लगाई।
+
+
+
+कोई जवाब नहीं आया।
+
+
+
+वो आँगन की ओर बढ़ा। हवा और तेज़ हो चुकी थी। पेड़ों की शाखाएँ ऐसे हिल रही थीं, जैसे कोई उन्हें जोर-जोर से झकझोर रहा हो। तभी उसकी नज़र ज़मीन पर पड़ी—एक दिया गिरा हुआ था, जो शायद मंदिर से लाकर आँगन में रखा गया था।
+
+
+
+“ये कैसे गिर गया?” अर्जुन बुदबुदाया।
+
+
+
+उसने झुककर दिया उठाया, लेकिन जैसे ही उसने उसे हाथ में लिया, उसे एक अजीब सी ठंडक महसूस हुई—ऐसी ठंडक, जो सिर्फ़ हवा की नहीं थी। जैसे किसी ने उसकी हथेली को बर्फ़ में डुबो दिया हो।
+
+
+
+अर्जुन ने तुरंत हाथ पीछे खींच लिया।
+
+
+
+तभी उसे फिर वही अहसास हुआ—कोई उसे देख रहा है।
+
+
+
+उसने धीरे-धीरे सिर उठाया और सामने देखा।
+
+
+
+आँगन के कोने में, जहाँ अंधेरा सबसे गहरा था, उसे कुछ हलचल दिखाई दी। एक परछाईं… बिल्कुल स्थिर, लेकिन फिर भी ज़िंदा।
+
+
+
+“क…कौन है वहाँ?” उसकी आवाज़ काँप रही थी।
+
+
+
+कुछ पल के लिए सब कुछ थम सा गया। हवा भी जैसे रुक गई हो।
+
+
+
+फिर अचानक, वो परछाईं हिली।
+
+
+
+अर्जुन का दिल जैसे रुक गया।
+
+
+
+वो पीछे हटने लगा, लेकिन उसके पैर जैसे ज़मीन में जड़ हो गए थे। वो न आगे बढ़ पा रहा था, न पीछे हट पा रहा था।
+
+
+
+“ये सब झूठ है… ये सब मेरे दिमाग का खेल है…” वो खुद को समझाने की कोशिश कर रहा था।
+
+
+
+लेकिन तभी, उस परछाईं से एक धीमी सी आवाज़ आई—इतनी धीमी कि सुनना मुश्किल था, लेकिन इतनी साफ़ कि अनसुनी नहीं की जा सकती थी।
+
+
+
+“तू… मानता क्यों नहीं…?”
+
+
+
+अर्जुन की साँसें थम गईं।
+
+
+
+“क…कौन?” उसने लगभग फुसफुसाते हुए पूछा।
+
+
+
+कोई जवाब नहीं आया। लेकिन वो परछाईं धीरे-धीरे उसकी ओर बढ़ने लगी।
+
+
+
+अब अर्जुन के पास कोई विकल्प नहीं था। उसने तुरंत मुड़कर भागने की कोशिश की, लेकिन तभी उसका पैर फिसल गया और वो ज़मीन पर गिर पड़ा।
+
+
+
+उसकी आँखें बंद हो गईं।
+
+
+
+कुछ सेकंड… या शायद कुछ मिनट… उसे कुछ पता नहीं चला।
+
+
+
+जब उसने आँखें खोलीं, तो वो अपने कमरे में था। माँ उसके पास बैठी थीं, उनके हाथ में पानी का गिलास था।
+
+
+
+“अर्जुन! तू ठीक है?” उनकी आवाज़ में घबराहट थी।
+
+
+
+अर्जुन ने चारों ओर देखा। सब कुछ सामान्य था। जैसे कुछ हुआ ही न हो।
+
+
+
+“मैं… मैं आँगन में था… वहाँ कोई था…” उसने हकलाते हुए कहा।
+
+
+
+सीता देवी ने उसके सिर पर हाथ फेरा। “कोई नहीं था बेटा। तू डर गया था। मैंने तुझे ज़मीन पर बेहोश पाया।”
+
+
+
+अर्जुन चुप हो गया।
+
+
+
+क्या ये सच में उसका वहम था?
+
+
+
+लेकिन उसकी हथेली अभी भी ठंडी थी। और उसके कानों में वो आवाज़ अब भी गूंज रही थी—“तू मानता क्यों नहीं…?”
+
+
+
+उस रात के बाद सब कुछ बदल गया।
+
+
+
+अर्जुन, जो कभी भगवान पर विश्वास नहीं करता था, अब हर छोटी-सी आवाज़ पर चौंक जाता था। उसे हर जगह वही परछाईं दिखाई देने लगी थी। दिन में भी, और रात में भी।
+
+
+
+उसने खुद को समझाने की बहुत कोशिश की—कि ये सब उसके दिमाग का खेल है, उसका डर है। लेकिन जितना वो इसे नज़रअंदाज़ करता, उतना ही ये अहसास गहरा होता जाता।
+
+
+
+एक दिन, आखिरकार उसने फैसला किया।
+
+
+
+वो मंदिर जाएगा।
+
+
+
+शायद वहीं उसे अपने सवालों का जवाब मिले।
+
+
+
+या शायद… उसके डर का अंत।
+
+
+
+सुबह का समय था। सूरज की पहली किरणें गाँव पर पड़ रही थीं। मंदिर की घंटियाँ बज रही थीं, और लोग पूजा में व्यस्त थे।
+
+
+
+अर्जुन धीरे-धीरे मंदिर की सीढ़ियाँ चढ़ने लगा। हर कदम के साथ उसका दिल और तेज़ धड़क रहा था।
+
+
+
+जैसे ही वो मंदिर के अंदर पहुँचा, उसे एक अजीब सी शांति महसूस हुई। लेकिन उस शांति के पीछे भी कुछ छिपा हुआ था—कुछ ऐसा, जिसे वो समझ नहीं पा रहा था।
+
+
+
+उसने पहली बार भगवान की मूर्ति के सामने खड़े होकर आँखें बंद कीं।
+
+
+
+और उसी पल… उसे फिर वही आवाज़ सुनाई दी—
+
+
+
+“अब आया है…?”
+
+
+
+अर्जुन ने तुरंत आँखें खोल दीं।
+
+
+
+उसके सामने वही मूर्ति थी, वही मंदिर… लेकिन अब सब कुछ पहले जैसा नहीं था।
+
+
+
+क्योंकि अब, अर्जुन के अंदर एक सवाल नहीं, बल्कि एक डर जन्म ले चुका था।
+
+
+
+और यही डर… उसे उस रास्ते पर ले जाने वाला था, जहाँ से लौटना शायद संभव नहीं था।
+
+
+
+उसने धीरे-धीरे हाथ जोड़ लिए।
+
+
+
+शायद पहली बार… उसने पूजा की थी।
+
+
+
+लेकिन ये पूजा विश्वास से नहीं, बल्कि डर से जन्मी थी।
+
+
+
+और यही था उसकी कहानी की शुरुआत।
+
+_________________________________________________
+
+
+
+अध्याय 2: पहली प्रार्थना
+
+
+सुबह का समय था, लेकिन अर्जुन के भीतर अभी भी रात का अंधेरा पूरी तरह से छंटा नहीं था। मंदिर से लौटते हुए उसके कदम भारी थे, जैसे हर कदम पर कोई अनदेखा बोझ उसे नीचे खींच रहा हो। हवा में अब भी वही हल्की ठंडक थी, लेकिन आज उसमें एक अजीब सी घबराहट भी घुली हुई थी।
+
+
+
+उसके कानों में बार-बार वही शब्द गूंज रहे थे—
+
+“अब आया है…?”
+
+
+
+वह आवाज़ मंदिर के भीतर आई थी… या उसके अपने मन से? अर्जुन समझ नहीं पा रहा था। लेकिन इतना ज़रूर था कि वह सिर्फ़ एक भ्रम नहीं लग रही थी। उसमें कुछ था—कुछ ऐसा जो सीधा उसके भीतर उतर गया था।
+
+
+
+घर पहुँचते ही उसकी माँ ने उसे देखा और उनके चेहरे पर एक हल्की सी मुस्कान आ गई।
+
+
+
+“आज मंदिर गया था तू?” उन्होंने आश्चर्य से पूछा।
+
+
+
+अर्जुन ने बस सिर हिला दिया। उसके पास शब्द नहीं थे।
+
+
+
+सीता देवी के लिए यह एक सुखद पल था। उन्होंने बिना कुछ और पूछे तुरंत रसोई की ओर रुख किया और भगवान के लिए प्रसाद बनाने लगीं। उनके चेहरे पर संतोष था—जैसे उन्हें विश्वास हो गया हो कि उनका बेटा अब सही रास्ते पर आ रहा है।
+
+
+
+लेकिन अर्जुन के भीतर जो चल रहा था, वो किसी भी “सही रास्ते” जैसा नहीं था।
+
+
+
+वह अपने कमरे में जाकर बैठ गया। उसकी नज़रें दीवार पर टिकी थीं, लेकिन दिमाग कहीं और भटक रहा था। वह बार-बार उस क्षण को याद कर रहा था जब उसने मंदिर में आँखें बंद की थीं… और वो आवाज़ सुनी थी।
+
+
+
+“अब आया है…?”
+
+
+
+उसने गहरी साँस ली।
+
+
+
+“अगर ये भगवान की आवाज़ थी… तो उसमें अपनापन क्यों नहीं था?” उसने खुद से सवाल किया। “और अगर नहीं थी… तो फिर वो क्या था?”
+
+
+
+उसका मन उलझता जा रहा था।
+
+
+
+उसी समय, उसकी माँ कमरे में आईं। उनके हाथ में एक छोटी सी थाली थी, जिसमें फूल, दीपक और थोड़ा सा प्रसाद रखा हुआ था।
+
+
+
+“अर्जुन,” उन्होंने धीरे से कहा, “आज से तू रोज़ पूजा किया कर। भगवान ने तुझे बुलाया है, तभी तू मंदिर गया।”
+
+
+
+अर्जुन ने उनकी ओर देखा। उनकी आँखों में सच्चा विश्वास था—बिल्कुल साफ़, बिना किसी डर या संदेह के।
+
+
+
+“माँ… अगर कोई भगवान से डर कर पूजा करे… तो क्या वो पूजा सही होती है?” अर्जुन ने अचानक पूछा।
+
+
+
+सीता देवी कुछ पल के लिए चुप रहीं। उन्होंने अर्जुन के पास बैठते हुए कहा,
+
+“डर भी एक रास्ता है बेटा। कई बार इंसान डर के कारण ही भगवान के करीब आता है। लेकिन सच्ची पूजा तब होती है जब वो डर धीरे-धीरे विश्वास में बदल जाए।”
+
+
+
+अर्जुन ने उनकी बात सुनी, लेकिन उसके भीतर कुछ और ही चल रहा था।
+
+
+
+“अगर ये डर कभी खत्म ही न हो… तो?” उसने मन ही मन सोचा।
+
+
+
+उस दिन के बाद अर्जुन ने पूजा शुरू कर दी।
+
+
+
+हर सुबह वह उठता, नहाता और घर के छोटे से मंदिर के सामने बैठ जाता। पहले दिन जब उसने हाथ जोड़े, तो उसके हाथ काँप रहे थे। उसने आँखें बंद कीं, लेकिन तुरंत खोल भी दीं—उसे डर था कि कहीं फिर वही आवाज़ न सुनाई दे।
+
+
+
+“क्या बोलते हैं पूजा में…?” उसने धीरे से पूछा।
+
+
+
+सीता देवी मुस्कुराईं। “बस दिल से बोल, जो मन में आए। भगवान को शब्दों की ज़रूरत नहीं होती।”
+
+
+
+अर्जुन ने फिर से आँखें बंद कीं।
+
+
+
+इस बार उसने कुछ नहीं सोचा। बस चुपचाप बैठा रहा।
+
+
+
+कुछ सेकंड… फिर कुछ मिनट…
+
+
+
+धीरे-धीरे उसके मन की बेचैनी थोड़ी कम होने लगी। उसे ऐसा लगा जैसे भीतर का शोर थोड़ा शांत हो रहा हो।
+
+
+
+“शायद… यही पूजा है,” उसने सोचा।
+
+
+
+लेकिन तभी—
+
+
+
+एक ठंडी हवा का झोंका उसके चेहरे से टकराया।
+
+
+
+उसकी आँखें तुरंत खुल गईं।
+
+
+
+कमरे के सारे दरवाज़े और खिड़कियाँ बंद थीं… फिर ये हवा कहाँ से आई?
+
+
+
+उसका दिल फिर से तेज़ी से धड़कने लगा।
+
+
+
+उसने इधर-उधर देखा, लेकिन सब कुछ सामान्य था।
+
+
+
+“मैं फिर से वही सोच रहा हूँ…” उसने खुद को समझाने की कोशिश की।
+
+
+
+लेकिन अब उसका ध्यान भटक चुका था। वह उठ खड़ा हुआ और बिना कुछ कहे बाहर चला गया।
+
+
+
+दिन बीतते गए।
+
+
+
+अर्जुन अब रोज़ पूजा करता था, लेकिन उसका मन अभी भी शांत नहीं था। हर बार जब वह आँखें बंद करता, उसे लगता जैसे कोई उसे देख रहा है। जैसे उसकी हर हरकत पर नज़र रखी जा रही हो।
+
+
+
+एक रात, जब पूरा गाँव सो चुका था, अर्जुन फिर से जाग रहा था।
+
+
+
+नींद उसकी आँखों से कोसों दूर थी।
+
+
+
+वह बिस्तर पर लेटा छत को घूर रहा था। बाहर फिर वही सन्नाटा था, वही ठंडी हवा… और वही अजीब सा डर।
+
+
+
+अचानक, उसे फिर वही अहसास हुआ।
+
+
+
+कोई है।
+
+
+
+उसने धीरे से उठकर बैठ गया।
+
+
+
+कमरे में अंधेरा था, लेकिन उसे साफ़ महसूस हो रहा था कि वह अकेला नहीं है।
+
+
+
+“क…कौन है?” उसकी आवाज़ बहुत धीमी थी।
+
+
+
+कुछ पल तक कुछ नहीं हुआ।
+
+
+
+फिर—
+
+
+
+उसके कान के बिल्कुल पास एक फुसफुसाहट हुई—
+
+
+
+“पूजा कर रहा है…?”
+
+
+
+अर्जुन जैसे जम गया।
+
+
+
+उसका पूरा शरीर काँपने लगा।
+
+
+
+उसने तुरंत पीछे मुड़कर देखा, लेकिन वहाँ कोई नहीं था।
+
+
+
+“ये… ये क्या हो रहा है मेरे साथ…?” उसकी आँखों में डर साफ़ दिखाई दे रहा था।
+
+
+
+वह तुरंत बिस्तर से उठा और भागते हुए माँ के कमरे में पहुँचा।
+
+
+
+“माँ!” उसने ज़ोर से आवाज़ लगाई।
+
+
+
+सीता देवी घबराकर उठ बैठीं। “क्या हुआ अर्जुन?”
+
+
+
+“वो… वो फिर से… कोई था मेरे कमरे में…” उसकी साँसें तेज़ चल रही थीं।
+
+
+
+सीता देवी ने उसे अपने पास बैठाया और उसके सिर पर हाथ फेरते हुए कहा,
+
+“डर मत बेटा। भगवान का नाम ले। सब ठीक हो जाएगा।”
+
+
+
+“लेकिन माँ… अगर वही चीज़ मुझे पूजा करने के लिए मजबूर कर रही है… तो क्या वो भगवान है?” अर्जुन ने काँपती आवाज़ में पूछा।
+
+
+
+सीता देवी कुछ नहीं बोलीं।
+
+
+
+उनके पास इस सवाल का जवाब नहीं था।
+
+
+
+अगले दिन अर्जुन ने एक फैसला लिया।
+
+
+
+वह सच्चाई जानना चाहता था।
+
+
+
+अब यह सिर्फ़ डर का सवाल नहीं था—यह उसके विश्वास का सवाल बन चुका था।
+
+
+
+वह जानना चाहता था कि वह जो महसूस कर रहा है, वह सच है या सिर्फ़ उसका भ्रम।
+
+
+
+और अगर सच है… तो वह क्या है?
+
+
+
+उसने गाँव के सबसे बुज़ुर्ग आदमी, पंडित रामनारायण के पास जाने का सोचा। कहते थे कि उन्हें इस गाँव के हर रहस्य का ज्ञान है।
+
+
+
+शाम का समय था जब अर्जुन उनके घर पहुँचा।
+
+
+
+पंडित जी दरवाज़े के बाहर बैठे थे, जैसे किसी का इंतज़ार कर रहे हों।
+
+
+
+“आ गया तू…” उन्होंने बिना देखे ही कहा।
+
+
+
+अर्जुन चौंक गया। “आपको कैसे पता मैं आ रहा हूँ?”
+
+
+
+पंडित जी ने धीरे से उसकी ओर देखा। उनकी आँखों में एक गहरी गंभीरता थी।
+
+
+
+“जिस रास्ते पर तू चल पड़ा है, वहाँ से आवाज़ें पहले ही पहुँच जाती हैं,” उन्होंने शांत स्वर में कहा।
+
+
+
+अर्जुन का दिल फिर से तेज़ धड़कने लगा।
+
+
+
+“पंडित जी… मेरे साथ कुछ अजीब हो रहा है…” उसने सब कुछ बता दिया—वो परछाईं, वो आवाज़ें, और उसका डर।
+
+
+
+पंडित जी चुपचाप सुनते रहे।
+
+
+
+कुछ देर बाद उन्होंने गहरी साँस ली और बोले—
+
+
+
+“तूने दरवाज़ा खोल दिया है, अर्जुन…”
+
+
+
+“कौन सा दरवाज़ा?” अर्जुन ने घबराकर पूछा।
+
+
+
+“डर का दरवाज़ा… और जब डर के साथ पूजा शुरू होती है, तो हर चीज़ भगवान नहीं होती…”
+
+
+
+अर्जुन की रूह काँप गई।
+
+
+
+“मतलब…?”
+
+
+
+पंडित जी ने उसकी आँखों में सीधे देखते हुए कहा—
+
+
+
+“हर आवाज़ जो तुझे बुला रही है… वो भगवान की नहीं है।”
+
+
+
+अर्जुन के पैरों तले ज़मीन खिसक गई।
+
+
+
+“तो फिर… वो क्या है?” उसकी आवाज़ फुसफुसाहट में बदल गई।
+
+
+
+पंडित जी ने कुछ पल चुप रहकर कहा—
+
+
+
+“ये जानने के लिए तुझे और गहराई में उतरना पड़ेगा… लेकिन याद रख—जितना आगे जाएगा, उतना लौटना मुश्किल होता जाएगा।”
+
+
+
+अर्जुन ने उनकी बात सुनी।
+
+
+
+अब उसके सामने दो रास्ते थे—
+
+एक, इस सब को भूलकर सामान्य जीवन जीना।
+
+और दूसरा… उस अंधेरे में उतरना, जो उसे लगातार अपनी ओर खींच रहा था।
+
+
+
+उसने बिना एक पल गँवाए फैसला कर लिया।
+
+
+
+“मैं जानना चाहता हूँ,” उसने दृढ़ स्वर में कहा।
+
+
+
+पंडित जी ने हल्की सी मुस्कान दी—लेकिन उस मुस्कान में सुकून नहीं, बल्कि एक चेतावनी थी।
+
+
+
+“तो फिर तैयार हो जा…” उन्होंने कहा,
+
+“क्योंकि अब तेरी पूजा शुरू हुई है…”
+
+
+
+अर्जुन चुप रहा।
+
+
+
+उसे अब समझ आ रहा था—
+
+ये सिर्फ़ पूजा नहीं थी…
+
+
+
+ये एक शुरुआत थी—
+
+डर से जन्मी… और शायद… किसी बहुत बड़े सच तक पहुँचने वाली।
+
+
+
+और उस सच की पहली सीढ़ी…
+
+उसकी पहली प्रार्थना थी।
+
+_________________________________________
+
+
+
+
+
+
+अध्याय 3: भगवान या भ्रम?
+
+शाम ढल चुकी थी। सूरज की आख़िरी किरणें भी जैसे गाँव से विदा ले चुकी थीं, और अंधेरा धीरे-धीरे हर कोने को अपने कब्ज़े में ले रहा था। लेकिन आज का अंधेरा बाकी दिनों से अलग था—आज उसमें एक खामोशी नहीं, बल्कि एक प्रतीक्षा थी… जैसे कुछ होने वाला हो।
+
+
+
+अर्जुन पंडित रामनारायण के घर से लौट रहा था। उसके कदम तेज़ थे, लेकिन मन उससे भी ज़्यादा भाग रहा था। पंडित जी की बातें उसके दिमाग में बार-बार गूंज रही थीं—
+
+
+
+“तूने दरवाज़ा खोल दिया है…”
+
+
+
+“हर आवाज़ भगवान की नहीं होती…”
+
+
+
+ये शब्द उसके अंदर एक अजीब सा संघर्ष पैदा कर रहे थे। अब तक जो वह समझता था, जो उसने सीखा था, सब कुछ जैसे सवालों के घेरे में आ गया था।
+
+
+
+क्या सच में भगवान होते हैं?
+
+अगर होते हैं, तो क्या वो ऐसे डराकर बुलाते हैं?
+
+और अगर नहीं होते… तो ये सब क्या है जो उसके साथ हो रहा है?
+
+
+
+उसने सिर झटक दिया, जैसे इन सवालों से पीछा छुड़ाना चाहता हो। लेकिन ये सवाल अब उसका पीछा छोड़ने वाले नहीं थे।
+
+
+
+घर पहुँचते ही उसने देखा कि उसकी माँ पूजा कर रही थीं। दीपक की लौ स्थिर थी, और उसकी रोशनी में उनका चेहरा बेहद शांत दिख रहा था। उनके होंठ धीरे-धीरे कुछ बुदबुदा रहे थे—शायद कोई मंत्र।
+
+
+
+अर्जुन कुछ देर तक वहीं खड़ा रहा, उन्हें देखता रहा।
+
+
+
+“क्या ये सच है?” उसने मन ही मन सोचा। “या ये भी सिर्फ़ एक आदत है… एक सहारा, जो इंसान अपने डर को छिपाने के लिए बना लेता है?”
+
+
+
+उसी समय सीता देवी ने आँखें खोलीं और उसे देख लिया।
+
+
+
+“आ गया बेटा?” उन्होंने मुस्कुराते हुए पूछा।
+
+
+
+अर्जुन ने बस हल्का सा सिर हिला दिया।
+
+
+
+“आ जा, भगवान के सामने बैठ। मन को शांति मिलेगी,” उन्होंने कहा।
+
+
+
+अर्जुन कुछ पल के लिए झिझका।
+
+
+
+पहले वह मंदिर नहीं जाता था, पूजा नहीं करता था—क्योंकि उसे विश्वास नहीं था।
+
+अब वह पूजा करने से डर रहा था—क्योंकि उसे समझ नहीं आ रहा था कि वह किसके सामने बैठ रहा है।
+
+
+
+फिर भी, वह धीरे-धीरे आगे बढ़ा और माँ के पास बैठ गया।
+
+
+
+दीपक की लौ उसके चेहरे पर पड़ रही थी। उसने हाथ जोड़े… और आँखें बंद कर लीं।
+
+
+
+कुछ सेकंड तक सब शांत रहा।
+
+
+
+लेकिन फिर—
+
+
+
+उसे वही अहसास हुआ।
+
+
+
+जैसे कोई उसके बहुत पास खड़ा हो…
+
+जैसे कोई उसकी हर सांस को महसूस कर रहा हो।
+
+
+
+उसका दिल तेज़ी से धड़कने लगा।
+
+
+
+“नहीं… ये सब मेरे दिमाग का खेल है…” उसने खुद को समझाया।
+
+
+
+लेकिन तभी—
+
+
+
+“क्या ढूंढ रहा है…?”
+
+
+
+आवाज़।
+
+
+
+फिर वही आवाज़।
+
+
+
+इस बार पहले से भी ज़्यादा साफ़।
+
+
+
+अर्जुन ने तुरंत आँखें खोल दीं।
+
+
+
+उसने इधर-उधर देखा—माँ अभी भी आँखें बंद करके पूजा में लीन थीं। उनके चेहरे पर वही शांति थी।
+
+
+
+“क्या आपको कुछ सुनाई दिया?” अर्जुन ने घबराकर पूछा।
+
+
+
+सीता देवी ने आँखें खोलीं। “क्या?”
+
+
+
+“कुछ नहीं…” अर्जुन ने जल्दी से कहा और उठकर वहाँ से चला गया।
+
+
+
+अब उसके लिए यह सिर्फ़ एक अनुभव नहीं रह गया था। यह एक सवाल बन चुका था—एक ऐसा सवाल, जिसका जवाब उसे हर हाल में चाहिए था।
+
+
+
+उस रात अर्जुन ने खुद को कमरे में बंद कर लिया।
+
+
+
+उसने लाइट बंद कर दी।
+
+
+
+वह अंधेरे में बैठ गया।
+
+
+
+“अगर तू है…” उसने धीरे से कहा, “तो सामने आ।”
+
+
+
+कुछ पल तक सन्नाटा रहा।
+
+
+
+फिर—
+
+
+
+एक हल्की सी हँसी गूंजी।
+
+
+
+धीमी… लेकिन बेहद डरावनी।
+
+
+
+“अब बुला रहा है…?”
+
+
+
+अर्जुन का गला सूख गया।
+
+
+
+“तू कौन है?” उसने हिम्मत जुटाकर पूछा।
+
+
+
+कुछ सेकंड तक कोई जवाब नहीं आया।
+
+
+
+फिर—
+
+
+
+“जिसे तू भगवान समझ रहा है… या जिसे तू भ्रम कह रहा है…”
+
+
+
+अर्जुन की साँसें रुक गईं।
+
+
+
+“मैं वही हूँ… तेरे विश्वास और तेरे डर के बीच…”
+
+
+
+अर्जुन ने दीवार को कसकर पकड़ लिया।
+
+
+
+“झूठ!” वह चिल्लाया। “अगर तू भगवान है, तो सामने आ! और अगर नहीं… तो मुझे परेशान करना बंद कर!”
+
+
+
+अचानक—
+
+
+
+कमरे का तापमान गिरने लगा।
+
+
+
+हवा भारी हो गई।
+
+
+
+और फिर—
+
+
+
+अंधेरे में, ठीक उसके सामने…
+
+एक धुंधली सी आकृति उभरने लगी।
+
+
+
+पहले सिर्फ़ एक परछाईं…
+
+फिर धीरे-धीरे उसका आकार साफ़ होने लगा।
+
+
+
+वो इंसान जैसा था… लेकिन पूरी तरह इंसान नहीं।
+
+
+
+उसकी आँखें… खाली थीं।
+
+उसका चेहरा… जैसे धुएँ से बना हो।
+
+
+
+अर्जुन पीछे हट गया।
+
+
+
+“ये… ये क्या है?” उसकी आवाज़ काँप रही थी।
+
+
+
+आकृति ने एक कदम उसकी ओर बढ़ाया।
+
+
+
+“तू ही बता…”
+
+
+
+“मैं भगवान हूँ… या तेरा भ्रम?”
+
+
+
+अर्जुन के पास कोई जवाब नहीं था।
+
+
+
+उसका दिमाग काम करना बंद कर चुका था।
+
+
+
+“तू… मुझे क्यों दिख रहा है?” उसने किसी तरह पूछा।
+
+
+
+आकृति थोड़ी और पास आई।
+
+
+
+“क्योंकि तू देखना चाहता है…”
+
+
+
+“बाकी सब आँखें बंद करके विश्वास करते हैं… तू आँखें खोलकर सवाल कर रहा है…”
+
+
+
+अर्जुन चुप रहा।
+
+
+
+उसके भीतर डर और जिज्ञासा दोनों एक साथ लड़ रहे थे।
+
+
+
+“अगर तू भगवान नहीं है… तो फिर क्या है?” उसने धीरे से पूछा।
+
+
+
+कुछ पल के लिए वो आकृति स्थिर हो गई।
+
+
+
+फिर उसने कहा—
+
+
+
+“मैं वो हूँ… जो तेरे भीतर छिपा है…”
+
+
+
+“तेरा डर… तेरी शंका… तेरी बेचैनी…”
+
+
+
+“मैं तेरी पूजा का कारण हूँ…”
+
+
+
+अर्जुन का सिर घूमने लगा।
+
+
+
+“मतलब… ये सब मैं खुद बना रहा हूँ?” उसने पूछा।
+
+
+
+आकृति ने हल्की सी हँसी हँसी।
+
+
+
+“शायद…”
+
+
+
+“या शायद… तू मुझे बना रहा है…”
+
+
+
+कमरे में फिर सन्नाटा छा गया।
+
+
+
+अर्जुन समझ नहीं पा रहा था कि ये सब सच है या सपना।
+
+
+
+लेकिन एक बात साफ़ थी—
+
+
+
+जो कुछ भी हो रहा था, वो उसके नियंत्रण से बाहर था।
+
+
+
+अचानक—
+
+
+
+दरवाज़े पर ज़ोर से दस्तक हुई।
+
+
+
+“अर्जुन!” उसकी माँ की आवाज़ आई। “दरवाज़ा खोल!”
+
+
+
+अर्जुन ने पलटकर दरवाज़े की ओर देखा।
+
+
+
+जब वह वापस मुड़ा—
+
+
+
+वो आकृति गायब थी।
+
+
+
+कमरा फिर से खाली था।
+
+
+
+जैसे कुछ हुआ ही न हो।
+
+
+
+उसने जल्दी से दरवाज़ा खोला।
+
+
+
+सीता देवी घबराई हुई थीं। “तू ठीक है? अंदर से आवाज़ें आ रही थीं!”
+
+
+
+अर्जुन ने कुछ नहीं कहा।
+
+
+
+वह बस उन्हें देखता रहा।
+
+
+
+“क्या हुआ?” उन्होंने फिर पूछा।
+
+
+
+अर्जुन ने धीरे से कहा—
+
+
+
+“माँ… अगर भगवान और भ्रम में फर्क ही न समझ आए… तो क्या करना चाहिए?”
+
+
+
+सीता देवी ने उसकी आँखों में देखा।
+
+
+
+कुछ पल तक वो चुप रहीं।
+
+
+
+फिर उन्होंने कहा—
+
+
+
+“सच्चा भगवान डर नहीं देता, बेटा… वो शांति देता है।”
+
+
+
+अर्जुन ने उनकी बात सुनी।
+
+
+
+लेकिन उसके मन में अब एक और सवाल उठ चुका था—
+
+
+
+“अगर डर ही मुझे भगवान के पास ले जा रहा है… तो क्या वो गलत है?”
+
+
+
+उस रात अर्जुन सो नहीं पाया।
+
+
+
+वो छत को देखता रहा, और सोचता रहा—
+
+
+
+क्या वो सच में भगवान के करीब जा रहा है…
+
+या किसी ऐसे भ्रम में फँस रहा है, जहाँ से निकलना आसान नहीं होगा?
+
+
+
+उसके भीतर एक जंग शुरू हो चुकी थी—
+
+
+
+विश्वास और संदेह के बीच।
+
+
+
+और इस जंग का कोई आसान अंत नहीं था।
+
+
+
+क्योंकि अब सवाल सिर्फ़ ये नहीं था कि भगवान है या नहीं…
+
+
+
+सवाल ये था—
+
+
+
+जो उसे दिख रहा था… वो सच था… या सिर्फ़ उसका डर?
+
+_________________________________________________
+
+
+
+
+
+
+अध्याय 4: कर्मों का हिसाब
+
+रात के उस अनुभव के बाद अर्जुन के भीतर जैसे कुछ स्थायी रूप से बदल गया था। अब वह पहले जैसा नहीं रहा था—न उसकी सोच, न उसकी नींद, न उसका सुकून। हर पल उसे ऐसा लगता था जैसे कोई अदृश्य शक्ति उसके हर विचार, हर कदम और हर सांस पर नज़र रख रही हो।
+
+
+
+सुबह हुई, लेकिन उसके भीतर का अंधेरा जस का तस बना रहा।
+
+
+
+वह बिस्तर से उठा, लेकिन शरीर में अजीब सी थकान थी—जैसे उसने पूरी रात किसी अनदेखी लड़ाई में बिताई हो। आईने में खुद को देखा, तो आँखों के नीचे काले घेरे साफ़ दिख रहे थे। चेहरा भी पहले से ज्यादा गंभीर और बोझिल लग रहा था।
+
+
+
+“ये मैं क्या बनता जा रहा हूँ…?” उसने खुद से पूछा।
+
+
+
+बाहर आँगन में उसकी माँ तुलसी को जल चढ़ा रही थीं। उनके चेहरे पर वही शांति थी, वही विश्वास… जैसे उनके जीवन में कुछ भी नहीं बदला हो।
+
+
+
+अर्जुन कुछ देर तक उन्हें देखता रहा।
+
+
+
+“कैसे?” उसके मन में सवाल उठा। “कैसे कोई इतना शांत रह सकता है… जब दुनिया के पीछे इतना कुछ छिपा हो?”
+
+
+
+“उठ गया बेटा?” सीता देवी ने उसकी ओर देखकर कहा। “आ जा, आज तेरे लिए प्रसाद बनाया है।”
+
+
+
+अर्जुन ने बिना कुछ कहे सिर हिला दिया और उनके पास जाकर बैठ गया।
+
+
+
+“माँ…” उसने धीरे से कहा, “क्या सच में हमारे हर कर्म का हिसाब होता है?”
+
+
+
+सीता देवी ने मुस्कुराकर उसकी ओर देखा। “बिलकुल होता है। हर अच्छा और बुरा काम, सब कुछ भगवान के यहाँ लिखा जाता है।”
+
+
+
+“लेकिन… कौन लिखता है?” अर्जुन ने तुरंत पूछा।
+
+
+
+सीता देवी कुछ पल के लिए चुप हो गईं।
+
+
+
+“भगवान,” उन्होंने सहजता से कहा।
+
+
+
+अर्जुन के होंठों पर एक हल्की सी कड़वी मुस्कान आ गई।
+
+
+
+“और अगर भगवान ही नहीं है… तो?” उसने सीधा सवाल कर दिया।
+
+
+
+सीता देवी की मुस्कान धीरे-धीरे गायब हो गई।
+
+
+
+“ऐसा मत बोल, अर्जुन,” उन्होंने थोड़ा सख्त स्वर में कहा। “कुछ चीज़ें समझने के लिए नहीं होतीं, बस मानने के लिए होती हैं।”
+
+
+
+“लेकिन मैं समझना चाहता हूँ, माँ,” अर्जुन ने शांत लेकिन दृढ़ आवाज़ में कहा।
+
+
+
+“तो फिर…” सीता देवी ने गहरी साँस ली, “तुझे अपने जवाब खुद ढूंढने होंगे।”
+
+
+
+अर्जुन चुप हो गया।
+
+
+
+शायद यही सच था।
+
+
+
+उस दिन अर्जुन ने फिर से पंडित रामनारायण के पास जाने का फैसला किया।
+
+
+
+गाँव के उस पुराने घर के बाहर पहुँचते ही उसे एक अजीब सा सन्नाटा महसूस हुआ। जैसे वहाँ हमेशा से कुछ अनकहा छिपा हुआ हो।
+
+
+
+पंडित जी पहले से ही बाहर बैठे थे।
+
+
+
+“आ गया तू…” उन्होंने बिना देखे ही कहा।
+
+
+
+अर्जुन अब इस बात से चौंकता नहीं था।
+
+
+
+“पंडित जी… मुझे जानना है,” उसने सीधे कहा।
+
+
+
+“क्या?” पंडित जी ने धीरे से उसकी ओर देखा।
+
+
+
+“क्या सच में हमारे हर कर्म का हिसाब होता है? और अगर होता है… तो कौन करता है?”
+
+
+
+पंडित जी ने उसकी आँखों में गहराई से देखा।
+
+
+
+“तू अब सही सवाल पूछ रहा है,” उन्होंने कहा।
+
+
+
+“लेकिन जवाब…” अर्जुन ने कहा, “वो मुझे कहीं नहीं मिल रहा।”
+
+
+
+पंडित जी कुछ देर तक चुप रहे।
+
+
+
+फिर उन्होंने धीरे से कहा—
+
+
+
+“कर्मों का हिसाब कोई बाहर बैठा भगवान नहीं करता, अर्जुन…”
+
+
+
+अर्जुन चौंक गया। “मतलब?”
+
+
+
+“मतलब ये कि…” पंडित जी ने अपनी उँगली उसके सीने की ओर उठाई, “जो कुछ भी तू करता है, उसका हिसाब यहीं लिखा जाता है—तेरे भीतर।”
+
+
+
+अर्जुन ने उनकी बात समझने की कोशिश की।
+
+
+
+“लेकिन… जो गलत लोग होते हैं? जो बुरे काम करते हैं और उन्हें कोई सज़ा नहीं मिलती?” उसने पूछा।
+
+
+
+पंडित जी हल्के से मुस्कुराए।
+
+
+
+“सज़ा हमेशा बाहर से नहीं मिलती, बेटा… कई बार इंसान खुद ही अपनी सज़ा बन जाता है।”
+
+
+
+अर्जुन के मन में कुछ क्लिक हुआ।
+
+
+
+“मतलब… जो डर मैं महसूस कर रहा हूँ…” उसने धीरे से कहा, “क्या वो भी मेरे कर्मों का हिस्सा है?”
+
+
+
+पंडित जी ने तुरंत जवाब नहीं दिया।
+
+
+
+उन्होंने बस इतना कहा—
+
+
+
+“तू खुद सोच… क्या तूने कभी ऐसा कुछ किया है, जिससे तेरा मन आज तक परेशान हो?”
+
+
+
+अर्जुन चुप हो गया।
+
+
+
+उसका दिमाग अचानक अतीत की ओर भागने लगा।
+
+
+
+कुछ साल पहले की बात…
+
+
+
+वो कॉलेज में था।
+
+
+
+उसका एक दोस्त था—राहुल।
+
+
+
+दोनों बहुत अच्छे दोस्त थे। हर बात शेयर करते थे, हर मुश्किल साथ में झेलते थे।
+
+
+
+लेकिन एक दिन…
+
+
+
+अर्जुन ने उसके साथ धोखा किया।
+
+
+
+एक प्रोजेक्ट के लिए राहुल ने बहुत मेहनत की थी। लेकिन आखिरी समय पर अर्जुन ने वो प्रोजेक्ट अपने नाम से जमा कर दिया… और सारा श्रेय खुद ले लिया।
+
+
+
+राहुल ने कुछ नहीं कहा।
+
+
+
+बस उसकी आँखों में जो चोट थी… वो आज भी अर्जुन के दिमाग में जिंदा थी।
+
+
+
+“मैंने…” अर्जुन की आवाज़ धीमी हो गई, “मैंने गलत किया था…”
+
+
+
+पंडित जी चुपचाप उसे देखते रहे।
+
+
+
+“और क्या तूने कभी उस गलती को ठीक करने की कोशिश की?” उन्होंने पूछा।
+
+
+
+अर्जुन ने सिर झुका लिया।
+
+
+
+“नहीं…”
+
+
+
+“तो फिर…” पंडित जी ने कहा, “जो तू आज महसूस कर रहा है, वो शायद उसी का एक हिस्सा है।”
+
+
+
+अर्जुन का दिल बैठ गया।
+
+
+
+“मतलब… ये सब मेरे अपने कर्मों की वजह से हो रहा है?” उसने घबराकर पूछा।
+
+
+
+“पूरी तरह नहीं,” पंडित जी ने शांत स्वर में कहा। “लेकिन हाँ… तेरे भीतर जो दरारें हैं, वही इन चीज़ों को जगह दे रही हैं।”
+
+
+
+अर्जुन को अब सब कुछ और उलझा हुआ लगने लगा।
+
+
+
+“तो क्या मुझे भगवान से माफी माँगनी चाहिए?” उसने पूछा।
+
+
+
+पंडित जी ने सिर हिलाया।
+
+
+
+“भगवान से नहीं… पहले खुद से,” उन्होंने कहा।
+
+
+
+“और उससे भी ज़रूरी…”
+
+“जिससे तूने गलती की है, उससे।”
+
+
+
+अर्जुन के भीतर जैसे कोई तूफान उठ गया।
+
+
+
+राहुल…
+
+
+
+वो चेहरा, वो खामोशी… सब कुछ फिर से उसके सामने आ गया।
+
+
+
+“लेकिन… अगर वो मुझे माफ़ नहीं करेगा तो?” उसने डरते हुए पूछा।
+
+
+
+पंडित जी ने हल्की मुस्कान दी।
+
+
+
+“माफी माँगना तेरे हाथ में है… माफ़ करना उसके हाथ में। लेकिन कोशिश करना ही सच्ची पूजा है।”
+
+
+
+अर्जुन कुछ नहीं बोला।
+
+
+
+अब उसे समझ आ रहा था—
+
+
+
+पूजा सिर्फ़ हाथ जोड़ने का नाम नहीं है…
+
+
+
+पूजा अपने कर्मों का सामना करने का नाम है।
+
+
+
+उस रात अर्जुन घर लौटा, तो उसका मन पहले से भी ज़्यादा भारी था।
+
+
+
+लेकिन इस बार डर के साथ एक और भावना थी—
+
+
+
+पछतावा।
+
+
+
+वह अपने कमरे में गया और फोन उठाया।
+
+
+
+राहुल का नंबर अब भी सेव था।
+
+
+
+उसने कुछ सेकंड तक स्क्रीन को देखा…
+
+
+
+फिर कॉल बटन दबा दिया।
+
+
+
+फोन बजता रहा…
+
+
+
+हर रिंग के साथ उसका दिल और तेज़ धड़क रहा था।
+
+
+
+फिर—
+
+
+
+कॉल उठी।
+
+
+
+“हैलो?” दूसरी तरफ से आवाज़ आई।
+
+
+
+अर्जुन कुछ सेकंड तक चुप रहा।
+
+
+
+“राहुल…” उसने धीरे से कहा।
+
+
+
+कुछ पल के लिए सन्नाटा छा गया।
+
+
+
+“अर्जुन?” राहुल की आवाज़ में आश्चर्य था।
+
+
+
+“मैं… मैं तुझसे माफी माँगना चाहता हूँ,” अर्जुन ने बिना समय गँवाए कहा।
+
+
+
+दूसरी तरफ फिर खामोशी हो गई।
+
+
+
+“क्यों?” राहुल ने ठंडे स्वर में पूछा।
+
+
+
+अर्जुन के पास कोई बहाना नहीं था।
+
+
+
+“क्योंकि मैंने गलत किया था,” उसने साफ़-साफ़ कहा।
+
+
+
+कुछ सेकंड…
+
+
+
+फिर राहुल ने गहरी साँस ली।
+
+
+
+“तुझे इतनी देर क्यों लगी ये समझने में?” उसने पूछा।
+
+
+
+अर्जुन के पास इसका भी कोई जवाब नहीं था।
+
+
+
+“मुझे नहीं पता…” उसने सच-सच कहा।
+
+
+
+राहुल ने कुछ देर तक कुछ नहीं कहा।
+
+
+
+फिर—
+
+
+
+“ठीक है…” उसने धीरे से कहा।
+
+
+
+“मैं तुझे माफ़ करता हूँ।”
+
+
+
+अर्जुन की आँखों में आँसू आ गए।
+
+
+
+“सच?” उसने पूछा।
+
+
+
+“हाँ,” राहुल ने कहा। “लेकिन एक बात याद रखना—हर चीज़ का हिसाब होता है… और कभी-कभी वो बहुत देर से सामने आता है।”
+
+
+
+कॉल कट गई।
+
+
+
+अर्जुन वहीं बैठा रहा।
+
+
+
+उसके भीतर कुछ हल्का हुआ था।
+
+
+
+पहली बार… उसे थोड़ा सुकून महसूस हुआ।
+
+
+
+उस रात, जब वह सोने गया…
+
+
+
+तो उसे कोई आवाज़ नहीं सुनाई दी।
+
+
+
+कोई परछाईं नहीं दिखी।
+
+
+
+सिर्फ़ एक गहरी खामोशी थी…
+
+
+
+लेकिन इस बार वो खामोशी डरावनी नहीं थी।
+
+
+
+वो शांत थी।
+
+
+
+और शायद…
+
+
+
+यही उसके कर्मों का पहला हिसाब था।
+
+
+
+लेकिन उसे ये नहीं पता था—
+
+
+
+कि ये तो सिर्फ़ शुरुआत थी।
+
+
+
+क्योंकि कुछ हिसाब ऐसे होते हैं…
+
+
+
+जो सिर्फ़ एक माफी से पूरे नहीं होते।
+
+_________________________________________________
+
+
+
+
+अध्याय 5: मंदिर के पीछे का सच
+
+
+गाँव में सुबह हमेशा की तरह शुरू हुई थी, लेकिन अर्जुन के भीतर कुछ बदल चुका था। पहली बार उसे ऐसा लगा कि शायद वह अपने डर को समझने लगा है। राहुल से माफी माँगने के बाद जो हल्कापन उसने महसूस किया था, वह नया था—जैसे किसी ने उसके सीने पर रखा एक पत्थर हटा दिया हो।
+
+
+
+लेकिन यह सुकून ज़्यादा देर टिकने वाला नहीं था।
+
+
+
+क्योंकि कुछ सवाल ऐसे होते हैं, जो एक जवाब मिलने के बाद और गहरे हो जाते हैं।
+
+
+
+उस दिन अर्जुन फिर मंदिर गया।
+
+
+
+लेकिन इस बार उसका जाना अलग था। पहले वह डर से गया था… फिर जवाब ढूँढने गया… लेकिन आज वह सच देखने गया था।
+
+
+
+मंदिर वही था—वही घंटियाँ, वही लोग, वही पूजा। सब कुछ वैसा ही दिख रहा था, लेकिन अर्जुन की नज़र अब बदल चुकी थी।
+
+
+
+वह सीढ़ियाँ चढ़ते हुए हर चीज़ को ध्यान से देख रहा था।
+
+
+
+कौन कैसे पूजा कर रहा है…
+
+कौन कितनी देर झुक रहा है…
+
+किसके चेहरे पर सच्ची श्रद्धा है… और किसके चेहरे पर सिर्फ़ दिखावा…
+
+
+
+एक आदमी जल्दी-जल्दी हाथ जोड़कर बाहर निकल गया—जैसे उसे भगवान से ज़्यादा अपने काम की चिंता हो।
+
+
+
+एक महिला आँखे बंद करके रो रही थी—शायद कोई दुख था, जिसे वह भगवान के सामने रख रही थी।
+
+
+
+कुछ बच्चे मंदिर के कोने में खेल रहे थे—उन्हें न भगवान से मतलब था, न पूजा से।
+
+
+
+अर्जुन धीरे-धीरे अंदर पहुँचा।
+
+
+
+मूर्ति के सामने खड़ा हुआ।
+
+
+
+इस बार उसने आँखें बंद नहीं कीं।
+
+
+
+वह देखना चाहता था—सिर्फ़ मूर्ति को नहीं, बल्कि उसके पीछे छिपे सच को।
+
+
+
+“क्या सच में तू यहाँ है…?” उसने मन ही मन पूछा।
+
+
+
+कोई जवाब नहीं आया।
+
+
+
+पहली बार… सन्नाटा था।
+
+
+
+अर्जुन को थोड़ा अजीब लगा।
+
+
+
+“कल तक तो तू बोल रहा था…” उसने सोचा।
+
+
+
+वह वहीं खड़ा रहा, कुछ देर तक।
+
+
+
+फिर अचानक उसकी नज़र मंदिर के एक कोने पर गई—जहाँ एक छोटा सा दरवाज़ा था।
+
+
+
+वह दरवाज़ा हमेशा बंद रहता था।
+
+
+
+बचपन से उसने उसे बंद ही देखा था।
+
+
+
+“यहाँ क्या है?” उसने सोचा।
+
+
+
+जिज्ञासा बढ़ी।
+
+
+
+वह धीरे-धीरे उस दरवाज़े की ओर बढ़ा।
+
+
+
+तभी पीछे से आवाज़ आई—
+
+
+
+“वहाँ नहीं जाना चाहिए।”
+
+
+
+अर्जुन ने पलटकर देखा।
+
+
+
+वो पंडित रामनारायण थे।
+
+
+
+“क्यों?” अर्जुन ने तुरंत पूछा।
+
+
+
+पंडित जी कुछ पल तक चुप रहे।
+
+
+
+“क्योंकि हर सच देखने के लिए नहीं होता,” उन्होंने शांत स्वर में कहा।
+
+
+
+अर्जुन की आँखों में एक अलग ही चमक आ गई।
+
+
+
+“या फिर… कुछ सच छिपाने के लिए होते हैं?” उसने सीधे कहा।
+
+
+
+पंडित जी ने उसकी ओर गहराई से देखा।
+
+
+
+“तू अब बहुत तेज़ हो गया है,” उन्होंने कहा।
+
+
+
+“या शायद… अब मैं आँखें खोलकर देख रहा हूँ,” अर्जुन ने जवाब दिया।
+
+
+
+कुछ पल के लिए दोनों के बीच खामोशी छा गई।
+
+
+
+फिर पंडित जी ने धीरे से कहा—
+
+
+
+“अगर तुझे इतना ही जानना है… तो जा। लेकिन जो देखेगा… उसके बाद वापस वही नहीं रह पाएगा।”
+
+
+
+अर्जुन ने बिना सोचे दरवाज़े की ओर कदम बढ़ा दिए।
+
+
+
+उसका दिल तेज़ धड़क रहा था।
+
+
+
+उसने दरवाज़े को धीरे से धक्का दिया।
+
+
+
+चर्ररर…
+
+
+
+दरवाज़ा खुल गया।
+
+
+
+अंदर अंधेरा था।
+
+
+
+बहुत गहरा अंधेरा।
+
+
+
+अर्जुन कुछ सेकंड तक वहीं खड़ा रहा।
+
+
+
+फिर उसने हिम्मत करके अंदर कदम रखा।
+
+
+
+जैसे ही वह अंदर गया, दरवाज़ा अपने आप पीछे से बंद हो गया।
+
+
+
+धड़ाम!
+
+
+
+अर्जुन चौंक गया।
+
+
+
+“कोई है?” उसने आवाज़ लगाई।
+
+
+
+कोई जवाब नहीं।
+
+
+
+उसने जेब से फोन निकाला और टॉर्च ऑन की।
+
+
+
+हल्की सी रोशनी फैली।
+
+
+
+वह जगह एक छोटा सा कमरा था।
+
+
+
+दीवारें पुरानी और काली थीं—जैसे सालों से वहाँ धुआँ जमा हो।
+
+
+
+फर्श पर कुछ पुराने दीपक पड़े थे… कुछ टूटे हुए, कुछ जले हुए।
+
+
+
+लेकिन सबसे अजीब चीज़ थी—
+
+
+
+दीवारों पर बने निशान।
+
+
+
+अजीब-अजीब आकृतियाँ… कुछ मंत्र जैसे… कुछ चेहरे जैसे… कुछ ऐसे, जिन्हें देखकर ही डर लगे।
+
+
+
+“ये क्या है…?” अर्जुन बुदबुदाया।
+
+
+
+वह धीरे-धीरे आगे बढ़ा।
+
+
+
+तभी—
+
+
+
+उसे फिर वही ठंडक महसूस हुई।
+
+
+
+वही… जो पहले भी कई बार महसूस हो चुकी थी।
+
+
+
+उसने तुरंत पीछे मुड़कर देखा।
+
+
+
+कोई नहीं था।
+
+
+
+लेकिन अहसास साफ़ था—
+
+
+
+वह अकेला नहीं है।
+
+
+
+“तू फिर आ गया…” एक धीमी आवाज़ गूंजी।
+
+
+
+अर्जुन का दिल जोर से धड़कने लगा।
+
+
+
+“कौन है?” उसने टॉर्च इधर-उधर घुमाई।
+
+
+
+फिर—
+
+
+
+एक कोने में… अंधेरे के बीच…
+
+
+
+वही आकृति फिर से उभरने लगी।
+
+
+
+धीरे-धीरे… धुएँ की तरह…
+
+
+
+“तू…” अर्जुन की आवाज़ काँप गई।
+
+
+
+आकृति अब पहले से ज्यादा साफ़ थी।
+
+
+
+उसकी आँखें… इस बार और गहरी थीं।
+
+
+
+“ये जगह…” अर्जुन ने पूछा, “ये क्या है?”
+
+
+
+आकृति ने हल्की सी हँसी हँसी।
+
+
+
+“ये वही है… जो तू देखना चाहता था…”
+
+
+
+“सच?” अर्जुन ने पूछा।
+
+
+
+“सच…” आकृति ने दोहराया, “या फिर… सच का दूसरा रूप…”
+
+
+
+अर्जुन चुप रहा।
+
+
+
+उसका दिमाग तेज़ी से काम कर रहा था।
+
+
+
+“ये मंदिर…” उसने धीरे से कहा, “क्या ये सच में भगवान का घर है?”
+
+
+
+आकृति कुछ पल के लिए शांत रही।
+
+
+
+फिर बोली—
+
+
+
+“मंदिर वो जगह है… जहाँ लोग अपने डर को छोड़ने आते हैं…”
+
+
+
+“लेकिन…”
+
+“कई बार… वो अपना डर यहीं छोड़ जाते हैं…”
+
+
+
+अर्जुन के शरीर में सिहरन दौड़ गई।
+
+
+
+“मतलब…?” उसने घबराकर पूछा।
+
+
+
+आकृति उसके और करीब आई।
+
+
+
+“मतलब ये कि…”
+
+“यहाँ जितनी प्रार्थनाएँ हुई हैं… उतने ही डर भी जमा हुए हैं…”
+
+
+
+“और जब डर जमा होते जाते हैं…”
+
+“तो वो एक रूप ले लेते हैं…”
+
+
+
+अर्जुन के हाथ काँपने लगे।
+
+
+
+“तू…” उसने धीरे से कहा, “तू वही है?”
+
+
+
+आकृति मुस्कुराई।
+
+
+
+“शायद…”
+
+“या शायद… मैं उन सबका हिस्सा हूँ…”
+
+
+
+कमरे में अचानक हवा भारी हो गई।
+
+
+
+दीवारों पर बने निशान जैसे हिलने लगे।
+
+
+
+“लोग यहाँ आते हैं…” आकृति की आवाज़ गूंजने लगी,
+
+“रोते हैं… डरते हैं… माँगते हैं…”
+
+
+
+“और हर बार…”
+
+“वो अपने अंदर का एक हिस्सा यहीं छोड़ जाते हैं…”
+
+
+
+अर्जुन अब पूरी तरह डर चुका था।
+
+
+
+“तो भगवान कहाँ है?” उसने लगभग चिल्लाते हुए पूछा।
+
+
+
+आकृति एकदम शांत हो गई।
+
+
+
+कुछ सेकंड तक सन्नाटा रहा।
+
+
+
+फिर उसने धीरे से कहा—
+
+
+
+“अगर तुझे यहाँ भगवान नहीं दिख रहा…”
+
+“तो शायद… वो यहाँ है ही नहीं…”
+
+
+
+अर्जुन की सांसें रुक गईं।
+
+
+
+“तो फिर… मैं किससे बात कर रहा हूँ?” उसने डरते हुए पूछा।
+
+
+
+आकृति ने उसकी आँखों में देखा—
+
+
+
+“तू खुद से…”
+
+
+
+अचानक—
+
+
+
+सारे दीपक अपने आप जल उठे।
+
+
+
+कमरा रोशनी से भर गया।
+
+
+
+लेकिन वो रोशनी शांति वाली नहीं थी…
+
+
+
+वो अजीब थी… डरावनी थी…
+
+
+
+दीवारों पर बने चेहरे जैसे जीवित हो गए थे।
+
+
+
+अर्जुन ने घबराकर पीछे हटने की कोशिश की—
+
+
+
+लेकिन दरवाज़ा बंद था।
+
+
+
+“मुझे यहाँ से बाहर जाना है!” वह चिल्लाया।
+
+
+
+आकृति धीरे-धीरे उसकी ओर बढ़ी।
+
+
+
+“अब?” उसने कहा,
+
+“अब तो तू सच के और करीब है…”
+
+
+
+अर्जुन की आँखों में आँसू आ गए।
+
+
+
+“ये पूजा नहीं है…” उसने कहा, “ये डर है…”
+
+
+
+आकृति रुक गई।
+
+
+
+फिर उसने धीरे से कहा—
+
+
+
+“और यही तो सबसे सच्ची पूजा है…”
+
+
+
+अर्जुन सन्न रह गया।
+
+
+
+उसके पास कोई जवाब नहीं था।
+
+
+
+उसने पहली बार महसूस किया—
+
+
+
+कि मंदिर सिर्फ़ भगवान का घर नहीं था…
+
+
+
+वो इंसानों के डर, उनकी कमजोरियों और उनके टूटे हुए विश्वासों का भी घर था।
+
+
+
+और शायद…
+
+
+
+वो जो देख रहा था…
+
+
+
+वो भगवान नहीं…
+
+
+
+बल्कि उन सभी डर का रूप था…
+
+
+
+जो सालों से उस मंदिर के पीछे जमा होते आ रहे थे।
+
+
+
+अचानक—
+
+
+
+दरवाज़ा अपने आप खुल गया।
+
+
+
+अर्जुन ने बिना एक पल गँवाए बाहर की ओर दौड़ लगा दी।
+
+
+
+वह मंदिर से बाहर निकल आया।
+
+
+
+तेज़-तेज़ साँसें लेते हुए वह सीढ़ियों पर बैठ गया।
+
+
+
+बाहर सब कुछ सामान्य था।
+
+
+
+लोग पूजा कर रहे थे…
+
+
+
+घंटियाँ बज रही थीं…
+
+
+
+कोई हँस रहा था… कोई रो रहा था…
+
+
+
+जैसे कुछ हुआ ही न हो।
+
+
+
+लेकिन अर्जुन जानता था—
+
+
+
+वह जो देख चुका है…
+
+
+
+वो अब कभी भूल नहीं पाएगा।
+
+
+
+उसने धीरे से मंदिर की ओर देखा।
+
+
+
+और मन ही मन कहा—
+
+
+
+“अगर ये सच है… तो मैं जानना चाहता हूँ… इसका अंत कहाँ है…”
+
+
+
+उसकी आँखों में अब डर के साथ-साथ एक और चीज़ थी—
+
+
+
+संकल्प।
+
+
+
+क्योंकि अब वह सिर्फ़ पूजा नहीं कर रहा था…
+
+
+
+वह उस सच के पीछे भाग रहा था…
+
+
+
+जो शायद उसे पूरी तरह बदल देने वाला था।
+
+_________________________________________________
+
+
+
+अध्याय 6: जब सब कुछ छिन जाता है
+
+
+उस दिन के बाद अर्जुन ने मंदिर जाना लगभग बंद कर दिया। नहीं इसलिए कि उसे विश्वास नहीं रहा… बल्कि इसलिए कि अब वह वहाँ जाकर खुद को संभाल नहीं पाता था। मंदिर की घंटियों की आवाज़ अब उसे शांति नहीं देती थी—वो उसे उस कमरे की याद दिलाती थीं, जहाँ उसने डर को रूप लेते देखा था।
+
+
+
+गाँव वैसे ही चल रहा था।
+
+
+
+लोग वैसे ही पूजा कर रहे थे।
+
+माँ वैसे ही हर सुबह दीपक जला रही थीं।
+
+सब कुछ सामान्य था…
+
+
+
+लेकिन अर्जुन के लिए कुछ भी सामान्य नहीं रहा था।
+
+
+
+वह अब ज़्यादा चुप रहने लगा था। पहले जो सवाल वह ज़ोर से पूछता था, अब वही सवाल उसके भीतर गूंजते रहते थे—और हर बार उसे एक ही जवाब मिलता था… खामोशी।
+
+
+
+रातें अब और भी भारी हो गई थीं।
+
+
+
+पहले उसे डर लगता था कि कोई है।
+
+अब उसे डर लगने लगा था कि शायद… कोई नहीं है।
+
+
+
+और ये विचार… पहले से भी ज्यादा डरावना था।
+
+
+
+एक रात, जब पूरा घर सो चुका था, अर्जुन अपने कमरे में अकेला बैठा था। बाहर आसमान में बादल थे और हल्की बारिश शुरू हो चुकी थी। पानी की बूंदें खिड़की से टकराकर एक अजीब सी आवाज़ पैदा कर रही थीं—जैसे कोई धीरे-धीरे दरवाज़ा खटखटा रहा हो।
+
+
+
+अर्जुन ने आँखें बंद कर लीं।
+
+
+
+“अगर तू है…” उसने मन ही मन कहा, “तो अब सामने आ… छुप क्यों रहा है?”
+
+
+
+कुछ सेकंड तक कुछ नहीं हुआ।
+
+
+
+फिर…
+
+
+
+एकदम सन्नाटा।
+
+
+
+बारिश की आवाज़ भी जैसे थम गई हो।
+
+
+
+अर्जुन ने धीरे-धीरे आँखें खोलीं।
+
+
+
+कमरा वैसा ही था।
+
+
+
+खाली।
+
+
+
+लेकिन तभी—
+
+
+
+उसे एक अजीब सी बेचैनी महसूस हुई।
+
+
+
+कुछ गलत था।
+
+
+
+बहुत गलत।
+
+
+
+वह तुरंत उठकर माँ के कमरे की ओर भागा।
+
+
+
+“माँ?” उसने दरवाज़ा खटखटाया।
+
+
+
+कोई जवाब नहीं।
+
+
+
+उसका दिल तेजी से धड़कने लगा।
+
+
+
+उसने दरवाज़ा खोला।
+
+
+
+अंदर अंधेरा था।
+
+
+
+“माँ?” उसने फिर से आवाज़ लगाई।
+
+
+
+इस बार भी कोई जवाब नहीं आया।
+
+
+
+वह आगे बढ़ा… और जैसे ही उसने लाइट जलाई—
+
+
+
+उसकी साँस रुक गई।
+
+
+
+सीता देवी ज़मीन पर पड़ी थीं।
+
+
+
+बिल्कुल शांत।
+
+
+
+बिल्कुल स्थिर।
+
+
+
+“माँ!!” अर्जुन चीख पड़ा।
+
+
+
+वह उनके पास दौड़ा, उन्हें उठाने की कोशिश की।
+
+
+
+“माँ उठो! क्या हुआ आपको?” उसकी आवाज़ टूट रही थी।
+
+
+
+लेकिन कोई जवाब नहीं आया।
+
+
+
+उनकी आँखें बंद थीं… और साँसें… रुक चुकी थीं।
+
+
+
+अर्जुन का दिमाग सुन्न हो गया।
+
+
+
+“नहीं… नहीं… ऐसा नहीं हो सकता…” वह बार-बार बुदबुदा रहा था।
+
+
+
+उसने उन्हें हिलाया… झकझोरा… पानी डाला…
+
+
+
+लेकिन कुछ नहीं बदला।
+
+
+
+कुछ भी नहीं।
+
+
+
+कुछ ही मिनटों में पड़ोसी इकट्ठा हो गए।
+
+
+
+गाँव के लोग आ गए।
+
+
+
+कोई डॉक्टर को बुलाने गया।
+
+
+
+लेकिन सब कुछ बेकार था।
+
+
+
+डॉक्टर ने आते ही सिर्फ़ एक बात कही—
+
+
+
+“अब कुछ नहीं हो सकता…”
+
+
+
+अर्जुन वहीं बैठ गया।
+
+
+
+जैसे उसकी पूरी दुनिया एक ही पल में खत्म हो गई हो।
+
+
+
+उसकी माँ…
+
+
+
+जो हर दिन भगवान से उसके लिए प्रार्थना करती थीं…
+
+
+
+जो उसे हर डर से बचाने की कोशिश करती थीं…
+
+
+
+आज खुद… चली गईं।
+
+
+
+और वो भी… बिना कुछ कहे।
+
+
+
+बिना उसे तैयार किए।
+
+
+
+उस रात घर में शोर था—रोने की आवाज़ें, लोगों की फुसफुसाहट, सांत्वना देने वाले शब्द…
+
+
+
+लेकिन अर्जुन के लिए सब कुछ खामोश था।
+
+
+
+वह बस माँ के पास बैठा रहा।
+
+
+
+उनके चेहरे को देखता रहा।
+
+
+
+“आपने कहा था… भगवान सब देख रहा है…” उसने धीरे से कहा,
+
+“तो फिर… ये क्यों होने दिया?”
+
+
+
+कोई जवाब नहीं आया।
+
+
+
+उसकी आँखों में आँसू नहीं थे।
+
+
+
+शायद दर्द इतना गहरा था कि आँसू भी रास्ता भूल गए थे।
+
+
+
+अगले दिन अंतिम संस्कार हुआ।
+
+
+
+लोग आए… गए… अपने-अपने शब्द छोड़ गए—
+
+
+
+“भगवान की मर्ज़ी थी…”
+
+“जो होता है, अच्छे के लिए होता है…”
+
+“हिम्मत रखो…”
+
+
+
+अर्जुन सब सुनता रहा।
+
+
+
+लेकिन उसके भीतर सिर्फ़ एक ही आवाज़ गूंज रही थी—
+
+
+
+“क्या ढूंढ रहा है…?”
+
+
+
+वह आवाज़ फिर से लौट आई थी।
+
+
+
+और इस बार… पहले से भी ज्यादा गहरी।
+
+
+
+रात हुई।
+
+
+
+घर अब बिल्कुल खाली था।
+
+
+
+पहले जहाँ माँ की आवाज़ गूंजती थी… वहाँ अब सिर्फ़ सन्नाटा था।
+
+
+
+अर्जुन अपने कमरे में बैठा था।
+
+
+
+दीवार को देख रहा था।
+
+
+
+“अब क्या?” उसने खुद से पूछा।
+
+
+
+कोई जवाब नहीं।
+
+
+
+फिर—
+
+
+
+अचानक—
+
+
+
+वही ठंडक।
+
+
+
+वही एहसास।
+
+
+
+वह धीरे-धीरे उठ खड़ा हुआ।
+
+
+
+“तू है…?” उसने बिना डर के पूछा।
+
+
+
+कुछ सेकंड तक सन्नाटा रहा।
+
+
+
+फिर—
+
+
+
+वही आकृति सामने आ गई।
+
+
+
+इस बार पहले से भी ज़्यादा साफ़… और ज़्यादा करीब।
+
+
+
+“अब क्या ढूंढ रहा है?” उसने धीमी आवाज़ में पूछा।
+
+
+
+अर्जुन ने उसकी आँखों में देखा।
+
+
+
+अब उसमें डर नहीं था।
+
+
+
+सिर्फ़ गुस्सा था।
+
+
+
+“ये सब तूने किया है…?” उसने सीधा सवाल किया।
+
+
+
+आकृति चुप रही।
+
+
+
+“बोल!” अर्जुन चिल्लाया, “अगर तू भगवान है… तो ये क्यों किया? और अगर नहीं… तो तू है क्या?!”
+
+
+
+कमरे की हवा भारी हो गई।
+
+
+
+कुछ पल के लिए सब कुछ स्थिर हो गया।
+
+
+
+फिर आकृति ने धीरे से कहा—
+
+
+
+“मैंने कुछ नहीं किया…”
+
+
+
+अर्जुन हँस पड़ा।
+
+
+
+एक कड़वी… टूटी हुई हँसी।
+
+
+
+“तो भगवान ने किया?” उसने व्यंग्य में पूछा।
+
+
+
+आकृति ने सिर हिलाया।
+
+
+
+“न भगवान…”
+
+“न मैं…”
+
+
+
+“तो फिर कौन?!” अर्जुन चीख पड़ा।
+
+
+
+आकृति ने उसकी ओर देखा।
+
+
+
+गहराई से… जैसे उसके भीतर झांक रही हो।
+
+
+
+“कभी-कभी…” उसने कहा,
+
+“कुछ चीज़ें होती हैं… जिनका कोई कारण नहीं होता…”
+
+
+
+अर्जुन की मुट्ठियाँ भींच गईं।
+
+
+
+“झूठ!” वह बोला, “हर चीज़ का कारण होता है!”
+
+
+
+“तो ढूंढ…” आकृति ने शांत स्वर में कहा,
+
+“लेकिन याद रख… हर जवाब तुझे सुकून नहीं देगा…”
+
+
+
+अर्जुन चुप हो गया।
+
+
+
+उसके भीतर सब कुछ टूट चुका था।
+
+
+
+“मैंने पूजा की…” उसने धीरे से कहा,
+
+“मैंने माफी माँगी… मैंने सब ठीक करने की कोशिश की…”
+
+
+
+“फिर भी… सब छिन गया…”
+
+
+
+आकृति ने कुछ नहीं कहा।
+
+
+
+बस उसे देखती रही।
+
+
+
+“अगर यही पूजा का फल है…” अर्जुन ने सिर झुकाते हुए कहा,
+
+“तो मैं ऐसी पूजा नहीं चाहता…”
+
+
+
+कमरे में फिर सन्नाटा छा गया।
+
+
+
+कुछ सेकंड… या शायद मिनट…
+
+
+
+फिर—
+
+
+
+आकृति धीरे-धीरे पीछे हटने लगी।
+
+
+
+“यही तो असली शुरुआत है…” उसकी आवाज़ गूंजी,
+
+“जब इंसान सब कुछ खो देता है…”
+
+
+
+“तब ही वो सच में जान पाता है… कि वो क्या ढूंढ रहा था…”
+
+
+
+अर्जुन ने सिर उठाया।
+
+
+
+लेकिन तब तक—
+
+
+
+वो आकृति गायब हो चुकी थी।
+
+
+
+कमरा फिर से खाली था।
+
+
+
+अर्जुन वहीं खड़ा रहा।
+
+
+
+उसकी आँखों में अब आँसू थे।
+
+
+
+धीरे-धीरे… एक-एक करके गिरने लगे।
+
+
+
+वह ज़मीन पर बैठ गया।
+
+
+
+और पहली बार…
+
+
+
+वह फूट-फूट कर रो पड़ा।
+
+
+
+उसने सब कुछ खो दिया था—
+
+
+
+माँ… सुकून… विश्वास…
+
+
+
+सब कुछ।
+
+
+
+अब उसके पास सिर्फ़ एक चीज़ बची थी—
+
+
+
+सवाल।
+
+
+
+और उन सवालों के जवाब…
+
+
+
+जो शायद उसे उस रास्ते पर ले जाने वाले थे…
+
+
+
+जहाँ से वापस लौटना नामुमकिन था।
+
+
+
+उस रात अर्जुन ने एक फैसला किया—
+
+
+
+अब वह सिर्फ़ समझने की कोशिश नहीं करेगा…
+
+
+
+अब वह सच को पकड़कर ही रहेगा।
+
+
+
+चाहे इसके लिए उसे कितना भी अंधेरा क्यों न पार करना पड़े।
+
+
+
+क्योंकि अब उसके पास खोने के लिए कुछ नहीं बचा था।
+
+
+
+और यही…
+
+
+
+उसकी सबसे बड़ी ताकत बन चुकी थी।
+
+_________________________________________________
+
+
+
+
+अध्याय 7: एक अनसुनी आवाज़
+
+घर अब घर नहीं रहा था।
+
+दीवारें वही थीं, सामान वही था, दरवाज़े-खिड़कियाँ भी वही… लेकिन उनमें बसने वाली ज़िंदगी कहीं खो चुकी थी। हर कोना जैसे अर्जुन को उसकी माँ की याद दिलाता था—रसोई, जहाँ से हर सुबह उनकी आवाज़ आती थी… आँगन, जहाँ तुलसी के पास वो दीपक जलाती थीं… और वो छोटा सा मंदिर, जहाँ अब भी दिया रखा था… लेकिन बुझा हुआ।
+
+
+
+अर्जुन कई दिनों से ठीक से सोया नहीं था।
+
+
+
+न दिन में चैन था, न रात में सुकून।
+
+
+
+पहले जो आवाज़ें उसे डराती थीं… अब वही आवाज़ें उसे बुलाने लगी थीं।
+
+
+
+क्योंकि अब डर से बड़ा एक खालीपन था।
+
+
+
+और उस खालीपन में… हर आवाज़ गूंजती थी।
+
+
+
+एक रात—
+
+
+
+जब पूरा गाँव गहरी नींद में डूबा था, अर्जुन आँगन में बैठा था। आसमान साफ़ था, लेकिन उसे तारों में भी कोई चमक नहीं दिख रही थी। सब कुछ जैसे फीका पड़ चुका था।
+
+
+
+उसकी नज़र उस छोटे से मंदिर पर पड़ी।
+
+
+
+कुछ पल तक वह उसे देखता रहा।
+
+
+
+फिर धीरे-धीरे उठकर उसके पास गया।
+
+
+
+दीपक को देखा… बुझा हुआ था।
+
+
+
+उसने पास रखी माचिस उठाई।
+
+
+
+कुछ सेकंड तक उसे हाथ में पकड़े रखा।
+
+
+
+“क्या सच में कोई सुन रहा है…?” उसने बहुत धीमी आवाज़ में कहा।
+
+
+
+फिर—
+
+
+
+उसने दिया जला दिया।
+
+
+
+छोटी सी लौ उठी।
+
+
+
+हल्की… लेकिन स्थिर।
+
+
+
+उस लौ को देखते हुए अर्जुन कुछ पल के लिए खो गया।
+
+
+
+उसे ऐसा लगा जैसे उस रोशनी में कुछ है… कुछ जो उसे खींच रहा है।
+
+
+
+और तभी—
+
+
+
+“तू अब भी ढूंढ रहा है…?”
+
+
+
+आवाज़।
+
+
+
+फिर वही आवाज़।
+
+
+
+लेकिन इस बार… उसमें पहले जैसी ठंडक नहीं थी।
+
+
+
+कुछ अलग था।
+
+
+
+कुछ शांत… लेकिन गहरा।
+
+
+
+अर्जुन ने आँखें बंद नहीं कीं।
+
+
+
+वह सीधा उस लौ को देखता रहा।
+
+
+
+“हाँ…” उसने धीरे से कहा, “अब भी ढूंढ रहा हूँ…”
+
+
+
+कुछ सेकंड तक सन्नाटा रहा।
+
+
+
+फिर—
+
+
+
+“तो इस बार सुन…”
+
+
+
+अर्जुन का दिल हल्का सा धड़का।
+
+
+
+यह पहली बार था… जब आवाज़ ने उसे सिर्फ़ डराया नहीं, बल्कि… कुछ कहने की कोशिश की।
+
+
+
+“कौन है तू?” अर्जुन ने पूछा, लेकिन इस बार उसकी आवाज़ में गुस्सा नहीं था।
+
+
+
+सिर्फ़ थकान थी।
+
+
+
+“मैं वही हूँ… जिसे तू हर बार अनदेखा करता आया है…”
+
+
+
+अर्जुन की भौंहें सिकुड़ गईं।
+
+
+
+“मैंने तुझे हर जगह देखा है…” उसने कहा, “अंधेरे में… मंदिर में… उस कमरे में…”
+
+
+
+“तो फिर… तू अनसुना कैसे हो सकता है?”
+
+
+
+कुछ पल की खामोशी।
+
+
+
+फिर—
+
+
+
+“क्योंकि तू हमेशा बाहर ढूंढता रहा…”
+
+
+
+अर्जुन की साँस रुक सी गई।
+
+
+
+“और जो भीतर बोल रहा था… उसे तूने कभी सुना ही नहीं…”
+
+
+
+अर्जुन चुप हो गया।
+
+
+
+उसकी नज़र अब भी उस दीपक की लौ पर थी।
+
+
+
+वह हल्की-हल्की हिल रही थी… जैसे किसी अदृश्य लय में।
+
+
+
+“भीतर…?” उसने बहुत धीरे से दोहराया।
+
+
+
+“हाँ…”
+
+
+
+“वो आवाज़… जो तुझे सही और गलत के बीच फर्क बताती है…”
+
+
+
+“वो जो तुझे चैन नहीं लेने देती… जब तू खुद से भागता है…”
+
+
+
+“वो… मैं हूँ…”
+
+
+
+अर्जुन के भीतर कुछ टूटने जैसा हुआ।
+
+
+
+“नहीं…” उसने सिर हिलाया, “ये नहीं हो सकता…”
+
+
+
+“तू… तू वो नहीं हो सकता…”
+
+
+
+“क्यों?”
+
+
+
+“क्योंकि तूने मुझे डराया है…” अर्जुन की आवाज़ भारी हो गई,
+
+“तूने मुझे उस अंधेरे में धकेला… तूने मुझे सब कुछ खोने दिया…”
+
+
+
+कुछ पल के लिए आवाज़ बिल्कुल शांत हो गई।
+
+
+
+फिर—
+
+
+
+“मैंने तुझे कुछ नहीं दिया… और कुछ नहीं छीना…”
+
+
+
+“मैं बस… तुझे दिखाता रहा…”
+
+
+
+अर्जुन की आँखों में आँसू आ गए।
+
+
+
+“क्या?” उसने काँपते हुए पूछा।
+
+
+
+“तुझे… तू खुद…”
+
+
+
+हवा अचानक स्थिर हो गई।
+
+
+
+दीपक की लौ अब बिल्कुल सीधी खड़ी थी।
+
+
+
+जैसे समय रुक गया हो।
+
+
+
+अर्जुन का दिमाग तेज़ी से उन सब बातों को जोड़ने लगा—
+
+
+
+वो परछाईं…
+
+वो आवाज़ें…
+
+वो कमरा…
+
+वो डर…
+
+
+
+सब कुछ।
+
+
+
+“मतलब…” उसने धीरे-धीरे कहा, “ये सब… मेरे अंदर था?”
+
+
+
+“हर वो चीज़… जिससे तू भाग रहा था…”
+
+
+
+“वो सब तुझमें ही था…”
+
+
+
+अर्जुन का शरीर ढीला पड़ गया।
+
+
+
+वह वहीं ज़मीन पर बैठ गया।
+
+
+
+“तो मेरी माँ…?” उसकी आवाज़ टूट गई,
+
+“वो भी… मेरे कारण…?”
+
+
+
+इस बार आवाज़ तुरंत नहीं आई।
+
+
+
+कुछ पल तक सिर्फ़ खामोशी थी।
+
+
+
+फिर—
+
+
+
+“हर घटना का कारण तू नहीं होता…”
+
+
+
+“लेकिन हर घटना के बाद तू क्या बनता है… ये तेरे हाथ में होता है…”
+
+
+
+अर्जुन ने आँखें बंद कर लीं।
+
+
+
+आँसू उसके गालों से बहने लगे।
+
+
+
+“मैं थक गया हूँ…” उसने बहुत धीरे से कहा।
+
+
+
+“तो रुक जा…”
+
+
+
+“कहाँ?” उसने पूछा।
+
+
+
+“अपने भीतर…”
+
+
+
+अर्जुन ने गहरी साँस ली।
+
+
+
+उसने पहली बार महसूस किया—
+
+
+
+कि वह बाहर की दुनिया से लड़ते-लड़ते… खुद से ही दूर हो गया था।
+
+
+
+“अगर तू मेरी ही आवाज़ है…” उसने पूछा,
+
+“तो फिर वो डर… वो आकृति… वो सब क्या था?”
+
+
+
+कुछ सेकंड…
+
+
+
+फिर—
+
+
+
+“वो तेरे सवालों के रूप थे…”
+
+
+
+“तेरे डर के चेहरे…”
+
+
+
+“जब इंसान खुद को नहीं समझता… तो उसका मन खुद ही अपने जवाब बनाने लगता है…”
+
+
+
+अर्जुन ने धीरे-धीरे आँखें खोलीं।
+
+
+
+दीपक अब भी जल रहा था।
+
+
+
+लेकिन अब उसकी लौ अलग लग रही थी—
+
+
+
+पहले से ज़्यादा साफ़… ज़्यादा शांत।
+
+
+
+“तो सच्ची पूजा क्या है?” अर्जुन ने पूछा।
+
+
+
+इस बार जवाब तुरंत आया—
+
+
+
+“सच्ची पूजा…”
+
+
+
+“खुद को समझना है…”
+
+
+
+“खुद से भागना बंद करना है…”
+
+
+
+“और हर उस सच को स्वीकार करना है… जिससे तू डरता है…”
+
+
+
+अर्जुन चुप रहा।
+
+
+
+उसके भीतर एक अजीब सा सुकून उतरने लगा था।
+
+
+
+पहली बार…
+
+
+
+डर थोड़ा कम हुआ था।
+
+
+
+पूरी तरह नहीं… लेकिन पहले से कम।
+
+
+
+“तो अब क्या करूँ मैं?” उसने पूछा।
+
+
+
+“अब?”
+
+
+
+“अब सुन…”
+
+
+
+“हर बार जब तू भागेगा… मैं तुझे रोकूँगा…”
+
+
+
+“हर बार जब तू गलत करेगा… मैं तुझे बताएँगा…”
+
+
+
+“और हर बार जब तू खुद को खोएगा… मैं तुझे वापस लाऊँगा…”
+
+
+
+अर्जुन ने हल्का सा सिर झुका लिया।
+
+
+
+“और अगर मैं फिर भी नहीं समझा…?” उसने पूछा।
+
+
+
+इस बार आवाज़ में हल्की सी मुस्कान थी—
+
+
+
+“तो फिर… तुझे फिर से वही रास्ता तय करना पड़ेगा…”
+
+
+
+दीपक की लौ अचानक थोड़ी तेज़ हो गई।
+
+
+
+फिर धीरे-धीरे सामान्य हो गई।
+
+
+
+और उसी के साथ—
+
+
+
+आवाज़… गायब हो गई।
+
+
+
+अर्जुन कुछ देर तक वहीं बैठा रहा।
+
+
+
+अब चारों ओर सन्नाटा था।
+
+
+
+लेकिन इस बार—
+
+
+
+वो सन्नाटा खाली नहीं था।
+
+
+
+वो भरा हुआ था… एक नई समझ से।
+
+
+
+अर्जुन धीरे-धीरे उठा।
+
+
+
+उसने मंदिर की ओर देखा।
+
+
+
+फिर अपने सीने पर हाथ रखा।
+
+
+
+और पहली बार—
+
+
+
+उसे लगा कि शायद…
+
+
+
+जिसे वह बाहर ढूंढ रहा था…
+
+
+
+वो हमेशा से उसके भीतर ही था।
+
+
+
+लेकिन कहानी अभी खत्म नहीं हुई थी।
+
+
+
+क्योंकि खुद को समझना…
+
+
+
+सबसे कठिन यात्रा होती है।
+
+
+
+और अर्जुन अभी बस…
+
+
+
+उसकी शुरुआत तक पहुँचा था।
+
+_________________________________________________
+
+
+
+अध्याय 8: भक्ति की अग्नि परीक्षा
+
+
+
+अर्जुन के भीतर अब शांति और तूफ़ान साथ-साथ रहने लगे थे।
+
+
+
+कुछ दिन पहले तक जो डर उसे तोड़ रहा था, अब वही डर उसे भीतर की ओर धकेल रहा था। उसे पहली बार यह एहसास हुआ था कि भागने से कुछ नहीं बदलता… लेकिन यह समझ आ जाने का मतलब यह नहीं था कि सब कुछ आसान हो गया।
+
+
+
+बल्कि अब असली कठिनाई शुरू हुई थी।
+
+
+
+क्योंकि अब उसे बाहर की दुनिया से नहीं… खुद से लड़ना था।
+
+
+
+दिन बीत रहे थे, लेकिन अर्जुन की दिनचर्या बदल चुकी थी। वह अब कम बोलता, ज़्यादा सोचता। गाँव के लोग उसे देखते तो धीरे-धीरे बातें करने लगते—
+
+
+
+“पहले जैसा नहीं रहा…”
+
+“कुछ तो हुआ है इसके साथ…”
+
+
+
+लेकिन अर्जुन को अब इन बातों से कोई फर्क नहीं पड़ता था।
+
+
+
+वह हर सुबह उसी छोटे से मंदिर के सामने बैठता, जहाँ उसकी माँ पूजा किया करती थीं।
+
+
+
+दीपक जलाता… आँखें बंद करता… और चुप बैठा रहता।
+
+
+
+अब वह भगवान से कुछ माँगता नहीं था।
+
+
+
+बस सुनने की कोशिश करता था।
+
+
+
+कभी-कभी उसे वही आवाज़ महसूस होती… जो अब उसे डराती नहीं थी, बल्कि राह दिखाती थी।
+
+
+
+लेकिन हर दिन ऐसा नहीं होता था।
+
+
+
+कुछ दिन ऐसे भी आते—
+
+
+
+जब उसके भीतर फिर वही पुराना अंधेरा लौट आता।
+
+
+
+एक शाम—
+
+
+
+अचानक सब कुछ फिर से बदल गया।
+
+
+
+उस दिन आसमान पर काले बादल छा गए थे। हवा तेज़ थी, और दूर कहीं बिजली कड़क रही थी। पूरे गाँव में एक अजीब सा तनाव था—जैसे कुछ होने वाला हो।
+
+
+
+अर्जुन अपने कमरे में बैठा था।
+
+
+
+उसका मन बेचैन था।
+
+
+
+बिना किसी कारण… बिना किसी वजह।
+
+
+
+वह उठकर आँगन में आया।
+
+
+
+दीपक जलाया।
+
+
+
+लेकिन आज… उस लौ में वह शांति नहीं थी।
+
+
+
+वह बार-बार कांप रही थी… जैसे किसी अदृश्य ताकत से लड़ रही हो।
+
+
+
+“ये क्या हो रहा है…” अर्जुन बुदबुदाया।
+
+
+
+तभी—
+
+
+
+एक ज़ोर की हवा चली।
+
+
+
+और दीपक बुझ गया।
+
+
+
+अंधेरा।
+
+
+
+पूरा अंधेरा।
+
+
+
+और उसी अंधेरे में—
+
+
+
+वही आवाज़ नहीं…
+
+
+
+बल्कि कुछ और।
+
+
+
+कुछ भारी… कुछ कठोर…
+
+
+
+“तो तूने मान लिया…?”
+
+
+
+अर्जुन का दिल एक पल के लिए रुक गया।
+
+
+
+यह वही आवाज़ नहीं थी… जो उसे समझाती थी।
+
+
+
+यह… वही पुरानी आवाज़ थी।
+
+
+
+ठंडी… डरावनी… गहरी।
+
+
+
+अर्जुन ने खुद को संभाला।
+
+
+
+“तू फिर आ गया…” उसने धीमे लेकिन स्थिर स्वर में कहा।
+
+
+
+अंधेरे में धीरे-धीरे एक आकृति उभरने लगी।
+
+
+
+पहले जैसी… लेकिन इस बार और भी गहरी… और भी स्पष्ट।
+
+
+
+“तूने सोचा… सब खत्म हो गया?” आकृति ने कहा।
+
+
+
+अर्जुन चुप रहा।
+
+
+
+“तूने सोचा… कि तू समझ गया…?” आवाज़ गूंजने लगी।
+
+
+
+“मैं समझने की कोशिश कर रहा हूँ,” अर्जुन ने जवाब दिया।
+
+
+
+आकृति हँसी।
+
+
+
+“समझ?”
+
+“तू खुद को भी नहीं समझ पाया… और सोचता है कि सच को समझ लेगा?”
+
+
+
+अर्जुन के भीतर फिर वही हलचल शुरू हो गई।
+
+
+
+डर… गुस्सा… और एक अजीब सा भ्रम।
+
+
+
+“तू कौन है?” उसने फिर पूछा।
+
+
+
+आकृति उसके और करीब आई।
+
+
+
+“मैं वही हूँ… जिसे तूने दबा दिया है…”
+
+“तेरा डर… तेरी कमजोरी… तेरी सच्चाई…”
+
+
+
+अर्जुन ने आँखें बंद कर लीं।
+
+
+
+“नहीं…” उसने धीरे से कहा, “अब मैं तुझसे नहीं डरता…”
+
+
+
+कुछ सेकंड तक सन्नाटा रहा।
+
+
+
+फिर—
+
+
+
+एक तेज़ झटका।
+
+
+
+जैसे किसी ने उसे ज़ोर से धक्का दिया हो।
+
+
+
+अर्जुन ज़मीन पर गिर पड़ा।
+
+
+
+“डर नहीं लगता?” आकृति की आवाज़ अब और तेज़ हो गई थी,
+
+“तो ये क्या है…?”
+
+
+
+अर्जुन का शरीर काँप रहा था।
+
+
+
+लेकिन इस बार… उसने भागने की कोशिश नहीं की।
+
+
+
+वह धीरे-धीरे उठा।
+
+
+
+“हाँ… डर लग रहा है…” उसने स्वीकार किया।
+
+
+
+आकृति कुछ पल के लिए रुक गई।
+
+
+
+“लेकिन…” अर्जुन ने आगे कहा,
+
+“अब मैं इससे भागूँगा नहीं…”
+
+
+
+कमरे की हवा अचानक भारी हो गई।
+
+
+
+दीवारें जैसे सिकुड़ने लगीं।
+
+
+
+आकृति अब बिल्कुल उसके सामने थी।
+
+
+
+“तो सामना कर…” उसने चुनौती दी।
+
+
+
+अचानक—
+
+
+
+अर्जुन के सामने दृश्य बदलने लगे।
+
+
+
+वह फिर से उसी कमरे में था… मंदिर के पीछे वाला।
+
+
+
+दीवारों पर वही चेहरे… वही डरावनी आकृतियाँ।
+
+
+
+फिर—
+
+
+
+उसने खुद को देखा…
+
+
+
+राहुल के साथ धोखा करते हुए…
+
+
+
+माँ से झूठ बोलते हुए…
+
+
+
+खुद से भागते हुए…
+
+
+
+हर वो पल… जो उसने कभी स्वीकार नहीं किया था।
+
+
+
+“ये सब…” अर्जुन की आवाज़ काँप गई।
+
+
+
+“तेरा सच है,” आकृति ने कहा।
+
+
+
+“और यही तेरी पूजा की अग्नि है…”
+
+
+
+अर्जुन के सामने अब उसकी माँ का चेहरा आया।
+
+
+
+वही शांत चेहरा… लेकिन इस बार… आँखें बंद थीं।
+
+
+
+“नहीं…” अर्जुन चीख पड़ा।
+
+
+
+“तूने उसे खो दिया…” आवाज़ गूंजी,
+
+“और तू अब भी जवाब ढूंढ रहा है…”
+
+
+
+अर्जुन घुटनों के बल बैठ गया।
+
+
+
+आँसू उसकी आँखों से बहने लगे।
+
+
+
+“मैंने सब खो दिया…” उसने टूटे हुए स्वर में कहा।
+
+
+
+“तो अब क्या बचा है?” आकृति ने पूछा।
+
+
+
+अर्जुन चुप हो गया।
+
+
+
+कुछ सेकंड…
+
+
+
+फिर उसने धीरे से कहा—
+
+
+
+“मैं…”
+
+
+
+आकृति शांत हो गई।
+
+
+
+“अगर सब कुछ चला गया…” अर्जुन ने सिर उठाकर कहा,
+
+“तो भी मैं हूँ…”
+
+
+
+“और जब तक मैं हूँ…”
+
+“मैं बदल सकता हूँ…”
+
+
+
+कमरे में अचानक एक तेज़ रोशनी फैली।
+
+
+
+आकृति पीछे हटने लगी।
+
+
+
+“ये आसान नहीं होगा…” उसकी आवाज़ गूंजी।
+
+
+
+“मुझे आसान नहीं चाहिए,” अर्जुन ने दृढ़ता से कहा।
+
+
+
+“मुझे सच चाहिए…”
+
+
+
+कुछ पल के लिए सब कुछ स्थिर हो गया।
+
+
+
+फिर—
+
+
+
+आकृति धीरे-धीरे धुंध में बदलने लगी।
+
+
+
+“तो फिर…” उसने आखिरी बार कहा,
+
+“तैयार रह…”
+
+
+
+“क्योंकि सच्ची भक्ति… हमेशा अग्नि परीक्षा लेती है…”
+
+
+
+और वो गायब हो गई।
+
+
+
+अर्जुन फिर से अपने आँगन में था।
+
+
+
+दीपक बुझा हुआ था।
+
+
+
+हवा अब भी चल रही थी।
+
+
+
+लेकिन उसके भीतर कुछ बदल गया था।
+
+
+
+इस बार… उसने खुद माचिस उठाई।
+
+
+
+दीपक फिर से जलाया।
+
+
+
+और उस लौ को देखते हुए उसने धीरे से कहा—
+
+
+
+“अब मैं भागूँगा नहीं…”
+
+
+
+उसकी आँखों में आँसू थे… लेकिन डर नहीं था।
+
+
+
+पहली बार—
+
+
+
+उसने अपने डर को स्वीकार किया था।
+
+
+
+और शायद…
+
+
+
+यही उसकी सबसे बड़ी जीत थी।
+
+
+
+लेकिन यह अंत नहीं था।
+
+
+
+क्योंकि अग्नि परीक्षा अभी शुरू हुई थी…
+
+
+
+और आगे जो आने वाला था…
+
+
+
+वो अर्जुन को पूरी तरह बदल देने वाला था।
+
+_________________________________________________
+
+
+
+अध्याय 9: डर से विश्वास तक का सफर
+
+
+उस रात के बाद अर्जुन के भीतर कुछ स्थिर हो गया था।
+
+
+
+अंधेरा अब भी था…
+
+सवाल अब भी थे…
+
+लेकिन अब वह उनसे भाग नहीं रहा था।
+
+
+
+पहले जहाँ हर डर उसे तोड़ देता था, अब वही डर उसके सामने खड़ा होता… और वह उसे देखता। बिना भागे… बिना छुपे।
+
+
+
+सुबह हुई।
+
+
+
+कई दिनों बाद अर्जुन ने पहली बार खुद को हल्का महसूस किया।
+
+
+
+वह आँगन में आया। हवा में वही ठंडक थी, लेकिन अब उसमें पहले जैसी घबराहट नहीं थी। उसने मंदिर के सामने जाकर दीपक जलाया।
+
+
+
+लौ उठी—शांत… स्थिर।
+
+
+
+अर्जुन उसे देखता रहा।
+
+
+
+अब वह उससे कुछ मांग नहीं रहा था।
+
+
+
+बस… उसके साथ था।
+
+
+
+“शायद…” उसने मन ही मन कहा,
+
+“यही विश्वास है…”
+
+
+
+लेकिन यह सफर इतना आसान नहीं था।
+
+
+
+जितना वह भीतर जा रहा था… उतनी ही परतें खुलती जा रही थीं।
+
+
+
+और हर परत के नीचे… एक नया सच छिपा था।
+
+
+
+उस दिन अर्जुन गाँव में निकला।
+
+
+
+कई दिनों बाद।
+
+
+
+लोग उसे देख रहे थे—कुछ सहानुभूति से, कुछ जिज्ञासा से।
+
+
+
+“कैसा है अब?” एक बुज़ुर्ग ने पूछा।
+
+
+
+अर्जुन ने हल्की मुस्कान दी। “ठीक हूँ…”
+
+
+
+पहले वह इस सवाल से बचता था।
+
+अब उसने जवाब दिया… बिना झूठ के।
+
+
+
+“ठीक हूँ…”
+
+पूरी तरह नहीं… लेकिन पहले से बेहतर।
+
+
+
+वह धीरे-धीरे चलते हुए उसी मंदिर के पास पहुँचा।
+
+
+
+कुछ पल के लिए रुका।
+
+
+
+फिर अंदर चला गया।
+
+
+
+मंदिर में वही भीड़ थी।
+
+वही प्रार्थनाएँ… वही उम्मीदें… वही डर…
+
+
+
+अर्जुन ने चारों ओर देखा।
+
+
+
+अब वह लोगों को अलग नज़र से देख रहा था।
+
+
+
+एक आदमी भगवान के सामने झुका हुआ था—शायद किसी डर से।
+
+एक महिला आँसू बहा रही थी—शायद किसी दर्द से।
+
+एक बच्चा हाथ जोड़कर खड़ा था—शायद बिना समझे, सिर्फ़ सिखाया गया था।
+
+
+
+अर्जुन को अब समझ आने लगा था—
+
+
+
+हर कोई पूजा कर रहा था…
+
+लेकिन हर किसी की वजह अलग थी।
+
+
+
+वह धीरे-धीरे मूर्ति के सामने पहुँचा।
+
+
+
+इस बार उसने आँखें बंद कीं।
+
+
+
+और पहली बार—
+
+
+
+उसे कोई आवाज़ नहीं सुनाई दी।
+
+
+
+कोई डर नहीं…
+
+कोई परछाईं नहीं…
+
+
+
+सिर्फ़… खामोशी।
+
+
+
+लेकिन यह खामोशी अलग थी।
+
+
+
+यह खाली नहीं थी।
+
+
+
+यह भरी हुई थी… एक गहरे सुकून से।
+
+
+
+अर्जुन ने गहरी साँस ली।
+
+
+
+“मैं अब कुछ नहीं माँगूँगा…” उसने मन ही मन कहा,
+
+“बस… समझता रहूँगा…”
+
+
+
+कुछ पल तक वह वैसे ही खड़ा रहा।
+
+
+
+फिर धीरे-धीरे आँखें खोलीं।
+
+
+
+और उसी पल—
+
+
+
+उसे पंडित रामनारायण दिखाई दिए।
+
+
+
+वो थोड़ी दूर खड़े उसे देख रहे थे।
+
+
+
+अर्जुन उनके पास गया।
+
+
+
+“अब समझ आया?” पंडित जी ने शांत स्वर में पूछा।
+
+
+
+अर्जुन ने हल्का सा सिर हिलाया।
+
+
+
+“थोड़ा…” उसने कहा।
+
+
+
+“पूरा?” पंडित जी ने मुस्कुराते हुए पूछा।
+
+
+
+अर्जुन भी हल्का सा मुस्कुराया।
+
+
+
+“शायद… कभी पूरा नहीं होगा…”
+
+
+
+पंडित जी ने सिर हिलाया।
+
+
+
+“और यही सच्चाई है,” उन्होंने कहा।
+
+
+
+दोनों कुछ पल चुप रहे।
+
+
+
+फिर अर्जुन ने धीरे से पूछा—
+
+
+
+“डर खत्म हो जाता है क्या…?”
+
+
+
+पंडित जी ने उसकी ओर देखा।
+
+
+
+“नहीं…” उन्होंने साफ़ कहा,
+
+“डर कभी खत्म नहीं होता…”
+
+
+
+अर्जुन थोड़ा चौंका।
+
+
+
+“फिर?” उसने पूछा।
+
+
+
+“फिर…” पंडित जी ने कहा,
+
+“तू उसके साथ जीना सीख जाता है…”
+
+
+
+अर्जुन ने गहरी साँस ली।
+
+
+
+“और विश्वास?” उसने पूछा।
+
+
+
+पंडित जी मुस्कुराए।
+
+
+
+“विश्वास डर के बाद आता है…”
+
+“जब तू डर को समझ लेता है… तब विश्वास जन्म लेता है…”
+
+
+
+अर्जुन चुप हो गया।
+
+
+
+अब बातें धीरे-धीरे साफ़ होने लगी थीं।
+
+
+
+“तो पूजा क्या है?” उसने आखिरी सवाल किया।
+
+
+
+पंडित जी ने मंदिर की ओर देखा… फिर अर्जुन की ओर।
+
+
+
+“पूजा…” उन्होंने कहा,
+
+“डर से शुरू होती है…”
+
+
+
+“लेकिन वहीं खत्म नहीं होती…”
+
+
+
+“वो तुझे एक सफर पर ले जाती है—जहाँ तू खुद को समझता है…”
+
+
+
+“और जब तू खुद को समझ लेता है…”
+
+“तो पूजा खत्म नहीं होती… वो बदल जाती है…”
+
+
+
+अर्जुन के चेहरे पर एक हल्की शांति आ गई।
+
+
+
+“मतलब…?” उसने पूछा।
+
+
+
+“मतलब…” पंडित जी ने कहा,
+
+“पहले तू भगवान से डरता है…”
+
+
+
+“फिर तू उसे ढूंढता है…”
+
+
+
+“और आखिर में…”
+
+“तू उसे अपने भीतर महसूस करता है…”
+
+
+
+अर्जुन ने आँखें बंद कर लीं।
+
+
+
+कुछ पल के लिए।
+
+
+
+फिर धीरे से बोला—
+
+
+
+“मैं अब डरता नहीं हूँ…”
+
+
+
+पंडित जी मुस्कुराए।
+
+
+
+“नहीं…” उन्होंने कहा,
+
+“तू अब समझ गया है कि डर क्या है…”
+
+
+
+अर्जुन ने उनकी ओर देखा।
+
+
+
+“और यही पहला कदम है…”
+
+
+
+मंदिर की घंटियाँ बजने लगीं।
+
+
+
+आवाज़ पूरे वातावरण में गूंज गई।
+
+
+
+लेकिन इस बार—
+
+
+
+अर्जुन को वो आवाज़ अलग लगी।
+
+
+
+पहले जैसी तेज़… परेशान करने वाली नहीं…
+
+
+
+बल्कि… एक लय जैसी।
+
+
+
+एक ताल… जो उसके भीतर के सन्नाटे से मेल खा रही थी।
+
+
+
+वह मंदिर से बाहर आया।
+
+
+
+सीढ़ियों पर खड़ा होकर उसने आसमान की ओर देखा।
+
+
+
+सूरज ऊपर था।
+
+
+
+रोशनी साफ़ थी।
+
+
+
+और उसके भीतर—
+
+
+
+पहली बार…
+
+
+
+अंधेरा और रोशनी साथ-साथ थे।
+
+
+
+लेकिन अब वे लड़ नहीं रहे थे।
+
+
+
+वे… संतुलन में थे।
+
+
+
+अर्जुन ने धीरे से अपने सीने पर हाथ रखा।
+
+
+
+अब उसे कोई आवाज़ नहीं सुनाई दे रही थी।
+
+
+
+लेकिन…
+
+
+
+उसे उसकी जरूरत भी नहीं थी।
+
+
+
+क्योंकि अब वह समझ चुका था—
+
+
+
+जो आवाज़ वह सुनता था…
+
+वो कहीं बाहर नहीं थी…
+
+
+
+वो हमेशा से उसके भीतर थी।
+
+
+
+और अब—
+
+
+
+वह उसे सुनना सीख चुका था।
+
+
+
+लेकिन सफर अभी खत्म नहीं हुआ था।
+
+
+
+क्योंकि आखिरी सवाल अभी बाकी था—
+
+
+
+सच्ची पूजा क्या है?
+
+
+
+और उसका जवाब…
+
+
+
+उसे अपनी जिंदगी के सबसे बड़े सच के सामने खड़ा करने वाला था।
+
+_________________________________________________
+
+
+
+
+
+
+अध्याय 10: सच्ची पूजा क्या है?
+
+
+सुबह की पहली किरणें धीरे-धीरे गाँव पर उतर रही थीं। हवा में हल्की ठंडक थी, लेकिन आज उसमें एक अजीब सी ताजगी भी थी—जैसे रात का सारा बोझ कहीं दूर छूट गया हो।
+
+
+
+अर्जुन आँगन में खड़ा था।
+
+
+
+उसकी नज़र उस छोटे से मंदिर पर थी, जहाँ कभी उसकी माँ घंटों बैठकर पूजा करती थीं। वही जगह… वही दीपक… वही मूर्ति…
+
+
+
+लेकिन आज सब कुछ अलग लग रहा था।
+
+
+
+क्योंकि देखने वाला बदल चुका था।
+
+
+
+वह धीरे-धीरे मंदिर के पास गया। कुछ पल तक चुपचाप खड़ा रहा… फिर उसने दीपक उठाया।
+
+
+
+माचिस जलाई।
+
+
+
+दीपक जलाया।
+
+
+
+लौ उठी—शांत… स्थिर… बिना किसी कांप के।
+
+
+
+अर्जुन उसे देखता रहा।
+
+
+
+इस बार उसके मन में कोई सवाल नहीं था… कोई डर नहीं था… कोई माँग नहीं थी।
+
+
+
+सिर्फ़ एक एहसास था—
+
+
+
+स्वीकार का।
+
+
+
+वह धीरे-धीरे नीचे बैठ गया।
+
+
+
+आँखें बंद कीं।
+
+
+
+और पहली बार—
+
+
+
+उसने पूजा शुरू की।
+
+
+
+लेकिन यह पूजा पहले जैसी नहीं थी।
+
+
+
+न कोई मंत्र…
+
+न कोई शब्द…
+
+न कोई मांग…
+
+
+
+सिर्फ़… एक गहरी खामोशी।
+
+
+
+उस खामोशी में अर्जुन ने अपने पूरे सफर को महसूस किया—
+
+
+
+वो पहली रात…
+
+वो डर…
+
+वो आवाज़ें…
+
+वो परछाईं…
+
+
+
+मंदिर का वो अंधेरा कमरा…
+
+पंडित जी की बातें…
+
+राहुल से माफी…
+
+माँ का जाना…
+
+
+
+हर एक पल…
+
+
+
+हर एक दर्द…
+
+
+
+हर एक सवाल…
+
+
+
+सब कुछ उसके सामने एक-एक करके उभरता गया।
+
+
+
+लेकिन इस बार—
+
+
+
+उसने उनमें से किसी से भागने की कोशिश नहीं की।
+
+
+
+वह बस… उन्हें देखता रहा।
+
+
+
+स्वीकार करता रहा।
+
+
+
+और धीरे-धीरे…
+
+
+
+वो सब यादें… जो कभी उसे तोड़ देती थीं…
+
+
+
+अब उसे मजबूत बनाने लगीं।
+
+
+
+उसकी साँसें गहरी हो गईं।
+
+
+
+मन शांत हो गया।
+
+
+
+और उसी शांति में—
+
+
+
+उसे कुछ महसूस हुआ।
+
+
+
+कोई आवाज़ नहीं…
+
+
+
+कोई शब्द नहीं…
+
+
+
+लेकिन एक एहसास…
+
+
+
+जैसे कोई उसके बहुत करीब हो।
+
+
+
+न बाहर…
+
+न सामने…
+
+
+
+बल्कि…
+
+
+
+भीतर।
+
+
+
+अर्जुन की आँखों से आँसू बहने लगे।
+
+
+
+लेकिन ये आँसू दुख के नहीं थे।
+
+
+
+ये आँसू… समझ के थे।
+
+
+
+उसने धीरे से आँखें खोलीं।
+
+
+
+दीपक अब भी जल रहा था।
+
+
+
+लौ पहले से भी ज्यादा साफ़ थी।
+
+
+
+अर्जुन ने हल्की सी मुस्कान दी।
+
+
+
+“अब समझ आया…” उसने बहुत धीमी आवाज़ में कहा।
+
+
+
+वह धीरे-धीरे उठा।
+
+
+
+आँगन में आया।
+
+
+
+आसमान की ओर देखा।
+
+
+
+आज सूरज अलग लग रहा था—जैसे उसकी रोशनी सिर्फ़ बाहर नहीं, उसके भीतर भी फैल रही हो।
+
+
+
+“सच्ची पूजा…” उसने मन ही मन दोहराया।
+
+
+
+और फिर धीरे-धीरे उसके भीतर से शब्द निकलने लगे—
+
+
+
+“सच्ची पूजा… किसी मूर्ति के सामने झुकना नहीं है…”
+
+
+
+“सच्ची पूजा… डर से भागना नहीं है…”
+
+
+
+“सच्ची पूजा… कुछ माँगना नहीं है…”
+
+
+
+वह कुछ पल के लिए रुका।
+
+
+
+फिर उसने अपने सीने पर हाथ रखा—
+
+
+
+“सच्ची पूजा… खुद को समझना है…”
+
+
+
+“अपने हर डर को स्वीकार करना है…”
+
+
+
+“अपने हर गलत काम को पहचानना है…”
+
+
+
+“और हर दिन… खुद को बेहतर बनाने की कोशिश करना है…”
+
+
+
+उसकी आँखों में अब एक अलग ही चमक थी।
+
+
+
+वह अब सिर्फ़ सोच नहीं रहा था…
+
+
+
+वह महसूस कर रहा था।
+
+
+
+तभी—
+
+
+
+उसे लगा जैसे हवा हल्की सी चल रही हो।
+
+
+
+और उस हवा में…
+
+
+
+उसे अपनी माँ की आवाज़ सुनाई दी—
+
+
+
+“अब तू समझ गया, बेटा…”
+
+
+
+अर्जुन की साँस थम सी गई।
+
+
+
+उसने चारों ओर देखा।
+
+
+
+कोई नहीं था।
+
+
+
+लेकिन उसे डर नहीं लगा।
+
+
+
+क्योंकि अब वह जानता था—
+
+
+
+कुछ चीज़ें देखने के लिए नहीं होतीं…
+
+
+
+महसूस करने के लिए होती हैं।
+
+
+
+उसने हल्की सी मुस्कान के साथ आँखें बंद कीं।
+
+
+
+“हाँ माँ…” उसने धीरे से कहा,
+
+“अब समझ गया…”
+
+
+
+कुछ पल तक वह वैसे ही खड़ा रहा।
+
+
+
+फिर उसने आँखें खोलीं।
+
+
+
+और एक गहरी साँस ली।
+
+
+
+अब उसके सामने कोई सवाल नहीं था।
+
+
+
+कोई भ्रम नहीं था।
+
+
+
+सिर्फ़ एक रास्ता था—
+
+
+
+खुद को जीने का।
+
+
+
+उसने मंदिर की ओर देखा।
+
+
+
+फिर पूरे आँगन की ओर।
+
+
+
+और फिर… पूरे आसमान की ओर।
+
+
+
+अब उसे हर जगह एक ही चीज़ महसूस हो रही थी—
+
+
+
+शांति।
+
+
+
+न कोई आवाज़…
+
+
+
+न कोई डर…
+
+
+
+बस एक सुकून…
+
+
+
+जो शब्दों से परे था।
+
+
+
+अर्जुन ने धीरे-धीरे अपने हाथ जोड़े।
+
+
+
+लेकिन इस बार…
+
+
+
+वह किसी मूर्ति के सामने नहीं झुका।
+
+
+
+उसने आँखें बंद कीं…
+
+
+
+और खुद के सामने झुका।
+
+
+
+क्योंकि अब वह जान चुका था—
+
+
+
+जिसे वह भगवान समझ रहा था…
+
+
+
+वो कहीं बाहर नहीं था।
+
+
+
+वो हमेशा से उसके भीतर था।
+
+
+
+और सच्ची पूजा—
+
+
+
+किसी और को नहीं…
+
+
+
+खुद को पहचानने की प्रक्रिया थी।
+
+
+
+हवा धीरे-धीरे चल रही थी।
+
+
+
+दीपक की लौ अब भी स्थिर थी।
+
+
+
+और अर्जुन—
+
+
+
+अब पहले वाला अर्जुन नहीं था।
+
+
+
+वह बदल चुका था।
+
+
+
+पूरी तरह नहीं…
+
+
+
+लेकिन इतना जरूर…
+
+
+
+कि अब वह कभी अंधेरे से नहीं भागेगा।
+
+
+
+क्योंकि अब उसे पता था—
+
+
+
+अंधेरा ही वो रास्ता है…
+
+जो उसे रोशनी तक ले जाता है।
+
+
+
+और यही—
+
+
+
+उसकी पूजा थी।
+
+
+
+उसका विश्वास…
+
+
+
+और उसका सच।
+
+_________________________________________________
+
+महिमा श्रीवास्तव, जयपुर, राजस्थान
+
+
+
+
+
+
+
+    </script>
+
+    <!-- 1. TOP UTILITY BAR (DATE & TIME) -->
+    <div class="top-utility-bar">
+        <div class="utility-left">
+            <span class="utility-badge">100% FREE DIGITAL LIBRARY</span>
+            <span>Read & Listen Hindi & English E-Books Online Anytime</span>
+        </div>
+        <div class="top-utility-item">
+            <i class="fa-regular fa-clock"></i>
+            <span id="liveDateTime">Loading Date & Time...</span>
+        </div>
+    </div>
+
+    <!-- 2. MAIN STICKY HEADER -->
+    <header class="main-header">
+        <div class="header-inner">
+            <a href="https://www.manie-book.online/" id="headerLogoLink" class="site-logo">
+                <img id="siteLogoImg" src="" alt="Mani E-Book Logo">
+            </a>
+
+            <div class="nav-right-group">
+                <nav>
+                    <ul class="navbar-links" id="navbarLinks" aria-label="Main navigation">
+                        <li class="mobile-nav-close-row">
+                            <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close navigation">
+                                <i class="fa-solid fa-xmark"></i>
+                            </button>
+                        </li>
+                        <li><a href="https://www.manie-book.online/">Home</a></li>
+                        <li><a href="https://www.manie-book.online/about.html">About Us</a></li>
+                        <li><a href="https://www.manie-book.online/authors.html">Authors</a></li>
+                        <li><a href="https://www.manie-book.online/team.html">Our Team</a></li>
+                        <li><a href="https://www.manie-book.online/upload.html">Become A Author</a></li>
+                        <li><a href="https://www.manie-book.online/disclaimer.html">Disclaimer</a></li>
+                    </ul>
+                </nav>
+
+                <button class="saved-shelf-btn" onclick="openSavedShelf()" title="Your Saved Books">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span>My Shelf</span>
+                    <span class="saved-count-pill" id="savedCountBadge">0</span>
+                </button>
+
+                <button class="mobile-menu-toggle" onclick="toggleMobileNav()" aria-label="Toggle Menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE -->
+    <section class="full-bleed-header-banner" aria-label="Book Header Banner">
+        <img id="topHeaderBannerImg" src="" alt="Mani E-Book Header Banner">
+    </section>
+
+    <!-- 4. FULL-SCREEN BORDERED CONTENT SECTION -->
+    <main class="reader-main-wrapper">
+        <div class="reader-border-box theme-white" id="readerBorderBox">
+            <div class="reader-controls-bar">
+                <div class="ai-voice-toolbar" title="Listen Full Content in Clear AI Voice (Hindi & English)">
+                    <button type="button" class="ai-voice-btn" id="aiVoiceToggleBtn" onclick="toggleAIVoice()">
+                        <i class="fa-solid fa-volume-high" id="aiVoiceIcon"></i>
+                        <span id="aiVoiceLabel">Listen E-Book</span>
+                    </button>
+
+                    <div class="ai-audio-wave" id="aiAudioWave" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                    </div>
+
+                    <select id="aiVoiceRateSelect" class="ai-speed-select" onchange="changeAIVoiceSpeed()" title="Voice Speed">
+                        <option value="0.85">0.85x</option>
+                        <option value="1" selected>1.0x</option>
+                        <option value="1.15">1.15x</option>
+                        <option value="1.3">1.3x</option>
+                    </select>
+
+                    <button type="button" class="ai-voice-stop-btn" id="aiVoiceStopBtn" onclick="stopAIVoice(true)" title="Stop Voice">
+                        <i class="fa-solid fa-stop"></i> Stop
+                    </button>
+
+                    <span class="ai-voice-status-text" id="aiVoiceStatus">Listen Hindi &amp; English Voice</span>
+                </div>
+
+                <div class="theme-switcher-wrapper">
+                    <div class="desktop-theme-boxes" role="group" aria-label="Reading Theme">
+                        <button type="button" class="theme-box-btn box-white active-theme" id="themeBtnWhite" onclick="setReaderTheme('white')">
+                            <i class="fa-regular fa-sun"></i> White
+                        </button>
+                        <button type="button" class="theme-box-btn box-cream" id="themeBtnCream" onclick="setReaderTheme('cream')">
+                            <i class="fa-solid fa-book-open"></i> Cream
+                        </button>
+                        <button type="button" class="theme-box-btn box-dark" id="themeBtnDark" onclick="setReaderTheme('dark')">
+                            <i class="fa-solid fa-moon"></i> Dark
+                        </button>
+                    </div>
+
+                    <select id="mobileThemeDropdown" class="mobile-theme-dropdown" onchange="setReaderTheme(this.value)" aria-label="Select Reading Theme">
+                        <option value="white" selected>Theme: White</option>
+                        <option value="cream">Theme: Cream</option>
+                        <option value="dark">Theme: Dark</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- AUTO-FORMATTED LEFT-ALIGNED CONTENT AREA -->
+            <article class="story-content-area" id="storyContentArea">
+                <div class="story-book-header">
+                    <!-- Title & Views automatic BOOK_SETTINGS se load honge -->
+                    <h1 class="story-book-title" data-book-title></h1>
+                    <div class="story-book-meta">
+                        <span><i class="fa-solid fa-eye" style="color:#f17329;"></i> <span data-book-views></span> Views</span>
+                        <span><i class="fa-solid fa-language" style="color:#2563eb;"></i> Listen Hindi &amp; English Voice</span>
+                    </div>
+                </div>
+
+                <div id="formattedStoryBody"></div>
+
+                <div class="story-end-bar">
+                    <div style="font-weight:700; font-size:14px;">&copy; Mani E-Book Digital Edition</div>
+                    <button type="button" class="story-share-btn" onclick="shareThisBook()">
+                        <i class="fa-solid fa-share-nodes"></i> Share This Book
+                    </button>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- SAVED SHELF MODAL -->
+    <div class="lib-overlay" id="savedShelfOverlay" onclick="closeSavedShelf()">
+        <div class="lib-popup" onclick="event.stopPropagation()">
+            <span class="lib-close" onclick="closeSavedShelf()">&times;</span>
+            <h3 style="margin-bottom: 8px; color: #1e3a8a;"><i class="fa-solid fa-bookmark" style="color:#f17329;"></i> My Saved Reading Shelf</h3>
+            <p style="font-size:13px; color:#64748b; margin-bottom:14px;">Click below to bookmark this book anytime.</p>
+            <div id="savedShelfBody" style="padding:14px; border:1px solid #e2e8f0; border-radius:12px;"></div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Mani E-Book. All Rights Reserved.</p>
+        <p>Read Free Books Anytime, Anywhere</p>
+    </footer>
+
+    <div id="maniToast" class="mani-toast" role="status" aria-live="polite"></div>
+
+    <script>
+        /* ================= SINGLE-SOURCE SYNC FOR BOOK TITLE & VIEWS ================= */
+        function syncBookSettings() {
+            const title = (BOOK_SETTINGS.bookTitle || "").trim();
+            const views = (BOOK_SETTINGS.bookViews || "").trim();
+
+            document.querySelectorAll('[data-book-title]').forEach(el => {
+                el.textContent = title;
+            });
+
+            document.querySelectorAll('[data-book-views]').forEach(el => {
+                el.textContent = views;
+            });
+
+            const bannerEl = document.getElementById('topHeaderBannerImg');
+            if (bannerEl && BOOK_SETTINGS.headerBannerUrl) bannerEl.src = BOOK_SETTINGS.headerBannerUrl;
+
+            const logoEl = document.getElementById('siteLogoImg');
+            if (logoEl && BOOK_SETTINGS.siteLogoUrl) logoEl.src = BOOK_SETTINGS.siteLogoUrl;
+
+            document.title = title ? `${title} | Mani E-Book` : "Mani E-Book | Digital Reader";
+        }
+        syncBookSettings();
+
+        /* ================= LIVE DATE & TIME ================= */
+        function updateLiveClock() {
+            const now = new Date();
+            const clockEl = document.getElementById('liveDateTime');
+            if (clockEl) {
+                clockEl.textContent = now.toLocaleString('en-IN', {
+                    weekday: 'short',
+                    day: '2-digit',
+                    month: 'short',
+                    year: 'numeric',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                    second: '2-digit',
+                    hour12: true
+                });
+            }
+        }
+        setInterval(updateLiveClock, 1000);
+        updateLiveClock();
+
+        /* ================= MOBILE NAVIGATION ================= */
+        function toggleMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            const isOpen = nav.classList.toggle('open');
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', String(isOpen));
+        }
+
+        function closeMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            if (nav) nav.classList.remove('open');
+            document.body.style.overflow = '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', 'false');
+        }
+
+        /* ================= TOAST NOTIFICATION ================= */
+        let toastTimer = null;
+        function showManiToast(message) {
+            const toast = document.getElementById('maniToast');
+            if (!toast) return;
+            toast.innerHTML = `<i class="fa-solid fa-circle-check" style="color:#4ade80;"></i> <span>${message}</span>`;
+            toast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove('show'), 2800);
+        }
+
+        /* ================= THEME SWITCHER ================= */
+        function setReaderTheme(themeName) {
+            const box = document.getElementById('readerBorderBox');
+            if (!box) return;
+
+            box.classList.remove('theme-white', 'theme-cream', 'theme-dark');
+            if (themeName === 'cream') box.classList.add('theme-cream');
+            else if (themeName === 'dark') box.classList.add('theme-dark');
+            else {
+                themeName = 'white';
+                box.classList.add('theme-white');
+            }
+
+            const btnWhite = document.getElementById('themeBtnWhite');
+            const btnCream = document.getElementById('themeBtnCream');
+            const btnDark = document.getElementById('themeBtnDark');
+            if (btnWhite) btnWhite.classList.toggle('active-theme', themeName === 'white');
+            if (btnCream) btnCream.classList.toggle('active-theme', themeName === 'cream');
+            if (btnDark) btnDark.classList.toggle('active-theme', themeName === 'dark');
+
+            const mobileSelect = document.getElementById('mobileThemeDropdown');
+            if (mobileSelect && mobileSelect.value !== themeName) {
+                mobileSelect.value = themeName;
+            }
+        }
+
+        /* ================= MY SHELF BOOKMARK SYSTEM ================= */
+        function isCurrentBookSaved() {
+            try {
+                const list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                return list.includes(BOOK_SETTINGS.bookTitle);
+            } catch (e) {
+                return false;
+            }
+        }
+
+        function updateSavedBadge() {
+            const badge = document.getElementById('savedCountBadge');
+            if (badge) badge.textContent = isCurrentBookSaved() ? '1' : '0';
+        }
+
+        function toggleCurrentBookSave() {
+            try {
+                let list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                if (list.includes(BOOK_SETTINGS.bookTitle)) {
+                    list = list.filter(t => t !== BOOK_SETTINGS.bookTitle);
+                    showManiToast('Removed from My Shelf');
+                } else {
+                    list.push(BOOK_SETTINGS.bookTitle);
+                    showManiToast('Saved to My Shelf!');
+                }
+                localStorage.setItem('maniEbookSingleSaved', JSON.stringify(list));
+            } catch (e) {}
+            updateSavedBadge();
+            openSavedShelf();
+        }
+
+        function openSavedShelf() {
+            const body = document.getElementById('savedShelfBody');
+            const saved = isCurrentBookSaved();
+            body.innerHTML = `
+                <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; text-align:left;">
+                    <img src="${BOOK_SETTINGS.coverImageUrl}" alt="${BOOK_SETTINGS.bookTitle}" style="width:52px; height:76px; object-fit:cover; border-radius:6px;">
+                    <div style="flex:1;">
+                        <div style="font-weight:800; color:#0f172a; font-size:14px;">${BOOK_SETTINGS.bookTitle}</div>
+                        <div style="font-size:12px; color:#64748b; margin-top:2px;"><i class="fa-solid fa-eye" style="color:#f17329;"></i> ${BOOK_SETTINGS.bookViews} Views</div>
+                    </div>
+                    <button type="button" onclick="toggleCurrentBookSave()" style="padding:8px 14px; border-radius:8px; border:none; background:${saved ? '#dc2626' : '#1e3a8a'}; color:#fff; font-weight:700; font-size:12px; cursor:pointer;">
+                        ${saved ? 'Remove' : 'Save Book'}
+                    </button>
+                </div>
+            `;
+            document.getElementById('savedShelfOverlay').style.display = 'flex';
+        }
+
+        function closeSavedShelf() {
+            document.getElementById('savedShelfOverlay').style.display = 'none';
+        }
+        updateSavedBadge();
+
+        /* ================= AUTO-FORMATTER FOR RAW SIMPLE CONTENT ================= */
+        let formattedBlocks = [];
+
+        function escapeHTML(str) {
+            return str
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function buildFormattedStoryContent() {
+            const rawScript = document.getElementById('rawBookStoryText');
+            const container = document.getElementById('formattedStoryBody');
+            if (!rawScript || !container) return;
+
+            const rawText = rawScript.textContent || '';
+            const lines = rawText
+                .split(/\r?\n/)
+                .map(line => line.trim())
+                .filter(line => line.length > 0);
+
+            container.innerHTML = '';
+            formattedBlocks = [];
+
+            lines.forEach((line, index) => {
+                if (index === 0 && /^\d+[kKmM]?\s*Views$/i.test(line)) {
+                    return;
+                }
+
+                if (/^[_\-*=]{5,}$/.test(line)) {
+                    const hr = document.createElement('hr');
+                    hr.className = 'story-divider';
+                    container.appendChild(hr);
+                    return;
+                }
+
+                const isChapterHeading = /^(अध्याय\s*[-–—:.\d]*|chapter\s*[-–—:.\d]*)/i.test(line);
+
+                let el;
+                if (isChapterHeading) {
+                    el = document.createElement('h2');
+                    el.className = 'story-chapter-heading';
+                    el.innerHTML = escapeHTML(line);
+                } else {
+                    el = document.createElement('p');
+                    el.className = 'story-paragraph';
+                    el.innerHTML = escapeHTML(line);
+                }
+
+                const blockIndex = formattedBlocks.length;
+                el.setAttribute('data-block-index', String(blockIndex));
+                container.appendChild(el);
+
+                formattedBlocks.push({
+                    index: blockIndex,
+                    text: line,
+                    element: el
+                });
+            });
+        }
+
+        buildFormattedStoryContent();
+
+        function shareThisBook() {
+            const pageUrl = window.location.href;
+            const shareText = `पढ़ें "${BOOK_SETTINGS.bookTitle}" पूरी किताब मुफ्त में Mani E-Book पर: ${pageUrl}`;
+            if (navigator.share) {
+                navigator.share({
+                    title: BOOK_SETTINGS.bookTitle,
+                    text: shareText,
+                    url: pageUrl
+                }).catch(() => {});
+            } else if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(shareText).then(() => {
+                    showManiToast('Book link copied! Share with your friends.');
+                });
+            } else {
+                showManiToast('Share link ready: ' + pageUrl);
+            }
+        }
+
+        /* ================= ZERO-ERROR AI VOICE ENGINE ================= */
+        const voiceEngine = {
+            isPlaying: false,
+            isPaused: false,
+            sentenceQueue: [],
+            currentIndex: 0,
+            sessionToken: 0,
+            keepAliveTimer: null,
+            voices: []
+        };
+
+        function loadSystemVoices() {
+            if (!('speechSynthesis' in window)) return;
+            const list = window.speechSynthesis.getVoices();
+            if (list && list.length > 0) {
+                voiceEngine.voices = list;
+            }
+        }
+
+        if ('speechSynthesis' in window) {
+            loadSystemVoices();
+            window.speechSynthesis.onvoiceschanged = loadSystemVoices;
+        }
+
+        function detectTextLanguage(text) {
+            const hindiChars = text.match(/[\u0900-\u097F]/g) || [];
+            const englishChars = text.match(/[A-Za-z]/g) || [];
+            return hindiChars.length >= englishChars.length ? 'hi-IN' : 'en-IN';
+        }
+
+        function getBestVoiceForLang(langCode) {
+            if (!voiceEngine.voices || voiceEngine.voices.length === 0) {
+                loadSystemVoices();
+            }
+            const voices = voiceEngine.voices || [];
+            if (voices.length === 0) return null;
+
+            const isHindi = langCode.startsWith('hi');
+            const preferredNames = isHindi
+                ? ['natural', 'neural', 'swara', 'madhur', 'google हिन्दी', 'google hindi', 'hindi', 'hi-in', 'lekha', 'hemant', 'kalpana']
+                : ['natural', 'neural', 'aria', 'jenny', 'guy', 'neerja', 'prabhat', 'google uk english', 'google us english', 'samantha', 'daniel', 'en-in', 'en-us', 'en-gb'];
+
+            for (const kw of preferredNames) {
+                const match = voices.find(v => {
+                    const nameLow = (v.name || '').toLowerCase();
+                    const langLow = (v.lang || '').toLowerCase();
+                    const langOk = isHindi ? langLow.startsWith('hi') : langLow.startsWith('en');
+                    return langOk && nameLow.includes(kw);
+                });
+                if (match) return match;
+            }
+
+            const fallback = voices.find(v => (v.lang || '').toLowerCase().startsWith(isHindi ? 'hi' : 'en'));
+            return fallback || voices[0];
+        }
+
+        function buildSentenceQueue() {
+            const queue = [];
+            for (const block of formattedBlocks) {
+                const cleaned = block.text
+                    .replace(/[—–]+/g, ', ')
+                    .replace(/\s+/g, ' ')
+                    .trim();
+                if (!cleaned) continue;
+
+                const sentences = cleaned.match(/[^।.!?]+[।.!?]*|[^।.!?]+$/g) || [cleaned];
+                for (let s of sentences) {
+                    s = s.trim();
+                    if (!s) continue;
+                    if (s.length <= 155) {
+                        queue.push({ text: s, blockIndex: block.index });
+                    } else {
+                        const parts = s.split(/([,;:])/);
+                        let buf = '';
+                        for (const p of parts) {
+                            if ((buf + p).length > 155 && buf.trim().length > 0) {
+                                queue.push({ text: buf.trim(), blockIndex: block.index });
+                                buf = p;
+                            } else {
+                                buf += p;
+                            }
+                        }
+                        if (buf.trim()) {
+                            queue.push({ text: buf.trim(), blockIndex: block.index });
+                        }
+                    }
+                }
+            }
+            return queue;
+        }
+
+        function highlightCurrentBlock(blockIndex) {
+            document.querySelectorAll('.speaking-now').forEach(el => el.classList.remove('speaking-now'));
+            if (blockIndex === null || blockIndex === undefined) return;
+            const block = formattedBlocks[blockIndex];
+            if (block && block.element) {
+                block.element.classList.add('speaking-now');
+                const rect = block.element.getBoundingClientRect();
+                const inView = rect.top >= 90 && rect.bottom <= (window.innerHeight - 60);
+                if (!inView) {
+                    block.element.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+            }
+        }
+
+        function updateAIVoiceUI() {
+            const btn = document.getElementById('aiVoiceToggleBtn');
+            const icon = document.getElementById('aiVoiceIcon');
+            const label = document.getElementById('aiVoiceLabel');
+            const wave = document.getElementById('aiAudioWave');
+            const stopBtn = document.getElementById('aiVoiceStopBtn');
+            const statusText = document.getElementById('aiVoiceStatus');
+
+            if (!btn) return;
+
+            btn.classList.remove('playing', 'paused');
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                btn.classList.add('playing');
+                icon.className = 'fa-solid fa-pause';
+                label.textContent = 'Pause Voice';
+                wave.classList.add('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Reading aloud...';
+            } else if (voiceEngine.isPlaying && voiceEngine.isPaused) {
+                btn.classList.add('paused');
+                icon.className = 'fa-solid fa-play';
+                label.textContent = 'Resume Voice';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Paused (Click Resume to continue)';
+            } else {
+                icon.className = 'fa-solid fa-volume-high';
+                label.textContent = 'Listen E-Book';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'none';
+                if (statusText) statusText.textContent = 'Listen Hindi & English Voice';
+            }
+        }
+
+        function startKeepAlive() {
+            stopKeepAlive();
+            voiceEngine.keepAliveTimer = setInterval(() => {
+                if (voiceEngine.isPlaying && !voiceEngine.isPaused && 'speechSynthesis' in window) {
+                    if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+                        window.speechSynthesis.pause();
+                        window.speechSynthesis.resume();
+                    }
+                }
+            }, 8500);
+        }
+
+        function stopKeepAlive() {
+            if (voiceEngine.keepAliveTimer) {
+                clearInterval(voiceEngine.keepAliveTimer);
+                voiceEngine.keepAliveTimer = null;
+            }
+        }
+
+        function cancelSpeechSynthesis() {
+            voiceEngine.sessionToken++;
+            stopKeepAlive();
+            if ('speechSynthesis' in window) {
+                try {
+                    window.speechSynthesis.cancel();
+                } catch (e) {}
+            }
+        }
+
+        function speakFromCurrentIndex(token) {
+            if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+
+            if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                stopAIVoice(false);
+                showManiToast('Complete E-Book Audio Finished');
+                return;
+            }
+
+            const item = voiceEngine.sentenceQueue[voiceEngine.currentIndex];
+            highlightCurrentBlock(item.blockIndex);
+
+            const langCode = detectTextLanguage(item.text);
+            const utterance = new SpeechSynthesisUtterance(item.text);
+            const selectedVoice = getBestVoiceForLang(langCode);
+
+            if (selectedVoice) {
+                utterance.voice = selectedVoice;
+                utterance.lang = selectedVoice.lang || langCode;
+            } else {
+                utterance.lang = langCode;
+            }
+
+            const rateSelect = document.getElementById('aiVoiceRateSelect');
+            utterance.rate = rateSelect ? parseFloat(rateSelect.value) || 1.0 : 1.0;
+            utterance.pitch = 1.0;
+            utterance.volume = 1.0;
+
+            utterance.onend = function () {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                voiceEngine.currentIndex++;
+                speakFromCurrentIndex(token);
+            };
+
+            utterance.onerror = function (event) {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                if (event && (event.error === 'interrupted' || event.error === 'canceled')) return;
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 120);
+            };
+
+            try {
+                window.speechSynthesis.speak(utterance);
+            } catch (e) {
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 150);
+            }
+        }
+
+        function toggleAIVoice() {
+            if (!('speechSynthesis' in window)) {
+                showManiToast('आपके ब्राउज़र में AI Voice उपलब्ध नहीं है।');
+                return;
+            }
+
+            if (!voiceEngine.isPlaying) {
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    voiceEngine.sentenceQueue = buildSentenceQueue();
+                }
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    showManiToast('पढ़ने के लिए कोई कंटेंट नहीं मिला।');
+                    return;
+                }
+                if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                    voiceEngine.currentIndex = 0;
+                }
+
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                voiceEngine.isPlaying = true;
+                voiceEngine.isPaused = false;
+                updateAIVoiceUI();
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+                showManiToast('Start Reading');
+                return;
+            }
+
+            if (!voiceEngine.isPaused) {
+                voiceEngine.isPaused = true;
+                cancelSpeechSynthesis();
+                updateAIVoiceUI();
+                showManiToast('Pause Reading');
+                return;
+            }
+
+            voiceEngine.isPaused = false;
+            const token = ++voiceEngine.sessionToken;
+            updateAIVoiceUI();
+            startKeepAlive();
+            speakFromCurrentIndex(token);
+            showManiToast('Start Again Reading');
+        }
+
+        function changeAIVoiceSpeed() {
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+            }
+        }
+
+        function stopAIVoice(showMsg) {
+            cancelSpeechSynthesis();
+            voiceEngine.isPlaying = false;
+            voiceEngine.isPaused = false;
+            voiceEngine.currentIndex = 0;
+            highlightCurrentBlock(null);
+            updateAIVoiceUI();
+            if (showMsg) {
+                showManiToast('Stop Reading');
+            }
+        }
+
+        window.addEventListener('beforeunload', () => {
+            cancelSpeechSynthesis();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeMobileNav();
+                closeSavedShelf();
+            }
+        });
+
+        /* ================= STRICT SECURITY ================= */
+        (function enforceStrictSecurity() {
+            document.addEventListener('contextmenu', function (e) {
+                e.preventDefault();
+                return false;
+            }, { capture: true });
+
+            ['copy', 'cut', 'dragstart', 'drop', 'dragover', 'selectstart'].forEach(function (evt) {
+                document.addEventListener(evt, function (e) {
+                    e.preventDefault();
+                    return false;
+                }, { capture: true });
+            });
+
+            document.addEventListener('keydown', function (e) {
+                const key = (e.key || '').toLowerCase();
+                const ctrlOrMeta = e.ctrlKey || e.metaKey;
+
+                if (e.key === 'F12' || e.keyCode === 123) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && e.shiftKey && ['i', 'j', 'c', 'k', 'm'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && ['u', 's', 'p', 'c', 'x', 'a', '+', '-', '=', '_', '0'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+            }, { capture: true });
+
+            window.addEventListener('wheel', function (e) {
+                if (e.ctrlKey || e.metaKey) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+
+            ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (gEvt) {
+                document.addEventListener(gEvt, function (e) {
+                    e.preventDefault();
+                }, { passive: false, capture: true });
+            });
+
+            document.addEventListener('touchmove', function (e) {
+                if (e.touches && e.touches.length > 1) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+        })();
+    </script>
+</body>
+</html>
