@@ -1,0 +1,2701 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Mani E-Book — Read Full Digital Book Online">
+    <meta name="author" content="Mani E-Book">
+    <title>Mani E-Book</title>
+
+    <!-- Website Favicon Icon -->
+    <link rel="icon" type="image/jpeg" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+    <link rel="apple-touch-icon" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi55ck3jO-v2iQHCzc7SMdN-r4B1j-jk06RofOWRJDxXS53Jy4wUgYwG2AYDJzU8n4vwu7QCOxzYRGgmhK4Ry9pYR79xiAdoskWMVvBtOPlGho7Yxe4FyC0Ch9OTNP3i0iWXwrmAzGWolG0hRsSVynwRGupgL7oqONJnKX_GKtdTqxnl5LNm6vLhw61pDBz/w400-h400/Copy%20of%20SGMC%20NEW.jpeg">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- =========================================================================
+         YAHAN SE EK HI JAGAH PAR BOOK TITLE AUR VIEWS BADLEIN (SIRF YAHI EDIT KAREIN)
+         ========================================================================= -->
+    <script>
+        const BOOK_SETTINGS = {
+            bookTitle: "Silent Eyes, Khamosh Nazrein",   // <-- Book Title yahan badlein
+            bookViews: "95K",                        // <-- Views yahan badlein (jaise "250K" ya "1.2M")
+            coverImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNr5383ulUBhDpqRe_LAgxXpgpsrvOD2XsC2kS3RwwnTREI0f_fuKrWhyeuuUpcs1DSUCY5M011NMAd_NojYjN0DzSJq7OoXJ86FncYv_Y197UlPd-sku6ltVrQEbZh49DVr6gD4WkkdXnFaEcnF1muxKbi66akjcVwnh1arjkX-jJBGPs8XECLkAkkpH5/s1748/CHAPTER%201%20%E2%80%94%20When%20the%20Wind%20First%20Touches%20the%20Heart.jpeg",
+            headerBannerUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0abkHZK3GUaez6mw3pOI7LBx62_3ygUasiWWg0lxcjqzSXCwqlXwflBcPvo30bzIJTX5slboY2LFtcqW-0b6vrvIDlBSsFSlT8nuTpf11u7GK_uFqx1KYzcAEK0aFC9FxOb95j6EwrfuAvOkFyep_OWRGWJLyCjosEfK89LzK9_wuZvbx1t00-aeXtiRm/s1600/start.jpg",
+            siteLogoUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipa2JUqgSdfGTpJvsbhv3CLA1a_r4ReqpLK3Np6aKsQIePitUtvcLnunyfpVeOg5Enuu9LiVwHsuX4hWeq_bokbSE3aB5SHxcWEId95mIul4-Rn_daTv7aInRcR-PP3eKcbnjeDM3qR5OOVAnHp2hX47ZmYfr3kgPd7CEjSyf6DGUb17pVWpPy7i7JLxQ3/s1600/Add%20a%20heading.png"
+        };
+    </script>
+
+    <style>
+        /* ================= GLOBAL RESET & STRICT SECURITY LOCK ================= */
+        :root {
+            --primary-navy: #1e3a8a;
+            --primary-blue: #2563eb;
+            --accent-orange: #f17329;
+            --accent-gold: #d97706;
+            --surface-bg: #f1f5f9;
+            --text-dark: #0f172a;
+            --text-muted: #475569;
+            --footer-red: #d32f2f;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Segoe UI', sans-serif;
+            background-color: var(--surface-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+            touch-action: pan-x pan-y !important;
+            -ms-touch-action: pan-x pan-y !important;
+            -webkit-text-size-adjust: 100% !important;
+            -webkit-user-select: none !important;
+            -moz-user-select: none !important;
+            -ms-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+        }
+
+        img, svg {
+            max-width: 100%;
+            display: block;
+            -webkit-user-drag: none !important;
+            user-drag: none !important;
+            -webkit-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+            pointer-events: none !important;
+        }
+
+        /* ================= 1. TOP UTILITY BAR (DATE & TIME) ================= */
+        .top-utility-bar {
+            width: 100%;
+            background: linear-gradient(90deg, #0f172a 0%, #1e3a8a 100%);
+            color: #ffffff;
+            padding: 8px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12.5px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .utility-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #e2e8f0;
+        }
+
+        .utility-badge {
+            background: rgba(241, 115, 41, 0.22);
+            border: 1px solid rgba(241, 115, 41, 0.55);
+            color: #fdba74;
+            padding: 2px 10px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 11px;
+        }
+
+        .top-utility-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 600;
+        }
+
+        /* ================= 2. MAIN STICKY HEADER ================= */
+        .main-header {
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+            position: sticky;
+            top: 0;
+            z-index: 9990;
+        }
+
+        .header-inner {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 8px 22px;
+            min-height: 64px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .site-logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .site-logo img {
+            height: 46px;
+            width: auto;
+            border-radius: 6px;
+            object-fit: contain;
+        }
+
+        .nav-right-group {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-left: auto;
+        }
+
+        .navbar-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            list-style: none;
+        }
+
+        .navbar-links a {
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 600;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+
+        .navbar-links a:hover {
+            color: var(--accent-orange);
+        }
+
+        .saved-shelf-btn {
+            background: #eff6ff;
+            color: var(--primary-navy);
+            border: 1px solid #bfdbfe;
+            padding: 8px 13px;
+            border-radius: 999px;
+            font-size: 12.5px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            white-space: nowrap;
+            transition: all 0.2s;
+        }
+
+        .saved-shelf-btn:hover {
+            background: var(--primary-navy);
+            color: #ffffff;
+        }
+
+        .saved-count-pill {
+            background: var(--accent-orange);
+            color: #fff;
+            font-size: 11px;
+            padding: 1px 7px;
+            border-radius: 999px;
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 23px;
+            color: #1e293b;
+            cursor: pointer;
+        }
+
+        .mobile-nav-close-row { display: none; }
+
+        /* ================= 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE ================= */
+        .full-bleed-header-banner {
+            width: 100vw;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: linear-gradient(90deg, #1b100a 0%, #2d1a10 50%, #1b100a 100%);
+            line-height: 0;
+            position: relative;
+        }
+
+        .full-bleed-header-banner img {
+            width: 100%;
+            height: clamp(82px, 21vw, 300px);
+            max-height: 300px;
+            object-fit: fill;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .full-bleed-header-banner img {
+                width: 100%;
+                height: clamp(78px, 21vw, 155px);
+                max-height: 155px;
+                object-fit: fill;
+                display: block;
+            }
+        }
+
+        /* ================= 4. FULL-SCREEN BORDERED CONTENT READER CONTAINER ================= */
+        .reader-main-wrapper {
+            width: 100%;
+            padding: 18px 18px 28px 18px;
+        }
+
+        .reader-border-box {
+            width: 100%;
+            background: #ffffff;
+            color: #0f172a;
+            border: 2px solid #cbd5e1;
+            border-radius: 14px;
+            box-shadow: 0 10px 32px rgba(15, 23, 42, 0.08);
+            overflow: hidden;
+            transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+        }
+
+        .reader-border-box.theme-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .reader-border-box.theme-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .reader-border-box.theme-dark {
+            background-color: #0f172a;
+            color: #f1f5f9;
+            border-color: #334155;
+        }
+
+        /* ================= TOP BAR ABOVE TEXT: AI VOICE + THEME BOXES ================= */
+        .reader-controls-bar {
+            width: 100%;
+            padding: 14px 24px;
+            background: rgba(15, 23, 42, 0.04);
+            border-bottom: 1.5px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .reader-border-box.theme-cream .reader-controls-bar {
+            background: rgba(180, 145, 85, 0.12);
+            border-bottom-color: rgba(180, 145, 85, 0.35);
+        }
+
+        .reader-border-box.theme-dark .reader-controls-bar {
+            background: #1e293b;
+            border-bottom-color: #334155;
+        }
+
+        .ai-voice-toolbar {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .ai-voice-btn {
+            background: linear-gradient(135deg, #f17329 0%, #ea580c 100%);
+            color: #ffffff;
+            border: none;
+            padding: 9px 18px;
+            border-radius: 8px;
+            font-size: 13.5px;
+            font-weight: 800;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(234, 88, 12, 0.28);
+            transition: transform 0.15s ease, background 0.2s ease;
+        }
+
+        .ai-voice-btn:hover { transform: translateY(-1px); }
+
+        .ai-voice-btn.playing {
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            box-shadow: 0 4px 12px rgba(22, 163, 74, 0.32);
+        }
+
+        .ai-voice-btn.paused {
+            background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.32);
+        }
+
+        .ai-voice-stop-btn {
+            background: #dc2626;
+            color: #ffffff;
+            border: none;
+            padding: 9px 13px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .ai-voice-stop-btn:hover { background: #b91c1c; }
+
+        .ai-speed-select {
+            background: #ffffff;
+            color: #0f172a;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .ai-speed-select {
+            background: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        .ai-audio-wave {
+            display: none;
+            align-items: flex-end;
+            gap: 3px;
+            height: 16px;
+            padding: 0 4px;
+        }
+
+        .ai-audio-wave.active { display: inline-flex; }
+
+        .ai-audio-wave span {
+            width: 3px;
+            height: 100%;
+            background: #16a34a;
+            border-radius: 2px;
+            animation: audioWaveBounce 0.7s ease-in-out infinite;
+        }
+
+        .ai-audio-wave span:nth-child(2) { animation-delay: 0.15s; }
+        .ai-audio-wave span:nth-child(3) { animation-delay: 0.3s; }
+
+        @keyframes audioWaveBounce {
+            0%, 100% { height: 4px; }
+            50% { height: 16px; }
+        }
+
+        .ai-voice-status-text {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #475569;
+        }
+
+        .reader-border-box.theme-dark .ai-voice-status-text { color: #cbd5e1; }
+
+        .theme-switcher-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .desktop-theme-boxes {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .theme-box-btn {
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+            border: 2px solid transparent;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+        }
+
+        .theme-box-btn:hover { transform: translateY(-1px); }
+
+        .theme-box-btn.box-white {
+            background-color: #ffffff;
+            color: #0f172a;
+            border-color: #cbd5e1;
+        }
+
+        .theme-box-btn.box-cream {
+            background-color: #fbf5e6;
+            color: #292014;
+            border-color: #d6c39c;
+        }
+
+        .theme-box-btn.box-dark {
+            background-color: #0f172a;
+            color: #ffffff;
+            border-color: #475569;
+        }
+
+        .theme-box-btn.active-theme {
+            border-color: var(--accent-orange) !important;
+            box-shadow: 0 0 0 2px rgba(241, 115, 41, 0.28);
+        }
+
+        .mobile-theme-dropdown {
+            display: none;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 800;
+            border: 1.5px solid #cbd5e1;
+            background-color: #ffffff;
+            color: #0f172a;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .reader-border-box.theme-dark .mobile-theme-dropdown {
+            background-color: #0f172a;
+            color: #f8fafc;
+            border-color: #475569;
+        }
+
+        /* ================= FORMATTED STORY CONTENT AREA ================= */
+        .story-content-area {
+            width: 100%;
+            padding: 28px 34px 36px 34px;
+            text-align: left !important;
+            font-size: 18.5px;
+            line-height: 1.85;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        .story-book-header {
+            text-align: left;
+            padding-bottom: 18px;
+            margin-bottom: 24px;
+            border-bottom: 2px solid rgba(148, 163, 184, 0.35);
+        }
+
+        .story-book-title {
+            font-size: clamp(24px, 3vw, 34px);
+            font-weight: 800;
+            color: var(--primary-navy);
+            line-height: 1.3;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-book-title { color: #fde68a; }
+
+        .story-book-meta {
+            margin-top: 6px;
+            font-size: 13.5px;
+            font-weight: 700;
+            opacity: 0.78;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .story-chapter-heading {
+            font-size: clamp(20px, 2.4vw, 25px);
+            font-weight: 800;
+            color: #b45309;
+            margin-top: 34px;
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 1.5px solid rgba(217, 119, 6, 0.35);
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-chapter-heading {
+            color: #fbbf24;
+            border-bottom-color: rgba(251, 191, 36, 0.35);
+        }
+
+        .story-sub-heading {
+            font-size: clamp(17.5px, 2vw, 20.5px);
+            font-weight: 800;
+            color: #1e3a8a;
+            margin-top: 24px;
+            margin-bottom: 10px;
+            text-align: left;
+        }
+
+        .reader-border-box.theme-dark .story-sub-heading { color: #93c5fd; }
+
+        .story-divider {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(148, 163, 184, 0.6), rgba(148, 163, 184, 0.1));
+            margin: 26px 0;
+        }
+
+        .story-paragraph {
+            margin-bottom: 14px;
+            text-align: left !important;
+            font-weight: 400;
+            padding: 3px 6px;
+            border-radius: 6px;
+            transition: background-color 0.2s ease;
+        }
+
+        .story-paragraph.dialogue-line { font-weight: 400; }
+
+        .story-paragraph.speaking-now,
+        .story-chapter-heading.speaking-now,
+        .story-sub-heading.speaking-now {
+            background-color: rgba(241, 115, 41, 0.16);
+            box-shadow: -3px 0 0 #f17329;
+        }
+
+        .reader-border-box.theme-dark .story-paragraph.speaking-now,
+        .reader-border-box.theme-dark .story-chapter-heading.speaking-now,
+        .reader-border-box.theme-dark .story-sub-heading.speaking-now {
+            background-color: rgba(251, 191, 36, 0.18);
+            box-shadow: -3px 0 0 #fbbf24;
+        }
+
+        .story-end-bar {
+            margin-top: 32px;
+            padding-top: 20px;
+            border-top: 2px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            text-align: left;
+        }
+
+        .story-share-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 11px 22px;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(22, 163, 74, 0.28);
+        }
+
+        .story-share-btn:hover { opacity: 0.94; }
+
+        /* ================= SAVED SHELF MODAL ================= */
+        .lib-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.82);
+            backdrop-filter: blur(6px);
+            z-index: 99995;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+        }
+
+        .lib-popup {
+            background: #ffffff;
+            width: 95%;
+            max-width: 520px;
+            padding: 24px;
+            border-radius: 16px;
+            position: relative;
+            text-align: center;
+            max-height: 82vh;
+            overflow-y: auto;
+        }
+
+        .lib-close {
+            position: absolute;
+            top: 10px;
+            right: 16px;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* ================= FOOTER ================= */
+        .site-footer {
+            width: 100%;
+            background-color: var(--footer-red);
+            color: #ffffff;
+            text-align: center;
+            padding: 26px 16px;
+            margin-top: 20px;
+            font-size: 14.5px;
+            font-weight: 600;
+        }
+
+        .site-footer p {
+            margin: 4px 0;
+            color: #ffffff;
+        }
+
+        .mani-toast {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%) translateY(90px);
+            background: #0f172a;
+            color: #ffffff;
+            padding: 11px 20px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 700;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+            z-index: 999999;
+            opacity: 0;
+            transition: transform 0.35s ease, opacity 0.35s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .mani-toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+
+        @media (max-width: 768px) {
+            .utility-left { display: none; }
+            .top-utility-bar { justify-content: center; padding: 7px 12px; }
+            .header-inner { padding: 7px 12px; min-height: 56px; }
+            .site-logo img { height: 38px; }
+            .mobile-menu-toggle { display: inline-flex; position: relative; z-index: 10051; }
+
+            .navbar-links {
+                display: none;
+                position: fixed !important;
+                inset: 0 !important;
+                width: 100vw !important;
+                height: 100dvh !important;
+                background: rgba(5, 8, 15, 0.96) !important;
+                backdrop-filter: blur(14px);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 22px;
+                z-index: 10050 !important;
+            }
+            .navbar-links.open { display: flex !important; }
+            .navbar-links li a { color: #ffffff !important; font-size: 22px !important; font-weight: 800; }
+            .mobile-nav-close-row {
+                display: block !important;
+                position: absolute;
+                top: 16px;
+                right: 20px;
+            }
+            .mobile-nav-close {
+                background: none;
+                border: none;
+                color: #ffffff;
+                font-size: 34px;
+                cursor: pointer;
+            }
+
+            .reader-main-wrapper { padding: 10px 10px 20px 10px; }
+            .reader-border-box { border-radius: 10px; }
+            .reader-controls-bar { padding: 10px 12px; gap: 8px; }
+            .desktop-theme-boxes { display: none !important; }
+            .mobile-theme-dropdown { display: inline-block !important; }
+            .ai-voice-btn { padding: 8px 12px; font-size: 12.5px; }
+            .ai-speed-select { padding: 7px 8px; font-size: 12px; }
+            .story-content-area { padding: 18px 16px 26px 16px; font-size: 16.5px; line-height: 1.78; }
+        }
+    </style>
+</head>
+<body>
+
+    <script type="text/plain" id="rawBookStoryText">
+
+
+
+
+
+
+
+
+
+
+Introduction
+
+Love is often celebrated for its joy, its passion, and its moments of togetherness. But what about the love that remains unspoken? The love that hides behind glances, thoughts, and silent prayers? The love that waits, quietly, for years, hoping for a chance that may never come?
+
+Silent Eyes tells the story of Rahul and Pratigya, two young hearts bound by a connection that was never fully realized. It is a journey of one-sided love, missed opportunities, and the courage to face truth—no matter how painful it may be.
+
+This story unfolds in the serene hills of Dehradun, where school corridors witnessed silent glances, unspoken words, and dreams nurtured in the heart. Rahul’s love for Pratigya was quiet yet powerful, filled with hope and longing, while Pratigya’s world followed its own course, unaware of the depth of emotions around her.
+
+Through ten chapters, this book explores the intensity of unexpressed feelings, the heartbreak of realization, and the beauty of destiny bringing two souls together against all odds. It is a story for anyone who has loved silently, waited patiently, and believed in the power of connection—even when the world seemed to say otherwise.
+
+As you read this book, you will witness the struggles, the heartbreak, and finally, the triumph of love that refuses to be silenced.
+
+Because sometimes, the eyes speak louder than words.
+
+______________________________________
+
+
+
+About the Author
+
+
+Monika Sharma is a storyteller at heart, passionate about exploring the depths of human emotions, relationships, and the unspoken truths that shape our lives. She believes that love, in all its forms, has the power to transform us—whether it is expressed boldly or whispered silently in our hearts.
+
+Monika’s writing captures the delicate balance between hope and heartbreak, patience and longing, reality and dreams. Through Silent Eyes, she takes readers on a journey of one-sided love, missed opportunities, and the courage it takes to follow your heart, even against the odds.
+
+
+When she is not writing, Monika enjoys reading, traveling, and observing the small moments of life that often go unnoticed but carry profound meaning. Her stories aim to touch hearts, evoke empathy, and remind readers that love is never wasted, even if it is unspoken for years.
+
+_____________________________________
+
+
+
+Chapter 1 The First Look
+
+
+
+Rahul never believed that a single moment could quietly decide the direction of an entire life. Not loudly, not with drama or certainty, but softly—so softly that one doesn’t even realize something irreversible has begun. It was one of those moments that didn’t ask for permission. It simply happened.
+
+
+
+The school in Dehradun stood calmly against the backdrop of the hills, its walls painted in a fading shade of cream, carrying years of echoes—laughter, footsteps, unanswered questions, and half-lived dreams. Every morning, the assembly ground filled with disciplined lines of students, crisp uniforms, and sleepy eyes trying to look awake. Rahul was always there on time, standing in his place, hands behind his back, eyes forward. At least, that’s where they were supposed to be.
+
+
+
+But that morning, like many mornings after it, his eyes wandered.
+
+
+
+He didn’t remember the exact date. He didn’t remember what the principal said during the assembly or which prayer was sung. What he remembered—what stayed—was a face he hadn’t noticed before. Or maybe he had, and it simply hadn’t mattered until that day.
+
+
+
+Pratigya stood two rows ahead.
+
+
+
+She wasn’t doing anything extraordinary. She wasn’t laughing loudly or trying to be seen. She stood quietly, her hair tied neatly, her posture relaxed but attentive. When she turned her head slightly, just for a second, Rahul felt something shift inside him—something subtle, unnamed, but deeply real.
+
+
+
+Their eyes met.
+
+
+
+It wasn’t dramatic. It wasn’t long. Just a brief moment, no more than a heartbeat. But Rahul felt as if time had paused, holding its breath. He looked away first, unsure why his chest suddenly felt heavy. He told himself it was nothing. Just coincidence. Just another face in a school full of faces.
+
+
+
+But the problem with moments like these is that they don’t leave when you tell them to.
+
+
+
+For the rest of the day, Rahul found himself distracted. The classroom felt unusually quiet, even with the noise of chalk on the blackboard and the murmurs of classmates. He stared at his notebook without writing, his pen resting uselessly between his fingers. Every now and then, his eyes would lift on their own, searching—not consciously, but instinctively.
+
+
+
+And every time, as if fate was playing a quiet game, Pratigya would be looking too.
+
+
+
+Not staring. Not smiling. Just looking.
+
+
+
+Rahul didn’t know what it meant, but in his heart, he gave it meaning. He told himself that eyes don’t meet without reason. That repeated glances are never accidental. That if someone looks at you again and again, there must be something there.
+
+
+
+He didn’t realize then how easily the heart fills silence with its own voice.
+
+
+
+Days passed, and those brief moments became routine. Morning assembly. Corridor crossings. A shared glance during class change. Sometimes from a distance, sometimes unexpectedly close. Rahul began to wait for them. He would reach school and subconsciously search the crowd. If he didn’t see her, something felt incomplete, unsettled.
+
+
+
+He began measuring his days in seconds stolen by those looks.
+
+
+
+He never spoke to her. He didn’t know what her voice sounded like, what she liked, or what kind of thoughts lived behind her quiet eyes. But that didn’t stop his imagination. In his mind, she was gentle, thoughtful, someone who understood silence the way he did. Someone who saw him—not as just another student, but as someone different.
+
+
+
+He didn’t question these assumptions. He accepted them as truth, because believing them made him feel alive.
+
+
+
+Rahul had always been the quiet one. Not invisible, but not loud enough to be noticed easily. Teachers knew him as sincere. Classmates knew him as reserved. No one knew the noise that lived inside his chest—the thoughts he never shared, the emotions he never named.
+
+
+
+Pratigya became the center of that noise.
+
+
+
+Sometimes, when she looked at him, Rahul felt certain. Certain that she felt the same. Certain that there was something unspoken passing between them. Other times, doubt crept in quietly, asking questions he wasn’t ready to answer. But he pushed those thoughts away. Doubt was inconvenient. Hope was easier.
+
+
+
+He started noticing details. The way she adjusted her bag on her shoulder. The calm expression she carried, even when surrounded by friends. The way she sometimes looked lost in thought, as if her mind lived somewhere far away.
+
+
+
+He mistook observation for understanding.
+
+
+
+One afternoon, as the school bell rang and students poured into the corridors, Rahul stood near the staircase, pretending to look for something in his bag. He knew she would pass that way. He didn’t know why his heart was beating so fast for something as small as a glance.
+
+
+
+She walked past, close enough that he could smell the faint trace of her shampoo. For a moment, she turned her head, and their eyes met again. This time, she didn’t look away immediately. Neither did he.
+
+
+
+That moment stayed with him for days.
+
+
+
+That night, Rahul lay awake, staring at the ceiling of his small rented room. Dehradun wasn’t his hometown. His family had moved for work, and he had learned early how to adjust, how to stay quiet, how not to demand too much from people or places. But that night, his heart demanded answers.
+
+
+
+Why did she look at him like that?
+
+Why did it feel like she was trying to say something without words?
+
+Why did silence feel so loud when it came to her?
+
+
+
+He didn’t know that the mind, when left alone with feelings it doesn’t understand, begins to create stories.
+
+
+
+From that day on, Rahul began living in two worlds. One was real—the school, the classes, the routine. The other existed only inside him, built from glances and assumptions. In that world, Pratigya cared. In that world, those looks meant something deeper. In that world, love was already quietly growing, even if it hadn’t yet been spoken.
+
+
+
+He didn’t notice how one-sided that world was becoming.
+
+
+
+Weeks passed, and the seasons began to shift. The air grew cooler, the mornings softer. Rahul felt as if he was changing too. He smiled more, even when there was no reason. He found himself writing her name absentmindedly in the corners of his notebook, quickly scratching it out before anyone could see.
+
+
+
+He told himself he would talk to her someday. Not today. Maybe tomorrow. Or the day after. He wanted the moment to be perfect. He wanted the words to come out right. He feared that speaking might break something that existed only in silence.
+
+
+
+Because silence, at least, felt safe.
+
+
+
+He watched her from a distance, careful not to be obvious. He noticed how she laughed with her friends, how she listened more than she spoke. And every time she looked his way—even if it was brief, even if it was meaningless—Rahul’s heart took it as confirmation.
+
+
+
+He never asked himself the simplest question: What if she’s just looking?
+
+
+
+To him, every look was a promise.
+
+
+
+One day, during a free period, Rahul sat by the window, watching the clouds drift lazily across the sky. He saw Pratigya in the courtyard below, talking to someone he didn’t recognize. He felt a strange unease, something unfamiliar tightening in his chest. But when she glanced up and their eyes met again, the feeling disappeared.
+
+
+
+He smiled to himself.
+
+
+
+That smile carried innocence, hope, and the quiet foolishness of someone falling in love alone.
+
+
+
+Rahul didn’t know then that first love often begins not with words, but with misunderstandings. That the heart, when it chooses to believe something, doesn’t need proof. And that sometimes, the most painful stories begin with nothing more than a look that meant far less to one person than it did to the other.
+
+
+
+As the school bell rang again, pulling him back into reality, Rahul picked up his bag and stood up. He walked toward his next class, unaware that this was only the beginning—that the first look had already written the opening line of a story that would follow him for years.
+
+
+
+A story of silence.
+
+A story of waiting.
+
+
+A story of love that existed first—and longest—only in his heart.
+
+_________________________________________________
+
+Chapter 2
+
+Eyes That Met Every Day
+
+
+
+After the first look, nothing seemed different—yet everything was. Rahul continued waking up at the same hour, wearing the same uniform, walking through the same school gates. The world around him followed its usual rhythm, but somewhere inside him, a quiet shift had taken place. Something had started, and it refused to remain unnoticed.
+
+
+
+Now, his eyes searched for Pratigya without effort. It wasn’t intentional anymore; it was instinctive. As soon as he entered the school premises, before greeting friends or checking the notice board, his gaze would scan the crowd. And almost every day, as if guided by some unseen thread, he found her.
+
+
+
+Sometimes she stood near the corridor talking to her friends. Sometimes she walked alone, lost in her own thoughts. And sometimes—just sometimes—she looked straight at him.
+
+
+
+Those moments became the center of Rahul’s day.
+
+
+
+He began believing that their eyes met too often to be meaningless. Once or twice could be coincidence, but every day? That, he told himself, had to be something else. He convinced his heart that this silent exchange was their language, something private, something only the two of them understood.
+
+
+
+In class, Rahul sat quietly, but his attention wandered. The teacher’s voice blurred into background noise as his mind replayed moments from the morning. She looked today, he would think. She noticed me.
+
+
+
+Whenever he caught her looking, his heartbeat quickened. He never smiled openly, never waved or nodded. He was afraid that acknowledging it might break the spell. Silence, once again, felt safer than certainty.
+
+
+
+Pratigya, on the other hand, remained unchanged in his eyes. She attended classes, submitted assignments, laughed with her friends, lived her school life as any other student would. Rahul observed her from a distance, filling the gaps with his own interpretations. He imagined her thoughts, her feelings, her reasons.
+
+
+
+He never imagined that she might not be thinking about him at all.
+
+
+
+Days turned into weeks. The glances didn’t stop. In fact, they seemed to grow more frequent. Sometimes she would look at him while passing by, sometimes from across the classroom. Rahul started waiting for those moments. If a day passed without them, he felt restless, incomplete, as if something essential was missing.
+
+
+
+He began attaching emotions to routine.
+
+A glance meant care.
+
+A second longer look meant affection.
+
+A sudden look away meant shyness.
+
+
+
+He didn’t realize how easily the heart translates uncertainty into hope.
+
+
+
+One afternoon, during lunch break, Rahul sat alone under a tree near the playground. He pretended to read a book, but his eyes kept lifting. He saw Pratigya sitting with her friends a little distance away. She laughed at something someone said, and for a moment, Rahul felt an unfamiliar ache. He had never heard her laugh up close, yet it stirred something deep inside him.
+
+
+
+Suddenly, she looked in his direction.
+
+
+
+Their eyes met again.
+
+
+
+This time, Rahul didn’t look away immediately. Neither did she. The world around him seemed to fade—the voices, the movement, the noise. It felt as if that moment belonged only to them. When she finally turned back to her friends, Rahul felt a strange warmth spread through his chest.
+
+
+
+She feels it too, he told himself.
+
+
+
+That belief slowly began shaping his thoughts. He started imagining conversations they had never had, moments they had never shared. He pictured a future where this silence would eventually turn into words, where courage would replace fear.
+
+
+
+But courage takes time, and Rahul was still learning how to trust his own voice.
+
+
+
+Sometimes doubt crept in quietly. Late at night, when the school day ended and distractions faded, questions surfaced. What if I’m wrong? What if I’m imagining everything? Those thoughts scared him more than rejection ever could.
+
+
+
+So he silenced them.
+
+
+
+At school, Rahul became more careful, more aware of his presence. He straightened his posture, paid attention to how he walked, how he carried himself. Not because anyone asked him to—but because somewhere in his heart, he wanted to be worthy of what he believed was growing between them.
+
+
+
+He noticed that Pratigya never approached him, never tried to talk. But he explained that away too. Maybe she’s shy, he thought. Maybe she’s waiting for me.
+
+
+
+Hope, when unchallenged, becomes convincing.
+
+
+
+There were moments when reality tried to intervene. When she spoke freely with others, laughed openly, lived without noticing his quiet devotion. Those moments unsettled him, but he quickly reminded himself that people can hide feelings well.
+
+
+
+After all, he was hiding his.
+
+
+
+The school corridors became witnesses to his silent longing. Every passing glance added another layer to his belief. He didn’t know that eyes can meet without intention, that sometimes people look simply because they sense being watched.
+
+
+
+But Rahul’s heart had already chosen its truth.
+
+
+
+By the time he realized how deeply he was involved, it was too late to step back. What began as a simple moment had grown into an emotion that followed him everywhere. He carried it in his books, in his steps, in his sleepless nights.
+
+
+
+And Pratigya—unaware of the weight her ordinary glances carried—continued walking through his world without knowing she was slowly becoming its center.
+
+
+
+Rahul didn’t know it then, but this daily meeting of eyes was quietly leading him toward a place where silence would no longer protect him—where truth, once spoken, would change everything.
+
+_________________________________________________
+
+Chapter 3
+
+Love That Was Never Spoken
+
+
+
+Love doesn’t always arrive with certainty. Sometimes it grows quietly, unnoticed, feeding on assumptions, surviving on hope, and hiding behind fear. Rahul didn’t realize the exact moment his feelings crossed the line from curiosity to attachment. There was no clear beginning, no confession even to himself. It simply happened—slowly, deeply, and without permission.
+
+
+
+By now, Pratigya had become a permanent presence in his thoughts. He carried her name with him, silently, like a secret he was afraid to speak aloud. Every glance they shared added another unspoken sentence to a story only he believed they were writing together.
+
+
+
+He wanted to talk to her.
+
+
+
+The thought came to him often, especially when he saw her alone. His mind rehearsed countless beginnings—simple greetings, casual questions, excuses that sounded natural. Each time, fear stopped him. Fear of breaking the fragile world he had built. Fear that words might reveal a truth he wasn’t ready to face.
+
+
+
+Silence, though painful, still felt safer than rejection.
+
+
+
+Rahul began measuring courage in small acts. Standing a little closer when she passed by. Slowing his steps so their paths crossed. Sitting where he could see her without being obvious. None of it required words, and all of it felt like progress.
+
+
+
+He convinced himself that one day, when the time was right, everything would fall into place.
+
+
+
+Sometimes, during class, he caught himself staring for too long. He would quickly look away, heart racing, hoping no one noticed. When she looked back, confusion flickered across her face—brief, unnoticed by him, but real nonetheless. Rahul mistook that confusion for curiosity.
+
+
+
+At night, when the world grew quiet, his thoughts grew louder. He imagined telling her how he felt—imagined her listening, understanding, smiling softly. In those imagined moments, she never turned away. She never questioned him. She never said no.
+
+
+
+Reality was far less kind, but he avoided it carefully.
+
+
+
+He didn’t talk about her to anyone. Love, for him, was private—too fragile to share, too precious to risk being misunderstood. His friends noticed his distraction, his silence, but he brushed it off. No one knew that his heart was constantly at war with itself.
+
+
+
+Some days, hope felt heavy. Other days, doubt felt unbearable.
+
+
+
+Once, during a school event, Rahul saw Pratigya laughing freely with her friends. Her smile was open, unguarded—so different from the quiet expressions he had assigned to her in his mind. For the first time, a sharp realization crossed his thoughts: What if she’s happy without me?
+
+
+
+The question unsettled him.
+
+
+
+He reminded himself that people can hide emotions in public. That smiles don’t always tell the full story. That hearts are complicated. He held onto these excuses tightly, because letting go meant facing a truth he wasn’t ready for.
+
+
+
+He waited for a sign—something clear, undeniable. A word. A gesture. Something that would give him permission to speak. But signs, like hope, often appear only to those who are already looking for them.
+
+
+
+One afternoon, while standing in the corridor, Rahul saw Pratigya walking toward him. His heart pounded. This was it, he thought. This was the moment. But as she came closer, she passed by without slowing down, without looking.
+
+
+
+The disappointment hit him harder than he expected.
+
+
+
+That night, Rahul realized how deeply he had attached himself to something that didn’t yet exist. He wondered if loving silently made it less real, or more. He questioned whether feelings that were never expressed could still leave scars.
+
+
+
+Yet, even then, he didn’t stop loving her.
+
+
+
+He chose patience over honesty. He chose waiting over risking everything. He told himself that some feelings are meant to be protected, even from the person they’re meant for.
+
+
+
+What Rahul didn’t understand was that love, when kept unspoken for too long, begins to hurt the one who holds it.
+
+
+
+And as days passed, his silence grew heavier, turning his affection into a quiet burden—one he carried alone, believing that someday, somehow, it would be understood without ever being said.
+
+
+_________________________________________________
+
+Chapter 4 The Day Everything Changed
+
+
+
+Some days arrive quietly, pretending to be ordinary. They don’t warn you. They don’t announce themselves. They move like any other day—until they leave behind a crack so deep that life never returns to what it was before. Rahul didn’t know that the day waiting for him was exactly that kind of day.
+
+
+
+The morning began like all others. The same school gate. The same corridors. The same unspoken search. Rahul’s eyes looked for Pratigya the moment he stepped inside, and there she was—standing near the far end of the corridor. For a second, their eyes met. That familiar pause. That familiar hope.
+
+
+
+Rahul felt calm. Reassured.
+
+
+
+He didn’t know that this reassurance was about to be taken away.
+
+
+
+Classes passed slowly. His attention drifted more than usual, but not toward dreams—toward anticipation. There was a strange restlessness inside him, a feeling he couldn’t name. It was as if something was about to happen, something he wasn’t prepared for.
+
+
+
+During the lunch break, Rahul walked toward the courtyard. The sun was gentle, the air unusually still. Students sat in small groups, laughing, talking, sharing pieces of their world. Rahul’s steps slowed when his eyes caught a sight that made his chest tighten.
+
+
+
+Pratigya was sitting on a bench.
+
+
+
+She wasn’t alone.
+
+
+
+A boy sat beside her—close enough that there was no space between them. Their shoulders touched casually, naturally. He leaned toward her as he spoke, and she listened, her face relaxed, comfortable. Then, without hesitation, he reached for her hand.
+
+
+
+She didn’t pull away.
+
+
+
+Rahul stopped walking.
+
+
+
+For a moment, his mind refused to understand what his eyes were seeing. It felt unreal, like a scene from someone else’s life that he had accidentally walked into. He stood there, frozen, watching as their fingers intertwined effortlessly—as if they belonged there.
+
+
+
+Something inside him broke quietly.
+
+
+
+His heart raced, not with excitement, but with panic. His breath felt shallow. He looked around, hoping this was some kind of misunderstanding, some moment that would correct itself if he waited long enough.
+
+
+
+So he waited.
+
+
+
+He watched them talk. He watched her smile—not the reserved smile he imagined, but a real one. He watched the ease between them, the comfort that comes from familiarity. Every second felt heavier than the last.
+
+
+
+This was not silence.
+
+This was truth.
+
+
+
+Rahul felt small. Invisible. Every belief he had built over months began to collapse, one after another. The glances, the looks, the moments he had treasured—suddenly, they felt fragile, uncertain, almost embarrassing.
+
+
+
+Was it all in my head?
+
+The question hurt more than anything else.
+
+
+
+He didn’t walk away. He couldn’t. His feet refused to move. Some part of him needed answers, even if those answers destroyed him completely.
+
+
+
+After a while, the boy stood up. He said something to Pratigya that made her smile again. Then he left, disappearing into the crowd of students. Rahul watched him go, his heart pounding loudly in his ears.
+
+
+
+Pratigya picked up her bag and stood up to leave.
+
+
+
+That’s when Rahul moved.
+
+
+
+He stepped forward and called her name softly, almost trembling. She turned, surprised. Her expression changed the moment she saw him—confusion, then mild discomfort.
+
+
+
+“Who was that?” Rahul asked, his voice unsteady.
+
+
+
+Pratigya frowned slightly. “Why do you want to know?”
+
+
+
+The question stung.
+
+
+
+Rahul swallowed hard. “Just tell me.”
+
+
+
+She looked at him for a moment, her eyes searching his face, trying to understand the sudden intensity. “It’s none of your concern,” she said calmly.
+
+
+
+The words felt like a wall.
+
+
+
+Rahul felt his control slipping. He didn’t know where the courage came from, or why it chose this moment. His eyes burned, his vision blurred. He didn’t want to cry, but the tears came anyway—quiet, uncontrollable.
+
+
+
+Pratigya noticed.
+
+
+
+“What happened, Rahul?” she asked, her tone softer now. “Why are you crying?”
+
+
+
+That question broke the last barrier.
+
+
+
+“I love you,” Rahul said.
+
+
+
+The words came out heavier than he imagined. They carried months of silence, hope, and fear. Once spoken, they couldn’t be taken back. He waited, his heart exposed, his world trembling.
+
+
+
+Pratigya stared at him.
+
+
+
+For a moment, there was only silence.
+
+
+
+Then she spoke, carefully, clearly. “I don’t love you, Rahul. I never did.”
+
+
+
+Each word landed slowly, deliberately.
+
+
+
+She continued, “The boy you saw… his name is Himanshu. He is the one I love.”
+
+
+
+Rahul felt numb.
+
+
+
+It wasn’t anger. It wasn’t disbelief. It was emptiness. A hollow space where something once lived. He stood there, unable to speak, unable to react, as if time had stopped only for him.
+
+
+
+Pratigya adjusted her bag and took a step back. There was no cruelty in her eyes, only certainty. “I’m sorry,” she said quietly, and then she walked away.
+
+
+
+Rahul remained where he was.
+
+
+
+The courtyard felt louder, brighter, crueler than before. Students passed by, unaware that something inside him had shattered. He didn’t move. He didn’t cry. He simply stood there, realizing for the first time that love, when misunderstood, doesn’t just fade—it wounds.
+
+
+
+That day didn’t just change his feelings.
+
+
+
+It changed him.
+
+_________________________________________________
+
+Chapter 5 Truth That Broke Him
+
+
+
+After Pratigya walked away, Rahul did not follow. He did not call her name again. He stood there, rooted to the spot, as if moving even an inch would cause everything inside him to collapse completely. The courtyard slowly emptied, laughter faded into distance, but Rahul remained where he was, staring at the space she had just left behind.
+
+
+
+The truth had been spoken.
+
+
+
+And it hurt in ways he had never imagined.
+
+
+
+He replayed her words again and again, each time hoping they would change their meaning. I never loved you. The sentence echoed relentlessly in his mind, stripping away every illusion he had so carefully protected. There was no anger in her voice when she said it, no hesitation. That certainty hurt more than cruelty ever could.
+
+
+
+Rahul finally turned and walked away, his steps slow and heavy. The familiar school corridors felt unfamiliar now, almost hostile. Every corner reminded him of the glances he once cherished, the moments he believed were shared. Now they felt like quiet accusations.
+
+
+
+You imagined it.
+
+You were wrong.
+
+
+
+In class, he sat at his desk, but he wasn’t present. The blackboard blurred in front of him. Voices passed through him without meaning. His hands rested on the desk, unmoving, as if he were afraid that any movement might release the pain he was holding in.
+
+
+
+He didn’t cry.
+
+
+
+Not yet.
+
+
+
+The bell rang, announcing the end of the day. Students rushed out, eager to leave, eager to live. Rahul stayed seated until the room was almost empty. He didn’t want to face anyone. He didn’t want questions, sympathy, or curious looks. He wanted silence—pure, uninterrupted silence.
+
+
+
+When he finally stepped outside, the sky was turning grey. Dehradun’s hills stood quietly in the distance, indifferent to the storm inside him. He walked without direction, his bag hanging loosely from his shoulder.
+
+
+
+For the first time, he allowed himself to feel everything.
+
+
+
+The pain came in waves—slow at first, then overwhelming. His chest tightened, his throat burned, and suddenly he couldn’t hold it anymore. He stopped near the roadside, away from people, and let the tears fall. Not loudly. Not dramatically. Just silently, the way he had loved.
+
+
+
+He cried for the boy who believed in something that never existed.
+
+He cried for the courage that came too late.
+
+He cried for the love that had nowhere to go.
+
+
+
+That night, Rahul lay awake, staring at the ceiling, just as he had on the night of the first look. But everything was different now. The questions that once carried hope now carried pain.
+
+
+
+How did I misunderstand so badly?
+
+Why didn’t I speak sooner?
+
+Was I ever visible to her at all?
+
+
+
+He remembered every glance, every moment he had saved like a treasure. Now they felt heavy, meaningless. He wondered how something that felt so real could be so completely one-sided.
+
+
+
+The next day, Rahul didn’t go to school.
+
+
+
+He said he wasn’t feeling well, and for once, the words weren’t a lie. His body felt weak, but his heart felt worse. The idea of seeing her again—of walking past her as if nothing had happened—felt unbearable.
+
+
+
+Days passed. Rahul returned to school eventually, but something had changed. He avoided places where he might see her. He stopped looking for her in crowds. When their paths crossed by chance, he looked away immediately.
+
+
+
+The glances stopped.
+
+
+
+Silence returned—but this time, it wasn’t comforting. It was empty.
+
+
+
+He heard her name occasionally, spoken casually by others. Each time, it felt like reopening a wound that refused to heal. He never heard Himanshu’s name again, but he didn’t need to. The truth had already carved itself into his memory.
+
+
+
+Rahul began withdrawing into himself. He spoke less. Smiled less. He moved through his days like someone carrying an invisible weight. No one knew what he was carrying, and he didn’t try to explain.
+
+
+
+Some nights, he wondered if loving silently had been a mistake. Other nights, he told himself that at least he had loved honestly, even if it had been alone.
+
+
+
+But honesty doesn’t always protect you.
+
+
+
+As time passed, one thought began to take shape in his mind—slow, painful, unavoidable. He could not stay here. Every wall, every corridor, every memory pulled him back into a version of himself he no longer wanted to be.
+
+
+
+The truth hadn’t just ended his love.
+
+
+
+It had broken the place where that love was born.
+
+
+
+And somewhere deep inside, Rahul knew that leaving was no longer a choice—it was the only way to survive.
+
+_________________________________________________
+
+
+Chapter 6 Five Years of Silence
+
+
+
+Leaving did not happen all at once. It began as a thought—quiet, persistent, impossible to ignore. Rahul carried it with him through his final days at school, through half-filled classrooms and unfinished conversations. The place that once held his hopes now felt too small to contain his memories.
+
+
+
+When he left Dehradun, he didn’t tell many people. There was no farewell, no explanation. He packed his belongings, closed the door on a chapter he didn’t know how to reread, and walked away. The city remained behind him, unchanged, while he carried its weight forward.
+
+
+
+Silence followed him everywhere.
+
+
+
+In the beginning, it felt unbearable. He woke up reaching for a world that no longer existed. He found himself searching crowds for a familiar face he knew he wouldn’t find. Nights were the hardest. Without distractions, memories grew louder, demanding attention he didn’t have the strength to give.
+
+
+
+He tried to bury them.
+
+
+
+Time passed—not gently, but relentlessly. Rahul enrolled elsewhere, built routines, learned new names, new streets, new habits. On the surface, life moved forward. Beneath it, something remained unfinished.
+
+
+
+Five years went by.
+
+
+
+In those years, Rahul changed. Not dramatically, not in ways others easily noticed. He became quieter, more careful with his emotions. He learned how to smile without revealing much, how to speak without saying what he truly felt. Love became a word he rarely thought about, and never trusted.
+
+
+
+He never went back to Dehradun.
+
+
+
+Not because he couldn’t—but because he didn’t want to reopen a wound that had learned how to sleep. He avoided places that reminded him of school, of innocence, of believing too easily.
+
+
+
+Yet, despite everything, Pratigya’s name never disappeared completely.
+
+
+
+It surfaced in unexpected moments. A familiar scent. A passing look from a stranger. A song that carried the weight of unsaid things. Each time, Rahul paused, just for a second, before reminding himself that some chapters are meant to stay closed.
+
+
+
+He didn’t follow her life. He didn’t ask about her. But memories have their own way of surviving without permission. He remembered her eyes—not as they truly were, but as he had once believed them to be.
+
+
+
+Meanwhile, Pratigya searched.
+
+
+
+At first, she didn’t understand why his words stayed with her. She had spoken the truth that day, nothing more. Yet, his silence after that confession unsettled her. Rahul didn’t look at her anymore. Didn’t react. Didn’t exist in her world the way he once quietly had.
+
+
+
+When she heard that he had left school, something stirred inside her.
+
+
+
+She asked around. His name surfaced briefly, then disappeared. He wasn’t from Dehradun, they said. He had moved away. No one knew where. The finality of it surprised her more than she expected.
+
+
+
+Years passed, and questions began to replace certainty.
+
+
+
+Why had his confession affected her so deeply?
+
+Why did his absence feel heavier than his presence ever had?
+
+Why did she remember the way he looked at her—with sincerity she had dismissed too quickly?
+
+
+
+She never found answers.
+
+
+
+Rahul, on the other hand, learned how to live with unanswered questions. He built a life that looked complete from the outside. Education. Work. Responsibility. But something within him remained untouched—carefully protected, permanently guarded.
+
+
+
+He didn’t fall in love again.
+
+
+
+Not because he couldn’t, but because he didn’t want to misread another silence. He feared his own heart more than rejection. He trusted distance. He trusted solitude.
+
+
+
+Five years of silence changed him.
+
+
+
+It taught him that some feelings don’t fade—they simply become quieter. That some people leave your life physically but remain where it matters most. And that love, once broken, doesn’t always ask to be healed.
+
+
+
+As time moved on, Rahul believed that chapter was over.
+
+
+
+He was wrong.
+
+
+
+Because silence doesn’t mean the end.
+
+
+
+Sometimes, it is only the pause before everything begins again.
+
+
+_________________________________________________
+
+
+Chapter 7 Searching For A Lost Name
+
+
+
+Five years had passed, yet Rahul’s memories of Pratigya remained as vivid as the day he had first confessed. Every glance, every smile he had imagined, every silent moment—they had etched themselves deep into his heart. Life had moved forward around him, but he carried a part of the past that refused to leave.
+
+
+
+Pratigya, too, could not shake him from her thoughts. The day Rahul had spoken his heart, and she had refused it, had left a strange, unhealed mark. She had moved on in the eyes of the world—finished school, begun college, and taken steps toward adulthood—but inside, a restless longing quietly persisted. Something unfinished lingered, like a question that had no answer.
+
+
+
+Life, however, has its own ways of forcing confrontations with what has been left unresolved.
+
+
+
+Rahul had moved to a different city after leaving Dehradun. He had built a routine, a semblance of normalcy, but even routine could not erase the echo of her presence. Social media had helped him keep distant tabs on old acquaintances, but he never searched for Pratigya. He didn’t dare. Yet, the world is smaller than one imagines.
+
+
+
+One evening, a mutual friend from school, casually mentioning names over a phone call, slipped hers into conversation. “You remember Pratigya?” they asked. “She’s… she’s getting married.”
+
+
+
+Those words hit him like a sudden cold wind. Married. The thought spun around in his mind, refusing to settle. Five years of distance, of silence, and he had never imagined this. She had moved on, and yet, just hearing it felt like a thread pulling him back to a life he had left behind.
+
+
+
+Rahul felt a strange mixture of panic and urgency. His heart pushed him toward her, even as his mind told him to respect boundaries. He realized that he had spent years in absence, letting silence grow, and now, if he wanted closure—or perhaps more than closure—he had to act.
+
+
+
+He began to search, cautiously at first. Friends, distant relatives, old schoolmates—anyone who might have known her whereabouts. Dehradun seemed far away now, but memories of its streets, the school corridors, the assembly grounds, came back with vivid clarity. Every step he had avoided in the past now called to him urgently.
+
+
+
+Pratigya, meanwhile, lived unaware of his movements. Her days were filled with preparations, social calls, and the excitement that precedes a wedding. Yet, deep inside, there was a quiet unease, a persistent sense that something—or someone—was missing from the moments she was supposed to cherish.
+
+
+
+It wasn’t regret. Not exactly. But questions, long buried under the surface of her busy life, began resurfacing. Why had Rahul left? Why had he never reached out? Was I too harsh? These thoughts lingered, unanswered, unsettled.
+
+
+
+Rahul’s search was meticulous. He avoided drawing attention to himself, not out of shame, but out of fear of startling the delicate balance of her life. He wanted to see her—not for confrontation, not for drama—but to witness her, to understand if the feelings she had once evoked in him had any echo in her heart.
+
+
+
+Every detail he learned about her life became a compass guiding him. The street she lived on, the coffee shop she frequented, the friends she confided in—small fragments, seemingly insignificant, but each one stitched together a map leading to her.
+
+
+
+Meanwhile, the closer he got, the heavier the anticipation became. Five years of silence had built walls, yet each piece of information he uncovered felt like the possibility of breaking them down. He realized that these years of waiting had prepared him for this moment, for the moment when paths would finally converge.
+
+
+
+But even in his determined search, fear lingered. Fear of arriving too late, of discovering that she had moved completely on. Fear of witnessing a life that no longer had room for him.
+
+
+
+And yet, he could not stop. He had spent too long in absence, and now, the time to act had arrived.
+
+
+
+Somewhere deep inside, both Rahul and Pratigya were inching toward the same moment—unaware of how close it already was. She, unprepared for his return; he, unprepared for what he might finally find.
+
+
+
+
+And the city of Dehradun, quiet and indifferent, waited to witness what five years of silence would finally bring together—or tear apart.
+
+_________________________________________________
+
+
+Chapter 8 A Wedding Without A Goodbye
+
+
+
+The day had arrived. The wedding decorations adorned the hall with flowers, lights, and colors that celebrated joy and new beginnings. Everywhere Pratigya looked, there were smiles, laughter, and congratulations—voices blending into the excitement of a day meant for happiness. Her dress shimmered softly under the hall lights, and every detail of her appearance had been meticulously arranged. She was ready to step into a life she had carefully planned.
+
+
+
+Yet, beneath the surface, a restless knot lingered. Questions from the past, unanswered for years, stirred quietly in her mind. She tried to push them away. After all, today was meant to be about moving forward, about embracing what was to come. But sometimes, the past has its own way of inserting itself when least expected.
+
+
+
+Rahul had arrived in the city earlier that day. He had learned about the wedding through whispers and messages, but no one had expected him to come. Yet, he was here. Without announcement, without permission, he had followed the map of memories and leads to this moment. The sight of the hall, the crowd, the anticipation—it all made his heart race.
+
+
+
+He didn’t seek attention. He didn’t want confrontation. He simply wanted to see her, to know her, to breathe the same air, even if only for a moment.
+
+
+
+Inside, Pratigya prepared for the ceremony, unaware that someone from her past had returned. Her focus was on the rituals, the sequence of events, the smiles she was expected to give. Her heart, however, felt strangely heavy. The echo of a name she had long tried to forget—Rahul—sneaked into her thoughts. She shook it away, telling herself it was only memory. It was only imagination.
+
+
+
+The ceremony began. Guests took their seats. Musicians played soft melodies. Families exchanged greetings. And then, amidst the orderly progression of events, she looked up.
+
+
+
+And froze.
+
+
+
+There he was. Rahul. Standing in the hall, unnoticed by everyone else, but directly in her line of sight. The years had changed him, but the essence—the presence that had haunted her silently—remained unmistakable. His eyes met hers, calm, quiet, with a small, knowing smile that carried the weight of all those years of absence and unspoken words.
+
+
+
+Time seemed to pause.
+
+
+
+Pratigya’s breath caught. Memories flooded her mind—every glance, every imagined moment, every silent confession he had carried alone. The hall, the music, the laughter—they all faded into the background. The world had narrowed to the space between them.
+
+
+
+She wanted to move, to run to him, to tell him what she had never said before. But her body froze, restrained by the presence of family, tradition, and the ritual she had long anticipated. The expectations of a wedding pressed down on her, silencing the voice that suddenly demanded to speak.
+
+
+
+Rahul remained still, letting her see him fully. He didn’t move forward, didn’t speak. His presence alone carried the message that had been absent for years: he had returned. And with him came all that had been left unsaid.
+
+
+
+Pratigya’s heart pounded. Her eyes blurred with tears she didn’t try to hide. Every effort to maintain composure faltered as she realized how profoundly she had missed him, how deeply she had longed for the person she had once dismissed.
+
+
+
+As the ceremony progressed, Rahul didn’t leave. He watched silently, his patience unwavering. He understood the constraints of the moment. He understood that years of waiting required more than impulsive gestures. Yet, his presence spoke louder than words ever could.
+
+
+
+She felt a pull she could no longer resist. It started as a quiet tremor in her chest, a gentle urging that grew stronger with every passing second. She wanted to run to him, to bridge the years of separation, to tell him that she couldn’t go through life without him.
+
+
+
+But the wedding rituals, her family, the expectations—all held her back. For a few more minutes, she remained seated, caught between duty and desire, between the life she had planned and the life she had longed for.
+
+
+
+And then, as Rahul turned slightly to leave, her instincts broke the chains. She couldn’t stay seated any longer. She rose, ignoring the murmurs around her, the shocked glances, and ran. Her steps carried the force of five years of unsaid words, five years of silent love, and five years of longing.
+
+
+
+Rahul turned immediately, surprised but steady. Their eyes met once again, this time without hesitation, without distance. The hall, the wedding, the crowd—all disappeared. All that mattered was the moment they had both been waiting for, unknowingly, all these years.
+
+
+
+Pratigya reached him. She stopped only when she was close enough to embrace him fully, to finally let her tears and words flow.
+
+
+
+“I… I can’t live without you,” she whispered, her voice trembling, carrying all the emotions she had tried to suppress. “These five years… I have tried to move on, but I couldn’t. I looked for you everywhere, but you were gone.”
+
+
+
+Rahul held her close, the weight of silence and years melting away. He didn’t speak immediately. He simply let her words fill the space between them. And in that moment, the world outside—rituals, expectations, arrangements—ceased to exist.
+
+
+
+They were together again, and that was all that mattered.
+
+
+
+The wedding, meant to be a new beginning with someone else, had become a stage for truth, for realization, and for a love that had never truly ended.
+
+
+
+
+And somewhere in the crowd, family and friends looked on, realizing that sometimes, love finds its way—not through planning, not through expectation, but through the courage to show up, even when it seems impossible.
+
+_________________________________________________
+
+
+Chapter 9 The Escape That Wasn’t Planned
+
+
+
+The moment Pratigya ran toward Rahul, the world around them seemed to disappear. The music, the crowd, the bright decorations—all faded into a blur. All that existed was the space between them, the distance they had spent five long years closing with hearts, memories, and longing.
+
+
+
+Rahul instinctively opened his arms. When she collided into him, the hug was fierce and desperate, the kind that held years of unspoken words, heartbreak, and solitude. She buried her face in his chest, trembling, while he held her steady, as if grounding her in reality. For a moment, neither spoke. Words felt unnecessary; the embrace carried all the meanings, all the confessions, all the regrets that had never been voiced.
+
+
+
+“I… I can’t do this anymore,” Pratigya whispered, her voice raw. “I’ve tried to live without you, Rahul. But I can’t. These five years… I’ve looked for you everywhere. I asked, I searched, I hoped… and you were gone.”
+
+
+
+Rahul’s hand gently brushed her hair away from her face. “I never left because I didn’t care,” he said softly, his voice carrying the quiet strength of patience. “I left because it hurt too much to be near you and not be yours. I couldn’t bear seeing you with anyone else while I loved you silently.”
+
+
+
+Tears streamed down Pratigya’s cheeks. Her body shook with a mixture of relief, guilt, and overwhelming joy. “I never knew…” she murmured. “I never imagined you felt the same way all these years.”
+
+
+
+The wedding hall suddenly felt suffocating. The music continued, the rituals went on, and the guests watched in a mixture of shock and curiosity. But Rahul and Pratigya no longer belonged to that space. They were only present for each other, and everything else could wait.
+
+
+
+Rahul’s eyes met hers, steady and reassuring. “We have to go,” he said. “I don’t want to waste another second. No more waiting. No more silence.”
+
+
+
+Pratigya nodded, trying to catch her breath. She glanced toward her family and her fiancé, frozen in surprise. There was a moment of hesitation—a lifetime of duty and expectation clashing with a lifetime of love. She knew she could not explain everything immediately. There was no time for proper goodbyes, no room for polite words. The years of longing demanded immediate action.
+
+
+
+Hand in hand, they began to move through the crowd. People murmured, guests turned to stare, and whispers spread like wildfire. But Rahul held her hand firmly, and she followed, trusting him completely.
+
+
+
+Once outside, the cold air hit them. For the first time in years, they were free—free from misunderstanding, from expectations, from separation. The city lights of Dehradun flickered around them as if celebrating their reunion in silence.
+
+
+
+They didn’t speak much on the way. Words weren’t enough. Every glance, every touch, every squeeze of the hand conveyed what had been unsaid for years. It was a language they had been practicing in their hearts since school days, perfected through longing and silence.
+
+
+
+Eventually, they stopped near a quiet park, away from the eyes of the world. Pratigya looked at Rahul, searching his face for reassurance. “What about… everything?” she asked softly, her voice carrying the weight of reality.
+
+
+
+Rahul smiled faintly. “We’ll figure it out. We don’t need answers today. We only needed this moment, and we have it.”
+
+
+
+Pratigya let out a shaky laugh. “This… this feels like a dream.”
+
+
+
+“Not a dream,” Rahul said, tightening his hold on her. “This is reality. It’s messy, yes. Unexpected, yes. But it’s ours.”
+
+
+
+They sat together on the park bench, hands entwined, hearts finally aligned. The world could wait. The years of longing, the silence, the heartbreak—all of it culminated in this moment, fragile yet infinite.
+
+
+
+For the first time, they allowed themselves to breathe freely, to exist without pretending, without fear, without hesitation.
+
+
+
+The escape they had taken was unplanned, chaotic, and defiant—but it was perfect.
+
+
+
+
+For Rahul and Pratigya, it was not about running away from life—it was about running toward each other, and for the first time in five long years, nothing else mattered.
+
+_________________________________________________
+
+Chapter 10 Finally Together
+
+
+
+The city lights of Dehradun twinkled quietly as Rahul and Pratigya walked side by side, their hands still entwined, the chaos of the wedding fading behind them. Every step felt surreal—like a chapter of their lives that had been paused for five long years had finally resumed. The night air was cool, carrying the scent of pine and distant rain, but neither of them noticed anything except each other.
+
+
+
+For Rahul, the journey to this moment had been long and painful. He had carried love silently, nurtured hope through years of separation, and endured heartbreak that had cut deeper than he could express. And yet, all that waiting had brought him here—to this clarity, this reunion, this completeness.
+
+
+
+Pratigya walked beside him, her mind replaying the events of the day. She had come so close to accepting a life without him. The wedding hall, the ceremonies, the presence of another man—all of it had tested her resolve. And yet, when she saw Rahul, all the confusion, all the hesitation, dissolved instantly. She realized that no planning, no tradition, no expectations could compare to the love she had carried in her heart—love she had tried to ignore, love she had thought lost.
+
+
+
+They reached a quiet spot by the river, where the water reflected the moonlight like scattered diamonds. Rahul stopped and turned to face her, his eyes searching hers, steady and unwavering. “After all these years, after everything,” he said softly, “I am finally here. And I won’t leave again.”
+
+
+
+Pratigya’s eyes shimmered with tears, not of sorrow, but of relief and joy. She reached out, cupping his face with both hands. “I never realized how much I needed you,” she whispered. “These years… I thought I could live without you. I was wrong. I can’t live without you, Rahul.”
+
+
+
+Their hands met, their foreheads touched, and for the first time, words were no longer necessary. The silence between them carried a thousand confessions, a thousand promises, a thousand dreams they had waited to share.
+
+
+
+They sat together on the riverbank, talking quietly, laughing softly, and sharing memories of their past—some filled with longing, others with regret, and some simply sweet in their innocence. For the first time, they could be completely honest, completely open, and completely themselves.
+
+
+
+The years of separation, the heartbreak, the misunderstandings—all of it had shaped them, but none of it could diminish what they felt now. Love, once unspoken, had finally found its voice.
+
+
+
+As the first light of dawn began to touch the city, Rahul and Pratigya stood together, hand in hand. The river reflected not only the sky but also the promise of a new beginning. There would be challenges, yes—life always carried them—but they knew they would face everything together.
+
+
+
+For Rahul and Pratigya, the story that had begun with silent glances and unspoken words had reached its most beautiful chapter. They had waited, they had endured, and finally, they were together—not in fantasy, not in imagination, but in reality.
+
+
+
+The years of silence had ended. The years of longing had ended. And now, at last, love had won.
+
+
+
+They walked forward, side by side, into a future that belonged to both of them, hearts finally free, and a lifetime of memories still to create.
+
+
+
+No more waiting. No more silence. Only them—together, forever.
+
+_________________________________________________
+
+Monika Sharma, Nainital Uttarakhand
+
+
+
+
+
+
+    </script>
+
+    <!-- 1. TOP UTILITY BAR (DATE & TIME) -->
+    <div class="top-utility-bar">
+        <div class="utility-left">
+            <span class="utility-badge">100% FREE DIGITAL LIBRARY</span>
+            <span>Read & Listen Hindi & English E-Books Online Anytime</span>
+        </div>
+        <div class="top-utility-item">
+            <i class="fa-regular fa-clock"></i>
+            <span id="liveDateTime">Loading Date & Time...</span>
+        </div>
+    </div>
+
+    <!-- 2. MAIN STICKY HEADER -->
+    <header class="main-header">
+        <div class="header-inner">
+            <a href="https://www.manie-book.online/" id="headerLogoLink" class="site-logo">
+                <img id="siteLogoImg" src="" alt="Mani E-Book Logo">
+            </a>
+
+            <div class="nav-right-group">
+                <nav>
+                    <ul class="navbar-links" id="navbarLinks" aria-label="Main navigation">
+                        <li class="mobile-nav-close-row">
+                            <button type="button" class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close navigation">
+                                <i class="fa-solid fa-xmark"></i>
+                            </button>
+                        </li>
+                        <li><a href="https://www.manie-book.online/">Home</a></li>
+                        <li><a href="https://www.manie-book.online/about.html">About Us</a></li>
+                        <li><a href="https://www.manie-book.online/authors.html">Authors</a></li>
+                        <li><a href="https://www.manie-book.online/team.html">Our Team</a></li>
+                        <li><a href="https://www.manie-book.online/upload.html">Become A Author</a></li>
+                        <li><a href="https://www.manie-book.online/disclaimer.html">Disclaimer</a></li>
+                    </ul>
+                </nav>
+
+                <button class="saved-shelf-btn" onclick="openSavedShelf()" title="Your Saved Books">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span>My Shelf</span>
+                    <span class="saved-count-pill" id="savedCountBadge">0</span>
+                </button>
+
+                <button class="mobile-menu-toggle" onclick="toggleMobileNav()" aria-label="Toggle Menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. FULL-WIDTH CORNER-TO-CORNER HEADER IMAGE -->
+    <section class="full-bleed-header-banner" aria-label="Book Header Banner">
+        <img id="topHeaderBannerImg" src="" alt="Mani E-Book Header Banner">
+    </section>
+
+    <!-- 4. FULL-SCREEN BORDERED CONTENT SECTION -->
+    <main class="reader-main-wrapper">
+        <div class="reader-border-box theme-white" id="readerBorderBox">
+            <div class="reader-controls-bar">
+                <div class="ai-voice-toolbar" title="Listen Full Content in Clear AI Voice (Hindi & English)">
+                    <button type="button" class="ai-voice-btn" id="aiVoiceToggleBtn" onclick="toggleAIVoice()">
+                        <i class="fa-solid fa-volume-high" id="aiVoiceIcon"></i>
+                        <span id="aiVoiceLabel">Listen E-Book</span>
+                    </button>
+
+                    <div class="ai-audio-wave" id="aiAudioWave" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                    </div>
+
+                    <select id="aiVoiceRateSelect" class="ai-speed-select" onchange="changeAIVoiceSpeed()" title="Voice Speed">
+                        <option value="0.85">0.85x</option>
+                        <option value="1" selected>1.0x</option>
+                        <option value="1.15">1.15x</option>
+                        <option value="1.3">1.3x</option>
+                    </select>
+
+                    <button type="button" class="ai-voice-stop-btn" id="aiVoiceStopBtn" onclick="stopAIVoice(true)" title="Stop Voice">
+                        <i class="fa-solid fa-stop"></i> Stop
+                    </button>
+
+                    <span class="ai-voice-status-text" id="aiVoiceStatus">Listen Hindi &amp; English Voice</span>
+                </div>
+
+                <div class="theme-switcher-wrapper">
+                    <div class="desktop-theme-boxes" role="group" aria-label="Reading Theme">
+                        <button type="button" class="theme-box-btn box-white active-theme" id="themeBtnWhite" onclick="setReaderTheme('white')">
+                            <i class="fa-regular fa-sun"></i> White
+                        </button>
+                        <button type="button" class="theme-box-btn box-cream" id="themeBtnCream" onclick="setReaderTheme('cream')">
+                            <i class="fa-solid fa-book-open"></i> Cream
+                        </button>
+                        <button type="button" class="theme-box-btn box-dark" id="themeBtnDark" onclick="setReaderTheme('dark')">
+                            <i class="fa-solid fa-moon"></i> Dark
+                        </button>
+                    </div>
+
+                    <select id="mobileThemeDropdown" class="mobile-theme-dropdown" onchange="setReaderTheme(this.value)" aria-label="Select Reading Theme">
+                        <option value="white" selected>Theme: White</option>
+                        <option value="cream">Theme: Cream</option>
+                        <option value="dark">Theme: Dark</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- AUTO-FORMATTED LEFT-ALIGNED CONTENT AREA -->
+            <article class="story-content-area" id="storyContentArea">
+                <div class="story-book-header">
+                    <!-- Title & Views automatic BOOK_SETTINGS se load honge -->
+                    <h1 class="story-book-title" data-book-title></h1>
+                    <div class="story-book-meta">
+                        <span><i class="fa-solid fa-eye" style="color:#f17329;"></i> <span data-book-views></span> Views</span>
+                        <span><i class="fa-solid fa-language" style="color:#2563eb;"></i> Listen Hindi &amp; English Voice</span>
+                    </div>
+                </div>
+
+                <div id="formattedStoryBody"></div>
+
+                <div class="story-end-bar">
+                    <div style="font-weight:700; font-size:14px;">&copy; Mani E-Book Digital Edition</div>
+                    <button type="button" class="story-share-btn" onclick="shareThisBook()">
+                        <i class="fa-solid fa-share-nodes"></i> Share This Book
+                    </button>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- SAVED SHELF MODAL -->
+    <div class="lib-overlay" id="savedShelfOverlay" onclick="closeSavedShelf()">
+        <div class="lib-popup" onclick="event.stopPropagation()">
+            <span class="lib-close" onclick="closeSavedShelf()">&times;</span>
+            <h3 style="margin-bottom: 8px; color: #1e3a8a;"><i class="fa-solid fa-bookmark" style="color:#f17329;"></i> My Saved Reading Shelf</h3>
+            <p style="font-size:13px; color:#64748b; margin-bottom:14px;">Click below to bookmark this book anytime.</p>
+            <div id="savedShelfBody" style="padding:14px; border:1px solid #e2e8f0; border-radius:12px;"></div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Mani E-Book. All Rights Reserved.</p>
+        <p>Read Free Books Anytime, Anywhere</p>
+    </footer>
+
+    <div id="maniToast" class="mani-toast" role="status" aria-live="polite"></div>
+
+    <script>
+        /* ================= SINGLE-SOURCE SYNC FOR BOOK TITLE & VIEWS ================= */
+        function syncBookSettings() {
+            const title = (BOOK_SETTINGS.bookTitle || "").trim();
+            const views = (BOOK_SETTINGS.bookViews || "").trim();
+
+            document.querySelectorAll('[data-book-title]').forEach(el => {
+                el.textContent = title;
+            });
+
+            document.querySelectorAll('[data-book-views]').forEach(el => {
+                el.textContent = views;
+            });
+
+            const bannerEl = document.getElementById('topHeaderBannerImg');
+            if (bannerEl && BOOK_SETTINGS.headerBannerUrl) bannerEl.src = BOOK_SETTINGS.headerBannerUrl;
+
+            const logoEl = document.getElementById('siteLogoImg');
+            if (logoEl && BOOK_SETTINGS.siteLogoUrl) logoEl.src = BOOK_SETTINGS.siteLogoUrl;
+
+            document.title = title ? `${title} | Mani E-Book` : "Mani E-Book | Digital Reader";
+        }
+        syncBookSettings();
+
+        /* ================= LIVE DATE & TIME ================= */
+        function updateLiveClock() {
+            const now = new Date();
+            const clockEl = document.getElementById('liveDateTime');
+            if (clockEl) {
+                clockEl.textContent = now.toLocaleString('en-IN', {
+                    weekday: 'short',
+                    day: '2-digit',
+                    month: 'short',
+                    year: 'numeric',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                    second: '2-digit',
+                    hour12: true
+                });
+            }
+        }
+        setInterval(updateLiveClock, 1000);
+        updateLiveClock();
+
+        /* ================= MOBILE NAVIGATION ================= */
+        function toggleMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            const isOpen = nav.classList.toggle('open');
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', String(isOpen));
+        }
+
+        function closeMobileNav() {
+            const nav = document.getElementById('navbarLinks');
+            if (nav) nav.classList.remove('open');
+            document.body.style.overflow = '';
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', 'false');
+        }
+
+        /* ================= TOAST NOTIFICATION ================= */
+        let toastTimer = null;
+        function showManiToast(message) {
+            const toast = document.getElementById('maniToast');
+            if (!toast) return;
+            toast.innerHTML = `<i class="fa-solid fa-circle-check" style="color:#4ade80;"></i> <span>${message}</span>`;
+            toast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove('show'), 2800);
+        }
+
+        /* ================= THEME SWITCHER ================= */
+        function setReaderTheme(themeName) {
+            const box = document.getElementById('readerBorderBox');
+            if (!box) return;
+
+            box.classList.remove('theme-white', 'theme-cream', 'theme-dark');
+            if (themeName === 'cream') box.classList.add('theme-cream');
+            else if (themeName === 'dark') box.classList.add('theme-dark');
+            else {
+                themeName = 'white';
+                box.classList.add('theme-white');
+            }
+
+            const btnWhite = document.getElementById('themeBtnWhite');
+            const btnCream = document.getElementById('themeBtnCream');
+            const btnDark = document.getElementById('themeBtnDark');
+            if (btnWhite) btnWhite.classList.toggle('active-theme', themeName === 'white');
+            if (btnCream) btnCream.classList.toggle('active-theme', themeName === 'cream');
+            if (btnDark) btnDark.classList.toggle('active-theme', themeName === 'dark');
+
+            const mobileSelect = document.getElementById('mobileThemeDropdown');
+            if (mobileSelect && mobileSelect.value !== themeName) {
+                mobileSelect.value = themeName;
+            }
+        }
+
+        /* ================= MY SHELF BOOKMARK SYSTEM ================= */
+        function isCurrentBookSaved() {
+            try {
+                const list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                return list.includes(BOOK_SETTINGS.bookTitle);
+            } catch (e) {
+                return false;
+            }
+        }
+
+        function updateSavedBadge() {
+            const badge = document.getElementById('savedCountBadge');
+            if (badge) badge.textContent = isCurrentBookSaved() ? '1' : '0';
+        }
+
+        function toggleCurrentBookSave() {
+            try {
+                let list = JSON.parse(localStorage.getItem('maniEbookSingleSaved') || '[]');
+                if (list.includes(BOOK_SETTINGS.bookTitle)) {
+                    list = list.filter(t => t !== BOOK_SETTINGS.bookTitle);
+                    showManiToast('Removed from My Shelf');
+                } else {
+                    list.push(BOOK_SETTINGS.bookTitle);
+                    showManiToast('Saved to My Shelf!');
+                }
+                localStorage.setItem('maniEbookSingleSaved', JSON.stringify(list));
+            } catch (e) {}
+            updateSavedBadge();
+            openSavedShelf();
+        }
+
+        function openSavedShelf() {
+            const body = document.getElementById('savedShelfBody');
+            const saved = isCurrentBookSaved();
+            body.innerHTML = `
+                <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; text-align:left;">
+                    <img src="${BOOK_SETTINGS.coverImageUrl}" alt="${BOOK_SETTINGS.bookTitle}" style="width:52px; height:76px; object-fit:cover; border-radius:6px;">
+                    <div style="flex:1;">
+                        <div style="font-weight:800; color:#0f172a; font-size:14px;">${BOOK_SETTINGS.bookTitle}</div>
+                        <div style="font-size:12px; color:#64748b; margin-top:2px;"><i class="fa-solid fa-eye" style="color:#f17329;"></i> ${BOOK_SETTINGS.bookViews} Views</div>
+                    </div>
+                    <button type="button" onclick="toggleCurrentBookSave()" style="padding:8px 14px; border-radius:8px; border:none; background:${saved ? '#dc2626' : '#1e3a8a'}; color:#fff; font-weight:700; font-size:12px; cursor:pointer;">
+                        ${saved ? 'Remove' : 'Save Book'}
+                    </button>
+                </div>
+            `;
+            document.getElementById('savedShelfOverlay').style.display = 'flex';
+        }
+
+        function closeSavedShelf() {
+            document.getElementById('savedShelfOverlay').style.display = 'none';
+        }
+        updateSavedBadge();
+
+        /* ================= AUTO-FORMATTER FOR RAW SIMPLE CONTENT ================= */
+        let formattedBlocks = [];
+
+        function escapeHTML(str) {
+            return str
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function buildFormattedStoryContent() {
+            const rawScript = document.getElementById('rawBookStoryText');
+            const container = document.getElementById('formattedStoryBody');
+            if (!rawScript || !container) return;
+
+            const rawText = rawScript.textContent || '';
+            const lines = rawText
+                .split(/\r?\n/)
+                .map(line => line.trim())
+                .filter(line => line.length > 0);
+
+            container.innerHTML = '';
+            formattedBlocks = [];
+
+            lines.forEach((line, index) => {
+                if (index === 0 && /^\d+[kKmM]?\s*Views$/i.test(line)) {
+                    return;
+                }
+
+                if (/^[_\-*=]{5,}$/.test(line)) {
+                    const hr = document.createElement('hr');
+                    hr.className = 'story-divider';
+                    container.appendChild(hr);
+                    return;
+                }
+
+                const isChapterHeading = /^(अध्याय\s*[-–—:.\d]*|chapter\s*[-–—:.\d]*)/i.test(line);
+
+                let el;
+                if (isChapterHeading) {
+                    el = document.createElement('h2');
+                    el.className = 'story-chapter-heading';
+                    el.innerHTML = escapeHTML(line);
+                } else {
+                    el = document.createElement('p');
+                    el.className = 'story-paragraph';
+                    el.innerHTML = escapeHTML(line);
+                }
+
+                const blockIndex = formattedBlocks.length;
+                el.setAttribute('data-block-index', String(blockIndex));
+                container.appendChild(el);
+
+                formattedBlocks.push({
+                    index: blockIndex,
+                    text: line,
+                    element: el
+                });
+            });
+        }
+
+        buildFormattedStoryContent();
+
+        function shareThisBook() {
+            const pageUrl = window.location.href;
+            const shareText = `पढ़ें "${BOOK_SETTINGS.bookTitle}" पूरी किताब मुफ्त में Mani E-Book पर: ${pageUrl}`;
+            if (navigator.share) {
+                navigator.share({
+                    title: BOOK_SETTINGS.bookTitle,
+                    text: shareText,
+                    url: pageUrl
+                }).catch(() => {});
+            } else if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(shareText).then(() => {
+                    showManiToast('Book link copied! Share with your friends.');
+                });
+            } else {
+                showManiToast('Share link ready: ' + pageUrl);
+            }
+        }
+
+        /* ================= ZERO-ERROR AI VOICE ENGINE ================= */
+        const voiceEngine = {
+            isPlaying: false,
+            isPaused: false,
+            sentenceQueue: [],
+            currentIndex: 0,
+            sessionToken: 0,
+            keepAliveTimer: null,
+            voices: []
+        };
+
+        function loadSystemVoices() {
+            if (!('speechSynthesis' in window)) return;
+            const list = window.speechSynthesis.getVoices();
+            if (list && list.length > 0) {
+                voiceEngine.voices = list;
+            }
+        }
+
+        if ('speechSynthesis' in window) {
+            loadSystemVoices();
+            window.speechSynthesis.onvoiceschanged = loadSystemVoices;
+        }
+
+        function detectTextLanguage(text) {
+            const hindiChars = text.match(/[\u0900-\u097F]/g) || [];
+            const englishChars = text.match(/[A-Za-z]/g) || [];
+            return hindiChars.length >= englishChars.length ? 'hi-IN' : 'en-IN';
+        }
+
+        function getBestVoiceForLang(langCode) {
+            if (!voiceEngine.voices || voiceEngine.voices.length === 0) {
+                loadSystemVoices();
+            }
+            const voices = voiceEngine.voices || [];
+            if (voices.length === 0) return null;
+
+            const isHindi = langCode.startsWith('hi');
+            const preferredNames = isHindi
+                ? ['natural', 'neural', 'swara', 'madhur', 'google हिन्दी', 'google hindi', 'hindi', 'hi-in', 'lekha', 'hemant', 'kalpana']
+                : ['natural', 'neural', 'aria', 'jenny', 'guy', 'neerja', 'prabhat', 'google uk english', 'google us english', 'samantha', 'daniel', 'en-in', 'en-us', 'en-gb'];
+
+            for (const kw of preferredNames) {
+                const match = voices.find(v => {
+                    const nameLow = (v.name || '').toLowerCase();
+                    const langLow = (v.lang || '').toLowerCase();
+                    const langOk = isHindi ? langLow.startsWith('hi') : langLow.startsWith('en');
+                    return langOk && nameLow.includes(kw);
+                });
+                if (match) return match;
+            }
+
+            const fallback = voices.find(v => (v.lang || '').toLowerCase().startsWith(isHindi ? 'hi' : 'en'));
+            return fallback || voices[0];
+        }
+
+        function buildSentenceQueue() {
+            const queue = [];
+            for (const block of formattedBlocks) {
+                const cleaned = block.text
+                    .replace(/[—–]+/g, ', ')
+                    .replace(/\s+/g, ' ')
+                    .trim();
+                if (!cleaned) continue;
+
+                const sentences = cleaned.match(/[^।.!?]+[।.!?]*|[^।.!?]+$/g) || [cleaned];
+                for (let s of sentences) {
+                    s = s.trim();
+                    if (!s) continue;
+                    if (s.length <= 155) {
+                        queue.push({ text: s, blockIndex: block.index });
+                    } else {
+                        const parts = s.split(/([,;:])/);
+                        let buf = '';
+                        for (const p of parts) {
+                            if ((buf + p).length > 155 && buf.trim().length > 0) {
+                                queue.push({ text: buf.trim(), blockIndex: block.index });
+                                buf = p;
+                            } else {
+                                buf += p;
+                            }
+                        }
+                        if (buf.trim()) {
+                            queue.push({ text: buf.trim(), blockIndex: block.index });
+                        }
+                    }
+                }
+            }
+            return queue;
+        }
+
+        function highlightCurrentBlock(blockIndex) {
+            document.querySelectorAll('.speaking-now').forEach(el => el.classList.remove('speaking-now'));
+            if (blockIndex === null || blockIndex === undefined) return;
+            const block = formattedBlocks[blockIndex];
+            if (block && block.element) {
+                block.element.classList.add('speaking-now');
+                const rect = block.element.getBoundingClientRect();
+                const inView = rect.top >= 90 && rect.bottom <= (window.innerHeight - 60);
+                if (!inView) {
+                    block.element.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+            }
+        }
+
+        function updateAIVoiceUI() {
+            const btn = document.getElementById('aiVoiceToggleBtn');
+            const icon = document.getElementById('aiVoiceIcon');
+            const label = document.getElementById('aiVoiceLabel');
+            const wave = document.getElementById('aiAudioWave');
+            const stopBtn = document.getElementById('aiVoiceStopBtn');
+            const statusText = document.getElementById('aiVoiceStatus');
+
+            if (!btn) return;
+
+            btn.classList.remove('playing', 'paused');
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                btn.classList.add('playing');
+                icon.className = 'fa-solid fa-pause';
+                label.textContent = 'Pause Voice';
+                wave.classList.add('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Reading aloud...';
+            } else if (voiceEngine.isPlaying && voiceEngine.isPaused) {
+                btn.classList.add('paused');
+                icon.className = 'fa-solid fa-play';
+                label.textContent = 'Resume Voice';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'inline-flex';
+                if (statusText) statusText.textContent = 'Paused (Click Resume to continue)';
+            } else {
+                icon.className = 'fa-solid fa-volume-high';
+                label.textContent = 'Listen E-Book';
+                wave.classList.remove('active');
+                stopBtn.style.display = 'none';
+                if (statusText) statusText.textContent = 'Listen Hindi & English Voice';
+            }
+        }
+
+        function startKeepAlive() {
+            stopKeepAlive();
+            voiceEngine.keepAliveTimer = setInterval(() => {
+                if (voiceEngine.isPlaying && !voiceEngine.isPaused && 'speechSynthesis' in window) {
+                    if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+                        window.speechSynthesis.pause();
+                        window.speechSynthesis.resume();
+                    }
+                }
+            }, 8500);
+        }
+
+        function stopKeepAlive() {
+            if (voiceEngine.keepAliveTimer) {
+                clearInterval(voiceEngine.keepAliveTimer);
+                voiceEngine.keepAliveTimer = null;
+            }
+        }
+
+        function cancelSpeechSynthesis() {
+            voiceEngine.sessionToken++;
+            stopKeepAlive();
+            if ('speechSynthesis' in window) {
+                try {
+                    window.speechSynthesis.cancel();
+                } catch (e) {}
+            }
+        }
+
+        function speakFromCurrentIndex(token) {
+            if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+
+            if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                stopAIVoice(false);
+                showManiToast('Complete E-Book Audio Finished');
+                return;
+            }
+
+            const item = voiceEngine.sentenceQueue[voiceEngine.currentIndex];
+            highlightCurrentBlock(item.blockIndex);
+
+            const langCode = detectTextLanguage(item.text);
+            const utterance = new SpeechSynthesisUtterance(item.text);
+            const selectedVoice = getBestVoiceForLang(langCode);
+
+            if (selectedVoice) {
+                utterance.voice = selectedVoice;
+                utterance.lang = selectedVoice.lang || langCode;
+            } else {
+                utterance.lang = langCode;
+            }
+
+            const rateSelect = document.getElementById('aiVoiceRateSelect');
+            utterance.rate = rateSelect ? parseFloat(rateSelect.value) || 1.0 : 1.0;
+            utterance.pitch = 1.0;
+            utterance.volume = 1.0;
+
+            utterance.onend = function () {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                voiceEngine.currentIndex++;
+                speakFromCurrentIndex(token);
+            };
+
+            utterance.onerror = function (event) {
+                if (token !== voiceEngine.sessionToken || !voiceEngine.isPlaying || voiceEngine.isPaused) return;
+                if (event && (event.error === 'interrupted' || event.error === 'canceled')) return;
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 120);
+            };
+
+            try {
+                window.speechSynthesis.speak(utterance);
+            } catch (e) {
+                voiceEngine.currentIndex++;
+                setTimeout(() => speakFromCurrentIndex(token), 150);
+            }
+        }
+
+        function toggleAIVoice() {
+            if (!('speechSynthesis' in window)) {
+                showManiToast('आपके ब्राउज़र में AI Voice उपलब्ध नहीं है।');
+                return;
+            }
+
+            if (!voiceEngine.isPlaying) {
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    voiceEngine.sentenceQueue = buildSentenceQueue();
+                }
+                if (voiceEngine.sentenceQueue.length === 0) {
+                    showManiToast('पढ़ने के लिए कोई कंटेंट नहीं मिला।');
+                    return;
+                }
+                if (voiceEngine.currentIndex >= voiceEngine.sentenceQueue.length) {
+                    voiceEngine.currentIndex = 0;
+                }
+
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                voiceEngine.isPlaying = true;
+                voiceEngine.isPaused = false;
+                updateAIVoiceUI();
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+                showManiToast('Start Reading');
+                return;
+            }
+
+            if (!voiceEngine.isPaused) {
+                voiceEngine.isPaused = true;
+                cancelSpeechSynthesis();
+                updateAIVoiceUI();
+                showManiToast('Pause Reading');
+                return;
+            }
+
+            voiceEngine.isPaused = false;
+            const token = ++voiceEngine.sessionToken;
+            updateAIVoiceUI();
+            startKeepAlive();
+            speakFromCurrentIndex(token);
+            showManiToast('Start Again Reading');
+        }
+
+        function changeAIVoiceSpeed() {
+            if (voiceEngine.isPlaying && !voiceEngine.isPaused) {
+                cancelSpeechSynthesis();
+                const token = voiceEngine.sessionToken;
+                startKeepAlive();
+                speakFromCurrentIndex(token);
+            }
+        }
+
+        function stopAIVoice(showMsg) {
+            cancelSpeechSynthesis();
+            voiceEngine.isPlaying = false;
+            voiceEngine.isPaused = false;
+            voiceEngine.currentIndex = 0;
+            highlightCurrentBlock(null);
+            updateAIVoiceUI();
+            if (showMsg) {
+                showManiToast('Stop Reading');
+            }
+        }
+
+        window.addEventListener('beforeunload', () => {
+            cancelSpeechSynthesis();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeMobileNav();
+                closeSavedShelf();
+            }
+        });
+
+        /* ================= STRICT SECURITY ================= */
+        (function enforceStrictSecurity() {
+            document.addEventListener('contextmenu', function (e) {
+                e.preventDefault();
+                return false;
+            }, { capture: true });
+
+            ['copy', 'cut', 'dragstart', 'drop', 'dragover', 'selectstart'].forEach(function (evt) {
+                document.addEventListener(evt, function (e) {
+                    e.preventDefault();
+                    return false;
+                }, { capture: true });
+            });
+
+            document.addEventListener('keydown', function (e) {
+                const key = (e.key || '').toLowerCase();
+                const ctrlOrMeta = e.ctrlKey || e.metaKey;
+
+                if (e.key === 'F12' || e.keyCode === 123) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && e.shiftKey && ['i', 'j', 'c', 'k', 'm'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+                if (ctrlOrMeta && ['u', 's', 'p', 'c', 'x', 'a', '+', '-', '=', '_', '0'].includes(key)) {
+                    e.preventDefault();
+                    return false;
+                }
+            }, { capture: true });
+
+            window.addEventListener('wheel', function (e) {
+                if (e.ctrlKey || e.metaKey) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+
+            ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (gEvt) {
+                document.addEventListener(gEvt, function (e) {
+                    e.preventDefault();
+                }, { passive: false, capture: true });
+            });
+
+            document.addEventListener('touchmove', function (e) {
+                if (e.touches && e.touches.length > 1) {
+                    e.preventDefault();
+                }
+            }, { passive: false, capture: true });
+        })();
+    </script>
+</body>
+</html>
