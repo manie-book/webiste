@@ -3151,6 +3151,151 @@ img, svg {
     }
 }
 
+
+/* ================= 3D WELCOME POPUP & FULLSCREEN CONFETTI ================= */
+#maniWelcomeOverlay {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    height: 100dvh;
+    background: radial-gradient(circle at center, rgba(15, 23, 42, 0.86) 0%, rgba(2, 6, 23, 0.96) 100%);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    z-index: 9999999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.55s ease, visibility 0.55s ease;
+    overflow: hidden;
+    perspective: 1400px;
+}
+#maniWelcomeOverlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+#maniWelcomeOverlay.hiding {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+#maniConfettiCanvas {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none;
+    z-index: 10000000;
+}
+.welcome-3d-stage {
+    position: relative;
+    z-index: 10000001;
+    text-align: center;
+    max-width: 780px;
+    width: 100%;
+    padding: 36px 24px;
+    transform-style: preserve-3d;
+    animation: welcomeCardFloat 4s ease-in-out infinite;
+}
+@keyframes welcomeCardFloat {
+    0%, 100% { transform: translateY(0px) rotateX(2deg); }
+    50% { transform: translateY(-10px) rotateX(-2deg); }
+}
+.welcome-3d-kicker {
+    display: inline-block;
+    padding: 7px 18px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, rgba(250, 204, 21, 0.2), rgba(241, 115, 41, 0.28));
+    border: 1px solid rgba(253, 224, 71, 0.55);
+    color: #fde047;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    transform: translateZ(30px);
+    animation: welcomeZoomIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.welcome-3d-title {
+    font-size: clamp(32px, 6.2vw, 68px);
+    font-weight: 900;
+    line-height: 1.12;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #ffffff;
+    transform-style: preserve-3d;
+    text-shadow:
+        0 1px 0 #d97706,
+        0 2px 0 #b45309,
+        0 3px 0 #92400e,
+        0 4px 0 #78350f,
+        0 5px 0 #451a03,
+        0 12px 28px rgba(0, 0, 0, 0.65),
+        0 0 36px rgba(250, 204, 21, 0.45);
+    animation: welcome3DTextEntrance 1.15s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+.welcome-3d-title span.gold-word {
+    display: inline-block;
+    background: linear-gradient(180deg, #fffbeb 0%, #fde047 38%, #f59e0b 75%, #d97706 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 5px 0 #78350f) drop-shadow(0 12px 24px rgba(0, 0, 0, 0.55));
+}
+.welcome-3d-sub {
+    margin: 18px auto 0;
+    max-width: 560px;
+    font-size: clamp(14px, 2.2vw, 18px);
+    font-weight: 600;
+    color: #e2e8f0;
+    line-height: 1.55;
+    transform: translateZ(20px);
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+    animation: welcomeZoomIn 1s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both;
+}
+.welcome-3d-close-btn {
+    margin-top: 26px;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #fde047 0%, #f59e0b 50%, #f17329 100%);
+    color: #1e1b18;
+    font-size: 14px;
+    font-weight: 900;
+    letter-spacing: 0.8px;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(245, 158, 11, 0.4);
+    transform: translateZ(40px);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    animation: welcomeZoomIn 1s cubic-bezier(0.22, 1, 0.36, 1) 0.35s both;
+}
+.welcome-3d-close-btn:hover {
+    transform: translateZ(45px) scale(1.05);
+    box-shadow: 0 14px 32px rgba(245, 158, 11, 0.55);
+}
+@keyframes welcome3DTextEntrance {
+    0% {
+        opacity: 0;
+        transform: perspective(1000px) rotateX(55deg) rotateY(-12deg) scale(0.55) translateY(40px);
+    }
+    65% {
+        opacity: 1;
+        transform: perspective(1000px) rotateX(-6deg) rotateY(4deg) scale(1.04) translateY(-4px);
+    }
+    100% {
+        opacity: 1;
+        transform: perspective(1000px) rotateX(0deg) rotateY(0deg) scale(1) translateY(0);
+    }
+}
+@keyframes welcomeZoomIn {
+    0% { opacity: 0; transform: scale(0.8) translateY(18px); }
+    100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+
 </style>
 </head>
 <body>
@@ -4661,6 +4806,178 @@ img, svg {
             <div class="book-loader-progress-bar"></div>
         </div>
     </div>
+
+
+    <!-- ONE-TIME 3D WELCOME CELEBRATION POPUP & FULLSCREEN CONFETTI -->
+    <div id="maniWelcomeOverlay" role="dialog" aria-modal="true" aria-label="Welcome to New Website">
+        <canvas id="maniConfettiCanvas"></canvas>
+        <div class="welcome-3d-stage">
+            <div class="welcome-3d-kicker"><i class="fa-solid fa-sparkles"></i> GRAND LAUNCH CELEBRATION</div>
+            <h1 class="welcome-3d-title">
+                WELCOME TO OUR<br><span class="gold-word">NEW WEBSITE</span>
+            </h1>
+            <p class="welcome-3d-sub">
+                Mani E-Book Digital Library ke naye aur modern platform par aapka swagat hai!
+            </p>
+            <button type="button" class="welcome-3d-close-btn" id="closeWelcomeBtn">
+                EXPLORE LIBRARY <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </div>
+    </div>
+
+    <script>
+        /* ================= ONE-TIME 3D WELCOME + BIRTHDAY STYLE FULLSCREEN CONFETTI ================= */
+        (function initOneTimeWelcomeCelebration() {
+            const STORAGE_KEY = 'maniEbook_welcome_celebration_shown_v1';
+
+            function hasAlreadyVisited() {
+                try {
+                    if (localStorage.getItem(STORAGE_KEY) === 'true') return true;
+                } catch (e) {}
+                if (document.cookie.indexOf(STORAGE_KEY + '=true') !== -1) return true;
+                return false;
+            }
+
+            function markAsVisitedForever() {
+                try {
+                    localStorage.setItem(STORAGE_KEY, 'true');
+                } catch (e) {}
+                try {
+                    document.cookie = STORAGE_KEY + '=true; max-age=315360000; path=/; SameSite=Lax';
+                } catch (e) {}
+            }
+
+            const overlay = document.getElementById('maniWelcomeOverlay');
+            const canvas = document.getElementById('maniConfettiCanvas');
+            const closeBtn = document.getElementById('closeWelcomeBtn');
+
+            if (!overlay || !canvas) return;
+
+            // Agar user pehle website khol chuka hai to bilkul bhi nahi dikhega
+            if (hasAlreadyVisited()) {
+                overlay.remove();
+                return;
+            }
+
+            // Pehli baar open hote hi permanently lock save karein taaki refresh/reopen par kabhi na aaye
+            markAsVisitedForever();
+
+            const ctx = canvas.getContext('2d');
+            let width = (canvas.width = window.innerWidth);
+            let height = (canvas.height = window.innerHeight);
+
+            window.addEventListener('resize', function () {
+                if (!canvas) return;
+                width = canvas.width = window.innerWidth;
+                height = canvas.height = window.innerHeight;
+            });
+
+            const colors = [
+                '#fde047', '#f59e0b', '#f17329', '#ef4444',
+                '#ec4899', '#8b5cf6', '#3b82f6', '#10b981', '#ffffff'
+            ];
+
+            const confettiPieces = [];
+            const TOTAL_CONFETTI = 220;
+
+            function createConfettiPiece(burstFromCenter) {
+                const angle = Math.random() * Math.PI * 2;
+                const speed = burstFromCenter ? (6 + Math.random() * 14) : (1.5 + Math.random() * 3.5);
+                return {
+                    x: burstFromCenter ? width / 2 : Math.random() * width,
+                    y: burstFromCenter ? height / 2 : (-20 - Math.random() * height),
+                    vx: burstFromCenter ? Math.cos(angle) * speed : (Math.random() - 0.5) * 3,
+                    vy: burstFromCenter ? Math.sin(angle) * speed - 4 : (2.2 + Math.random() * 4.2),
+                    w: 7 + Math.random() * 9,
+                    h: 5 + Math.random() * 7,
+                    color: colors[Math.floor(Math.random() * colors.length)],
+                    rotation: Math.random() * 360,
+                    rotationSpeed: (Math.random() - 0.5) * 12,
+                    tilt: Math.random() * 10,
+                    tiltSpeed: 0.06 + Math.random() * 0.1,
+                    shape: Math.random() > 0.35 ? 'rect' : 'circle',
+                    gravity: 0.14 + Math.random() * 0.08,
+                    drag: 0.985
+                };
+            }
+
+            // Birthday celebration burst + full screen shower
+            for (let i = 0; i < TOTAL_CONFETTI; i++) {
+                confettiPieces.push(createConfettiPiece(i < 110));
+            }
+
+            let animFrameId = null;
+            let isClosed = false;
+
+            function renderConfetti() {
+                if (isClosed) return;
+                ctx.clearRect(0, 0, width, height);
+
+                for (let i = 0; i < confettiPieces.length; i++) {
+                    const p = confettiPieces[i];
+                    p.vx *= p.drag;
+                    p.vy = p.vy * p.drag + p.gravity;
+                    p.x += p.vx + Math.sin(p.tilt) * 1.4;
+                    p.y += p.vy;
+                    p.rotation += p.rotationSpeed;
+                    p.tilt += p.tiltSpeed;
+
+                    if (p.y > height + 30) {
+                        p.y = -20;
+                        p.x = Math.random() * width;
+                        p.vy = 2.4 + Math.random() * 3.5;
+                        p.vx = (Math.random() - 0.5) * 2.5;
+                    }
+
+                    ctx.save();
+                    ctx.translate(p.x, p.y);
+                    ctx.rotate((p.rotation * Math.PI) / 180);
+                    ctx.fillStyle = p.color;
+                    if (p.shape === 'rect') {
+                        ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+                    } else {
+                        ctx.beginPath();
+                        ctx.arc(0, 0, p.w / 2.2, 0, Math.PI * 2);
+                        ctx.fill();
+                    }
+                    ctx.restore();
+                }
+
+                animFrameId = requestAnimationFrame(renderConfetti);
+            }
+
+            function closeWelcomeCelebration() {
+                if (isClosed) return;
+                isClosed = true;
+                overlay.classList.add('hiding');
+                overlay.classList.remove('active');
+                document.body.style.overflow = '';
+                setTimeout(function () {
+                    if (animFrameId) cancelAnimationFrame(animFrameId);
+                    if (overlay && overlay.parentNode) overlay.parentNode.removeChild(overlay);
+                }, 600);
+            }
+
+            // Show immediately on first visit
+            document.body.style.overflow = 'hidden';
+            requestAnimationFrame(function () {
+                overlay.classList.add('active');
+                renderConfetti();
+            });
+
+            if (closeBtn) {
+                closeBtn.addEventListener('click', closeWelcomeCelebration);
+            }
+            overlay.addEventListener('click', function (e) {
+                if (e.target === overlay || e.target === canvas) {
+                    closeWelcomeCelebration();
+                }
+            });
+
+            // Auto-hide smoothly after 5.2 seconds
+            setTimeout(closeWelcomeCelebration, 5200);
+        })();
+    </script>
 
 </body>
 </html>
