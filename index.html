@@ -3296,6 +3296,24 @@ img, svg {
     100% { opacity: 1; transform: scale(1) translateY(0); }
 }
 
+
+#text {
+    color: #FFD700; /* Golden Color */
+    animation: golden-glow 1.5s ease-in-out infinite alternate;
+  }
+
+  @keyframes golden-glow {
+    0% {
+      text-shadow: 0 0 4px #b8860b, 0 0 8px #daa520;
+      opacity: 0.7;
+    }
+    100% {
+      text-shadow: 0 0 10px #ffd700, 0 0 20px #ffae00, 0 0 30px #ffea70;
+      opacity: 1;
+    }
+  }
+
+
 </style>
 </head>
 <body>
@@ -3308,7 +3326,8 @@ img, svg {
         </div>
         <div class="top-utility-item">
             <i class="fa-regular fa-clock"></i>
-            <span id="liveDateTime">Loading Date & Time...</span>
+            <span id="liveDateTime">Loading Date & Time...</span><br>
+             <span id="text">HAPPY NEW YEAR 2027</span>
         </div>
     </div>
 
@@ -3925,7 +3944,7 @@ img, svg {
         };
 
         /* ================= CONFIGURABLE TOTAL VISITORS ================= */
-        const TOTAL_VISITORS = 60000;
+        const TOTAL_VISITORS = 200000;
 
         /* ================= LIVE DATE & TIME ================= */
         function updateLiveClock() {
